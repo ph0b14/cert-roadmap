@@ -508,8 +508,8 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
   return (
     <div className="w-full">
       {/* ---- controls ---- */}
-      {/* Sits directly under Base.astro's 48px site bar. */}
-      <div className="sticky top-12 z-30 border-b border-[var(--color-edge)] bg-[var(--color-surface)]/95 backdrop-blur px-4 py-3">
+      {/* Base.astro's site header scrolls away like the blog's, so this sticks to the top. */}
+      <div className="sticky top-0 z-30 border-b border-[var(--color-edge)] bg-[var(--color-surface)]/95 backdrop-blur px-4 py-3">
         <div className="mx-auto flex max-w-[1600px] flex-col gap-2.5">
           {/* Row one: finding things. Row two: narrowing them down.
               Wraps rather than overflowing: the same controls have to fit a
@@ -989,7 +989,7 @@ function CertCell({
         background: owned
           ? BAND_VAR[band]
           : `color-mix(in oklab, ${BAND_VAR[band]} 14%, var(--color-surface-2))`,
-        color: owned ? '#fff' : retired ? 'var(--color-ink-faint)' : 'var(--color-ink)',
+        color: owned ? 'var(--color-owned-ink)' : retired ? 'var(--color-ink-faint)' : 'var(--color-ink)',
         textDecoration: retired ? 'line-through' : undefined,
         borderStyle: announced ? 'dashed' : 'solid',
         fontWeight: owned ? 600 : 400,

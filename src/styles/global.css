@@ -1,40 +1,43 @@
 @import 'tailwindcss';
 
 /*
- * Theme tokens mirror pyaeheinnkyaw.com (Blogus) so the roadmap reads as part
- * of the same site when served from a subdomain. The portfolio's own variable
- * names are kept as the source of truth; the chart's semantic tokens
- * (surface / ink / edge) derive from them, so restyling the parent site only
- * requires editing the two blocks below.
+ * Theme tokens mirror pyaeheinnkyaw.com (Blocksy + PHK Cyber child theme) so the
+ * roadmap reads as part of the same site when served from a subdomain: dark
+ * first, terminal green accent, JetBrains Mono headings, Inter body. The chart's
+ * semantic tokens (surface / ink / edge) derive from the portfolio-style names,
+ * so restyling the parent site only requires editing the two blocks below.
  */
 :root {
-  --pri-color: #8c1a38;
-  --head-color: #212121;
-  --text-color: #718096;
-  --bg-color: #fff;
-  --box-color: #fff;
-  --border-color: #e2e8f0;
-  --wrap-color: #eff2f7;
+  /* Light mode (the alternate, as on the blog) */
+  --pri-color: #047857;
+  --pri-color-2: #0369a1;
+  --head-color: #0b1220;
+  --text-color: #334155;
+  --bg-color: #f6f8fb;
+  --box-color: #ffffff;
+  --border-color: #dbe3ec;
+  --wrap-color: #eef2f7;
 
-  --headFont: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif;
-  --bodyFont: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif;
+  --headFont: 'JetBrains Mono', 'Noto Sans Myanmar', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --bodyFont: 'Inter', 'Noto Sans Myanmar', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --monoFont: var(--headFont);
 
   /* Derived, semantic tokens the chart consumes. */
   --color-surface: var(--bg-color);
   --color-surface-2: var(--wrap-color);
-  --color-surface-3: #dfe5ee;
+  --color-surface-3: #e2e8f0;
   --color-edge: var(--border-color);
   --color-ink: var(--head-color);
-  --color-ink-dim: #4a5568;
-  --color-ink-faint: #8494a8;
+  --color-ink-dim: #475569;
+  --color-ink-faint: #7b8ba1;
 
   /*
    * Band hues are tuned per theme rather than shared: a colour with enough
-   * contrast on white is usually too dark on black, and vice versa. Offensive
-   * takes the site's crimson so the roadmap's dominant accent matches the
-   * parent site.
+   * contrast on a light page is usually too dark on a dark one, and vice versa.
+   * They stay semantic (offensive red, defensive blue, platform green,
+   * specialist amber) rather than following the site accent.
    */
-  --color-band-offensive: #8c1a38;
+  --color-band-offensive: #b4233f;
   --color-band-defensive: #1c5f80;
   --color-band-platform: #1c6b52;
   --color-band-specialist: #8a5a12;
@@ -44,25 +47,38 @@
    * GSE is not a security-engineering cert. Violet belongs to no band.
    */
   --color-band-portfolio: #6b3fa0;
+
+  /* Text on a held (filled) cert: white on the dark light-mode bands */
+  --color-owned-ink: #ffffff;
+
+  /* Faint grid drawn behind the page, same as the blog */
+  --grid-line: rgba(30, 42, 56, 0.07);
 }
 
 html[data-theme='dark'] {
-  --head-color: #fff;
-  --text-color: #d5d5d5;
-  --bg-color: #000;
-  --box-color: #222;
-  --border-color: #333;
-  --wrap-color: #161616;
+  --pri-color: #3ddc97;
+  --pri-color-2: #38bdf8;
+  --head-color: #e6edf3;
+  --text-color: #a9b7c6;
+  --bg-color: #0a0f16;
+  --box-color: #111a26;
+  --border-color: #1e2a38;
+  --wrap-color: #0f1722;
 
-  --color-surface-3: #2c2c2c;
-  --color-ink-dim: #b4b4b4;
-  --color-ink-faint: #8a8a8a;
+  --color-surface-3: #1a2534;
+  --color-ink-dim: #a9b7c6;
+  --color-ink-faint: #6b7d92;
 
-  --color-band-offensive: #e2657f;
+  --color-band-offensive: #f0718a;
   --color-band-defensive: #5cb3d9;
-  --color-band-platform: #4cc496;
-  --color-band-specialist: #d9a441;
+  --color-band-platform: #3ddc97;
+  --color-band-specialist: #e8b04f;
   --color-band-portfolio: #b18ce0;
+
+  /* Bright dark-mode bands need dark text to stay readable */
+  --color-owned-ink: #061018;
+
+  --grid-line: rgba(30, 42, 56, 0.55);
 }
 
 html {
@@ -77,9 +93,223 @@ html[data-theme='dark'] {
 body {
   margin: 0;
   color: var(--color-ink);
-  background: var(--color-surface);
+  background-color: var(--color-surface);
+  background-image:
+    radial-gradient(1200px 500px at 50% -200px, color-mix(in srgb, var(--pri-color) 12%, transparent), transparent 70%),
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px, 32px 32px;
+  background-attachment: fixed;
   font-family: var(--bodyFont);
   -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--pri-color);
+  color: var(--bg-color);
+}
+
+/*
+ * Site header — mirrors the blog's Blocksy header (measured on pyaeheinnkyaw.com):
+ * 120px row on a card-coloured bar, 1290px container, 25px JetBrains Mono brand
+ * with a ~/ prefix and blinking cursor, 13px bold lowercase menu with a ./
+ * prefix, cyan hover/current, 15px moon + search icons. Scrolls away like the
+ * blog's; the chart toolbar is the sticky element on this page.
+ */
+.phk-header {
+  position: relative;
+  z-index: 40;
+  background: var(--box-color);
+}
+.phk-header__row {
+  width: min(1290px, 90vw);
+  height: 120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.phk-brand {
+  font-family: var(--headFont);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--color-ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.phk-brand:hover {
+  color: var(--color-ink);
+}
+.phk-brand::before {
+  content: '~/';
+  color: var(--pri-color);
+  margin-right: 2px;
+}
+.phk-brand::after {
+  content: '_';
+  color: var(--pri-color);
+  margin-left: 2px;
+  animation: phk-blink 1.1s steps(1) infinite;
+}
+@keyframes phk-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.phk-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.phk-nav a {
+  font-family: var(--headFont);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+  text-decoration: none;
+  color: var(--text-color);
+  transition: color 0.2s;
+}
+.phk-nav a::before {
+  content: './';
+  color: var(--pri-color);
+  margin-right: 1px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.phk-nav a:hover,
+.phk-nav a[aria-current='page'] {
+  color: var(--pri-color-2);
+}
+.phk-nav a:hover::before,
+.phk-nav a[aria-current='page']::before {
+  opacity: 1;
+}
+.phk-nav--desktop {
+  margin-left: auto;
+}
+.phk-nav--desktop ul {
+  display: flex;
+  align-items: center;
+}
+.phk-nav--desktop a {
+  display: flex;
+  align-items: center;
+  height: 120px;
+  padding: 0 12.5px;
+}
+
+.phk-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: 8px;
+}
+.phk-icon {
+  display: grid;
+  place-items: center;
+  width: 15px;
+  height: 15px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.phk-icon:hover {
+  color: var(--pri-color-2);
+}
+.phk-icon svg {
+  width: 15px;
+  height: 15px;
+}
+.phk-icon--menu {
+  display: none;
+  width: 20px;
+  height: 20px;
+}
+.phk-icon--menu svg {
+  width: 20px;
+  height: 20px;
+}
+
+.phk-search {
+  width: min(1290px, 90vw);
+  margin: 0 auto;
+  padding: 0 0 18px;
+  display: flex;
+  gap: 8px;
+}
+.phk-search[hidden],
+.phk-nav--mobile[hidden] {
+  display: none;
+}
+.phk-search input {
+  flex: 1;
+  font: 14px var(--headFont);
+  color: var(--color-ink);
+  background: var(--wrap-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 10px 14px;
+  outline: none;
+}
+.phk-search input:focus {
+  border-color: var(--pri-color);
+}
+.phk-search button {
+  font: 600 13px var(--headFont);
+  color: var(--bg-color);
+  background: var(--pri-color);
+  border: 0;
+  border-radius: 8px;
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+.phk-nav--mobile {
+  width: min(1290px, 90vw);
+  margin: 0 auto;
+  padding-bottom: 10px;
+}
+.phk-nav--mobile a {
+  display: block;
+  padding: 12px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 999px) {
+  .phk-header__row {
+    height: 70px;
+  }
+  .phk-brand {
+    font-size: 20px;
+    white-space: normal;
+  }
+  .phk-nav--desktop {
+    display: none;
+  }
+  .phk-actions {
+    margin-left: auto;
+  }
+  .phk-icon--search {
+    display: none;
+  }
+  .phk-icon--menu {
+    display: grid;
+  }
+}
+
+@media (max-width: 689px) {
+  body {
+    background-size: 100% 100%, 24px 24px, 24px 24px;
+    background-attachment: scroll;
+  }
 }
 
 h1,
@@ -118,6 +348,9 @@ a {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .phk-brand::after {
+    animation: none;
+  }
   *,
   *::before,
   *::after {

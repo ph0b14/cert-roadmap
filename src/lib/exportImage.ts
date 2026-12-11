@@ -57,7 +57,7 @@ export interface ExportOptions {
   siteLabel: string
 }
 
-const FONT = `-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif`
+const FONT = `"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif`
 const MARGIN = 40
 const HEADER_H = 108
 const BAND_H = 26
@@ -122,6 +122,7 @@ export function renderRoadmapCanvas(opts: ExportOptions): HTMLCanvasElement {
   const inkDim = cssVar('--color-ink-dim', '#4a5568')
   const inkFaint = cssVar('--color-ink-faint', '#8494a8')
   const primary = cssVar('--pri-color', '#8c1a38')
+  const ownedInk = cssVar('--color-owned-ink', '#ffffff')
 
   ctx.fillStyle = surface
   ctx.fillRect(0, 0, width, height)
@@ -249,7 +250,7 @@ export function renderRoadmapCanvas(opts: ExportOptions): HTMLCanvasElement {
     const label = p.name
     const size = fitText(ctx, label, w - 10, 10.5)
     ctx.font = `${isOwned ? 700 : 500} ${size}px ${FONT}`
-    ctx.fillStyle = isOwned ? '#ffffff' : inkDim
+    ctx.fillStyle = isOwned ? ownedInk : inkDim
     ctx.textAlign = 'center'
     ctx.fillText(label, x + w / 2, top + (g.cellHeight - size) / 2 + 1)
     ctx.textAlign = 'left'

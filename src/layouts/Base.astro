@@ -1,6 +1,5 @@
 ---
 import '../styles/global.css'
-import { PARENT_SITE } from '../site'
 
 interface Props {
   title: string
@@ -12,17 +11,19 @@ interface Props {
 const { title, description, canonical, jsonLd } = Astro.props
 
 /**
- * Site-level navigation only. Experience, Achievements, Research and
- * Certifications are in-page anchors belonging to the About page — carrying
- * them here would send visitors off this site to jump to a section of another.
+ * Site-level navigation: the same items, in the same order, as the blog's main
+ * menu, so moving between pyaeheinnkyaw.com and this subdomain feels like one
+ * site. Experience, Achievements etc. are in-page anchors of the About page and
+ * stay off this bar.
  */
+const BLOG = 'https://pyaeheinnkyaw.com'
 const ABOUT = 'https://about.pyaeheinnkyaw.com'
 const NAV = [
-  { label: 'Home', href: PARENT_SITE },
-  { label: 'About Me', href: ABOUT },
-  { label: 'BTLO Write-Ups', href: `${PARENT_SITE}/category/btlo-write-ups/` },
-  { label: 'Certification Roadmap', href: 'https://certs.pyaeheinnkyaw.com', current: true },
-  { label: 'Contact', href: `${ABOUT}#contact` },
+  { label: 'home', href: `${BLOG}/` },
+  { label: 'btlo write-ups', href: `${BLOG}/btlo/` },
+  { label: 'certs roadmap', href: 'https://certs.pyaeheinnkyaw.com', current: true },
+  { label: 'about', href: ABOUT },
+  { label: 'privacy policy', href: `${BLOG}/privacy-policy/` },
 ]
 ---
 
@@ -39,6 +40,13 @@ const NAV = [
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.png" />
+    <meta name="theme-color" content="#0a0f16" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    />
 
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
 
@@ -55,40 +63,24 @@ const NAV = [
         } catch {
           /* private mode — fall through to the system preference */
         }
-        const theme =
-          stored === 'light' || stored === 'dark'
-            ? stored
-            : window.matchMedia('(prefers-color-scheme: dark)').matches
-              ? 'dark'
-              : 'light'
+        // Dark by default, like the blog; an explicit choice is remembered.
+        const theme = stored === 'light' || stored === 'dark' ? stored : 'dark'
         document.documentElement.dataset.theme = theme
       })()
     </script>
   </head>
 
   <body>
-    <div
-      class="sticky top-0 z-40 border-b border-[var(--color-edge)] bg-[var(--color-surface)] px-4"
-    >
-      <div class="mx-auto flex h-12 max-w-[1600px] items-center gap-3">
-        <a
-          href={PARENT_SITE}
-          class="shrink-0 text-sm font-semibold tracking-tight text-[var(--color-ink)] no-underline hover:text-[var(--pri-color)]"
-        >
-          PHK Knowledge Sharing
-        </a>
+    <header class="phk-header">
+      <div class="phk-header__row">
+        <a href={`${BLOG}/`} class="phk-brand">PHK Knowledge Sharing</a>
 
-        <nav aria-label="Main" class="ml-auto hidden lg:block">
-          <ul class="flex flex-wrap items-center gap-0.5">
+        <nav aria-label="Main" class="phk-nav phk-nav--desktop">
+          <ul>
             {
               NAV.map((item) => (
                 <li>
-                  <a
-                    href={item.href}
-                    aria-current={item.current ? 'page' : undefined}
-                    class="block whitespace-nowrap px-2 py-1.5 text-[13px] no-underline transition-colors"
-                    style={`color: ${item.current ? 'var(--pri-color)' : 'var(--color-ink)'}`}
-                  >
+                  <a href={item.href} aria-current={item.current ? 'page' : undefined}>
                     {item.label}
                   </a>
                 </li>
@@ -97,72 +89,66 @@ const NAV = [
           </ul>
         </nav>
 
-        <button
-          id="theme-toggle"
-          type="button"
-          aria-label="Toggle dark mode"
-          title="Toggle dark mode"
-          class="ml-auto grid h-8 w-8 shrink-0 place-items-center rounded-md border border-[var(--color-edge)] text-[var(--color-ink-dim)] hover:border-[var(--color-ink-dim)] hover:text-[var(--color-ink)] lg:ml-2"
-        >
-          <svg
-            class="h-4 w-4"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            aria-hidden="true"
+        <div class="phk-actions">
+          <button
+            id="theme-toggle"
+            type="button"
+            class="phk-icon"
+            aria-label="Toggle dark mode"
+            title="Toggle dark mode"
           >
-            {/* Sun — shown in dark mode, i.e. "switch to light" */}
-            <g class="theme-icon-sun">
-              <circle cx="12" cy="12" r="4"></circle>
-              <path
-                d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"
-              ></path>
-            </g>
-            {/* Moon — shown in light mode */}
-            <path class="theme-icon-moon" d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
-          </svg>
-        </button>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              {/* Moon while dark (as on the blog), sun while light */}
+              <path class="theme-icon-moon" d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
+              <g class="theme-icon-sun">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+              </g>
+            </svg>
+          </button>
 
-        <button
-          id="menu-toggle"
-          type="button"
-          aria-label="Menu"
-          aria-expanded="false"
-          aria-controls="mobile-nav"
-          class="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-[var(--color-edge)] text-[var(--color-ink-dim)] hover:border-[var(--color-ink-dim)] hover:text-[var(--color-ink)] lg:hidden"
-        >
-          <svg
-            class="h-4 w-4"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            aria-hidden="true"
+          <button
+            id="search-toggle"
+            type="button"
+            class="phk-icon phk-icon--search"
+            aria-label="Search the blog"
+            aria-expanded="false"
+            aria-controls="site-search"
+            title="Search the blog"
           >
-            <path d="M4 7h16M4 12h16M4 17h16"></path>
-          </svg>
-        </button>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+          </button>
+
+          <button
+            id="menu-toggle"
+            type="button"
+            class="phk-icon phk-icon--menu"
+            aria-label="Menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
       </div>
 
-      <nav
-        id="mobile-nav"
-        aria-label="Main"
-        hidden
-        class="border-t border-[var(--color-edge)] lg:hidden"
-      >
-        <ul class="mx-auto max-w-[1600px] py-1">
+      {/* Blog search, like the magnifier on pyaeheinnkyaw.com */}
+      <form id="site-search" class="phk-search" action={`${BLOG}/`} method="get" role="search" hidden>
+        <input type="search" name="s" placeholder="grep -ri the blog…" aria-label="Search the blog" />
+        <button type="submit">search</button>
+      </form>
+
+      <nav id="mobile-nav" aria-label="Main" class="phk-nav phk-nav--mobile" hidden>
+        <ul>
           {
             NAV.map((item) => (
               <li>
-                <a
-                  href={item.href}
-                  aria-current={item.current ? 'page' : undefined}
-                  class="block border-b border-[var(--color-edge)] px-1 py-2.5 text-[13px] no-underline last:border-b-0"
-                  style={`color: ${item.current ? 'var(--pri-color)' : 'var(--color-ink)'}`}
-                >
+                <a href={item.href} aria-current={item.current ? 'page' : undefined}>
                   {item.label}
                 </a>
               </li>
@@ -170,19 +156,22 @@ const NAV = [
           }
         </ul>
       </nav>
-    </div>
+    </header>
 
     <slot />
 
     <style is:global>
       .theme-icon-sun {
+        display: inline;
+      }
+      .theme-icon-moon {
         display: none;
       }
       html[data-theme='dark'] .theme-icon-sun {
-        display: inline;
+        display: none;
       }
       html[data-theme='dark'] .theme-icon-moon {
-        display: none;
+        display: inline;
       }
     </style>
 
@@ -208,6 +197,16 @@ const NAV = [
           if (open) menu.removeAttribute('hidden')
           else menu.setAttribute('hidden', '')
           toggle.setAttribute('aria-expanded', String(open))
+        })
+
+        const search = document.getElementById('site-search')
+        const searchToggle = document.getElementById('search-toggle')
+        searchToggle?.addEventListener('click', () => {
+          const open = search.hasAttribute('hidden')
+          if (open) search.removeAttribute('hidden')
+          else search.setAttribute('hidden', '')
+          searchToggle.setAttribute('aria-expanded', String(open))
+          if (open) search.querySelector('input')?.focus()
         })
 
         // Enable colour transitions only after the initial theme is settled.
