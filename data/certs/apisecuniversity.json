@@ -57,8 +57,8 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "active",
-    "lastVerified": "2026-08-04",
+    "status": "retired",
+    "lastVerified": "2026-12-12",
     "sources": [
       "https://au.apisec.ai/certifications"
     ],
@@ -77,7 +77,7 @@
       "currency": "USD",
       "note": "Exam fee. The required APIsec University courses are free."
     },
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A practical exercise set; held below the certified tier. A product certification for operating the APIsec.ai scanning platform, not a vendor-neutral API security credential. Scored on that basis."
+    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A practical exercise set; held below the certified tier. A product certification for operating the APIsec.ai scanning platform, not a vendor-neutral API security credential. Scored on that basis. Removed: no longer on APIsec University's certification listing as of 2026-12-12, and its course URL now redirects to the homepage."
   },
   {
     "vendor": "APIsec University",
@@ -117,7 +117,7 @@
       "currency": "USD",
       "note": "Exam fee. The required APIsec University courses are free."
     },
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice on API security. 100 multiple-choice questions in 2 hours. Broader syllabus than CASA — five required courses rather than one — but the assessment is the same length and format. The training bonus is capped for a pure multiple-choice exam: a deep course can lift a knowledge exam, but it remains a knowledge exam."
+    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice on API security. 100 multiple-choice questions in 2 hours. Broader syllabus than CASA \u2014 five required courses rather than one \u2014 but the assessment is the same length and format. The training bonus is capped for a pure multiple-choice exam: a deep course can lift a knowledge exam, but it remains a knowledge exam."
   },
   {
     "vendor": "APIsec University",
@@ -158,5 +158,45 @@
       "note": "Exam fee. The required APIsec University courses are free."
     },
     "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice, associate syllabus. 100 multiple-choice questions in 2 hours behind a single course."
+  },
+  {
+    "adjacentDomains": [
+      "appsec"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 2,
+    "passingScore": 80,
+    "prerequisites": [],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "announced",
+    "lastVerified": "2026-12-12",
+    "id": "apisec-caap",
+    "name": "CAAP",
+    "fullName": "APIsec University Certified AI AppSec Practitioner",
+    "vendor": "APIsec University",
+    "vendorUrl": "https://au.apisec.ai/certifications/caap",
+    "domain": "ai-security",
+    "level": 30,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 350,
+      "currency": "USD",
+      "note": "Exam; retake $75."
+    },
+    "levelNote": "Available from 15 December 2026. 100 multiple-choice questions in 2 hours, 80% to pass. Two of its five study courses are programme/lifecycle rather than technical. On the knowledge scale beside CASA (30), held under ACP (33) because AI security is a young syllabus. No training weight: the courseware is optional.",
+    "sources": [
+      "https://au.apisec.ai/certifications/caap"
+    ]
   }
 ]

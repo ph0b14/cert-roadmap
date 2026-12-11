@@ -3,8 +3,8 @@
     "adjacentDomains": [],
     "span": "none",
     "courseCode": null,
-    "examCode": null,
-    "examHours": null,
+    "examCode": "SOT-001",
+    "examHours": 1.5,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -16,25 +16,27 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "announced",
-    "lastVerified": "2026-08-03",
+    "status": "active",
+    "lastVerified": "2026-12-12",
     "id": "comptia-secot-plus",
     "name": "SecOT+",
     "fullName": "CompTIA SecOT+",
     "vendor": "CompTIA",
-    "vendorUrl": "https://www.comptia.org/en-us/certifications/",
+    "vendorUrl": "https://www.comptia.org/en-us/certifications/secot/",
     "domain": "ot-ics-iot",
-    "level": 45,
+    "level": 40,
     "scoredBy": "Opus 5",
     "cost": {
       "amount": null,
       "currency": "USD",
-      "note": "Announced for December 2026; exam details not yet published."
+      "note": "Sold as a voucher or in CertMaster bundles; CompTIA's page lists bundles without a standalone exam price."
     },
-    "examFormat": null,
+    "examFormat": "hybrid",
     "sources": [
-      "https://www.comptia.org/en-us/certifications/"
-    ]
+      "https://www.comptia.org/en-us/certifications/",
+      "https://www.comptia.org/en-us/certifications/secot/"
+    ],
+    "levelNote": "V1 (SOT-001), launched 8 December 2026. Maximum 95 questions, multiple-choice and performance-based, in 90 minutes, 750 on a 100-900 scale (scaled, so passingScore stays null). CompTIA recommends 3+ years in OT plus 2+ years implementing OT security, but does not gate on it. Re-based at launch from a positioning-only 45 onto the hybrid knowledge band: the same shape as CySA+ and PenTest+, so it sits with them at the top of the paper tier (40), no higher. No training weight: CertMaster is optional."
   },
   {
     "adjacentDomains": [
@@ -58,7 +60,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-10-26",
     "id": "comptia-securityx",
     "name": "SecurityX",
     "fullName": "CompTIA SecurityX",
@@ -76,7 +78,7 @@
     "sources": [
       "https://www.comptia.org/en-us/certifications/securityx/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 2h45 with performance-based questions, advanced syllabus — the top of the hybrid tier."
+    "levelNote": "Re-based onto the common knowledge-exam scale. 2h45 with performance-based questions, advanced syllabus \u2014 the top of the hybrid tier."
   },
   {
     "adjacentDomains": [
@@ -84,7 +86,7 @@
     ],
     "span": "none",
     "courseCode": null,
-    "examCode": "CS0-003",
+    "examCode": "CS0-004",
     "examHours": 2.75,
     "passingScore": null,
     "prerequisites": [],
@@ -98,7 +100,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-10-26",
     "id": "comptia-cysa-plus",
     "name": "CySA+",
     "fullName": "CompTIA Cybersecurity Analyst",
@@ -110,13 +112,14 @@
     "cost": {
       "amount": 439,
       "currency": "USD",
-      "note": "Single-attempt voucher, US pricing as of 1 June 2026. CompTIA reports a scaled pass mark (750 of 100–900 for SY0-701/CS0-003/PT0-003), not a percentage."
+      "note": "Single-attempt voucher, US pricing as of 1 June 2026. CompTIA reports a scaled pass mark (750 of 100\u2013900 for SY0-701/CS0-003/PT0-003), not a percentage."
     },
     "examFormat": "hybrid",
     "sources": [
-      "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/"
+      "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/",
+      "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 2h45 with performance-based questions — a real hybrid, and the top of the paper tier, but not a substitute for an investigation."
+    "levelNote": "Re-based onto the common knowledge-exam scale. 2h45 with performance-based questions \u2014 a real hybrid, and the top of the paper tier, but not a substitute for an investigation."
   },
   {
     "adjacentDomains": [],
@@ -136,7 +139,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-10-26",
     "id": "comptia-pentest-plus",
     "name": "PenTest+",
     "fullName": "CompTIA PenTest+",
@@ -148,13 +151,13 @@
     "cost": {
       "amount": 439,
       "currency": "USD",
-      "note": "Single-attempt voucher, US pricing as of 1 June 2026. CompTIA reports a scaled pass mark (750 of 100–900 for SY0-701/CS0-003/PT0-003), not a percentage."
+      "note": "Single-attempt voucher, US pricing as of 1 June 2026. CompTIA reports a scaled pass mark (750 of 100\u2013900 for SY0-701/CS0-003/PT0-003), not a percentage."
     },
     "examFormat": "hybrid",
     "sources": [
       "https://www.comptia.org/en-us/certifications/pentest/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 2h45 with performance-based questions — a genuine hybrid, so above the pure papers and below anything with a report."
+    "levelNote": "Re-based onto the common knowledge-exam scale. 2h45 with performance-based questions \u2014 a genuine hybrid, so above the pure papers and below anything with a report."
   },
   {
     "adjacentDomains": [
@@ -163,7 +166,7 @@
     ],
     "span": "none",
     "courseCode": null,
-    "examCode": "SY0-701",
+    "examCode": "SY0-801",
     "examHours": 1.5,
     "passingScore": null,
     "prerequisites": [],
@@ -177,7 +180,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-10-26",
     "id": "comptia-security-plus",
     "name": "Security+",
     "fullName": "CompTIA Security+",
@@ -189,12 +192,14 @@
     "cost": {
       "amount": 439,
       "currency": "USD",
-      "note": "Single-attempt voucher, US pricing as of 1 June 2026. CompTIA reports a scaled pass mark (750 of 100–900 for SY0-701/CS0-003/PT0-003), not a percentage."
+      "note": "Single-attempt voucher, US pricing as of 1 June 2026. CompTIA reports a scaled pass mark (750 of 100\u2013900 for SY0-701/CS0-003/PT0-003), not a percentage."
     },
     "examFormat": "hybrid",
     "sources": [
-      "https://www.comptia.org/en-us/certifications/security/"
-    ]
+      "https://www.comptia.org/en-us/certifications/security/",
+      "https://www.comptia.org/en-us/certifications/security/v8/"
+    ],
+    "levelNote": "Recorded on V8 (SY0-801), which CompTIA dates to on or around 17 November 2026 \u2014 a few weeks ahead of this entry, so the code leads the live exam until then; V7 (SY0-701) is what sits in test centres today. V8 is 90 questions in 90 minutes at 750 on a 100-900 scale, the same shape as V7, so the score is unchanged by the version bump. The scaled cut is not a percentage, so passingScore stays null rather than recording a misleading 83%."
   },
   {
     "adjacentDomains": [],
@@ -214,7 +219,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-10-26",
     "id": "comptia-secai-plus",
     "name": "SecAI+",
     "fullName": "CompTIA SecAI+",
@@ -226,7 +231,7 @@
     "cost": {
       "amount": null,
       "currency": "USD",
-      "note": "Pricing not published on the certification page. CompTIA reports a scaled pass mark (750 of 100–900 for SY0-701/CS0-003/PT0-003), not a percentage."
+      "note": "Pricing not published on the certification page. CompTIA reports a scaled pass mark (750 of 100\u2013900 for SY0-701/CS0-003/PT0-003), not a percentage."
     },
     "examFormat": "hybrid",
     "sources": [

@@ -36,5 +36,46 @@
     "sources": [
       "https://cloud.google.com/learn/certification/cloud-security-engineer"
     ]
+  },
+  {
+    "adjacentDomains": [
+      "cloud"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 2,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 2,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-12",
+    "id": "gcp-security-operations-engineer",
+    "name": "GCP PSOE",
+    "fullName": "Google Cloud Professional Security Operations Engineer",
+    "vendor": "Google Cloud",
+    "vendorUrl": "https://cloud.google.com/learn/certification/security-operations-engineer",
+    "sources": [
+      "https://cloud.google.com/learn/certification/security-operations-engineer",
+      "https://cloud.google.com/blog/products/identity-security/prove-your-expertise-with-our-new-secops-engineer-certification"
+    ],
+    "domain": "soc",
+    "level": 34,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 200,
+      "currency": "USD",
+      "note": "Exam fee, plus tax where applicable."
+    },
+    "levelNote": "Announced September 2025. 50-60 multiple-choice questions in 2 hours on detection engineering, incident response and threat hunting in Google SecOps; no prerequisites, 3+ years recommended. A professional paper on one provider, one point under PCSE (35). No training weight."
   }
 ]

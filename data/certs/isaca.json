@@ -166,7 +166,7 @@
     ],
     "span": "none",
     "scoredBy": "Opus 5",
-    "levelNote": "Beta programme closed 26 August 2026 and the credential has not launched. ISACA positions it as vendor-neutral and foundational for early-career and career-changing professionals, across Cybersecurity Principles and Techniques, Security Operations, and Secure By Design. Provisionally scored between ISC2's CC (20) and SSCP (31) on that positioning alone; exam format, length and cut score are all unpublished, so this needs re-basing at launch.",
+    "levelNote": "Beta programme closed 26 August 2026 and the credential has not launched. ISACA positions it as vendor-neutral and foundational for early-career and career-changing professionals, across Cybersecurity Principles and Techniques, Security Operations, and Secure By Design. Provisionally scored between ISC2's CC (20) and SSCP (31) on that positioning alone; exam format, length and cut score are all unpublished, so this needs re-basing at launch. Status checked 2026-12-12: Exam prep materials are on sale; ISACA opens exam registration on 5 January 2027. Re-check status then.",
     "courseCode": null,
     "examCode": null,
     "examHours": null,
@@ -182,7 +182,7 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-09-03",
+    "lastVerified": "2026-12-12",
     "id": "isaca-ccs",
     "name": "CCS",
     "fullName": "ISACA Certified Cybersecurity Specialist",

@@ -7,6 +7,12 @@ import { ADD_CERT_URL, REPO_URL } from '../site'
 
 const active = allCerts.filter((c) => c.status === 'active')
 const vendors = new Set(allCerts.map((c) => c.vendor)).size
+/*
+ * The NEWEST verification date — when the catalogue itself last changed.
+ * Per-certification pages each show their own `lastVerified`, which is the
+ * figure that must stay literal; this one answers a different question for the
+ * reader of the chart as a whole: is anyone still maintaining it.
+ */
 const updated = allCerts.reduce(
   (max, c) => (c.lastVerified > max ? c.lastVerified : max),
   '1970-01-01',
@@ -66,7 +72,7 @@ if (loadIssues.length && import.meta.env.DEV) {
           <strong class="text-[var(--color-ink-dim)]">{vendors}</strong>
           {vendors === 1 ? ' issuing body' : ' issuing bodies'}
         </span>
-        <span>Last verified <strong class="text-[var(--color-ink-dim)]">{updated}</strong></span>
+        <span>Updated <strong class="text-[var(--color-ink-dim)]">{updated}</strong></span>
       </p>
     </div>
   </header>

@@ -40,5 +40,43 @@
     "sources": [
       "https://www.cncf.io/training/certification/cks/"
     ]
+  },
+  {
+    "adjacentDomains": [],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 1.5,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 2,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-12",
+    "id": "cncf-kcsa",
+    "name": "KCSA",
+    "fullName": "Kubernetes and Cloud Native Security Associate",
+    "vendor": "CNCF",
+    "vendorUrl": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
+    "domain": "cloud",
+    "level": 22,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 250,
+      "currency": "USD",
+      "note": "Exam with one retake; $495 bundled with THRIVE-ONE."
+    },
+    "levelNote": "90-minute online proctored multiple-choice exam, no prerequisites; the associate rung below CKS (55). Entry syllabus on the knowledge scale. No training weight.",
+    "sources": [
+      "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/"
+    ]
   }
 ]

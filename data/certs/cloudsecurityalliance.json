@@ -5,7 +5,7 @@
     ],
     "span": "none",
     "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice, open book. 60 questions in 120 minutes, open book, 80% to pass. Knowledge-only, but the reference vendor-neutral cloud security credential. No training weight: CSA training is optional and the prep kit is free.",
+    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice, open book. 60 questions in 120 minutes, open book, 80% to pass. Knowledge-only, but the reference vendor-neutral cloud security credential. No training weight: CSA training is optional and the prep kit is free. Now on CCSK v5, based on CSA Security Guidance v5; format and price unchanged.",
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
@@ -21,7 +21,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-12",
     "id": "csa-ccsk",
     "name": "CCSK",
     "fullName": "Certificate of Cloud Security Knowledge",
@@ -45,7 +45,7 @@
     ],
     "span": "none",
     "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice, open book. 60 questions in 120 minutes, open book, 80% to pass. Narrower in scope than CCSK — zero trust architecture specifically. No training weight: the prep kit is free and no course is required.",
+    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice, open book. 60 questions in 120 minutes, open book, 80% to pass. Narrower in scope than CCSK \u2014 zero trust architecture specifically. No training weight: the prep kit is free and no course is required.",
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
@@ -78,5 +78,46 @@
     "sources": [
       "https://cloudsecurityalliance.org/education/cczt"
     ]
+  },
+  {
+    "adjacentDomains": [
+      "cloud"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 2,
+    "passingScore": 80,
+    "prerequisites": [],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-12",
+    "id": "csa-taise",
+    "name": "TAISE",
+    "fullName": "Trusted AI Safety Expert Certificate",
+    "vendor": "Cloud Security Alliance",
+    "vendorUrl": "https://cloudsecurityalliance.org/education/taise",
+    "sources": [
+      "https://cloudsecurityalliance.org/education/taise",
+      "https://cloudsecurityalliance.org/blog/2025/10/22/introducing-taise-the-trusted-ai-safety-expert-certificate"
+    ],
+    "domain": "ai-security",
+    "level": 29,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 795,
+      "currency": "USD",
+      "note": "Training plus exam (two attempts); no exam-only option."
+    },
+    "levelNote": "Released October 2025 with Northeastern University. 60 multiple-choice questions in 120 minutes, 80% to pass, across ten modules of which about three are ethics, governance or privacy. Under CCSK (33) and CCZT (31): the same shape, on a younger syllabus with more non-technical content. Training is bundled but the exam is knowledge-only."
   }
 ]

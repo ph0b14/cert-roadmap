@@ -85,7 +85,7 @@
     "adjacentDomains": [],
     "span": "none",
     "scoredBy": "Opus 5",
-    "levelNote": "Announced 15 July 2026 with a call for volunteers; a pilot exam is planned before the end of 2026 and operational availability is not expected until 2027. No acronym has been published, so the chart label is descriptive rather than invented. Provisionally scored just above ISC2's own CCSP (38) on the assumption of a comparable practitioner-level knowledge exam \u2014 a placeholder to be re-based once the exam outline exists.",
+    "levelNote": "Announced 15 July 2026 with a call for volunteers; a pilot exam is planned before the end of 2026 and operational availability is not expected until 2027. No acronym has been published, so the chart label is descriptive rather than invented. Provisionally scored just above ISC2's own CCSP (38) on the assumption of a comparable practitioner-level knowledge exam \u2014 a placeholder to be re-based once the exam outline exists. Status checked 2026-12-12: Still in development: ISC2 is moving to a pilot exam with about 3,000 volunteers; it becomes an operational certification only if the pilot succeeds.",
     "courseCode": null,
     "examCode": null,
     "examHours": null,
@@ -101,7 +101,7 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-09-03",
+    "lastVerified": "2026-12-12",
     "id": "isc2-ai-security",
     "name": "ISC2 AI",
     "fullName": "ISC2 AI Security Certification (name and acronym not yet announced)",

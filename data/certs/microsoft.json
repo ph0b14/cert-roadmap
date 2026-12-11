@@ -5,7 +5,7 @@
     ],
     "span": "none",
     "scoredBy": "Opus 5",
-    "levelNote": "No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Beta as of August 2026.",
+    "levelNote": "Generally available; replaces AZ-500 (retired 31 August 2026). Re-based from 50, a beta-era figure that sat above the paper-tier ceiling of 40 for a multiple-choice exam: on the common knowledge-exam scale it is a professional syllabus on one provider, scored one point above AZ-500 (34) for the added AI-workload scope. No training weight: this body sells the exam on its own and its courseware is optional.",
     "courseCode": null,
     "examCode": "SC-500",
     "examFormat": "multiple-choice",
@@ -21,22 +21,23 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "announced",
-    "lastVerified": "2026-08-03",
+    "status": "active",
+    "lastVerified": "2026-12-12",
     "id": "ms-sc-500",
     "name": "SC-500",
     "fullName": "Microsoft Cloud and AI Security Engineer Associate",
     "vendor": "Microsoft",
-    "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/",
+    "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
     "domain": "cloud",
-    "level": 50,
+    "level": 35,
     "cost": {
-      "amount": null,
+      "amount": 165,
       "currency": "USD",
-      "note": "In beta; details not yet final."
+      "note": "Exam price shown on Microsoft Learn; varies by country."
     },
     "sources": [
-      "https://learn.microsoft.com/en-us/credentials/certifications/"
+      "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
+      "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-cloud-and-ai-security-engineer-associate-certification/4494117"
     ]
   },
   {
@@ -85,7 +86,7 @@
     "adjacentDomains": [],
     "span": "none",
     "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A professional paper on one provider. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Retiring 31 August 2026.",
+    "levelNote": "Re-based onto the common knowledge-exam scale. A professional paper on one provider. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Retired 31 August 2026 per Microsoft Learn; replaced by SC-500.",
     "courseCode": null,
     "examCode": "AZ-500",
     "examFormat": "multiple-choice",
@@ -101,8 +102,8 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "active",
-    "lastVerified": "2026-08-04",
+    "status": "retired",
+    "lastVerified": "2026-12-12",
     "id": "ms-az-500",
     "name": "AZ-500",
     "fullName": "Microsoft Azure Security Engineer Associate",
@@ -113,7 +114,7 @@
     "cost": {
       "amount": 165,
       "currency": "USD",
-      "note": "Retires 31 August 2026; superseded by the SC-500 path."
+      "note": "Retired 31 August 2026; superseded by SC-500."
     },
     "sources": [
       "https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/"

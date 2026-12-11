@@ -81,9 +81,9 @@
     ],
     "span": "none",
     "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A Cisco professional-level paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone.",
+    "levelNote": "Re-based onto the common knowledge-exam scale. A Cisco professional-level paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Formerly Cisco Certified CyberOps Professional; core 350-201 CBRCOR (120 minutes, $400) plus a forensics (CBRFIR) or threat-hunting (CBRTHD) concentration.",
     "courseCode": null,
-    "examCode": "350-201 CBRCOR + 300-215 CBRFIR",
+    "examCode": "350-201 CBRCOR + 300-215 CBRFIR or 300-220 CBRTHD",
     "examFormat": "multiple-choice",
     "examHours": null,
     "passingScore": null,
@@ -98,12 +98,12 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-12",
     "id": "cisco-cyberops-professional",
-    "name": "CyberOps Professional",
-    "fullName": "Cisco Certified CyberOps Professional",
+    "name": "CCNP Cybersecurity",
+    "fullName": "Cisco Certified Network Professional Cybersecurity",
     "vendor": "Cisco",
-    "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/",
+    "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccnp-cybersecurity/index.html",
     "domain": "soc",
     "level": 34,
     "cost": {
@@ -112,7 +112,8 @@
       "note": "Two exams: core plus a concentration."
     },
     "sources": [
-      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/"
+      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccnp-cybersecurity/index.html",
+      "https://blogs.cisco.com/learning/certifications-and-training-for-secure-networking-in-the-ai-era"
     ]
   },
   {
@@ -151,6 +152,44 @@
     },
     "sources": [
       "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/"
+    ]
+  },
+  {
+    "adjacentDomains": [],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": "810-115 OTSEC",
+    "examHours": 1,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "announced",
+    "lastVerified": "2026-12-12",
+    "id": "cisco-ot-security-practitioner",
+    "name": "Cisco OT Practitioner",
+    "fullName": "Cisco OT Security Practitioner",
+    "vendor": "Cisco",
+    "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ot-practitioner.html",
+    "domain": "ot-ics-iot",
+    "level": 24,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 150,
+      "currency": "USD",
+      "note": "Exam, or Cisco Learning Credits."
+    },
+    "levelNote": "Launches 3 February 2027. 60-minute proctored knowledge exam on OT/ICS architectures, segmentation, asset visibility, monitoring and incident response (IEC 62443, NIST). Cisco's practitioner rung; product-practitioner range on the knowledge scale. Question format and cut score not yet published.",
+    "sources": [
+      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ot-practitioner.html"
     ]
   }
 ]

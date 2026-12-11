@@ -228,6 +228,48 @@
     ]
   },
   {
+    "adjacentDomains": [
+      "appsec"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 6,
+    "passingScore": 80,
+    "prerequisites": [
+      "Basic Linux; CAISP recommended"
+    ],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "announced",
+    "lastVerified": "2026-12-12",
+    "id": "pdso-caase",
+    "name": "CAASE",
+    "fullName": "Practical DevSecOps Certified Agentic AI Security Expert",
+    "vendor": "Practical DevSecOps",
+    "vendorUrl": "https://www.practical-devsecops.com/certified-agentic-ai-security-expert/",
+    "domain": "ai-security",
+    "level": 55,
+    "examFormat": "practical",
+    "cost": {
+      "amount": 899,
+      "currency": "USD",
+      "note": "Course, 60 days of labs and one exam attempt."
+    },
+    "levelNote": "Listed as Coming Soon. 6-hour task-based practical (five challenges) followed by 24 hours to submit a written report; 80% to pass. Above CAISP (52) and CMCPSE (50), its siblings in the AI column, and well under CDE (68). level measures the depth a credential demands, not only how the exam checks it.",
+    "sources": [
+      "https://www.practical-devsecops.com/certified-agentic-ai-security-expert/"
+    ]
+  },
+  {
     "adjacentDomains": [],
     "span": "none",
     "scoredBy": "Opus 5",

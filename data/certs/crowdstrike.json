@@ -264,5 +264,44 @@
     "sources": [
       "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/"
     ]
+  },
+  {
+    "adjacentDomains": [],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 1.5,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-12",
+    "id": "crowdstrike-ccfp",
+    "name": "CCFP",
+    "fullName": "CrowdStrike Certified Falcon Practitioner",
+    "vendor": "CrowdStrike",
+    "vendorUrl": "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
+    "sources": [
+      "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
+      "https://assets.crowdstrike.com/is/content/crowdstrikeinc/ccfp-certification-exam-guidepdf"
+    ],
+    "domain": "soc",
+    "level": 24,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 250,
+      "currency": "USD",
+      "note": "Exam voucher (programme-wide price)."
+    },
+    "levelNote": "Entry-level 60-question, 90-minute exam on threat basics, ATT&CK, EDR/XDR/SIEM concepts and the Falcon console; exam guide dated July 2026. Below the other Falcon papers (27-28) as the entry rung. No training weight: courseware is optional."
   }
 ]

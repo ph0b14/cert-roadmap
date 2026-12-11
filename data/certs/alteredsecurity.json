@@ -155,6 +155,50 @@
   },
   {
     "adjacentDomains": [
+      "cloud",
+      "pentest"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 24,
+    "passingScore": null,
+    "prerequisites": [
+      "Basic understanding of Azure and Azure red teaming (CARTP recommended)"
+    ],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "announced",
+    "lastVerified": "2026-12-12",
+    "id": "altsec-cairtp",
+    "name": "CAIRTP",
+    "fullName": "Altered Security Certified AI Red Team Professional",
+    "vendor": "Altered Security",
+    "vendorUrl": "https://www.alteredsecurity.com/cairtp",
+    "sources": [
+      "https://www.alteredsecurity.com/cairtp",
+      "https://www.alteredsecurity.com/cairtp-bootcamp"
+    ],
+    "domain": "ai-security",
+    "level": 60,
+    "examFormat": "practical",
+    "cost": {
+      "amount": 499,
+      "currency": "USD",
+      "note": "30-day lab with one exam attempt; 60/90-day options $699/$899; re-attempt $99."
+    },
+    "levelNote": "Course 'AI Red Team Tactics for M365, Copilot and Enterprise AI'; access from the third week of December 2026. 24-hour hands-on exam against a patched M365/Azure lab with AI agents and Copilot instances, finished with a detailed report. Scored above CARTP (57), the Azure practical it builds on, and level with GAIPS (60); AI security is young and its credentials sit below the established expert tier. level measures the depth a credential demands, not only how the exam checks it."
+  },
+  {
+    "adjacentDomains": [
       "cloud"
     ],
     "span": "none",
@@ -254,7 +298,7 @@
     "lastVerified": "2026-08-03",
     "id": "as-cespadcs",
     "name": "CESP-ADCS",
-    "fullName": "Altered Security Certified Enterprise Security Professional — AD CS",
+    "fullName": "Altered Security Certified Enterprise Security Professional \u2014 AD CS",
     "vendor": "Altered Security",
     "vendorUrl": "https://www.alteredsecurity.com/",
     "domain": "pentest",

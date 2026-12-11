@@ -86,6 +86,51 @@
     "levelNote": "Score weights the required training as well as the exam: the Senior Web Penetration Tester path is rated Hard by HTB Academy, 15 modules. Exam-only score 76, +4 for the training. level measures the depth a credential demands, not only how the exam checks it."
   },
   {
+    "id": "htb-cdep",
+    "name": "CDEP",
+    "fullName": "HTB Certified Detection Engineering Principal",
+    "vendor": "Hack The Box",
+    "vendorUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-detection-engineering-principal",
+    "domain": "soc",
+    "adjacentDomains": [
+      "threat-intel",
+      "incident-response"
+    ],
+    "span": "none",
+    "level": 74,
+    "scoredBy": "Opus 5",
+    "cost": {
+      "amount": 1260,
+      "currency": "USD",
+      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+    },
+    "courseCode": null,
+    "examCode": null,
+    "examFormat": "practical",
+    "examHours": 240,
+    "passingScore": null,
+    "prerequisites": [
+      "Full completion of the matching HTB Academy job-role path"
+    ],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-12",
+    "sources": [
+      "https://academy.hackthebox.com/preview/certifications",
+      "https://academy.hackthebox.com/news/introducing-htb-cdep-certified-detection-engineering-principal",
+      "https://www.hackthebox.com/blog/become-an-elite-defender-and-master-advanced-threat-detection-with-htb-cdep"
+    ],
+    "levelNote": "Announced 13 October 2026; HTB markets it as its first Principal-tier credential. Score weights the required training as well as the exam: the Detection Engineer path is 13 modules, 9 rated Hard and 4 Medium, 12 of them in HTB's top content tier (Tier IV), each ending in a skills assessment that must be passed before the exam unlocks. Exam-only score 67, +7 for the training. Placed at the entry of the Expert band, level with BTL2 (74) as the closest defensive comparison: an advanced course-backed practical for experienced defenders. Sits seven points above CDSA (67), HTB's professional-tier SOC credential. The Principal label is HTB's positioning, not an input to level, so it is not ranked by tier name against the body's Expert certs (CAPE 82, CWEE 80). The ten-day window alone is not a difficulty signal: CPTS carries the same 240 hours at 71. Briefly re-scored to 80 on 12 December 2026, then set to 74 by the maintainer. level measures the depth a credential demands, not only how the exam checks it."
+  },
+  {
     "id": "htb-cwpe",
     "name": "CWPE",
     "fullName": "HTB Certified Wi-Fi Pentesting Expert",

@@ -15,7 +15,7 @@
     "cost": {
       "amount": 2659,
       "currency": "USD",
-      "note": "£1,999 GBP; converted at ~1.33 GBP/USD (Aug 2026); includes course, labs, and 2 exam attempts"
+      "note": "\u00a31,999 GBP; converted at ~1.33 GBP/USD (Aug 2026); includes course, labs, and 2 exam attempts"
     },
     "span": "adjacent",
     "courseCode": null,
@@ -58,7 +58,7 @@
     "cost": {
       "amount": 2659,
       "currency": "USD",
-      "note": "£1,999 GBP; converted at ~1.33 GBP/USD (Aug 2026); includes course, labs, and 2 exam attempts"
+      "note": "\u00a31,999 GBP; converted at ~1.33 GBP/USD (Aug 2026); includes course, labs, and 2 exam attempts"
     },
     "span": "none",
     "courseCode": null,
@@ -88,10 +88,10 @@
   },
   {
     "id": "cjde",
-    "name": "CJDE",
-    "fullName": "Certified Junior Detection Engineer",
+    "name": "CDEA",
+    "fullName": "Certified Detection Engineering Associate",
     "vendor": "Centri",
-    "vendorUrl": "https://www.centri.org/certifications/certified-junior-detection-engineer",
+    "vendorUrl": "https://www.centri.org/certifications/certified-detection-engineering-associate",
     "domain": "soc",
     "adjacentDomains": [
       "threat-intel"
@@ -101,7 +101,7 @@
     "cost": {
       "amount": 531,
       "currency": "USD",
-      "note": "£399 GBP; converted at ~1.33 GBP/USD (Aug 2026); launched September 2025"
+      "note": "\u00a3399 GBP; converted at ~1.33 GBP/USD (Aug 2026); launched September 2025"
     },
     "span": "none",
     "courseCode": null,
@@ -120,12 +120,11 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-12",
     "sources": [
-      "https://www.centri.org/certifications/certified-junior-detection-engineer",
-      "https://www.centri.org/"
+      "https://www.centri.org/certifications/certified-detection-engineering-associate"
     ],
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 24-hour practical, narrower in scope than BTL1."
+    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 24-hour practical, narrower in scope than BTL1. Formerly CJDE (Certified Junior Detection Engineer); the old URL now lands on the CDEA page. Practical exam, no renewal."
   },
   {
     "id": "btl1",
@@ -143,7 +142,7 @@
     "cost": {
       "amount": 531,
       "currency": "USD",
-      "note": "£399 GBP; converted at ~1.33 GBP/USD (Aug 2026); includes course, labs, and 2 exam attempts"
+      "note": "\u00a3399 GBP; converted at ~1.33 GBP/USD (Aug 2026); includes course, labs, and 2 exam attempts"
     },
     "span": "none",
     "courseCode": null,
@@ -168,5 +167,45 @@
       "https://www.centri.org/"
     ],
     "levelNote": "Held in the Associate band. A genuine hands-on assessment and clear of every knowledge exam in its column, but a first defensive credential rather than a professional one. A 24-hour hands-on investigation of a live compromised network, 20 evidence-derived tasks at a 70% cut, behind 330+ lessons and 23 labs across six domains. Below CCDL1, which examines a wider curriculum over twice the window."
+  },
+  {
+    "adjacentDomains": [
+      "webapp"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": null,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-12",
+    "id": "centri-cpta",
+    "name": "CPTA",
+    "fullName": "Centri Certified Penetration Testing Associate",
+    "vendor": "Centri",
+    "vendorUrl": "https://www.centri.org/certifications/certified-penetration-testing-associate-cpta",
+    "domain": "pentest",
+    "level": 43,
+    "examFormat": "practical",
+    "cost": {
+      "amount": 399,
+      "currency": "GBP",
+      "note": "Training (4 months, 600+ lessons, 60+ labs), exam and one resit."
+    },
+    "levelNote": "Three-part practical exam after ~100 hours of associate-level training (network and AD enumeration, Linux and Windows privilege escalation, lateral movement, web attacks, AWS, reporting). Exam length and pass mark unpublished. Held in the Associate band level with BTL1 (43), Centri's own first practical. Not the CyberWarFare Labs credential of the same acronym. level measures the depth a credential demands, not only how the exam checks it.",
+    "sources": [
+      "https://www.centri.org/certifications/certified-penetration-testing-associate-cpta"
+    ]
   }
 ]

@@ -40,6 +40,48 @@
     "levelNote": "Score weights the required training as well as the exam: a TryHackMe intermediate path, included with the exam voucher. Exam-only score 58, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
   },
   {
+    "adjacentDomains": [
+      "cloud",
+      "ai-security"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 72,
+    "passingScore": 74,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-12",
+    "id": "thm-pt2",
+    "name": "PT2",
+    "fullName": "TryHackMe Penetration Tester Level 2",
+    "vendor": "TryHackMe",
+    "vendorUrl": "https://tryhackme.com/certification/penetration-tester-level-2",
+    "domain": "pentest",
+    "level": 64,
+    "examFormat": "practical",
+    "cost": {
+      "amount": 749,
+      "currency": "USD",
+      "note": "Exam voucher with one free retake; 15% off for premium subscribers."
+    },
+    "sources": [
+      "https://tryhackme.com/certification/penetration-tester-level-2",
+      "https://tryhackme.com/resources/blog/introducing-pt2-tryhackme-advanced-penetration-testing-certification"
+    ],
+    "levelNote": "Announced September 2026. 72-hour practical across ten machines in two parallel sections spanning web, a graded AI/LLM target, container breakout, cloud privilege escalation and multi-forest Active Directory; report mandatory and worth 30% of the mark (flags alone top out at 700 against a 740/1000 pass). Exam-only score 64: broader than OSCP's exam (62) and level with CPTS's (64), but in a 72-hour window rather than CPTS's ten days. No training weight: TryHackMe recommends preparation paths but does not require them. Sits below OSCP (69) and CPTS (71), which carry required courses, and above eCPPT (62) and PNPT (55). level measures the depth a credential demands, not only how the exam checks it."
+  },
+  {
     "adjacentDomains": [],
     "span": "none",
     "scoredBy": "Opus 5",

@@ -1746,7 +1746,7 @@
     ],
     "level": 54,
     "scoredBy": "Opus 5",
-    "levelNote": "CyberLive: performance-based challenges in live VMs covering direct and indirect prompt injection, RAG exploitation, agentic systems, MCP server attacks, alignment failures and AI architectural flaws. Format verified against GIAC's own CyberLive facet at giac.org/cyberlive rather than read off the page prose. Scored at the foot of the GIAC AI set despite SEC536 being rated Intermediate: the course is two days and 12 CPE against SEC598's six, so the training weight is a fraction of a full SANS programme. Exam length and cut score are not published yet. AI security is a young discipline and the column is rated together on that basis, so even a hands-on AI credential sits below the established practical exams.",
+    "levelNote": "CyberLive: performance-based challenges in live VMs covering direct and indirect prompt injection, RAG exploitation, agentic systems, MCP server attacks, alignment failures and AI architectural flaws. Format verified against GIAC's own CyberLive facet at giac.org/cyberlive rather than read off the page prose. Scored at the foot of the GIAC AI set despite SEC536 being rated Intermediate: the course is two days and 12 CPE against SEC598's six, so the training weight is a fraction of a full SANS programme. Exam length and cut score are not published yet. AI security is a young discipline and the column is rated together on that basis, so even a hands-on AI credential sits below the established practical exams. Status checked 2026-12-12: Presale only, bundled with the affiliated SANS course; GIAC lists general purchase from 9 February 2027. CyberLive (hands-on) format.",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -1769,7 +1769,7 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-08-05",
+    "lastVerified": "2026-12-12",
     "sources": [
       "https://www.giac.org/certifications/offensive-ai-penetration-tester-gaipt",
       "https://www.sans.org/cyber-security-courses/adversarial-ai"

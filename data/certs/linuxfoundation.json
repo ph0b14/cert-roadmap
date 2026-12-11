@@ -1,0 +1,41 @@
+[
+  {
+    "adjacentDomains": [],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 1.5,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 2,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "announced",
+    "lastVerified": "2026-12-12",
+    "id": "lf-saia",
+    "name": "SAIA",
+    "fullName": "Linux Foundation Secure AI Associate",
+    "vendor": "Linux Foundation",
+    "vendorUrl": "https://training.linuxfoundation.org/certification/secure-ai-associate-saia/",
+    "sources": [
+      "https://training.linuxfoundation.org/certification/secure-ai-associate-saia/",
+      "https://openssf.org/training/"
+    ],
+    "domain": "ai-security",
+    "level": 20,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 250,
+      "currency": "USD",
+      "note": "Exam with one retake, 12-month eligibility."
+    },
+    "levelNote": "With OpenSSF. On sale since 24 November 2026; scheduling opens at the end of December 2026. 90-minute beginner multiple-choice exam across secure AI design, MLOps supply chain, data governance and monitoring. Entry syllabus on the knowledge scale. No training weight."
+  }
+]

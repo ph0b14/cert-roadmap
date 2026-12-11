@@ -1,5 +1,46 @@
 [
   {
+    "adjacentDomains": [
+      "security-engineering"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 1.25,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-12",
+    "id": "splunk-cyber-defense-architect",
+    "name": "Splunk Defense Architect",
+    "fullName": "Splunk Certified Cybersecurity Defense Architect",
+    "vendor": "Splunk",
+    "vendorUrl": "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-architect.html",
+    "sources": [
+      "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-architect.html",
+      "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-cybersecurity-defense-architect.pdf"
+    ],
+    "domain": "soc",
+    "level": 33,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 130,
+      "currency": "USD",
+      "note": "Per exam attempt via Pearson VUE."
+    },
+    "levelNote": "67 multiple-choice questions in 75 minutes; Splunk's Expert-level security track, aimed at 5-7 years' experience. About a quarter of the blueprint is programme and governance content. One point above SPLK-5002 (32) on the knowledge scale: broader, but still a product paper with no lab. No training weight."
+  },
+  {
     "adjacentDomains": [],
     "span": "none",
     "scoredBy": "Opus 5",
@@ -79,7 +120,7 @@
     "adjacentDomains": [],
     "span": "none",
     "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A product administration paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone.",
+    "levelNote": "Re-based onto the common knowledge-exam scale. A product administration paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Legacy since 1 January 2026: still valid and examinable, content no longer updated; Splunk points candidates to the Defense Analyst and Engineer instead.",
     "courseCode": null,
     "examCode": null,
     "examFormat": "multiple-choice",
@@ -96,12 +137,12 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-12",
     "id": "splunk-splunk-es-admin",
     "name": "Splunk ES Admin",
     "fullName": "Splunk Enterprise Security Certified Admin",
     "vendor": "Splunk",
-    "vendorUrl": "https://www.splunk.com/en_us/training/certification-track.html",
+    "vendorUrl": "https://www.splunk.com/en_us/training/certification-track/splunk-es-certified-admin.html",
     "domain": "soc",
     "level": 29,
     "cost": {
@@ -110,7 +151,48 @@
       "note": "Per attempt."
     },
     "sources": [
-      "https://www.splunk.com/en_us/training/certification-track.html"
+      "https://www.splunk.com/en_us/training/certification-track/splunk-es-certified-admin.html",
+      "https://www.splunk.com/content/dam/splunk2/en_us/pdfs/training/splunk-certification-changes.pdf"
+    ]
+  },
+  {
+    "adjacentDomains": [
+      "security-engineering"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5",
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 1,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-12",
+    "id": "splunk-soar-automation-developer",
+    "name": "Splunk SOAR Dev",
+    "fullName": "Splunk SOAR Certified Automation Developer",
+    "vendor": "Splunk",
+    "vendorUrl": "https://www.splunk.com/en_us/training/certification-track/splunk-soar-certified-automation-developer.html",
+    "domain": "soc",
+    "level": 27,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 130,
+      "currency": "USD",
+      "note": "Per exam attempt via Pearson VUE."
+    },
+    "levelNote": "45 multiple-choice questions in 60 minutes. Splunk lists it as Legacy: still valid and examinable, but no longer updated. A product practitioner paper. No training weight.",
+    "sources": [
+      "https://www.splunk.com/en_us/training/certification-track/splunk-soar-certified-automation-developer.html"
     ]
   }
 ]
