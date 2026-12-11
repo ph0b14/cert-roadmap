@@ -21,12 +21,12 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-12",
     "id": "zps-crtl",
     "name": "CRTL",
     "fullName": "Zero-Point Certified Red Team Lead",
     "vendor": "Zero-Point Security",
-    "vendorUrl": "https://training.zeropointsecurity.co.uk/courses/red-team-ops-ii",
+    "vendorUrl": "https://www.zeropointsecurity.co.uk/course/red-team-ops-ii",
     "domain": "pentest",
     "level": 75,
     "examFormat": "practical",
@@ -36,7 +36,7 @@
       "note": "Course and exam sold together."
     },
     "sources": [
-      "https://training.zeropointsecurity.co.uk/courses/red-team-ops-ii"
+      "https://www.zeropointsecurity.co.uk/course/red-team-ops-ii"
     ]
   },
   {
@@ -59,12 +59,12 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-12",
     "id": "zps-crto",
     "name": "CRTO",
     "fullName": "Zero-Point Certified Red Team Operator",
     "vendor": "Zero-Point Security",
-    "vendorUrl": "https://training.zeropointsecurity.co.uk/courses/red-team-ops",
+    "vendorUrl": "https://www.zeropointsecurity.co.uk/course/red-team-ops",
     "domain": "pentest",
     "level": 62,
     "examFormat": "practical",
@@ -74,7 +74,7 @@
       "note": "Course and exam bundle."
     },
     "sources": [
-      "https://training.zeropointsecurity.co.uk/courses/red-team-ops"
+      "https://www.zeropointsecurity.co.uk/course/red-team-ops"
     ]
   }
 ]
