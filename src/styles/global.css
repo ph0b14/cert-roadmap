@@ -50,9 +50,6 @@
 
   /* Text on a held (filled) cert: white on the dark light-mode bands */
   --color-owned-ink: #ffffff;
-
-  /* Faint grid drawn behind the page, same as the blog */
-  --grid-line: rgba(30, 42, 56, 0.07);
 }
 
 html[data-theme='dark'] {
@@ -77,12 +74,11 @@ html[data-theme='dark'] {
 
   /* Bright dark-mode bands need dark text to stay readable */
   --color-owned-ink: #061018;
-
-  --grid-line: rgba(30, 42, 56, 0.55);
 }
 
 html {
-  background: var(--color-surface);
+  background: radial-gradient(1200px 500px at 50% -200px, color-mix(in srgb, var(--pri-color) 12%, transparent), transparent 70%)
+    fixed var(--color-surface);
   scrollbar-color: var(--color-surface-3) transparent;
   color-scheme: light;
 }
@@ -93,15 +89,34 @@ html[data-theme='dark'] {
 body {
   margin: 0;
   color: var(--color-ink);
-  background-color: var(--color-surface);
-  background-image:
-    radial-gradient(1200px 500px at 50% -200px, color-mix(in srgb, var(--pri-color) 12%, transparent), transparent 70%),
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  background-size: 100% 100%, 32px 32px, 32px 32px;
-  background-attachment: fixed;
   font-family: var(--bodyFont);
   -webkit-font-smoothing: antialiased;
+}
+
+/*
+ * Static dots and target markers behind the page, same as the blog. Drawn in
+ * the accent colour and faded behind the content column so text stays clear.
+ */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--pri-color);
+  opacity: 0.26;
+  --dots-fade: linear-gradient(90deg, #000, rgba(0, 0, 0, 0.28) 32%, rgba(0, 0, 0, 0.28) 68%, #000);
+  -webkit-mask-image: url('/bg-dots.svg'), var(--dots-fade);
+  mask-image: url('/bg-dots.svg'), var(--dots-fade);
+  -webkit-mask-size: 480px 480px, 100% 100%;
+  mask-size: 480px 480px, 100% 100%;
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+@media print {
+  body::before {
+    display: none;
+  }
 }
 
 ::selection {
@@ -306,9 +321,11 @@ body {
 }
 
 @media (max-width: 689px) {
-  body {
-    background-size: 100% 100%, 24px 24px, 24px 24px;
+  html {
     background-attachment: scroll;
+  }
+  body::before {
+    --dots-fade: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
   }
 }
 
