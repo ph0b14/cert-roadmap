@@ -509,7 +509,7 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
     <div className="w-full">
       {/* ---- controls ---- */}
       {/* Base.astro's site header scrolls away like the blog's, so this sticks to the top. */}
-      <div className="sticky top-0 z-30 border-b border-[var(--color-edge)] bg-[var(--color-surface)]/95 backdrop-blur px-4 py-3">
+      <div className="lg-toolbar sticky z-30">
         <div className="mx-auto flex max-w-[1600px] flex-col gap-2.5">
           {/* Row one: finding things. Row two: narrowing them down.
               Wraps rather than overflowing: the same controls have to fit a
@@ -612,7 +612,7 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
         {/* Docked filter bar: the active expression, always visible, with the
             same enable / edit / clear controls Timeline Explorer puts there. */}
         {expression ? (
-          <div className="mx-auto mt-2 flex max-w-[1600px] items-center gap-2 rounded-md border border-[var(--color-edge)] bg-[var(--color-surface-2)] px-2.5 py-1.5">
+          <div className="mx-auto lg-panel mt-2 flex max-w-[1600px] items-center gap-2 rounded-md border border-[var(--color-edge)] bg-[var(--color-surface-2)] px-2.5 py-1.5">
             <input
               type="checkbox"
               checked={filter.enabled}
@@ -784,7 +784,7 @@ function Chart({
       {/* Zoom. Pinned to the viewport rather than the chart, so it stays put
           while the chart is panned. */}
       <div
-        className="fixed bottom-4 right-4 z-30 flex items-center gap-0.5 rounded-full border border-[var(--color-edge)] bg-[var(--color-surface)]/95 p-1 shadow-lg backdrop-blur"
+        className="lg-zoom fixed bottom-4 right-4 z-30 flex items-center gap-0.5 rounded-full p-1"
         style={{ zoom: 'normal' }}
       >
         <button
@@ -824,7 +824,7 @@ function Chart({
           {groupByBand(domains).map((g) => (
             <div
               key={g.band}
-              className="mb-1 rounded-t-md border-b-2 px-2 py-1 text-[11px] font-semibold uppercase tracking-widest"
+              className="lg-bandhead mb-1 border-b-2 px-2 py-1 text-[11px] font-semibold uppercase tracking-widest"
               style={{
                 width: g.domains.length * COL_W,
                 borderColor: BAND_VAR[g.band],
@@ -844,7 +844,7 @@ function Chart({
           row *down* over the top of the plot and bury the master-tier certs.
         */}
         <div
-          className="flex sticky top-0 z-20 bg-[var(--color-surface)]"
+          className="lg-colhead flex sticky top-0 z-20"
           style={{ marginLeft: GUTTER }}
         >
           {domains.map((d) => (
@@ -975,7 +975,7 @@ function CertCell({
           : `${cert.fullName} — ${cert.vendor} · level ${cert.level} · ${formatCost(cert)}` +
             (cert.adjacentDomains.length ? ` · also covers ${cert.adjacentDomains.length} more domain${cert.adjacentDomains.length > 1 ? 's' : ''}` : '')
       }
-      className="absolute grid place-items-center overflow-hidden rounded border px-1 text-center text-[10px] leading-tight transition-colors hover:z-10 hover:brightness-125"
+      className="lg-cell absolute grid place-items-center overflow-hidden border px-1 text-center text-[10px] leading-tight transition-colors hover:z-10 hover:brightness-125"
       style={{
         top: row * ROW_PITCH,
         left,
@@ -1056,7 +1056,7 @@ function DetailPanel({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex justify-end bg-black/50"
+      className="lg-scrim fixed inset-0 z-50 flex justify-end"
       onClick={onClose}
       role="presentation"
     >
@@ -1065,7 +1065,7 @@ function DetailPanel({
         aria-modal="true"
         aria-label={cert.fullName}
         onClick={(e) => e.stopPropagation()}
-        className="h-full w-full max-w-[430px] overflow-y-auto border-l border-[var(--color-edge)] bg-[var(--color-surface)] p-5"
+        className="lg-drawer h-full w-full max-w-[430px] overflow-y-auto"
       >
         <div className="mb-4 flex items-start justify-between gap-3">
           <div>
@@ -1075,7 +1075,7 @@ function DetailPanel({
           <button
             onClick={onClose}
             aria-label="Close"
-            className="rounded border border-[var(--color-edge)] px-2 py-1 text-sm text-[var(--color-ink-dim)] hover:text-[var(--color-ink)]"
+            className="lg-btn px-2 py-1 text-sm"
           >
             ✕
           </button>
@@ -1093,7 +1093,7 @@ function DetailPanel({
         {/* Sits directly under the score it explains — most people read a score
             here rather than on the cert's own page. */}
         {cert.levelNote ? (
-          <p className="mb-5 rounded-md border-l-2 border-[var(--pri-color)] bg-[var(--color-surface-2)] px-3 py-2.5 text-xs leading-relaxed text-[var(--color-ink-dim)]">
+          <p className="lg-note mb-5 text-xs leading-relaxed text-[var(--color-ink-dim)]">
             <strong className="text-[var(--color-ink)]">On this score:</strong> {cert.levelNote}
           </p>
         ) : null}
@@ -1103,7 +1103,7 @@ function DetailPanel({
             href={cert.vendorUrl}
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className="mb-4 inline-block rounded-md border border-[var(--color-edge)] bg-[var(--color-surface-2)] px-3 py-2 text-sm font-medium hover:border-[var(--color-ink-dim)]"
+            className="lg-btn mb-4 inline-block py-2 text-sm font-medium"
           >
             Official page ↗
           </a>

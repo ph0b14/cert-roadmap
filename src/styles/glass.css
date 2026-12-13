@@ -1,0 +1,303 @@
+/*
+ * Liquid Glass: the same material as pyaeheinnkyaw.com (child theme, assets/glass).
+ * Glass (blur + lit rim) is for things that float: header, intro, toolbar, zoom,
+ * detail panel. The chart itself stays flat, and its colour tokens are untouched,
+ * because the image export reads them.
+ */
+:root {
+  --lg-fill: rgba(255, 255, 255, 0.46);
+  --lg-sheet: rgba(255, 255, 255, 0.62);
+  --lg-hi: rgba(255, 255, 255, 1);
+  --lg-lo: rgba(255, 255, 255, 0.7);
+  --lg-hair: rgba(15, 35, 60, 0.12);
+  --lg-shadow: 0 18px 44px -20px rgba(25, 50, 90, 0.35), 0 1px 4px rgba(25, 50, 90, 0.08);
+  --lg-a: rgba(16, 185, 129, 0.26);
+  --lg-b: rgba(14, 165, 233, 0.28);
+  --lg-c: rgba(139, 120, 255, 0.24);
+  --lg-bar: color-mix(in srgb, #fff 72%, transparent);
+  --lg-rim: inset 0 0 0 0.75px var(--lg-hair), inset 1px 1.5px 1px -0.5px var(--lg-hi),
+    inset -1px -1.5px 1px -0.5px var(--lg-lo);
+  --lg-ease: cubic-bezier(0.3, 1.35, 0.5, 1);
+  --lg-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Noto Sans Myanmar', sans-serif;
+  --headFont: var(--lg-sans);
+  --bodyFont: var(--lg-sans);
+  --monoFont: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+html[data-theme='dark'] {
+  --lg-fill: rgba(255, 255, 255, 0.07);
+  --lg-sheet: rgba(255, 255, 255, 0.045);
+  --lg-hi: rgba(255, 255, 255, 0.42);
+  --lg-lo: rgba(255, 255, 255, 0.12);
+  --lg-hair: rgba(255, 255, 255, 0.13);
+  --lg-shadow: 0 18px 50px -18px rgba(0, 0, 0, 0.65), 0 2px 8px rgba(0, 0, 0, 0.22);
+  --lg-a: rgba(61, 220, 151, 0.3);
+  --lg-b: rgba(56, 189, 248, 0.32);
+  --lg-c: rgba(129, 120, 255, 0.26);
+  --lg-bar: color-mix(in srgb, var(--bg-color) 58%, var(--lg-fill));
+}
+
+/* Static colour field: glass needs something behind it. */
+html {
+  background: var(--color-surface);
+}
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background: radial-gradient(46vw 52vh at 12% 14%, var(--lg-a), transparent 70%),
+    radial-gradient(50vw 56vh at 90% 26%, var(--lg-b), transparent 70%),
+    radial-gradient(54vw 50vh at 46% 100%, var(--lg-c), transparent 72%);
+}
+
+/* ---------- The material ---------- */
+.phk-header__row,
+.lg-hero,
+.lg-toolbar,
+.lg-zoom {
+  background: linear-gradient(160deg, var(--lg-fill), color-mix(in srgb, var(--lg-fill) 55%, transparent));
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  backdrop-filter: blur(14px) saturate(180%);
+  border: 0;
+  box-shadow: var(--lg-rim), var(--lg-shadow);
+}
+
+/* ---------- Header ---------- */
+.phk-header {
+  background: none;
+  padding-top: 12px;
+}
+.phk-header__row {
+  height: 62px;
+  padding-inline: 26px;
+  border-radius: 999px;
+  background: var(--lg-bar);
+}
+.phk-nav a {
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: capitalize;
+}
+.phk-nav--desktop a {
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+}
+.phk-nav--desktop a:hover,
+.phk-nav--desktop a[aria-current='page'] {
+  background: var(--lg-lo);
+  color: var(--color-ink);
+}
+.phk-search,
+.phk-nav--mobile {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 26px;
+  background: var(--lg-bar);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+  box-shadow: var(--lg-rim), var(--lg-shadow);
+}
+.phk-search input,
+.phk-search button {
+  border-radius: 999px;
+}
+.phk-search input {
+  background: var(--lg-sheet);
+  border-color: transparent;
+  padding-inline: 18px;
+}
+.phk-nav--mobile a {
+  border: 0;
+  border-radius: 16px;
+  padding: 12px 16px;
+  font-size: 15px;
+}
+.phk-nav--mobile a[aria-current='page'] {
+  background: var(--lg-lo);
+  color: var(--color-ink);
+}
+
+/* ---------- Roadmap page ---------- */
+.lg-hero {
+  border-radius: 36px;
+  padding: 34px 40px;
+}
+.lg-hero h1 {
+  letter-spacing: -0.028em;
+}
+.lg-toolbar {
+  top: 10px;
+  margin-inline: 16px;
+  padding: 10px 12px;
+  border-radius: 28px;
+  background: var(--lg-bar);
+}
+.lg-toolbar :is(input:not([type='checkbox']), select, button) {
+  border-radius: 999px;
+}
+.lg-toolbar :is(input:not([type='checkbox']), select) {
+  background-color: var(--lg-sheet);
+  border-color: var(--lg-hair);
+}
+.lg-toolbar :is(input:not([type='checkbox']), select):focus {
+  border-color: var(--pri-color);
+}
+.lg-toolbar .lg-panel {
+  border-radius: 20px;
+  border-color: var(--lg-hair);
+  background: var(--lg-sheet);
+}
+/* Nested blur cannot see the page through the toolbar's own blur, so menus are near-solid. */
+.lg-toolbar .lg-pop {
+  margin-top: 10px;
+  padding: 8px;
+  border: 0;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--box-color) 96%, transparent);
+  box-shadow: var(--lg-rim), var(--lg-shadow);
+}
+.lg-toolbar .lg-pop label {
+  border-radius: 10px;
+}
+.lg-zoom {
+  background: var(--lg-bar);
+}
+.lg-zoom button:hover {
+  background: var(--lg-lo);
+}
+.lg-bandhead {
+  border-radius: 12px 12px 0 0;
+}
+.lg-colhead {
+  background: none;
+}
+.lg-cell {
+  border-radius: 7px;
+}
+
+/* ---------- Detail panel ---------- */
+.lg-scrim {
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.38);
+}
+.lg-drawer {
+  border: 0;
+  border-radius: 32px;
+  padding: 26px;
+  background: color-mix(in srgb, var(--box-color) 78%, transparent);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(28px) saturate(180%);
+  box-shadow: var(--lg-rim), var(--lg-shadow);
+}
+.lg-btn {
+  border: 0;
+  border-radius: 999px;
+  padding-inline: 18px;
+  color: var(--color-ink);
+  background: var(--lg-fill);
+  box-shadow: var(--lg-rim);
+  text-decoration: none;
+  transition: transform 0.35s var(--lg-ease), background 0.2s;
+}
+.lg-btn:hover {
+  transform: scale(1.03);
+  background: color-mix(in srgb, var(--pri-color) 24%, var(--lg-fill));
+}
+.lg-note {
+  border: 0;
+  border-radius: 18px;
+  padding: 14px 18px;
+  background: color-mix(in srgb, var(--pri-color) 9%, var(--lg-sheet));
+  box-shadow: inset 0 0 0 0.75px var(--lg-hair);
+}
+
+/* ---------- Certification pages ---------- */
+.lg-sheet {
+  padding: 8px 24px;
+  border-radius: 24px;
+  background: var(--lg-sheet);
+  box-shadow: inset 0 0 0 0.75px var(--lg-hair);
+}
+.lg-sheet tr:last-child {
+  border-bottom: 0;
+}
+
+:is(a, button, input, select):focus-visible {
+  outline: 2px solid var(--pri-color);
+  outline-offset: 2px;
+}
+
+@media (max-width: 999px) {
+  .phk-header__row {
+    padding-inline: 20px;
+  }
+  .phk-brand {
+    font-size: 18px;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 689px) {
+  .phk-header__row,
+  .phk-search,
+  .phk-nav--mobile {
+    width: calc(100% - 24px);
+  }
+  .lg-hero {
+    border-radius: 30px;
+    padding: 24px 20px;
+  }
+  .lg-toolbar {
+    margin-inline: 12px;
+    border-radius: 24px;
+  }
+  .lg-sheet {
+    padding: 6px 16px;
+  }
+}
+
+/* ---------- Respect the reader's settings ---------- */
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  body::after {
+    display: none;
+  }
+  .phk-header__row,
+  .phk-search,
+  .phk-nav--mobile,
+  .lg-hero,
+  .lg-toolbar,
+  .lg-toolbar .lg-pop,
+  .lg-zoom,
+  .lg-sheet,
+  .lg-drawer {
+    background: var(--box-color);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lg-btn:hover {
+    transform: none;
+  }
+}
+@media print {
+  body::after {
+    display: none;
+  }
+}
+
+/* Small grey labels need a little more contrast over tinted glass. Scoped here so the image export keeps its own greys. */
+.lg-hero,
+.lg-toolbar,
+.lg-sheet,
+.lg-drawer {
+  --color-ink-faint: #5d6b80;
+}
+html[data-theme='dark'] :is(.lg-hero, .lg-toolbar, .lg-sheet, .lg-drawer) {
+  --color-ink-faint: #93a4b7;
+}
+:is(input, select):focus-visible {
+  outline-offset: -1px;
+}

@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css'
+import '../styles/glass.css'
 
 interface Props {
   title: string
@@ -20,7 +21,7 @@ const BLOG = 'https://pyaeheinnkyaw.com'
 const ABOUT = 'https://pyaeheinnkyaw.com/about/'
 const NAV = [
   { label: 'home', href: `${BLOG}/` },
-  { label: 'btlo write-ups', href: `${BLOG}/btlo/` },
+  { label: 'BTLO write-ups', href: `${BLOG}/btlo/` },
   { label: 'certs roadmap', href: 'https://certs.pyaeheinnkyaw.com', current: true },
   { label: 'about', href: ABOUT },
   { label: 'privacy policy', href: `${BLOG}/privacy-policy/` },
@@ -139,8 +140,8 @@ const NAV = [
 
       {/* Blog search, like the magnifier on pyaeheinnkyaw.com */}
       <form id="site-search" class="phk-search" action={`${BLOG}/`} method="get" role="search" hidden>
-        <input type="search" name="s" placeholder="grep -ri the blog…" aria-label="Search the blog" />
-        <button type="submit">search</button>
+        <input type="search" name="s" placeholder="Search the blog…" aria-label="Search the blog" />
+        <button type="submit">Search</button>
       </form>
 
       <nav id="mobile-nav" aria-label="Main" class="phk-nav phk-nav--mobile" hidden>

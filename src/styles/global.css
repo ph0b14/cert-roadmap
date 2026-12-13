@@ -127,8 +127,7 @@ body::before {
 /*
  * Site header — mirrors the blog's Blocksy header (measured on pyaeheinnkyaw.com):
  * 120px row on a card-coloured bar, 1290px container, 25px JetBrains Mono brand
- * with a ~/ prefix and blinking cursor, 13px bold lowercase menu with a ./
- * prefix, cyan hover/current, 15px moon + search icons. Scrolls away like the
+ * with a ~/ prefix and blinking cursor, 13px bold menu, cyan hover/current, 15px moon + search icons. Scrolls away like the
  * blog's; the chart toolbar is the sticky element on this page.
  */
 .phk-header {
@@ -189,20 +188,9 @@ body::before {
   color: var(--text-color);
   transition: color 0.2s;
 }
-.phk-nav a::before {
-  content: './';
-  color: var(--pri-color);
-  margin-right: 1px;
-  opacity: 0;
-  transition: opacity 0.2s;
-}
 .phk-nav a:hover,
 .phk-nav a[aria-current='page'] {
   color: var(--pri-color-2);
-}
-.phk-nav a:hover::before,
-.phk-nav a[aria-current='page']::before {
-  opacity: 1;
 }
 .phk-nav--desktop {
   margin-left: auto;

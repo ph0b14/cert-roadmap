@@ -60,7 +60,7 @@ function ValuePicker({
       </button>
 
       {open ? (
-        <div className="absolute left-0 top-full z-[60] mt-1 max-h-64 w-60 overflow-y-auto rounded-md border border-[var(--color-edge)] bg-[var(--color-surface)] p-1 shadow-lg">
+        <div className="lg-pop absolute left-0 top-full z-[60] mt-1 max-h-64 w-60 overflow-y-auto rounded-md border border-[var(--color-edge)] bg-[var(--color-surface)] p-1 shadow-lg">
           <input
             autoFocus
             value={q}
@@ -210,7 +210,7 @@ function QuickPicker({
       </button>
 
       {open ? (
-        <div className="absolute left-0 top-full z-[60] mt-1 max-h-72 w-60 overflow-y-auto rounded-md border border-[var(--color-edge)] bg-[var(--color-surface)] p-1 shadow-lg">
+        <div className="lg-pop absolute left-0 top-full z-[60] mt-1 max-h-72 w-60 overflow-y-auto rounded-md border border-[var(--color-edge)] bg-[var(--color-surface)] p-1 shadow-lg">
           {options.length > 8 ? (
             <input
               autoFocus
@@ -379,7 +379,7 @@ export default function FilterBuilder({
   const set = (patch: Partial<FilterState>) => onChange({ ...state, ...patch })
 
   return (
-    <div className="rounded-md border border-[var(--color-edge)] bg-[var(--color-surface-2)] p-2.5">
+    <div className="lg-panel border p-3">
       <div className="mb-2 flex flex-wrap items-center gap-2 text-xs text-[var(--color-ink-dim)]">
         <span>Match</span>
         <select
