@@ -3,20 +3,20 @@
 /*
  * Theme tokens mirror pyaeheinnkyaw.com (Blocksy + PHK Cyber child theme) so the
  * roadmap reads as part of the same site when served from a subdomain: dark
- * first, terminal green accent, JetBrains Mono headings, Inter body. The chart's
+ * first, graphite neutrals with one soft blue accent. The chart's
  * semantic tokens (surface / ink / edge) derive from the portfolio-style names,
  * so restyling the parent site only requires editing the two blocks below.
  */
 :root {
   /* Light mode (the alternate, as on the blog) */
-  --pri-color: #047857;
-  --pri-color-2: #0369a1;
-  --head-color: #0b1220;
-  --text-color: #334155;
-  --bg-color: #f6f8fb;
+  --pri-color: #0b5cd5;
+  --pri-color-2: #4a5a70;
+  --head-color: #111317;
+  --text-color: #3f444d;
+  --bg-color: #f5f6f8;
   --box-color: #ffffff;
-  --border-color: #dbe3ec;
-  --wrap-color: #eef2f7;
+  --border-color: #dcdee3;
+  --wrap-color: #eeeff2;
 
   --headFont: 'JetBrains Mono', 'Noto Sans Myanmar', ui-monospace, SFMono-Regular, Menlo, monospace;
   --bodyFont: 'Inter', 'Noto Sans Myanmar', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -25,11 +25,11 @@
   /* Derived, semantic tokens the chart consumes. */
   --color-surface: var(--bg-color);
   --color-surface-2: var(--wrap-color);
-  --color-surface-3: #e2e8f0;
+  --color-surface-3: #e3e5e9;
   --color-edge: var(--border-color);
   --color-ink: var(--head-color);
-  --color-ink-dim: #475569;
-  --color-ink-faint: #7b8ba1;
+  --color-ink-dim: #4b515c;
+  --color-ink-faint: #7d8490;
 
   /*
    * Band hues are tuned per theme rather than shared: a colour with enough
@@ -53,18 +53,18 @@
 }
 
 html[data-theme='dark'] {
-  --pri-color: #3ddc97;
-  --pri-color-2: #38bdf8;
-  --head-color: #e6edf3;
-  --text-color: #a9b7c6;
-  --bg-color: #0a0f16;
-  --box-color: #111a26;
-  --border-color: #1e2a38;
-  --wrap-color: #0f1722;
+  --pri-color: #7fb0ff;
+  --pri-color-2: #b4c0d0;
+  --head-color: #f2f3f5;
+  --text-color: #b3b8c2;
+  --bg-color: #0c0d10;
+  --box-color: #17191e;
+  --border-color: #2a2d34;
+  --wrap-color: #131418;
 
-  --color-surface-3: #1a2534;
-  --color-ink-dim: #a9b7c6;
-  --color-ink-faint: #6b7d92;
+  --color-surface-3: #23262d;
+  --color-ink-dim: #b3b8c2;
+  --color-ink-faint: #7c828d;
 
   --color-band-offensive: #f0718a;
   --color-band-defensive: #5cb3d9;

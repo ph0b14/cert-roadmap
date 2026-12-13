@@ -11,9 +11,9 @@
   --lg-lo: rgba(255, 255, 255, 0.7);
   --lg-hair: rgba(15, 35, 60, 0.12);
   --lg-shadow: 0 18px 44px -20px rgba(25, 50, 90, 0.35), 0 1px 4px rgba(25, 50, 90, 0.08);
-  --lg-a: rgba(16, 185, 129, 0.26);
-  --lg-b: rgba(14, 165, 233, 0.28);
-  --lg-c: rgba(139, 120, 255, 0.24);
+  --lg-a: rgba(140, 155, 180, 0.24);
+  --lg-b: rgba(90, 145, 235, 0.2);
+  --lg-c: rgba(160, 165, 180, 0.2);
   --lg-bar: color-mix(in srgb, #fff 72%, transparent);
   --lg-rim: inset 0 0 0 0.75px var(--lg-hair), inset 1px 1.5px 1px -0.5px var(--lg-hi),
     inset -1px -1.5px 1px -0.5px var(--lg-lo);
@@ -30,9 +30,9 @@ html[data-theme='dark'] {
   --lg-lo: rgba(255, 255, 255, 0.12);
   --lg-hair: rgba(255, 255, 255, 0.13);
   --lg-shadow: 0 18px 50px -18px rgba(0, 0, 0, 0.65), 0 2px 8px rgba(0, 0, 0, 0.22);
-  --lg-a: rgba(61, 220, 151, 0.3);
-  --lg-b: rgba(56, 189, 248, 0.32);
-  --lg-c: rgba(129, 120, 255, 0.26);
+  --lg-a: rgba(140, 155, 180, 0.2);
+  --lg-b: rgba(90, 140, 225, 0.22);
+  --lg-c: rgba(150, 155, 170, 0.14);
   --lg-bar: color-mix(in srgb, var(--bg-color) 58%, var(--lg-fill));
 }
 
@@ -293,11 +293,27 @@ body::after {
 .lg-toolbar,
 .lg-sheet,
 .lg-drawer {
-  --color-ink-faint: #5d6b80;
+  --color-ink-faint: #5f6672;
 }
 html[data-theme='dark'] :is(.lg-hero, .lg-toolbar, .lg-sheet, .lg-drawer) {
-  --color-ink-faint: #93a4b7;
+  --color-ink-faint: #a0a6b1;
 }
 :is(input, select):focus-visible {
   outline-offset: -1px;
+}
+
+/* Dark mode on phones: the glows sat right behind the text, so calm them and brighten the text. */
+@media (max-width: 689px) {
+  html[data-theme='dark'] {
+    --text-color: #dcdee2;
+    --color-ink-dim: #d3d6db;
+    --lg-fill: color-mix(in srgb, var(--box-color) 80%, transparent);
+    --lg-sheet: color-mix(in srgb, var(--box-color) 88%, transparent);
+  }
+  html[data-theme='dark'] body::after {
+    opacity: 0.42;
+  }
+  html[data-theme='dark'] body::before {
+    opacity: 0.1;
+  }
 }
