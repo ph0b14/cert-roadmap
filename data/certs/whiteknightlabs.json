@@ -1,12 +1,45 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "exploitdev"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Hands-on, performance-based exam. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: WKL courses are self-paced with lab access. Exam-only score 60, +5 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 68: assessment 63 (depth advanced base 48 (WKL Advanced) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (WKL ARTOC Advanced = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 66 by a three-reviewer expert panel (median of 66, 64, 66): Unproctored; align with CETP.",
+    "topics": [
+      "Building resilient C2 (Cobalt Strike, Havoc) with redirectors",
+      "Cloud CDN and serverless redirection (CloudFront, Azure CDN/Functions, Lambda)",
+      "Bypassing commercial EDR, Windows defences and application control",
+      "Kernel- and user-mode evasion",
+      "Active Directory and AD CS exploitation",
+      "Initial access, lateral movement and persistence",
+      "Multi-cloud operations across AWS, Azure and GCP",
+      "Red team engagement report"
+    ],
+    "domainNote": "Penetration Testing: most focus areas are C2 build-out and enterprise compromise. Also drawn under Exploit Dev & Vuln Research for the focus area on kernel- and user-mode evasion.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Cobalt Strike and Havoc operations",
+          "CDN and serverless redirectors",
+          "Cloud infrastructure",
+          "AD and ADCS exploitation",
+          "Lateral movement and persistence",
+          "SQL and application abuse",
+          "Engagement reporting and cleanup"
+        ]
+      },
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Kernel and user mode evasion"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 48,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -19,21 +52,23 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "wkl-artoc",
     "name": "ARTOC",
     "fullName": "White Knight Labs Advanced Red Team Operations Certification",
     "vendor": "White Knight Labs",
-    "vendorUrl": "https://training.whiteknightlabs.com/certifications/",
+    "vendorUrl": "https://training.whiteknightlabs.com/certifications/advanced-red-team-operations-certification/",
     "domain": "pentest",
-    "level": 65,
+    "level": 66,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 700,
       "currency": "USD",
-      "note": "Priced per course; see the vendor page."
+      "note": "On-demand course with one non-expiring exam voucher. Exam-only voucher or retake: $250, no cooldown. CertForge Pro ($1,000/year) covers all seven WKL certifications. Certifications do not expire. Live instructor-led: $1,200."
     },
     "sources": [
+      "https://training.whiteknightlabs.com/certifications/advanced-red-team-operations-certification/",
+      "https://training.whiteknightlabs.com/certifications/exam-information/",
       "https://training.whiteknightlabs.com/certifications/"
     ]
   },
@@ -42,11 +77,46 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Hands-on, performance-based exam. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: WKL courses are self-paced with lab access. Exam-only score 55, +5 for the training. Filed under Penetration Testing with Cloud & Container Security as an adjacent domain: the exam tests offensive tradecraft, and the cloud is the terrain it is tested on. GCPN was already filed this way, so the rest of the cloud red-team credentials now match it.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 57: assessment 54 (depth intermediate base 40 (WKL) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (WKL beginner-to-advanced course = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 57, 52, 55): Unproctored; trim (57->52).",
+    "topics": [
+      "Azure and Entra ID enumeration",
+      "Authentication and authorization flow abuse",
+      "Azure RBAC and Entra ID role abuse",
+      "Managed identity and service principal attacks",
+      "Conditional Access and PIM bypass",
+      "Hybrid identity attack paths",
+      "Pivoting across Azure services and resources",
+      "Azure security assessment report"
+    ],
+    "domainNote": "Penetration Testing: most focus areas attack Azure identity and resources. Also drawn under Cloud & Container Security, because attacking Azure and Entra ID counts for the cloud column too, and two focus areas (Azure and Entra ID fundamentals, configuration assessment) are about the platform itself.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Identity enumeration and abuse",
+          "Authentication and authorization attacks",
+          "Azure RBAC exploitation",
+          "Managed identity abuse",
+          "Cloud lateral movement",
+          "Persistence techniques"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Azure and Entra ID fundamentals",
+          "Identity enumeration and abuse",
+          "Azure RBAC exploitation",
+          "Managed identity abuse",
+          "Cloud lateral movement",
+          "Configuration assessment and reporting"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 48,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -59,34 +129,68 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "wkl-oaotc",
     "name": "OAOTC",
     "fullName": "White Knight Labs Offensive Azure Operations and Tactics Certification",
     "vendor": "White Knight Labs",
-    "vendorUrl": "https://training.whiteknightlabs.com/certifications/",
+    "vendorUrl": "https://training.whiteknightlabs.com/certifications/offensive-azure-operations-and-tactics-certification/",
     "domain": "pentest",
-    "level": 60,
+    "level": 55,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 700,
       "currency": "USD",
-      "note": "Priced per course; see the vendor page."
+      "note": "On-demand course with one non-expiring exam voucher. Exam-only voucher or retake: $250, no cooldown. CertForge Pro ($1,000/year) covers all seven WKL certifications. Certifications do not expire. Live instructor-led: $1,200. Students supply their own Azure tenant (some labs need Entra ID P2)."
     },
     "sources": [
+      "https://training.whiteknightlabs.com/certifications/offensive-azure-operations-and-tactics-certification/",
+      "https://training.whiteknightlabs.com/certifications/exam-information/",
       "https://training.whiteknightlabs.com/certifications/"
     ]
   },
   {
     "adjacentDomains": [
-      "malware-re"
+      "pentest"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Multi-phase hands-on challenge: bypass EDR and AV, build custom tooling, prove operational success across several targets. Filed under Exploit Dev rather than Malware Analysis — it tests writing offensive code, not analysing someone else's. This body does not publish full exam specifications; level rests on format and scope. Exam-only score 55, +5 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 69: assessment 64 (depth advanced base 49 (EDR-evading offensive development) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (WKL ODPC intermediate-advanced = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 66 by a three-reviewer expert panel (median of 66, 64, 67): Unproctored; below OSED/GXPN.",
+    "topics": [
+      "Shellcode loaders and PE-to-shellcode conversion",
+      "Process injection (ten techniques, from CreateRemoteThread to Early Cascade and ghosting)",
+      "Direct and indirect syscalls, API unhooking and dynamic resolution",
+      "Call-stack spoofing and module stomping",
+      "AMSI and ETW bypass; payload guardrails",
+      "Windows Defender Application Control bypass",
+      "Kernel telemetry and BYOVD to blind EDR",
+      "Cobalt Strike and AdaptixC2 beacon delivery past next-gen EDR",
+      "Report documenting the design and each bypass"
+    ],
+    "domainNote": "Exploit Dev & Vuln Research: the course and exam are writing low-level offensive code to defeat endpoint controls. Also drawn under Penetration Testing because the exam is scored on landing C2 beacons on targets. No longer drawn under Malware Analysis: nothing in it analyses malware.",
+    "coverage": [
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Loaders and shellcode",
+          "Process injection",
+          "Direct and indirect syscalls, unhooking and dynamic resolution",
+          "Call-stack spoofing and module stomping",
+          "AMSI and ETW bypass",
+          "WDAC bypass",
+          "Kernel telemetry and BYOVD"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Exam: land a beacon on each of four EDR-protected targets"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 48,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -99,32 +203,57 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "wkl-odpc",
     "name": "ODPC",
     "fullName": "White Knight Labs Offensive Development Practitioner Certification",
     "vendor": "White Knight Labs",
-    "vendorUrl": "https://training.whiteknightlabs.com/certifications/",
+    "vendorUrl": "https://training.whiteknightlabs.com/certifications/offensive-development-practitioner-certification/",
     "domain": "exploitdev",
-    "level": 60,
+    "level": 66,
     "examFormat": "practical",
     "cost": {
-      "amount": 500,
+      "amount": 700,
       "currency": "USD",
-      "note": "Course including one exam attempt; an exam-only voucher is $250."
+      "note": "On-demand course with one non-expiring exam voucher. Exam-only voucher or retake: $250, no cooldown. CertForge Pro ($1,000/year) covers all seven WKL certifications. Certifications do not expire. Live instructor-led: $1,200 (on-demand to live upgrade $450). Cobalt Strike access is included in the lab."
     },
     "sources": [
+      "https://training.whiteknightlabs.com/certifications/offensive-development-practitioner-certification/",
+      "https://training.whiteknightlabs.com/certifications/exam-information/",
       "https://training.whiteknightlabs.com/certifications/"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Hands-on, performance-based exam. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: WKL courses are self-paced with lab access. Exam-only score 52, +5 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 57: assessment 54 (depth intermediate base 40 (WKL) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (WKL beginner-to-advanced course = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 57, 52, 55): Unproctored; trim (57->52).",
+    "topics": [
+      "Active Directory enumeration",
+      "Kerberos attacks; NTLM and Kerberos relay",
+      "Delegation, gMSA and service-account abuse",
+      "ACL, GPO and scheduled-task abuse",
+      "AD Certificate Services exploitation",
+      "Parent-child and external forest trust compromise",
+      "Lateral movement across Windows and Linux domain-joined hosts",
+      "Domain Admin compromise documented in a report"
+    ],
+    "domainNote": "Penetration Testing only: Active Directory attack work throughout.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Enumerate the Active Directory environment",
+          "Identify misconfigurations and attack paths",
+          "Execute privilege escalation chains",
+          "Achieve Domain Admin access",
+          "Report documenting the compromise chain"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 48,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -136,22 +265,24 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "active",
-    "lastVerified": "2026-08-04",
+    "status": "announced",
+    "lastVerified": "2026-12-16",
     "id": "wkl-oadoc",
     "name": "OADOC",
     "fullName": "White Knight Labs Offensive Active Directory Operations Certification",
     "vendor": "White Knight Labs",
-    "vendorUrl": "https://training.whiteknightlabs.com/certifications/",
+    "vendorUrl": "https://training.whiteknightlabs.com/offensive-active-directory-operations-certification/",
     "domain": "pentest",
-    "level": 57,
+    "level": 55,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 700,
       "currency": "USD",
-      "note": "Priced per course; see the vendor page."
+      "note": "On-demand course with one non-expiring exam voucher; the exam itself has not opened yet. Students pay their own AWS lab costs. Certifications do not expire."
     },
     "sources": [
+      "https://training.whiteknightlabs.com/offensive-active-directory-operations-certification/",
+      "https://training.whiteknightlabs.com/certifications/exam-information/",
       "https://training.whiteknightlabs.com/certifications/"
     ]
   },
@@ -160,11 +291,47 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Hands-on, performance-based exam. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: WKL courses are self-paced with lab access. Exam-only score 52, +5 for the training. Filed under Penetration Testing with Cloud & Container Security as an adjacent domain: the exam tests offensive tradecraft, and the cloud is the terrain it is tested on. GCPN was already filed this way, so the rest of the cloud red-team credentials now match it.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 57: assessment 54 (depth intermediate base 40 (WKL) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (WKL beginner-to-advanced course = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 57, 52, 55): Unproctored; trim (57->52).",
+    "topics": [
+      "GCP project and IAM enumeration",
+      "IAM role misuse and privilege escalation chains",
+      "Service account and default service-agent abuse",
+      "Metadata service abuse",
+      "GKE and Kubernetes workload attacks",
+      "Cloud Run, container registry and BigQuery abuse",
+      "Persistence and lateral movement across projects",
+      "Cloud attack report"
+    ],
+    "domainNote": "Penetration Testing: every focus area attacks GCP. Also drawn under Cloud & Container Security because the attacks target GCP IAM, service accounts, metadata and GKE, and attacking a cloud platform counts for the cloud column too.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "IAM enumeration and abuse",
+          "Service account compromise",
+          "Metadata exploitation",
+          "GKE and container attacks",
+          "Storage and data exfiltration",
+          "Persistence in GCP",
+          "Lateral movement in cloud",
+          "Reporting and remediation"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "IAM enumeration and abuse",
+          "Service account compromise",
+          "Metadata exploitation",
+          "GKE and container attacks",
+          "Persistence in GCP"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 48,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -177,34 +344,76 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "wkl-ogotc",
     "name": "OGOTC",
     "fullName": "White Knight Labs Offensive GCP Operations and Tactics Certification",
     "vendor": "White Knight Labs",
-    "vendorUrl": "https://training.whiteknightlabs.com/certifications/",
+    "vendorUrl": "https://training.whiteknightlabs.com/offensive-gcp-operations-and-tactics-certification-ogotc/",
     "domain": "pentest",
-    "level": 57,
+    "level": 55,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 700,
       "currency": "USD",
-      "note": "Priced per course; see the vendor page."
+      "note": "On-demand course with one non-expiring exam voucher. Exam-only voucher or retake: $250, no cooldown. CertForge Pro ($1,000/year) covers all seven WKL certifications. Certifications do not expire. Students pay their own GCP lab costs."
     },
     "sources": [
+      "https://training.whiteknightlabs.com/offensive-gcp-operations-and-tactics-certification-ogotc/",
+      "https://training.whiteknightlabs.com/certifications/exam-information/",
       "https://training.whiteknightlabs.com/certifications/"
     ]
   },
   {
     "adjacentDomains": [
-      "cloud"
+      "cloud",
+      "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Hands-on, performance-based exam. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: WKL courses are self-paced with lab access. Exam-only score 50, +5 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (WKL) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (WKL beginner-to-advanced course = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 53 by a three-reviewer expert panel (median of 53, 52, 54): Niche unproctored; slight trim.",
+    "topics": [
+      "Exploiting CI/CD pipeline misconfigurations (GitHub Actions, CircleCI, Azure DevOps, AWS CodeBuild)",
+      "Stealing and abusing pipeline secrets and tokens",
+      "OIDC and cloud-identity trust abuse",
+      "Pivoting from pipelines into cloud infrastructure",
+      "Artifact poisoning, container and registry attacks",
+      "Kubernetes delivery pipelines",
+      "Pipeline hardening and mitigation (course coverage)",
+      "CI/CD security assessment report"
+    ],
+    "domainNote": "Penetration Testing: the exam is an offensive CI/CD engagement. Also drawn under Cloud & Container Security for the focus areas that attack cloud identity through OIDC, container registries and Kubernetes delivery pipelines, and under Secure Dev & DevSecOps for the focus area on pipeline hardening.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "CI/CD pipeline exploitation",
+          "Secret and credential abuse",
+          "Artifact poisoning and build compromise",
+          "OIDC and cloud identity abuse",
+          "Container and registry attacks",
+          "Kubernetes delivery pipelines"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "OIDC and cloud identity abuse",
+          "Container and registry attacks",
+          "Kubernetes delivery pipelines"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "CI/CD defensive hardening",
+          "Reporting and remediation guidance"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 48,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -217,32 +426,93 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "wkl-ascpc",
     "name": "ASCPC",
     "fullName": "White Knight Labs Attacking and Securing CI/CD Pipeline Certification",
     "vendor": "White Knight Labs",
-    "vendorUrl": "https://training.whiteknightlabs.com/certifications/",
-    "domain": "appsec",
-    "level": 55,
+    "vendorUrl": "https://training.whiteknightlabs.com/ascpc-certification/",
+    "domain": "pentest",
+    "level": 53,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 700,
       "currency": "USD",
-      "note": "Priced per course; see the vendor page."
+      "note": "On-demand course with one non-expiring exam voucher. Exam-only voucher or retake: $250, no cooldown. CertForge Pro ($1,000/year) covers all seven WKL certifications. Certifications do not expire."
     },
     "sources": [
+      "https://training.whiteknightlabs.com/ascpc-certification/",
+      "https://training.whiteknightlabs.com/certifications/exam-information/",
       "https://training.whiteknightlabs.com/certifications/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "webapp",
+      "cloud",
+      "security-engineering",
+      "ai-security"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Hands-on, performance-based exam. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: WKL courses are self-paced with lab access. Exam-only score 32, +6 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 48: assessment 47 (depth essentials base 33 (WKL entry) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +4 (WKL entry course (120-180h, 100+ labs) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 44 by a three-reviewer expert panel (median of 42, 44, 44): Entry-level by name and content.",
+    "topics": [
+      "External recon, OSINT and initial access",
+      "Web application testing (REST, GraphQL, SQLi, access control)",
+      "Windows and Linux privilege escalation",
+      "Active Directory attacks to Domain Admin (Kerberoasting, ACLs, AD CS ESC1/ESC13, dMSA, RBCD)",
+      "Pivoting and tunnelling",
+      "Exploiting common applications and public CVEs",
+      "Client-ready penetration test report"
+    ],
+    "domainNote": "Penetration Testing: most of the 27 modules are network, host and AD attack work. Extra columns each have a dedicated module: web application pentesting, cloud (the cloud configuration review module and the Docker and Kubernetes attack module), host CIS configuration review, and LLM testing against the OWASP LLM Top 10. Exploit Engineering is not drawn under Exploit Dev: it mixes cross-compiling and repairing public PoCs with tunnelling, and memory corruption is only an introduction, as with OSCP's exploit-fixing module.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Passive Recon and OSINT",
+          "External Enumeration and Initial Access",
+          "Internal Scanning and Enumeration",
+          "Network Exploitation and Post-Ex",
+          "Windows and Linux Privilege Escalation",
+          "Active Directory Fundamentals and Modern AD Attacks",
+          "Wireless and Thick Client",
+          "Attacking Common Applications",
+          "Client-Side, Phishing, Physical",
+          "Exploit Engineering",
+          "Pivoting and Tunneling",
+          "Report Writing"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web Application Pentesting (REST, GraphQL, SQLi, client-side, access control)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud Security Fundamentals (AWS, Azure and GCP with Prowler, ScoutSuite and CIS benchmarks)",
+          "Containers and CI/CD (Docker, Kubernetes, pipeline abuse)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Host Config Review (Windows and Linux CIS Level 1)"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "AI in Pentesting (OWASP LLM Top 10, Garak)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 48,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -255,21 +525,23 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "wkl-elpt",
     "name": "ELPT",
     "fullName": "White Knight Labs Entry-Level Penetration Tester Certification",
     "vendor": "White Knight Labs",
-    "vendorUrl": "https://training.whiteknightlabs.com/certifications/",
+    "vendorUrl": "https://training.whiteknightlabs.com/certifications/entry-level-penetration-tester-certification/",
     "domain": "pentest",
-    "level": 38,
+    "level": 44,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 700,
       "currency": "USD",
-      "note": "Priced per course; see the vendor page."
+      "note": "On-demand course with one non-expiring exam voucher. Exam-only voucher or retake: $250, no cooldown. CertForge Pro ($1,000/year) covers all seven WKL certifications. Certifications do not expire. Students pay their own AWS lab costs (WKL estimates about $20 a month)."
     },
     "sources": [
+      "https://training.whiteknightlabs.com/certifications/entry-level-penetration-tester-certification/",
+      "https://training.whiteknightlabs.com/certifications/exam-information/",
       "https://training.whiteknightlabs.com/certifications/"
     ]
   }

@@ -17,7 +17,12 @@ export interface FieldDef {
   /** Enum choices, in the order they should be offered. */
   options?: string[]
   /** Pulls the comparable value off a cert. */
-  get: (cert: Cert, ctx: FilterContext) => string | number | boolean | null
+  /**
+   * Pulls the comparable value off a cert. An array means the cert has several
+   * values for the field (the domains it covers); a condition matches if any
+   * value matches, and a negative condition only if none does.
+   */
+  get: (cert: Cert, ctx: FilterContext) => string | number | boolean | null | string[]
 }
 
 /**
@@ -102,13 +107,22 @@ export function buildFields(certs: Cert[], ctx: FilterContext): FieldDef[] {
       key: 'vendor', label: 'Issuing body', type: 'enum',
       options: uniq((c) => c.vendor), get: (c) => c.vendor,
     },
+    // A cert is drawn in every column it covers, so "Domain" matches any of
+    // them: filtering to Incident Response keeps GX-IH, whose home column is
+    // Penetration Testing. "Home domain" is there for the strict reading.
     {
       key: 'domain', label: 'Domain', type: 'enum',
+      options: ctx.domainLabels,
+      get: (c, x) => [c.domain, ...c.adjacentDomains].map((d) => x.domainLabel(d)),
+    },
+    {
+      key: 'homeDomain', label: 'Home domain', type: 'enum',
       options: ctx.domainLabels, get: (c, x) => x.domainLabel(c.domain),
     },
     {
       key: 'band', label: 'Band', type: 'enum',
-      options: ctx.bandLabels, get: (c, x) => x.bandLabel(c.domain),
+      options: ctx.bandLabels,
+      get: (c, x) => [...new Set([c.domain, ...c.adjacentDomains].map((d) => x.bandLabel(d)))],
     },
     {
       key: 'tier', label: 'Tier', type: 'enum',
@@ -137,6 +151,11 @@ export function buildFields(certs: Cert[], ctx: FilterContext): FieldDef[] {
       get: (c) => (c.renewal.required ? c.renewal.years : null),
     },
     { key: 'ansi', label: 'ANSI/ISO 17024', type: 'bool', get: (c) => c.accreditation.ansiIso17024 },
+    { key: 'dod8140', label: 'DoD 8140 approved', type: 'bool', get: (c) => c.accreditation.dod8140.length > 0 },
+    {
+      key: 'dodRole', label: 'DoD 8140 work role', type: 'text',
+      get: (c) => (c.accreditation.dod8140.length ? c.accreditation.dod8140 : null),
+    },
     { key: 'scoredBy', label: 'Scored by', type: 'text', get: (c) => c.scoredBy },
   ]
 }
@@ -153,7 +172,23 @@ export function newCondition(field: FieldDef): Condition {
   }
 }
 
-function testOne(raw: string | number | boolean | null, c: Condition): boolean {
+const NEGATIVE: Op[] = ['neq', 'ncontains', 'noneOf']
+
+function testOne(raw: string | number | boolean | null | string[], c: Condition): boolean {
+  if (Array.isArray(raw)) {
+    if (c.op === 'blank') return raw.length === 0
+    if (c.op === 'notBlank') return raw.length > 0
+    if (c.op === 'anyOf' || c.op === 'noneOf') {
+      if (!c.values.length) return true
+      const hit = raw.some((v) => c.values.includes(v))
+      return c.op === 'anyOf' ? hit : !hit
+    }
+    return NEGATIVE.includes(c.op) ? raw.every((v) => testScalar(v, c)) : raw.some((v) => testScalar(v, c))
+  }
+  return testScalar(raw, c)
+}
+
+function testScalar(raw: string | number | boolean | null, c: Condition): boolean {
   switch (c.op) {
     case 'blank':
       return raw === null || raw === ''

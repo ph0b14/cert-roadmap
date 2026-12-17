@@ -65,221 +65,162 @@ credentials that are a poor fit for every existing one.
 
 ## Level scores
 
-`level` is an integer from 0–100 describing **the depth a credential demands**, calibrated against
-these fixed anchors. Do not change the anchors without a separate discussion issue.
+`level` is an integer from 0 to 100 describing **the depth a credential demands**. Since December 2026 every
+score is built from verified facts with one rubric, and **scored blind**: the scorer never sees an earlier
+score, and no third-party roadmap or ranking is an input. Each record's `levelNote` shows the breakdown, so a
+score can be checked and disputed term by term.
 
-| Score | Anchor |
+    level = assessment + course + gating + proctoring − discounts
+
+**Then an expert panel.** A formula applied mechanically to 300 very different exams produces orderings no
+practitioner would accept, so every formula score is reviewed by three independent reviewers (offensive, DFIR/SOC,
+and engineering/cloud/AppSec backgrounds). Each judges every cert against its column neighbours and the whole list.
+The published level is the **median** of the three, so no single reviewer's bias decides it, and wherever they
+disagree by more than 6 points the cert is flagged. Each `levelNote` shows the formula score, the panel's scores and
+the reason for any adjustment.
+
+**First-hand exam experience outranks the formula.** When someone who has sat an exam reports that the score is
+badly wrong, that is evidence. The GIAC Applied Knowledge (GX-) practicals are the worked example: 25 live, timed,
+proctored tasks with no question bank to lean on. The formula read them as short exams on essentials material and put
+them in the 40s and 50s; a practitioner who has sat them reports they are among the hardest exams there are. Every GX-
+exam now sits in the Expert tier, above its base certification.
+
+Tiers: Entry 0–24 · Associate 25–44 · Professional 45–69 · Expert 70–89 · Master 90–100.
+
+### Assessment: what the candidate must demonstrate
+
+One scale for every body. **For knowledge and hybrid exams, the depth of the material examined comes first**, and
+format and length only adjust it. An earlier version let format win, which put GSEC (SANS foundations, SEC401)
+above GIME (deep specialist Mac and iOS forensics, FOR518). A practitioner who sat GIME rightly called that wrong.
+
+Knowledge and hybrid exams: **depth base + format modifier**.
+
+| Material examined (the body's own course rating is the main evidence; read the syllabus too) | Base |
 | --- | --- |
-| 97 | GSE — portfolio of ten GIAC certs including four hands-on Applied Knowledge exams |
-| 93 | OSEE |
-| 91 | GSP — portfolio of five GIAC certs, so it outranks any single GX- practical |
-| 88 | OSCE³ — ceiling for a single course-backed credential |
-| 87 | GX-FA — top of the GIAC experienced tier, no course behind it |
-| 84 | GXPN · OSEP |
-| 79 | GREM · OSWE · CFCE |
-| 77 | GCFA — FOR508, Intermediate |
-| 71 | CPTS |
-| 69 | OSCP |
-| 67 | GPEN · CDSA |
-| 64 | GIME — documented exception, see below |
-| 63 | GCFE |
-| 48 | GSEC — SEC401, Essentials |
-| 44 | CCDL1 — top of the Associate band |
-| 43 | BTL1 |
-| 41 | SAL1 |
-| 40 | CySA+ · PenTest+ — top of the paper tier |
-| 33 | Security+ |
-| 20 | ISC² CC |
-| 12 | SC-900 · vendor fundamentals |
+| fundamentals or foundations (SANS foundations such as GFACT, GISF, GSEC) | 16–24 |
+| essentials or broad survey | 28–34 |
+| intermediate or specialist (deep single-domain courses count here even when short) | 38–44 |
+| advanced | 44–50 |
 
-No pure multiple-choice exam reaches the top of the paper tier by training weight alone. A deep
-course lifts a knowledge exam — GWEB sits above GPYC because SANS rates SEC522 Advanced — but it
-does not move it into the hands-on bands.
-
-### How a score is built
-
-    level = assessment + training + gating
-
-**Assessment** is the difficulty of what the candidate must demonstrate, on **one scale for every
-issuing body**. This is the part that was broken for a long time and is worth stating plainly,
-because the failure repeats if the reasoning is lost: `exam-only` used to mean total-minus-bonus
-for bodies that bundle training, and *whatever made the total look right* for bodies that do not.
-Market positioning leaked into the one number that describes the exam. That is how a 90-minute
-CrowdStrike paper came to be scored at 50 while a 24-hour live network investigation scored 38 —
-and it is the single root cause behind a long run of separate-looking complaints: GIME over the
-hands-on GIAC exams, eCTHP over GCTI, CEH Practical over PNPT, CTIA level with a 72-hour practical,
-CySA+ and SC-200 over BTL1 and SAL1.
-
-Knowledge exams are scored on this scale regardless of who sells them:
-
-| Range | What it is |
+| Format | Modifier |
 | --- | --- |
-| 10–16 | vendor fundamentals |
-| 18–24 | entry syllabus, ~2h |
-| 24–30 | product practitioner, 1–2h |
-| 30–36 | professional syllabus, 2–3h |
-| 34–40 | broad professional, 3–4h |
-| 36–44 | hybrid with genuine performance-based questions |
+| short proctored paper, 2 hours or less | 0 |
+| long: 3 hours or more, 75+ questions | +2 |
+| a minority of live hands-on tasks (GIAC CyberLive) | +3 to +5 |
+| mostly live hands-on tasks | +6 to +9 |
 
-GIAC's multiple-choice exams are scored on their own band, above the vendor papers and below the
-hands-on tier. Treating them as ordinary papers was wrong: 75–115 questions drawn from a five- or
-six-day instructor-led course is not a 90-minute product exam, and the absence of CyberLive should
-keep them under the hands-on exams rather than drop them among the vendor ones. Each is banded by
-the level SANS publishes for the course behind it:
+A credential that examines foundations material stays in Entry or Associate (44 or below) whatever its format. A
+body that leaves out hands-on tasks for logistical reasons (macOS VMs for GIME) isn't penalised for it.
 
-| Course level | Exam band | Examples |
-| --- | --- | --- |
-| Beginner | 41 | GCLD (SEC388) |
-| Essentials | 46–50 | GSOC, GOSI, GBFA, GPCS, GCIP, GASF |
-| Intermediate | 53–55 | GCPN, GAWN, GMOB, GCDA, GCTD, GRID, GDSA, GCSA |
-| Advanced | 56–58 | GDAT, GCAD, GWEB, GPYC |
+Practical exams, positioned within their band by the depth of the tasks:
 
-And one floor applies on the other side: **a paper does not outrank a hands-on credential of
-comparable syllabus level.** The qualifier matters and was missing at first, which made the rule
-overshoot. A GIAC paper sitting behind an Advanced six-day SANS course legitimately outranks an
-entry-level 24-hour lab exam — GDAT above BTL1 is not an inversion, it is two different tiers of
-credential. What the rule forbids is a paper outranking a hands-on exam *pitched at the same
-level*: CySA+ over BTL1, CTIA over a 72-hour practical, a 90-minute product exam over anything at
-all.
+| Assessment | What it is |
+| --- | --- |
+| 34–42 | guided or entry practical |
+| 42–52 | associate practical: several hosts or artifacts, defined objectives |
+| 52–62 | professional practical: realistic environment, independent chains, graded report |
+| 60–68 | hard professional practical: large environment, strict cut, professional report; also short, fully hands-on proctored exams built on an advanced syllabus |
+| 62–74 | long, peer-reviewed or multi-stage practical with a high pass mark (IACIS-style processes) |
+| 68–78 | expert practical: novel or advanced techniques, intense windows, low pass rates |
+| 78–88 | elite practical: multi-day advanced exploit development or research-grade work |
 
-Duration is an input to assessment, not the driver. A 6-hour CREST exam requiring 60% in two
-independently-marked sections is harder than a 24-hour lab with generous scheduling.
+### Course weight
 
-**Gating** is what the body makes you hold or prove before you may sit, and it is scored separately
-rather than smuggled into the exam figure. CPSA is a hard prerequisite for CRT and CPIA for CRIA;
-ISC²'s concentrations require CISSP plus two further years; the GIAC experienced tier requires the
-base certification. Without this component those credentials could only be placed by inflating
-their exam score, which is exactly what went wrong.
+The paired course is a large part of what a credential demands, so it carries real weight. Count it **even when
+it is optional** (SANS behind GIAC, OffSec's courses, official EC-Council and INE training), because it is the path
+most candidates take. GIAC certifications are valued largely because of SANS courses, which are best in class.
 
-### What `level` measures
+Points come from the course's **depth** (the body's own rating) and its **type** (what the course actually is,
+not its branding):
 
-**The depth a credential demands — not only how the exam checks it.** Those are different things,
-and scoring only the exam gets it badly wrong. GCIH is examined in four hours, but earning it
-means working through SEC504: six days, 38 CPEs, 44 labs. A seven-day platform exam with a
-lighter path behind it is not automatically the deeper credential.
+| Depth \ type | Light: video, reading or self-study only | Self-paced with substantial hands-on labs (OffSec, HTB Academy, TCM, Altered Security, INE…) | Intensive instructor-led with heavy labs (SANS 5–6 day courses with 25+ labs or a capstone) |
+| --- | --- | --- | --- |
+| beginner or foundations | +1 | +2 | +4 |
+| essentials | +2 | +4 | +7 |
+| intermediate | +3 | +6 | +10 |
+| advanced or expert | +4 | +8 | +13 |
 
-The training component uses **each body's own published rating of its training**, per certification —
-not a blanket assumption about the vendor. Those ratings share a four-point shape, so they map onto
-a common scale:
+A SANS course counts as intensive instructor-led even when taken OnDemand: same material, labs and instructor
+support. Once the assessment itself reaches 70, the course adds at most +6, because at the top the exam is the
+binding constraint. Raw hours aren't comparable across bodies; cite them only as detail.
 
-| Tier | SANS | OffSec | HTB Academy | Others |
-| --- | --- | --- | --- | --- |
-| 0 | Beginner | Beginner / 100-level | Easy / Fundamental | entry path |
-| 1 | Essentials | 200-level | — | essentials courseware |
-| 2 | Intermediate | Intermediate | Medium | intermediate courseware |
-| 3 | Advanced | Advanced / Expert | Hard | advanced programme |
+### Gating
 
-Published ratings routinely overturn assumptions, which is the point of using them: FOR585
-*Advanced* Smartphone Forensics is rated **Essentials** by SANS, SEC573 and SEC522 are **Advanced**,
-OffSec's IR-200 is **Beginner** at 34 hours while EXP-301 is **Advanced** at 932.
+What must be held or proven before sitting: nothing (0), documented experience or a lower practical cert (+2 to +4),
+a professional-level cert or several years' experience (+4 to +7), several advanced certs (+7 to +10). A higher cut
+on the same exam (scoring 90% on CPENT earns LPT Master) is the base exam plus 2–4, not a second assessment.
 
-Raw hours are *not* comparable across bodies — a SANS CPE counts instruction time, an OffSec
-"content hour" counts estimated total effort including labs. Use the tier, and cite the hours only
-as supporting detail.
+### Proctoring
 
-The training bonus diminishes as level rises — at the top the exam is the binding constraint and
-every provider's training is excellent, so extra weight there would only compress the ceiling.
-Bodies that bundle no training (CompTIA, ISC², CREST) receive none; CREST instead gates on
-documented real-world experience.
+**+3 for any proctored exam**, live or recorded. An unproctored lab or take-home exam can now be investigated
+and its report written largely by AI, so a supervised assessment is stronger evidence of the candidate's own skill.
+Proctoring and hands-on work are rewarded independently: a GIAC exam with CyberLive earns credit for its live tasks
+*and* for being proctored. A proctored knowledge exam may therefore sit level with an unproctored practical; each is
+scored on its own merits.
 
-**The training bonus for a pure multiple-choice exam is capped at +5.** Without that cap the
-weighting inverts the thing it is meant to support: GIME reached 71 on a two-hour paper and
-outranked GWAPT, GMON and GCIH, all longer and hands-on. A deep course can lift a knowledge exam;
-it does not turn it into a practical one.
+### Discounts
 
-**A vendor's own label is evidence, not the answer.** Read what the training *is*. INE labels a
-self-paced video path "expert"; SANS labels a six-day, 36-CPE instructor-led course
-"Intermediate". Taking both at face value put eCTHP above GCTI and eWPTXv2 above OSWE-tier web
-credentials. Self-paced video paths top out at tier 2 however they are branded.
+Unproctored: −2 to −5 (at most −2 where independent peer review of the work is the control). Unlimited attempts
+or no real time pressure: −1 to −3; a 30-day lab with unlimited flag submissions takes the larger discount. Open
+book alone is no discount.
 
-The rule cuts upward too. 13Cubed's courses are weighted at tier 2 — above the *Essentials* rating
-SANS gives FOR500 — because that is what the training is, regardless of it coming from a
-two-person shop rather than an institute.
+### Portfolios
 
-**An unproctored exam is discounted, not dismissed.** Untimed and unproctored are two separate
-concessions and neither erases a practical component: analysing a supplied image and answering
-evidence-derived questions is work you cannot look up. 13Cubed's exam-only figure of 44 treated its
-20 practical questions as nearly worthless and left IWE below credentials with weaker training and
-a weaker assessment. The discount is real — it is why IWE sits under a proctored forensics exam of
-the same scope — but it is a discount, not a write-off.
+Credentials awarded for holding a set of others (GSE, GSP, OSCE³, CEH Master, 13Cubed XPFI) score as their strongest
+qualifying component, plus **+4 for each further required Expert-tier component** and **+1 for each Professional-tier
+one** (cap +20, maximum 97). A portfolio always sits above every certification it is built from. GSE, which demands
+four GX practicals on top of six practitioner certifications, lands in the Master tier.
 
-Every record carries the evidence the score is argued from — `examFormat`, `examHours`,
-`passingScore`, and `prerequisites`, each read off the issuing body's own certification page. Quote
-those fields when you dispute a score; they are what turns "feels harder" into an argument. Where a
-score includes a training weight, the record's `levelNote` says so and shows the exam-only figure.
+### Reference points
 
-`passingScore` is a **percentage**. Leave it null where a body publishes something else: CompTIA
-reports a scaled score on a 100–900 range, which cannot honestly be converted into one.
+These aren't anchors that other scores are fitted to. They are where the rubric puts some widely known certs,
+useful when you argue a score by comparison.
 
-`courseCode` and `examCode` are different things and both exist. GIAC and OffSec name the training
-course (`SEC504`, `PEN-200`) and leave the exam unnamed; CompTIA and EC-Council name the exam
-(`SY0-701`, `312-49`) and sell training separately. Put each code in the field that matches what it
-actually identifies.
+| Level | Cert |
+| --- | --- |
+| 95 | GSE |
+| 90 | OSEE |
+| 84 | GSP |
+| 83 | OSCE³ |
+| 78 | CCIE Security |
+| 77 | GX-FA |
+| 74 | OSEP |
+| 73 | GX-IH |
+| 72 | GXPN |
+| 67 | GCFA |
+| 64 | OSCP |
+| 64 | CFCE |
+| 62 | CPTS |
+| 60 | GIME |
+| 57 | BTL2 |
+| 55 | GCIH |
+| 42 | PenTest+ |
+| 42 | GSEC |
+| 42 | BTL1 |
+| 34 | Security+ |
+| 24 | CC |
+| 20 | SC-900 |
 
-Rules that follow from the anchors:
+### Rules that always apply
 
-- **Judge difficulty, not price.** A $5,000 credential with a 90-minute multiple-choice exam is not
-  expert level.
-- **Judge difficulty, not vendor tier naming.** "Professional" and "Expert" mean different things
-  at every vendor.
-- **Practical exams outrank multiple-choice** at the same nominal tier. For GIAC specifically this
-  means checking whether the exam carries CyberLive hands-on questions — several certifications
-  that look advanced from their syllabus are sat entirely as multiple choice.
-
-  **Check that against GIAC's own CyberLive facet, not the prose on the certification page.**
-  Every GIAC page carries a generic block explaining what CyberLive is, whether or not *that* exam
-  uses it, so reading the page — or asking a summariser to read it — produces confident wrong
-  answers in both directions. The authoritative list is the filtered catalogue:
-
-      https://www.giac.org/certifications?...[facets.examFeature][0]=CyberLive
-
-  reachable from the "Certifications with CyberLive" section of <https://www.giac.org/cyberlive>.
-  Cross-checking the whole GIAC set against it found three records wrong — GASAE, GOAA and GMLE
-  were all filed as multiple choice and are all CyberLive — while confirming the other twenty were
-  right. A score built on a wrong `examFormat` is wrong no matter how carefully the rules are
-  applied to it, so verify the field before arguing about the number.
-- **A pure multiple-choice exam does not score above 58**, and does not outrank a hands-on
-  credential of comparable scope from the same body. Score the assessment, not the syllabus: a
-  demanding course assessed by 75 questions in two hours is still 75 questions in two hours.
-
-  The exception is when a body omits a hands-on component for **logistical** rather than rigour
-  reasons. GIME is the worked example: FOR518 has no CyberLive because provisioning macOS exam
-  VMs is impractical, and practitioners who have sat it report depth comparable to the hands-on
-  forensics exams. It is scored at 64, above the ceiling, and carries a `levelNote` saying so.
-  **Any score that breaks a rule on purpose must carry a `levelNote`** — otherwise the next
-  person applying the rules mechanically will quietly undo it.
-- **Duration is not difficulty — but ask whether the window is used.** A 48-hour window on a
-  beginner lab exam is generous scheduling, and SEC1 and PT1 are correctly scored under 50 despite
-  running for a day or more. The test is what the time is *spent on*. BTL1 was held at 39 by a
-  blunt reading of this rule, which left a 24-hour investigation of a live compromised network
-  scoring below two-hour multiple-choice papers in its own column — the exact inversion the rule
-  above it forbids. Twenty evidence-derived tasks against a real environment is work, not
-  scheduling. Cite what the candidate has to produce, not the length of the booking.
-- **Prestige is not difficulty**, in both directions. A widely-recognised HR-filter cert may still
-  be an easy exam — and a body whose standing has fallen does not thereby get a lower score.
-  Reputation is not an input. Re-read the assessment and the training; if they have not changed,
-  neither does the number. What *is* fair game is a score that was never argued from evidence in
-  the first place: eleven EC-Council records shared one copy-pasted note claiming "courseware at
-  intermediate level" for programmes ranging from three days to 221 labs, which is the blanket
-  vendor assumption this section exists to forbid. That is what got them re-scored, not the
-  headlines.
-- **A higher cut line on the same exam is a tier, not a second assessment.** EC-Council awards
-  LPT (Master) automatically to anyone scoring 90% on the ordinary CPENT sitting. Scoring it as a
-  separate, harder credential put a 24-hour exam above credentials examined over 160 hours. Where a
-  body publishes no per-course difficulty rating at all, judge the programme by what it is — days
-  of instruction, lab count, whether it is instructor-led — and say so in the `levelNote`.
+- **Difficulty, not price, vendor tier names or prestige**, in either direction.
+- **Verify the facts before arguing the number.** Whether an exam is proctored, how much of it is hands-on, and the
+  body's own rating of its course drive most of the score. For GIAC, check CyberLive against GIAC's filtered
+  catalogue, not the generic text on each certification page.
+- **Duration is not difficulty.** Ask what the time is spent on.
+- **Any deliberate exception carries a note** in `levelNote` saying why.
 
 ### Attribution
 
-Every score carries `scoredBy`, shown next to it on the chart and the cert page. The current
-dataset is scored by **Opus 5**, and that is stated openly rather than left to look like received
-fact. **If you change a `level`, change `scoredBy` to your own name or handle in the same commit** —
+Every score carries `scoredBy`, shown next to it on the chart and the cert page. The whole
+dataset was re-scored blind by **Opus 5.5** in December 2026, and that is stated openly rather than left to look
+like received fact. **If you change a `level`, change `scoredBy` to your own name or handle in the same commit** —
 otherwise the record credits someone else for your judgement.
 
 ### Disputing a score
 
-Open an issue titled `Level: <CERT> <current> → <proposed>`. Make the case against the anchors —
-which anchor is it comparable to, and why? Arguments that reference exam format, pass rate,
+Open an issue titled `Level: <CERT> <current> → <proposed>`. Make the case term by term against the
+rubric: which part of the breakdown is wrong, and what evidence shows it? Arguments that reference exam format, pass rate,
 duration, and prerequisites carry weight. Arguments from personal pride do not.
 
 Score changes need a maintainer's agreement plus no unresolved objections after 72 hours. When a
@@ -295,16 +236,37 @@ Penetration Testing while CARTP, CARTE, MCRTA, OAOTC and OGOTC sat in Cloud & Co
 which put red-team credentials inside the Platform & Build band and made the cloud column read as
 half a defensive discipline. They all follow GCPN now.
 
-Each cert has one primary `domain` and up to two `adjacentDomains`. If a credential genuinely spans
-columns — GREM is malware RE but touches software and testing — express that with
-`adjacentDomains` rather than duplicating the record. Duplicate `id`s fail CI.
+**A cert is drawn in every column its exam covers.** `domain` is its main column, the discipline
+most of the exam tests, and gets the filled cell. Each of its `adjacentDomains` (no limit) gets an
+outlined copy of the same cert in that column, in that column's colour. When covered columns sit side by side, the main cell
+instead becomes one straight wide cell across them (GX-FA across Forensics, Incident Response and
+Threat Intel); only columns separated by an unrelated one get a separate copy. GX-IH is the worked
+example: seven of its nine objectives are attacker technique and the rest is incident handling,
+so it has a filled cell under Penetration Testing *and* an outlined one under Incident Response.
+Before December 2026 it sat only under Incident Response because of its name, and a reader
+scanning the offensive band never saw it. Choosing one column always hides a cert from someone it
+is relevant to.
+
+AI/ML Security covers both the security **of** AI and AI **applied to** security work, so a cert
+whose objectives are substantially AI-driven automation or AI-assisted offence (GASAE, GOAA)
+appears there too, even though it never attacks a model.
+
+Because adjacent domains are drawn, list only columns the exam **genuinely tests**: a real share
+of the published objectives, roughly a fifth or more. Don't list a column the course merely
+mentions. Duplicate `id`s fail CI; the copies are a rendering of one record, not extra records.
+
+**Argue placement from `topics`.** Every record carries `topics`: what the exam actually tests,
+read off the body's published objectives, heaviest first, with weights where published. When the
+name suggests a different column than the topics do, say why in `domainNote`. The validator
+warns on any active cert without topics, because a placement with no topics behind it is a guess
+from the name.
 
 **Spanning cells.** `span` controls how wide the chart draws a credential:
 
 | Value | Effect |
 | --- | --- |
 | `none` | a single cell in its own column — the default, and correct for almost everything |
-| `adjacent` | one wide cell across `domain` + `adjacentDomains`, which must be neighbouring columns |
+| `adjacent` | one wide cell across `domain` + `adjacentDomains`, which must be neighbouring columns; otherwise falls back to separate cells |
 | `full` | a band across the whole chart |
 
 Use `adjacent` only when a credential is genuinely **co-equal** across those disciplines rather than
@@ -318,18 +280,18 @@ GSE is not a security-engineering credential; it only has to name *some* column,
 green said otherwise.
 
 **Column counts are what you can count.** The number beside a column heading is the cells drawn in
-that column — its own certs plus any wide cell passing through. Certs that name the domain in
-`adjacentDomains` but are drawn elsewhere go in the tooltip instead. Adding the two together put
-`67` above a column holding 51 cells, and a figure a reader cannot check is worse than a narrow one.
+that column: its own certs, wide cells passing through, and outlined copies of certs that cover it
+from elsewhere. The tooltip splits the figure into the two. A figure a reader cannot check by
+counting is worse than none.
 
-This is deliberately explicit rather than inferred from `adjacentDomains`. Inferring it turned
-roughly a sixth of the dataset into wide banners, including certs that merely brush a neighbouring
-column. If you think a cert deserves a wide cell, say so in the PR and make the co-equal case.
+Wide cells stay explicit rather than inferred from `adjacentDomains`, because inferring them turned
+roughly a sixth of the dataset into banners. A cert that covers neighbouring columns without being
+co-equal across them gets separate cells, filled in its main column and outlined in the others.
 
 ## What gets rejected
 
 - Records without sources.
 - Prices copied from a training reseller rather than the issuing body.
 - Governance certs, however popular.
-- Level scores that ignore the anchor table.
+- Level scores that aren't argued from the rubric and verified facts.
 - Bulk additions of an issuing body's entire catalogue without individual verification.

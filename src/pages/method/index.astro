@@ -1,0 +1,120 @@
+---
+import Base from '../../layouts/Base.astro'
+import SubNav from '../../components/SubNav.astro'
+import { allCerts } from '../../lib/certs'
+import { BANDS, TIERS } from '../../schema'
+import { REPO_URL } from '../../site'
+
+const title = 'How scoring works | Technical Security Certification Roadmap'
+const description = 'How every certification on the roadmap is scored from 0 to 100 and placed in a column: the anchors, the formula, and the rules that keep it honest.'
+
+const ANCHORS = [
+  'giac-gse', 'osee', 'giac-gsp', 'osce3', 'giac-gx-fa', 'giac-gxpn', 'osep', 'giac-grem', 'oswe',
+  'iacis-cfce', 'giac-gcfa', 'htb-cpts', 'oscp', 'giac-gpen', 'htb-cdsa', 'giac-gcfe', 'giac-gsec',
+  'cd-ccdl1', 'btl1', 'thm-sal1', 'comptia-cysa-plus', 'comptia-pentest-plus', 'comptia-security-plus',
+  'isc2-cc', 'ms-sc-900',
+]
+const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c) => c !== undefined)
+---
+
+<Base title={title} description={description} canonical={new URL('/method/', Astro.site)}>
+  <SubNav current="method" />
+  <main class="mx-auto max-w-3xl px-5 py-8 text-sm leading-relaxed">
+    <h1 class="mb-2 text-2xl font-bold tracking-tight">How scoring works</h1>
+    <p class="text-[var(--color-ink-dim)]">
+      Every certification gets a <strong>level</strong> from 0 to 100 for the depth it actually demands. Scores are
+      worked out <strong>blind</strong>: from verified facts about the exam, without looking at any earlier score or
+      anyone else's ranking. Every cert page shows the breakdown, so you can argue with any part of it.
+    </p>
+
+    <h2 class="mt-8 mb-2 text-lg font-semibold">The formula</h2>
+    <div class="lg-sheet">
+      <p class="font-mono text-sm">level = assessment + course + gating + proctoring − discounts</p>
+      <ul class="mt-3 list-disc space-y-1.5 pl-5">
+        <li><strong>Assessment</strong>: how hard the exam itself is, on one scale for every issuing body. Format, length, pass mark, and what you have to produce.</li>
+        <li><strong>Course</strong>: the paired course counts, even when optional, by how deep it is and what kind of course it is. An intensive instructor-led course with heavy labs (SANS) is worth up to +13, a self-paced course with real labs up to +8, light video up to +4.</li>
+        <li><strong>Gating</strong>: what you must already hold or prove before you can sit the exam, such as a prerequisite cert or documented experience.</li>
+        <li><strong>Proctoring</strong>: +3 for a supervised exam. An unproctored lab and its report can now be largely done by AI, so supervision is stronger evidence of your own skill.</li>
+        <li><strong>Discounts</strong>: for unproctored exams and for unlimited attempts or no real time pressure.</li>
+      </ul>
+    </div>
+
+    <h2 class="mt-8 mb-2 text-lg font-semibold">Then an expert panel</h2>
+    <p class="text-[var(--color-ink-dim)]">
+      A formula applied to 300 very different exams always produces some orderings no practitioner would accept. So
+      three independent reviewers, with offensive, DFIR/SOC and engineering/cloud backgrounds, each judge every cert
+      against its neighbours. The published score is the <strong>median</strong> of the three. Each cert page shows the
+      formula score, the panel's scores and the reason for any adjustment. First-hand exam experience counts as
+      evidence too: the GIAC Applied Knowledge (GX) practicals sit in the Expert tier because people who have sat them
+      know how hard they are.
+    </p>
+
+    <h2 class="mt-8 mb-2 text-lg font-semibold">Tiers</h2>
+    <div class="lg-sheet">
+      <table class="w-full border-collapse">
+        <tbody>
+          {TIERS.map((t) => (
+            <tr class="border-b border-[var(--color-edge)]">
+              <th scope="row" class="w-32 py-2 pr-3 text-left font-semibold">{t.label}</th>
+              <td class="w-20 py-2 tabular-nums text-[var(--color-ink-faint)]">{t.min}–{t.max}</td>
+              <td class="py-2 text-[var(--color-ink-dim)]">{t.blurb}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="mt-8 mb-2 text-lg font-semibold">Reference points</h2>
+    <p class="mb-3 text-[var(--color-ink-dim)]">
+      Where the rubric puts some widely known certs. Useful for comparison; nothing is fitted to them. To dispute a
+      score, say which part of its breakdown is wrong and why.
+    </p>
+    <div class="lg-sheet">
+      <ul class="flex flex-wrap gap-2">
+        {anchors.map((c) => (
+          <li>
+            <a href={`/cert/${c.id}/`} class="lg-btn inline-block py-1.5 text-xs">
+              {c.name} <span class="ml-1 tabular-nums text-[var(--color-ink-faint)]">{c.level}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <h2 class="mt-8 mb-2 text-lg font-semibold">Rules that keep it honest</h2>
+    <ul class="list-disc space-y-1.5 pl-5">
+      <li><strong>Difficulty, not price or prestige.</strong> A $5,000 credential with a 90-minute multiple-choice exam is not expert level.</li>
+      <li><strong>Hands-on work and proctoring are both rewarded.</strong> A proctored exam with live tasks earns credit for each.</li>
+      <li><strong>Vendor labels are evidence, not the answer.</strong> "Professional" and "Expert" mean different things at every vendor.</li>
+      <li><strong>Duration isn't difficulty.</strong> What counts is what the exam time is spent on.</li>
+      <li><strong>Portfolios sit above what they're built from.</strong> GSE is above every GIAC cert it requires.</li>
+    </ul>
+
+    <h2 class="mt-8 mb-2 text-lg font-semibold">Which columns a cert appears in</h2>
+    <p class="text-[var(--color-ink-dim)]">
+      A cert appears in <strong>every column its exam covers</strong>, decided by what the exam tests,
+      not by its name. Each cert page lists <em>what the exam actually tests</em>, taken from the
+      body's published objectives. The column most of the exam tests gets a filled cell. Every other
+      column it genuinely covers gets an outlined copy. GIAC's GX-IH ("Experienced Incident Handler")
+      is mostly attacker technique with some incident handling, so it appears under Penetration Testing
+      and under Incident Response. Hover over any cell to light up all its copies.
+    </p>
+    <div class="mt-4 grid gap-3 sm:grid-cols-2">
+      {BANDS.map((b) => (
+        <div class="lg-sheet">
+          <h3 class="mb-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">{b.label}</h3>
+          <ul class="space-y-1.5">
+            {b.domains.map((d) => (
+              <li><strong>{d.label}</strong><span class="block text-xs text-[var(--color-ink-dim)]">{d.blurb}</span></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+
+    <p class="mt-8 text-xs text-[var(--color-ink-faint)]">
+      The full rulebook, with worked examples and history, is in
+      <a class="underline" href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a>.
+    </p>
+  </main>
+</Base>

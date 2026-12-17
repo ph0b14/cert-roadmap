@@ -6,16 +6,14 @@
     "vendor": "Hack The Box",
     "vendorUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-active-directory-pentesting-expert",
     "domain": "pentest",
-    "adjacentDomains": [
-      "exploitdev"
-    ],
+    "adjacentDomains": [],
     "span": "none",
-    "level": 82,
-    "scoredBy": "Opus 5",
+    "level": 69,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 1260,
+      "amount": 1400,
       "currency": "USD",
-      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+      "note": "HTB's 'Get certified for' figure: the Gold Annual subscription (Tier 0-III modules plus one exam voucher with two attempts), $1,400/yr from 12 October 2026. An exam voucher alone lists at $350 in HTB's help centre, but the path modules must still be unlocked (100% completion required). 100% completion of the job-role path is required before the exam unlocks."
     },
     "courseCode": null,
     "examCode": null,
@@ -23,7 +21,8 @@
     "examHours": 240,
     "passingScore": null,
     "prerequisites": [
-      "Full completion of the matching HTB Academy job-role path"
+      "100% completion of the Active Directory Penetration Tester job-role path (15 modules)",
+      "HTB CPTS strongly advised, not required"
     ],
     "renewal": {
       "required": false,
@@ -35,12 +34,45 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
+      "https://academy.hackthebox.com/preview/certifications/htb-certified-active-directory-pentesting-expert",
       "https://academy.hackthebox.com/preview/certifications",
-      "https://help.hackthebox.com/en/articles/12741732-academy-certifications"
+      "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+      "https://www.hackthebox.com/blog/new-academy-pricing",
+      "https://help.hackthebox.com/en/articles/13677074-academy-subscriptions"
     ],
-    "levelNote": "Score weights the required training as well as the exam: the Active Directory Penetration Tester path is rated Hard by HTB Academy, 15 modules. Exam-only score 78, +4 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 69: assessment 64 (depth advanced base 48 (Hard Tier III AD path) + format +16 (fully practical, 24h+ / multi-host with graded report)); course +8 (HTB AD Pentester path (Hard, Tier III) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Advanced AD enumeration (LDAP, PowerView, BloodHound)",
+      "Kerberos attacks and NTLM relay",
+      "AD CS abuse",
+      "DACL and misconfiguration abuse",
+      "Domain and forest trust attacks",
+      "MSSQL, Exchange, SCCM and WSUS attacks",
+      "C2 operations (Sliver) and post-exploitation",
+      "Windows evasion techniques",
+      "Pivoting and lateral movement",
+      "Commercial-grade pentest report"
+    ],
+    "domainNote": "Penetration Testing only: all ten of HTB's published knowledge domains are Active Directory attack, C2, evasion and post-exploitation tradecraft. Windows Evasion is applying AV/EDR bypass techniques during an engagement, not writing evasion tooling, so it does not add Exploit Dev.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Advanced Active Directory Enumeration",
+          "Advanced Active Directory Attacks",
+          "Abusing AD Protocols",
+          "Abusing AD Trusts",
+          "Abusing AD Misconfigurations",
+          "Abusing Common Active Directory Components (MSSQL, Exchange, SCCM)",
+          "Command and Control (C2) Operations",
+          "Windows Evasion",
+          "Pivoting & Lateral Movement",
+          "Advanced Post-exploitation Tactics"
+        ]
+      }
+    ]
   },
   {
     "id": "htb-cwee",
@@ -50,15 +82,15 @@
     "vendorUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-expert",
     "domain": "webapp",
     "adjacentDomains": [
-      "exploitdev"
+      "appsec"
     ],
     "span": "none",
-    "level": 80,
-    "scoredBy": "Opus 5",
+    "level": 70,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 1260,
+      "amount": 1400,
       "currency": "USD",
-      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+      "note": "HTB's 'Get certified for' figure: the Gold Annual subscription (Tier 0-III modules plus one exam voucher with two attempts), $1,400/yr from 12 October 2026. An exam voucher alone lists at $350 in HTB's help centre, but the path modules must still be unlocked (100% completion required). 100% completion of the job-role path is required before the exam unlocks."
     },
     "courseCode": null,
     "examCode": null,
@@ -66,7 +98,8 @@
     "examHours": 240,
     "passingScore": null,
     "prerequisites": [
-      "Full completion of the matching HTB Academy job-role path"
+      "100% completion of the Senior Web Penetration Tester job-role path (15 modules)",
+      "HTB CWES strongly advised, not required"
     ],
     "renewal": {
       "required": false,
@@ -78,12 +111,51 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
+      "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-expert",
       "https://academy.hackthebox.com/preview/certifications",
-      "https://help.hackthebox.com/en/articles/12741732-academy-certifications"
+      "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+      "https://www.hackthebox.com/blog/new-academy-pricing",
+      "https://help.hackthebox.com/en/articles/13677074-academy-subscriptions"
     ],
-    "levelNote": "Score weights the required training as well as the exam: the Senior Web Penetration Tester path is rated Hard by HTB Academy, 15 modules. Exam-only score 76, +4 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 70: assessment 65 (depth advanced base 49 (Hard Tier III web exploit dev) + format +16 (fully practical, 24h+ / multi-host with graded report)); course +8 (HTB Senior Web path (Hard, Tier III) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Advanced black-box and white-box web testing",
+      "Large-codebase source code review",
+      "Custom web exploit development and patch writing",
+      "Advanced and blind SQL / NoSQL injection",
+      "Deserialization attacks",
+      "HTTP request smuggling, HTTP/TLS and misconfiguration attacks",
+      "Advanced XSS and CSRF exploitation",
+      "Attacking advanced authentication mechanisms",
+      "Filter evasion and parameter logic bugs",
+      "Markdown report of findings"
+    ],
+    "domainNote": "Web & API Security: ten of HTB's eleven knowledge domains are offensive web testing and web exploit writing. Secure Dev is drawn for 'Large code base security reviews', a domain dedicated to source code review.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Advanced black box web penetration testing",
+          "White box penetration testing",
+          "Web exploit development",
+          "Advanced injections in web applications",
+          "Attacking advanced authentication mechanisms",
+          "Attacking HTTP/s requests",
+          "Performing blind web attacks",
+          "Bypassing advanced security filters",
+          "Performing deserialization Attacks",
+          "Using modern web exploitation techniques"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Large code base security reviews"
+        ]
+      }
+    ]
   },
   {
     "id": "htb-cdep",
@@ -93,16 +165,16 @@
     "vendorUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-detection-engineering-principal",
     "domain": "soc",
     "adjacentDomains": [
-      "threat-intel",
-      "incident-response"
+      "malware-re",
+      "threat-intel"
     ],
     "span": "none",
-    "level": 74,
-    "scoredBy": "Opus 5",
+    "level": 64,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 1260,
+      "amount": 2000,
       "currency": "USD",
-      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+      "note": "HTB's 'Get certified for' figure: the Platinum Annual plan, which includes Tier IV path access and a CDEP voucher with two attempts. An exam voucher alone lists at $450 in HTB's help centre, but the path modules must still be unlocked (100% completion required). 100% completion of the Detection Engineer path is required."
     },
     "courseCode": null,
     "examCode": null,
@@ -110,7 +182,8 @@
     "examHours": 240,
     "passingScore": null,
     "prerequisites": [
-      "Full completion of the matching HTB Academy job-role path"
+      "100% completion of the Detection Engineer job-role path (13 modules)",
+      "HTB CDSA strongly advised, not required"
     ],
     "renewal": {
       "required": false,
@@ -122,13 +195,57 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "sources": [
+      "https://academy.hackthebox.com/preview/certifications/htb-certified-detection-engineering-principal",
       "https://academy.hackthebox.com/preview/certifications",
+      "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
       "https://academy.hackthebox.com/news/introducing-htb-cdep-certified-detection-engineering-principal",
-      "https://www.hackthebox.com/blog/become-an-elite-defender-and-master-advanced-threat-detection-with-htb-cdep"
+      "https://help.hackthebox.com/en/articles/13677074-academy-subscriptions"
     ],
-    "levelNote": "Announced 13 October 2026; HTB markets it as its first Principal-tier credential. Score weights the required training as well as the exam: the Detection Engineer path is 13 modules, 9 rated Hard and 4 Medium, 12 of them in HTB's top content tier (Tier IV), each ending in a skills assessment that must be passed before the exam unlocks. Exam-only score 67, +7 for the training. Placed at the entry of the Expert band, level with BTL2 (74) as the closest defensive comparison: an advanced course-backed practical for experienced defenders. Sits seven points above CDSA (67), HTB's professional-tier SOC credential. The Principal label is HTB's positioning, not an input to level, so it is not ranked by tier name against the body's Expert certs (CAPE 82, CWEE 80). The ten-day window alone is not a difficulty signal: CPTS carries the same 240 hours at 71. Briefly re-scored to 80 on 12 December 2026, then set to 74 by the maintainer. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 67: assessment 62 (depth advanced base 47 (mostly Hard path) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (HTB Detection Engineer path (mostly Hard) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 64 by a three-reviewer expert panel (median of 64, 64, 66): Unproctored; below GX-IA.",
+    "topics": [
+      "Detection lifecycle: build, validate and tune detection logic",
+      "Windows internals: processes, memory, tokens, APIs",
+      "Telemetry sources: ETW, ETWTi, Sysmon, kernel telemetry",
+      "Process injection detection (Windows and Linux)",
+      "Dynamic analysis of suspicious binaries with WinDbg",
+      "Windows API monitoring and hooking",
+      "Privilege escalation, persistence, WMI and credential-access tradecraft",
+      "MITRE ATT&CK and D3FEND mapping across a full attack chain",
+      "Commercial-grade report aligned to ATT&CK"
+    ],
+    "domainNote": "SOC & Detection Engineering: most of HTB's knowledge domains are detection engineering, telemetry, EDR and API monitoring. Malware Analysis & RE is drawn for 'Process and Memory Analysis', 'Malware Behavior Analysis' and 'Debuggers, Disassemblers, and Advanced Analysis Tools'; Threat Intel & Hunting for 'Threat Hunting Methodologies'.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Detection Engineering Fundamentals",
+          "MITRE Frameworks (ATT&CK/D3FEND mapping)",
+          "Security Telemetry and Data Sources",
+          "Windows Internals",
+          "Linux Security Concepts",
+          "User and Kernel-Level API Monitoring and Hooking",
+          "Endpoint Detection and Response (EDR) Concepts",
+          "Developing behavioral detection logic based on attacker techniques",
+          "Understanding telemetry resources and data formats"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Process and Memory Analysis",
+          "Malware Behavior Analysis",
+          "Debuggers, Disassemblers, and Advanced Analysis Tools"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat Hunting Methodologies"
+        ]
+      }
+    ]
   },
   {
     "id": "htb-cwpe",
@@ -139,12 +256,12 @@
     "domain": "pentest",
     "adjacentDomains": [],
     "span": "none",
-    "level": 75,
-    "scoredBy": "Opus 5",
+    "level": 55,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 1260,
+      "amount": 1400,
       "currency": "USD",
-      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+      "note": "HTB's 'Get certified for' figure: the Gold Annual subscription (Tier 0-III modules plus one exam voucher with two attempts), $1,400/yr from 12 October 2026. An exam voucher alone lists at $350 in HTB's help centre, but the path modules must still be unlocked (100% completion required). 100% completion of the job-role path is required before the exam unlocks."
     },
     "courseCode": null,
     "examCode": null,
@@ -152,7 +269,8 @@
     "examHours": 168,
     "passingScore": null,
     "prerequisites": [
-      "Full completion of the matching HTB Academy job-role path"
+      "100% completion of the Wi-Fi Penetration Tester job-role path (10 modules)",
+      "HTB CPTS or beginner-level AD knowledge strongly recommended, not required"
     ],
     "renewal": {
       "required": false,
@@ -164,12 +282,45 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
+      "https://academy.hackthebox.com/preview/certifications/htb-certified-wi-fi-pentesting-expert",
       "https://academy.hackthebox.com/preview/certifications",
-      "https://help.hackthebox.com/en/articles/12741732-academy-certifications"
+      "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+      "https://www.hackthebox.com/blog/new-academy-pricing",
+      "https://help.hackthebox.com/en/articles/13677074-academy-subscriptions"
     ],
-    "levelNote": "Score weights the required training as well as the exam: the Wi-Fi Penetration Tester path is rated Hard by HTB Academy, 10 modules. Exam-only score 68, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 57: assessment 54 (depth intermediate base 40 (Medium path) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (HTB Wi-Fi path (Medium) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 55, 55, 56): Unproctored; slight trim.",
+    "topics": [
+      "802.11 fundamentals, Wi-Fi reconnaissance and enumeration",
+      "WEP and WPS attacks",
+      "WPA/WPA2 attacks and password cracking",
+      "WPA3 attacks",
+      "WPA-Enterprise exploitation",
+      "Evil twin, rogue AP and MitM attacks",
+      "Captive portal bypass and router exploitation",
+      "Pivot from Wi-Fi compromise to an initial AD foothold",
+      "Commercial-grade report"
+    ],
+    "domainNote": "Penetration Testing only (wireless attacks live there). Security Engineering was dropped in December 2026: the Wi-Fi protocol and encryption domains are taught as the knowledge needed to attack them, and no published domain is about designing or hardening wireless networks.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Wi-Fi Networking fundamentals",
+          "IEEE 802.11 protocol and architecture",
+          "Wi-Fi Reconnaissance & enumeration",
+          "Wi-Fi Security Protocols",
+          "Encryption & Authentication mechanisms",
+          "WEP, WPS, WPA2 and WPA3 exploitation",
+          "Evil Twin, MiTM, and social engineering attacks",
+          "WPA Enterprise exploitation",
+          "Captive portal & Router exploitation",
+          "Vulnerability Identification & exploitation",
+          "Wi-Fi Penetration Testing Tools & frameworks"
+        ]
+      }
+    ]
   },
   {
     "id": "htb-cpts",
@@ -178,22 +329,24 @@
     "vendor": "Hack The Box",
     "vendorUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist",
     "domain": "pentest",
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "webapp"
+    ],
     "span": "none",
-    "level": 71,
-    "scoredBy": "Opus 5",
+    "level": 62,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 490,
+      "amount": 550,
       "currency": "USD",
-      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+      "note": "HTB's 'Get certified for' figure: the Silver Annual subscription (Tier 0-II modules plus one exam voucher with two attempts), $550/yr from 12 October 2026. An exam voucher alone lists at $210 in HTB's help centre, but the path modules must still be unlocked (100% completion required). 100% completion of the job-role path is required before the exam unlocks."
     },
     "courseCode": null,
     "examCode": null,
     "examFormat": "practical",
     "examHours": 240,
-    "passingScore": 85,
+    "passingScore": null,
     "prerequisites": [
-      "Full completion of the matching HTB Academy job-role path"
+      "100% completion of the Penetration Tester job-role path (28 modules)"
     ],
     "renewal": {
       "required": false,
@@ -205,12 +358,51 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
+      "https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist",
       "https://academy.hackthebox.com/preview/certifications",
-      "https://help.hackthebox.com/en/articles/12741732-academy-certifications"
+      "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+      "https://www.hackthebox.com/blog/new-academy-pricing",
+      "https://help.hackthebox.com/en/articles/13677074-academy-subscriptions"
     ],
-    "levelNote": "Score weights the required training as well as the exam: the Penetration Tester path is rated Medium by HTB Academy, 28 modules. Exam-only score 64, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 61: assessment 58 (depth intermediate base 42 (Easy/Medium 28-module path) + format +16 (fully practical, 24h+ / multi-host with graded report (10-day black-box AD network, commercial report))); course +6 (HTB Penetration Tester path (Easy/Medium, 28 modules) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 62 by a three-reviewer expert panel (median of 62, 62, 63): Technically harder than OSCP but unproctored; near OSCP.",
+    "topics": [
+      "Black-box web, external and internal pentest of a real AD network",
+      "Web application attacks (SQLi, XSS, file inclusion and upload, command injection, IDOR, XXE)",
+      "Active Directory enumeration and attacks",
+      "Information gathering and service footprinting",
+      "Password attacks and attacking common services and applications",
+      "Windows and Linux privilege escalation",
+      "Pivoting, tunnelling and lateral movement",
+      "Post-exploitation enumeration",
+      "Vulnerability assessment",
+      "Commercial-grade report, instructor-reviewed"
+    ],
+    "domainNote": "Penetration Testing: ten of HTB's eleven knowledge domains are network, AD and host attack work. Web & API Security is drawn for 'Web application penetration testing', backed by nine required web-attack modules in the path.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Penetration testing processes and methodologies",
+          "Information gathering & reconnaissance techniques",
+          "Attacking Windows & Linux targets",
+          "Active Directory penetration testing",
+          "Manual & automated exploitation",
+          "Vulnerability assessment",
+          "Pivoting & Lateral Movement",
+          "Post-exploitation enumeration",
+          "Windows & Linux Privilege escalation",
+          "Vulnerability/Risk communication and reporting"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application penetration testing"
+        ]
+      }
+    ]
   },
   {
     "id": "htb-coae",
@@ -219,16 +411,14 @@
     "vendor": "Hack The Box",
     "vendorUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-offensive-ai-expert",
     "domain": "ai-security",
-    "adjacentDomains": [
-      "pentest"
-    ],
+    "adjacentDomains": [],
     "span": "none",
-    "level": 70,
-    "scoredBy": "Opus 5",
+    "level": 62,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 490,
+      "amount": 550,
       "currency": "USD",
-      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+      "note": "HTB's 'Get certified for' figure: the Silver Annual subscription (Tier 0-II modules plus one exam voucher with two attempts), $550/yr from 12 October 2026. An exam voucher alone lists at $210 in HTB's help centre, but the path modules must still be unlocked (100% completion required). 100% completion of the job-role path is required before the exam unlocks."
     },
     "courseCode": null,
     "examCode": null,
@@ -236,7 +426,8 @@
     "examHours": 168,
     "passingScore": null,
     "prerequisites": [
-      "Full completion of the matching HTB Academy job-role path"
+      "100% completion of the AI Red Teamer job-role path (12 modules)",
+      "HTB CWES strongly advised, not required"
     ],
     "renewal": {
       "required": false,
@@ -248,12 +439,44 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
+      "https://academy.hackthebox.com/preview/certifications/htb-certified-offensive-ai-expert",
       "https://academy.hackthebox.com/preview/certifications",
-      "https://help.hackthebox.com/en/articles/12741732-academy-certifications"
+      "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+      "https://www.hackthebox.com/blog/new-academy-pricing",
+      "https://help.hackthebox.com/en/articles/13677074-academy-subscriptions"
     ],
-    "levelNote": "AI security is roughly three years old as a discipline and its credentials have not yet accumulated the depth of the established expert-tier certs. The whole column was re-rated together on that basis. Seven-day practical against live AI infrastructure, behind HTB's Hard-rated AI Red Teamer path. The most demanding assessment in the AI column."
+    "levelNote": "Formula score 64: assessment 59 (depth advanced base 45 (Medium/Hard AI red team path) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (HTB AI Red Teamer path (Medium/Hard) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 62 by a three-reviewer expert panel (median of 64, 62, 62): Unproctored; trim (64->62).",
+    "topics": [
+      "Adversarial ML evasion (feature obfuscation, first-order, sparsity)",
+      "AI data attacks (label flipping, clean-label, trojans)",
+      "LLM prompt injection and jailbreaking",
+      "LLM output exploitation (XSS, SQLi, code injection, exfiltration)",
+      "AI application and system attacks (MCP, deployment tampering, rogue actions)",
+      "Model reverse engineering and denial of service",
+      "AI privacy attacks (membership inference)",
+      "AI defences (guardrails, adversarial training)",
+      "Client-ready AI red-team report"
+    ],
+    "domainNote": "AI / ML Security only: all ten published knowledge domains are about attacking or defending AI models, LLM applications and ML data. Penetration Testing was dropped in December 2026: no domain covers network or infrastructure attack; the web-style payloads appear only as LLM output exploitation.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Machine Learning & AI Fundamentals",
+          "Applied AI in Information Security",
+          "Adversarial ML evasion attacks",
+          "AI Data Attacks (label flipping, clean label, trojans)",
+          "LLM Prompt Injection & Jailbreaking",
+          "LLM Output Exploitation (XSS, SQLi, code injection, exfiltration)",
+          "AI Application & System Security (MCP, deployment tampering, rogue actions)",
+          "AI Model Reverse Engineering & Denial of Service",
+          "AI Defence (guardrails, adversarial training)",
+          "AI Privacy Attacks & Defenses"
+        ]
+      }
+    ]
   },
   {
     "id": "htb-cdsa",
@@ -263,15 +486,18 @@
     "vendorUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst",
     "domain": "soc",
     "adjacentDomains": [
-      "incident-response"
+      "incident-response",
+      "forensics",
+      "threat-intel",
+      "malware-re"
     ],
     "span": "none",
-    "level": 67,
-    "scoredBy": "Opus 5",
+    "level": 57,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 490,
+      "amount": 550,
       "currency": "USD",
-      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+      "note": "HTB's 'Get certified for' figure: the Silver Annual subscription (Tier 0-II modules plus one exam voucher with two attempts), $550/yr from 12 October 2026. An exam voucher alone lists at $210 in HTB's help centre, but the path modules must still be unlocked (100% completion required). 100% completion of the job-role path is required before the exam unlocks."
     },
     "courseCode": null,
     "examCode": null,
@@ -279,7 +505,7 @@
     "examHours": 168,
     "passingScore": null,
     "prerequisites": [
-      "Full completion of the matching HTB Academy job-role path"
+      "100% completion of the SOC Analyst job-role path (15 modules)"
     ],
     "renewal": {
       "required": false,
@@ -291,12 +517,65 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
+      "https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst",
       "https://academy.hackthebox.com/preview/certifications",
-      "https://help.hackthebox.com/en/articles/12741732-academy-certifications"
+      "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+      "https://www.hackthebox.com/blog/new-academy-pricing",
+      "https://help.hackthebox.com/en/articles/13677074-academy-subscriptions"
     ],
-    "levelNote": "Score weights the required training as well as the exam: the SOC Analyst path on HTB Academy (difficulty not exposed on the library page; taken as Medium). Exam-only score 60, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (Easy/Medium path) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (HTB SOC Analyst path (Easy/Medium) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 57 by a three-reviewer expert panel (median of 57, 56, 57): Solid HTB SOC practical.",
+    "topics": [
+      "SIEM detection and investigation (Elastic, Splunk SPL)",
+      "Windows event log analysis",
+      "Threat hunting with Elastic",
+      "Network traffic analysis and IDS/IPS",
+      "Active Directory attack detection",
+      "Malware analysis and JavaScript deobfuscation",
+      "YARA and Sigma",
+      "Digital forensics",
+      "Incident handling process",
+      "Commercial-grade security incident report"
+    ],
+    "domainNote": "SOC & Detection Engineering: six of HTB's nine knowledge domains are SIEM, log, network and detection work. The 'DFIR Operations' domain covers both halves of DFIR, so it puts the cert in Incident Response (incident handling and reporting) and Digital Forensics (the required path's Introduction to Digital Forensics module: memory, disk images, timelines). Threat Intel & Hunting is drawn for 'Threat Hunting' and Malware Analysis & RE for 'Malware Analysis'.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "SOC Processes & Methodologies",
+          "SIEM Operations (ELK/Splunk)",
+          "Tactical Analytics",
+          "Log Analysis",
+          "Active Directory Attack Analysis",
+          "Network Traffic Analysis (Incl. IDS/IPS)"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "DFIR Operations: incident handling process and security incident reporting"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "DFIR Operations: digital forensics (memory, disk image and timeline analysis, taught in the required Introduction to Digital Forensics module)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat Hunting"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Malware Analysis"
+        ]
+      }
+    ]
   },
   {
     "id": "htb-cwes",
@@ -307,12 +586,12 @@
     "domain": "webapp",
     "adjacentDomains": [],
     "span": "none",
-    "level": 65,
-    "scoredBy": "Opus 5",
+    "level": 56,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 490,
+      "amount": 550,
       "currency": "USD",
-      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+      "note": "HTB's 'Get certified for' figure: the Silver Annual subscription (Tier 0-II modules plus one exam voucher with two attempts), $550/yr from 12 October 2026. An exam voucher alone lists at $210 in HTB's help centre, but the path modules must still be unlocked (100% completion required). 100% completion of the job-role path is required before the exam unlocks."
     },
     "courseCode": null,
     "examCode": null,
@@ -320,7 +599,7 @@
     "examHours": 168,
     "passingScore": null,
     "prerequisites": [
-      "Full completion of the matching HTB Academy job-role path"
+      "100% completion of the Web Penetration Tester job-role path (20 modules)"
     ],
     "renewal": {
       "required": false,
@@ -332,12 +611,42 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
+      "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-specialist",
       "https://academy.hackthebox.com/preview/certifications",
-      "https://help.hackthebox.com/en/articles/12741732-academy-certifications"
+      "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+      "https://www.hackthebox.com/blog/new-academy-pricing",
+      "https://www.hackthebox.com/blog/HTB-CWES-announcement",
+      "https://help.hackthebox.com/en/articles/13677074-academy-subscriptions"
     ],
-    "levelNote": "Score weights the required training as well as the exam: the Web Penetration Tester path on HTB Academy (difficulty not exposed on the library page; taken as Medium). Exam-only score 58, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 56: assessment 53 (depth intermediate base 39 (Medium path) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (HTB Web Pentester path (to Medium) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Web application, web service and API vulnerability identification",
+      "SQL injection and SQLMap",
+      "Cross-site scripting",
+      "Command injection",
+      "File upload and file inclusion attacks",
+      "Server-side attacks",
+      "Broken authentication and login brute forcing",
+      "IDOR, HTTP verb tampering and XXE",
+      "API and GraphQL attacks",
+      "Bug-bounty style commercial report"
+    ],
+    "domainNote": "Web & API Security only: every published knowledge domain is offensive web, web service and API testing.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application/web service static and dynamic analysis",
+          "Bug Bounty Hunting processes and methodologies",
+          "Information gathering techniques",
+          "Web application, web service and API vulnerability identification and analysis",
+          "Manual and automated exploitation of various vulnerability classes",
+          "Vulnerability communication and reporting"
+        ]
+      }
+    ]
   },
   {
     "id": "htb-cbbh",
@@ -349,7 +658,7 @@
     "adjacentDomains": [],
     "span": "none",
     "level": 55,
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -371,9 +680,33 @@
       "dod8140": []
     },
     "status": "retired",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://www.hackthebox.com/blog/HTB-CWES-announcement"
+    ],
+    "levelNote": "Score 55: assessment 52 (depth intermediate base 38 (Easy/Medium path) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (HTB Bug Bounty path (Easy/Medium) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Web reconnaissance and information gathering",
+      "XSS, SQL injection and command injection",
+      "File inclusion and file upload attacks",
+      "Web service and API attacks",
+      "Session security",
+      "Bug-bounty reporting"
+    ],
+    "domainNote": "Web & API Security only: the retired Bug Bounty Hunter path (as listed in HTB's CWES announcement) was entirely offensive web and API testing.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Information Gathering - Web Edition",
+          "XSS, SQL injection and command injection",
+          "File upload and file inclusion attacks",
+          "Server-side attacks and broken authentication",
+          "Web Service & API Attacks",
+          "Session Security",
+          "Bug Bounty Hunting Process"
+        ]
+      }
     ]
   },
   {
@@ -382,18 +715,18 @@
     "fullName": "HTB Certified Junior Cybersecurity Associate",
     "vendor": "Hack The Box",
     "vendorUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-junior-cybersecurity-associate",
-    "domain": "security-engineering",
+    "domain": "pentest",
     "adjacentDomains": [
       "soc",
-      "pentest"
+      "webapp"
     ],
     "span": "none",
-    "level": 45,
-    "scoredBy": "Opus 5",
+    "level": 40,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 490,
+      "amount": 550,
       "currency": "USD",
-      "note": "Exam voucher. Requires 100% completion of the matching Academy job-role path, which needs a subscription."
+      "note": "HTB's 'Get certified for' figure: the Silver Annual subscription (Tier 0-II modules plus one exam voucher with two attempts), $550/yr from 12 October 2026. An exam voucher alone lists at $105 in HTB's help centre, but the path modules must still be unlocked (100% completion required). 100% completion of the job-role path is required before the exam unlocks."
     },
     "courseCode": null,
     "examCode": null,
@@ -401,7 +734,7 @@
     "examHours": 120,
     "passingScore": null,
     "prerequisites": [
-      "Full completion of the matching HTB Academy job-role path"
+      "100% completion of the Junior Cybersecurity Analyst job-role path (20 modules)"
     ],
     "renewal": {
       "required": false,
@@ -413,11 +746,59 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
+      "https://academy.hackthebox.com/preview/certifications/htb-certified-junior-cybersecurity-associate",
       "https://academy.hackthebox.com/preview/certifications",
-      "https://help.hackthebox.com/en/articles/12741732-academy-certifications"
+      "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+      "https://www.hackthebox.com/blog/new-academy-pricing",
+      "https://help.hackthebox.com/en/articles/13677074-academy-subscriptions"
     ],
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A practical junior analyst exam."
+    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (Fundamental/Easy path) + format +13 (fully practical, 24h+ / multi-host with graded report (5 days))); course +4 (HTB Junior Analyst path (Fundamental/Easy) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 40 by a three-reviewer expert panel (median of 32, 40, 40): Junior associate, entry level.",
+    "topics": [
+      "Gray-box internal pentest of a corporate network segment",
+      "Reconnaissance, Nmap enumeration and footprinting",
+      "Web application attacks (incl. WordPress)",
+      "Exploitation with Metasploit and basic post-exploitation",
+      "Windows and Linux privilege escalation and lateral movement",
+      "SIEM alert validation and classification (Elastic)",
+      "Windows event log and network traffic analysis",
+      "Intrusion detection and incident handling basics",
+      "Commercial-grade assessment report"
+    ],
+    "domainNote": "Moved from Security Engineering, where the generic 'cybersecurity associate' name had put it. The exam is a gray-box penetration test of a network segment combined with SIEM alert validation: nine of HTB's sixteen knowledge domains are network/host attack work (Penetration Testing), six are SOC monitoring, log analysis and intrusion detection (SOC), and 'Web application penetration testing' adds Web & API Security. None of it is engineering or architecture.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Penetration testing processes and methodologies",
+          "Information gathering & reconnaissance techniques",
+          "Attacking Windows & Linux targets",
+          "Manual & automated exploitation",
+          "Vulnerability scanning",
+          "Lateral Movement",
+          "Post-exploitation enumeration",
+          "Windows & Linux Privilege escalation",
+          "Vulnerability/Risk communication and reporting"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Network Traffic Analysis",
+          "SOC Processes & Methodologies",
+          "Security Monitoring",
+          "Log Analysis",
+          "Intrusion Detection",
+          "SIEM-assisted Log Analysis (Elastic)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application penetration testing"
+        ]
+      }
+    ]
   }
 ]

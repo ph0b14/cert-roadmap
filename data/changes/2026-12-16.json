@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-16",
+  "title": "December 2026",
+  "summary": "Certifications added to the roadmap, and certifications renamed or replaced by a new version. 5 added, 11 renamed or re-versioned.",
+  "entries": [
+    {
+      "id": "as-acpt",
+      "name": "ACPT",
+      "kind": "renamed",
+      "from": "Altered Security Attacking and Compromising Perimeter Targets",
+      "reason": "Now Altered Security Certified Penetration Tester.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "thm-ai1",
+      "name": "AI1",
+      "kind": "renamed",
+      "from": "TryHackMe AI Security",
+      "reason": "Now TryHackMe AI Security Level 1.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "giac-aws-secure-builder",
+      "name": "AWS Secure Builder",
+      "kind": "added",
+      "reason": "GIAC AWS Secure Builder Micro-Credential, from GIAC.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "cs-cccs",
+      "name": "CCCS",
+      "kind": "renamed",
+      "from": "CrowdStrike Certified Falcon Cloud Specialist",
+      "reason": "Now CrowdStrike Certified Cloud Specialist.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "cisco-ccie-security",
+      "name": "CCIE Security",
+      "kind": "renamed",
+      "from": "Cisco Certified Internetwork Expert Security",
+      "reason": "Now Cisco Certified Internetwork Expert Security (350-701 SCOR v2.0 + CCIE Security lab v6.1).",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "cs-ccis",
+      "name": "CCIS",
+      "kind": "renamed",
+      "from": "CrowdStrike Certified Falcon Identity Specialist",
+      "reason": "Now CrowdStrike Certified Identity Specialist.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "cisco-ccna-cybersecurity",
+      "name": "CCNA Cyber",
+      "kind": "renamed",
+      "from": "200-201 CBROPS",
+      "reason": "Now Cisco Certified Network Associate Cybersecurity (200-201 CCNACBR).",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "cisco-ccnp-security",
+      "name": "CCNP Security",
+      "kind": "renamed",
+      "from": "350-701 SCOR + concentration",
+      "reason": "Now Cisco Certified Network Professional Security (350-701 SCOR v2.0 + one of 300-710 SNCF, 300-715 SISE, 300-740, 300-745 SDSI).",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "cct",
+      "name": "CCT",
+      "kind": "added",
+      "reason": "Certified Cybersecurity Technician, from EC-Council.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ine-esoc",
+      "name": "eSOC",
+      "kind": "renamed",
+      "from": "INE Security Operations Center Analyst",
+      "reason": "Now INE Security Operations Certified – Level 1.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ine-ewptxv2",
+      "name": "eWPTX",
+      "kind": "renamed",
+      "from": "eWPTXv2",
+      "reason": "Now INE Web Application Penetration Tester eXtreme.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ics-scada",
+      "name": "ICS/SCADA",
+      "kind": "added",
+      "reason": "ICS/SCADA Cybersecurity, from EC-Council.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "splunk-splk-5001",
+      "name": "Splunk Defense Analyst",
+      "kind": "renamed",
+      "from": "SPLK-5001",
+      "reason": "Now Splunk Certified Cybersecurity Defense Analyst.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "splunk-splk-5002",
+      "name": "Splunk Defense Engineer",
+      "kind": "renamed",
+      "from": "SPLK-5002",
+      "reason": "Now Splunk Certified Cybersecurity Defense Engineer.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "wahs",
+      "name": "WAHS",
+      "kind": "added",
+      "reason": "Web Application Hacking and Security (Certified Web Application Associate / Professional / Expert), from EC-Council.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "13cubed-xpfi",
+      "name": "XPFI",
+      "kind": "added",
+      "reason": "13Cubed XPlat Forensic Investigator, from 13Cubed.",
+      "date": "2026-12-16"
+    }
+  ]
+}

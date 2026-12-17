@@ -35,7 +35,7 @@
       "label": "Specialist",
       "domains": [
         { "id": "ot-ics-iot",          "label": "OT / ICS / IoT & Hardware",      "blurb": "Industrial control systems, SCADA, embedded, and hardware security." },
-        { "id": "ai-security",         "label": "AI / ML Security",               "blurb": "Securing AI systems, model/prompt attacks, and AI governance with a technical bent." }
+        { "id": "ai-security",         "label": "AI / ML Security",               "blurb": "Security of AI (model, prompt and agent attacks and defences) and AI applied to security work, such as AI-driven automation and AI-assisted offensive operations." }
       ]
     }
   ],

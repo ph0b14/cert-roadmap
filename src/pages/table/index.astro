@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro'
+import SubNav from '../../components/SubNav.astro'
+import CertTable from '../../components/CertTable.tsx'
+import { allCerts } from '../../lib/certs'
+import { DOMAINS, TIERS } from '../../schema'
+
+const title = 'All certifications, sortable | Technical Security Certification Roadmap'
+const description = `Every technical security certification on the roadmap in one sortable, filterable table: level, issuing body, domain, exam format, length and price.`
+---
+
+<Base title={title} description={description} canonical={new URL('/table/', Astro.site)}>
+  <SubNav current="table" />
+  <main class="mx-auto max-w-[1600px] px-3 py-5 sm:px-4">
+    <h1 class="mb-1 text-2xl font-bold tracking-tight">All certifications</h1>
+    <p class="mb-4 max-w-3xl text-sm text-[var(--color-ink-dim)]">
+      Sort by any column, filter by domain, tier, format or budget, and search inside exam topics.
+      The view is kept in the address bar, so you can share it. Certs you marked on the roadmap
+      show as held.
+    </p>
+    <CertTable client:load certs={allCerts} domains={DOMAINS} tiers={TIERS} />
+  </main>
+</Base>

@@ -1,12 +1,17 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "cloud",
+      "threat-intel"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": null,
     "examHours": 6,
     "passingScore": 66,
-    "prerequisites": [],
+    "prerequisites": [
+      "None; CREST suggests CCT INF as preparation"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -17,33 +22,81 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "crest-ccrts",
     "name": "CCRTS",
     "fullName": "CREST Certified Red Team Specialist",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/crest-certified-red-team-specialist/",
     "domain": "pentest",
-    "level": 80,
-    "scoredBy": "Opus 5",
+    "level": 62,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 58: assessment 55 (depth advanced base 47 (hands-on ~62% of marks, OPSEC scored) + format 8 (majority live hands-on (~62%))); course 0; proctoring +3. Adjusted to 62 by a three-reviewer expert panel (median of 64, 58, 62): Demanding proctored red team practical.",
+    "topics": [
+      "Red-team assault course: initial access to objective (practical, 180 marks)",
+      "Tradecraft and OPSEC, scored on detection (practical, 120 marks)",
+      "Written threat-intelligence-led scenario (120 marks)",
+      "Implants and C2 / egress",
+      "Lateral movement and privilege escalation",
+      "Defence evasion",
+      "Reconnaissance",
+      "Law, regulated frameworks (CBEST, TIBER-EU) and engagement management"
+    ],
+    "domainNote": "Main column Penetration Testing: every syllabus appendix is red-team operations. Also drawn in Cloud & Container Security for C4 (cloud reconnaissance of SaaS and cloud providers) and F2 (use and abuse of cloud directory services and IAM), since attacking cloud counts for Cloud too, and in Threat Intel for A6 (interpreting threat intelligence and judging TI sources to build realistic scenarios). Implants and Evasion are taught as operational tradecraft (selecting and configuring implants, defeating AV/EDR and perimeter controls), not exploit or tooling development, so Exploit Dev is not drawn.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "A Soft skills and assessment management",
+          "B Core technical skills",
+          "C Reconnaissance",
+          "D Implants",
+          "E Initial access",
+          "F Lateral movement and privilege escalation",
+          "G Evasion",
+          "H Egress / command and control"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "C4 Third Parties: cloud reconnaissance, identifying SaaS products and cloud service providers in use by a target",
+          "F2 Cloud Directory Services: knowledge, use and abuse of cloud directory services and IAM solutions"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "A6 Threat Intelligence: interpret threat intelligence to form realistic attack scenarios, assess the value and quality of TI sources"
+        ]
+      }
+    ],
     "examFormat": "hybrid",
     "cost": {
-      "amount": null,
+      "amount": 1600,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "GBP 1,600 CREST Certified-tier list price, excluding VAT/GST (checked 2026-12-16). CREST's pricing page marks every Certified exam as two parts booked separately but does not say whether the figure is per part or for both; Pearson VUE lists the parts as separate exams, CCRTS-MCS (multiple choice and scenario) and CCRTS-P (practical), with no public price. Member-company discount available. Formerly CCSAS."
     },
     "sources": [
-      "https://www.crest-approved.org/crest-certified-red-team-specialist/"
+      "https://www.crest-approved.org/crest-certified-red-team-specialist/",
+      "https://www.crest-approved.org/wp-content/uploads/2024/12/CREST-Certified-Red-Team-Specialist-Syllabus-v2.1.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/",
+      "https://find-seats.pearsonvue.com/clients/CREST/exams?locale=en-GB"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "threat-intel",
+      "cloud"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": null,
     "examHours": 6,
     "passingScore": 66,
-    "prerequisites": [],
+    "prerequisites": [
+      "None; CREST recommends experience leading a red team in a regulated environment"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -54,34 +107,82 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "crest-ccrtm",
     "name": "CCRTM",
     "fullName": "CREST Certified Red Team Manager",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/skills-certifications-careers/crest-certified-red-team-manager/",
     "domain": "pentest",
-    "level": 78,
-    "scoredBy": "Opus 5",
+    "level": 56,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 51: assessment 48 (depth advanced base 46 (Certified tier; 6h written long-form) + format 2 (long: 3h+, 75+ Q)); course 0; proctoring +3. Adjusted to 56 by a three-reviewer expert panel (median of 56, 51, 60): Manager-level, proctored; above CRT.",
+    "topics": [
+      "Planning and scoping regulated red-team engagements (CBEST, TIBER-EU)",
+      "Project management, governance and oversight",
+      "Risk management, reporting and communication",
+      "Rules of engagement, contingencies and scenario design",
+      "Legal, ethical and moral aspects of attack management",
+      "Threat intelligence in intelligence-led testing",
+      "Attack methodology, key stages and frameworks",
+      "Dropper/implant design, safety and secure coding"
+    ],
+    "domainNote": "Main column Penetration Testing: eight of the nine syllabus appendices are planning and running red-team engagements. Also drawn in Threat Intel for appendix G, Threat intelligence (sources, collection methods and threat models for intelligence-led testing), and in Cloud & Container Security for H7, planning red-team engagements against cloud and hybrid environments (attacking cloud counts for Cloud too).",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "A Key concepts",
+          "B Planning and scoping",
+          "C Project management, governance and oversight",
+          "D Legal, ethical and moral aspects of attack management",
+          "E Risk management, reporting and communication",
+          "F Rules of engagement, contingencies and scenario simulation",
+          "H Attack methodology, key stages and common frameworks",
+          "I Dropper/implant design, safety and secure coding"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "G Threat intelligence: active vs passive methods, sources of TI on targets, legal and ethical use, threat models"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "H7 Cloud Environment: considerations and risks for engagements that are entirely cloud based or hybrid"
+        ]
+      }
+    ],
     "examFormat": "hybrid",
     "cost": {
-      "amount": null,
+      "amount": 1600,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "GBP 1,600 CREST Certified-tier list price, excluding VAT/GST (checked 2026-12-16). CREST's pricing page marks every Certified exam as two parts booked separately but does not say whether the figure is per part or for both; Pearson VUE lists the parts as separate exams, CCRTM-MCLF (multiple choice long form) and CCRTM-SC (scenario), with no public price. Member-company discount available. Formerly CCSAM."
     },
     "sources": [
-      "https://www.crest-approved.org/skills-certifications-careers/crest-certified-red-team-manager/"
+      "https://www.crest-approved.org/skills-certifications-careers/crest-certified-red-team-manager/",
+      "https://www.crest-approved.org/wp-content/uploads/2025/05/CREST-Certified-Red-Team-Manager-Technical-Syllabus-v2.1.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/",
+      "https://find-seats.pearsonvue.com/clients/CREST/exams?locale=en-GB"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering",
+      "forensics",
+      "soc",
+      "malware-re",
+      "threat-intel"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 70,
     "prerequisites": [
-      "Considerable real-world incident handling experience"
+      "None formal; aimed at highly experienced incident responders"
     ],
     "renewal": {
       "required": true,
@@ -93,27 +194,89 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "crest-ccim",
     "name": "CCIM",
     "fullName": "CREST Certified Incident Manager",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-incident-manager/",
     "domain": "incident-response",
-    "level": 72,
-    "scoredBy": "Opus 5",
+    "level": 51,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 51: assessment 48 (depth advanced base 46 (Certified tier; 6h written) + format 2 (long: 3h+, 75+ Q)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Written incident scenario: managing a major breach (120 marks)",
+      "Containment, recovery and remediation decisions",
+      "Evidence handling, legal and jurisdictional issues",
+      "Client, third-party and reporting-agency communications",
+      "Attack lifecycle and root-cause identification",
+      "Threat intelligence, attribution and motivation",
+      "Risk analysis and judgement",
+      "Broad technology awareness (networks, platforms, identity, applications)"
+    ],
+    "domainNote": "Main column Incident Response: appendix G, Incident management, is the exam's core and is examined in depth, with appendix A on incident handling. The shared intrusion-analysis syllabus also marks other appendices for CCIM at awareness level: Security Engineering for J, K, M and N (platform security, IAM, security products, vulnerabilities and prevention), Digital Forensics for E (host intrusions), SOC for D (network intrusion analysis, which is detection of beaconing, C2, exfiltration and IDS alert triage), Malware Analysis & RE for F (reverse engineering malware) and Threat Intel for C (background information gathering and OSINT). CREST publishes no weights, so the extra columns are ordered by how many appendices back them.",
+    "coverage": [
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "A Soft skills and incident handling",
+          "G Incident management: containment, evidence handling, recovery and remediation, communications, risk analysis, attack lifecycle (CCIM's core appendix)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "J Platform security",
+          "K Identification and access management",
+          "M Security methodologies (security products)",
+          "N Security vulnerabilities and prevention techniques"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "E Analysing host intrusions"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "D Network intrusion analysis: detecting beaconing, command and control, exfiltration and reconnaissance; IDS false positives"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "F Reverse engineering malware"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "C Background information gathering and open source"
+        ]
+      }
+    ],
     "examFormat": "hybrid",
     "cost": {
-      "amount": null,
+      "amount": 1600,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "GBP 1,600 CREST Certified-tier list price, excluding VAT/GST (checked 2026-12-16). CREST's pricing page marks every Certified exam as two parts booked separately but does not say whether the figure is per part or for both; Pearson VUE lists the parts as separate exams, CCIM1 and CCIM2 (written exams 1 and 2), with no public price. Member-company discount available."
     },
     "sources": [
-      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-incident-manager/"
+      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-incident-manager/",
+      "https://www.crest-approved.org/wp-content/uploads/2022/06/CREST-Certified-Incident-Manager-Examination-Notes-for-Candidates.pdf",
+      "https://www.crest-approved.org/wp-content/uploads/2022/06/crest-intrusion-analysis-incident-management-syllabus_v2.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/",
+      "https://find-seats.pearsonvue.com/clients/CREST/exams?locale=en-GB"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "pentest",
+      "cloud",
+      "appsec"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": null,
@@ -130,27 +293,84 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "crest-cct-app",
     "name": "CCT APP",
     "fullName": "CREST Certified Tester — Application",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-web-application-tester/",
     "domain": "webapp",
-    "level": 72,
-    "scoredBy": "Opus 5",
+    "level": 62,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 57: assessment 54 (depth advanced base 47 (Certified tier; hands-on 50% of marks) + format 7 (majority live hands-on (~50%))); course 0; proctoring +3. Adjusted to 62 by a three-reviewer expert panel (median of 64, 59, 62): CREST CCT APP, same as CCT INF.",
+    "topics": [
+      "Hands-on web application penetration test (practical, 180 marks)",
+      "Written scenario: risk analysis and report writing (120 marks)",
+      "Web technologies: authentication, sessions, injection, APIs",
+      "Databases and data-layer attacks",
+      "Cloud security and containerisation",
+      "Secure development operations",
+      "Supporting infrastructure: networks, Windows, Linux, macOS",
+      "Reconnaissance and social engineering",
+      "Soft skills, law and assessment management"
+    ],
+    "domainNote": "Main column Web & API Security: the practical is a web application penetration test and Web technologies is the largest syllabus appendix. Also drawn in Penetration Testing for the supporting-infrastructure appendices (networks, network services, Windows, Linux, macOS, databases, virtualisation), in Cloud & Container Security for appendices K (Containerisation) and L (Cloud security), and in Secure Dev & DevSecOps for appendix N, Secure development operations.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "H Web technologies: web servers and applications, APIs, authentication, authorisation, sessions, injection, request forgery",
+          "Practical: hands-on web application penetration test"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "C Internet information gathering and reconnaissance",
+          "D Networks",
+          "E Network services",
+          "F Microsoft Windows security assessment",
+          "G Linux / UNIX security assessment",
+          "I Databases",
+          "J Virtualisation",
+          "M Physical security",
+          "O Social engineering",
+          "P macOS security assessment"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "K Containerisation: container isolation and weaknesses",
+          "L Cloud security: assessing cloud environments"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "N Secure development operations: secure coding, security in the pipeline, infrastructure as code, code repositories"
+        ]
+      }
+    ],
     "examFormat": "hybrid",
     "cost": {
-      "amount": null,
+      "amount": 1600,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "GBP 1,600 CREST Certified-tier list price, excluding VAT/GST (checked 2026-12-16). CREST's pricing page marks every Certified exam as two parts booked separately but does not say whether the figure is per part or for both; Pearson VUE lists the parts as separate exams, CCTAPP-MCS (multiple choice and scenario) and CCTAPP-P (practical), with no public price. Member-company discount available."
     },
     "sources": [
-      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-web-application-tester/"
+      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-web-application-tester/",
+      "https://www.crest-approved.org/wp-content/uploads/2024/02/CREST-Certified-Tester-Application-CCT-APP_syllabus-24012024-v3.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/",
+      "https://find-seats.pearsonvue.com/clients/CREST/exams?locale=en-GB"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "webapp",
+      "cloud",
+      "appsec"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": null,
@@ -167,23 +387,78 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "crest-cct-inf",
     "name": "CCT INF",
     "fullName": "CREST Certified Tester — Infrastructure",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-infrastructure-tester/",
     "domain": "pentest",
-    "level": 72,
-    "scoredBy": "Opus 5",
+    "level": 62,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 57: assessment 54 (depth advanced base 47 (Certified tier; hands-on 50% of marks) + format 7 (majority live hands-on (~50%))); course 0; proctoring +3. Adjusted to 62 by a three-reviewer expert panel (median of 65, 60, 62): CREST CCT INF is a hard 6h proctored practical; formula under-rated short proctored practicals.",
+    "topics": [
+      "Hands-on infrastructure penetration test (practical, 180 marks)",
+      "Written scenario: scoping, risk analysis and reporting (120 marks)",
+      "Network services and networks",
+      "Microsoft Windows and Active Directory security assessment",
+      "Linux/Unix and macOS security assessment",
+      "Cloud, containerisation and virtualisation",
+      "Windows desktop lockdown breakout",
+      "Databases and web technologies",
+      "Reconnaissance, social engineering and physical security (written)",
+      "Soft skills, law and assessment management"
+    ],
+    "domainNote": "Main column Penetration Testing: the practical is an infrastructure penetration test and most syllabus appendices are network, host and service assessment. Also drawn in Web & API Security for appendix H, Web technologies (web application attacks such as injection, XSS and request forgery), in Cloud & Container Security for appendices K (Containerisation) and L (Cloud security), which assess container and cloud environments, and in Secure Dev & DevSecOps for appendix N, Secure development operations.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "C Internet information gathering and reconnaissance",
+          "D Networks",
+          "E Network services",
+          "F Microsoft Windows security assessment",
+          "G Linux / UNIX security assessment",
+          "I Databases",
+          "J Virtualisation",
+          "M Physical security",
+          "O Windows desktop lockdown",
+          "P Social engineering",
+          "Q macOS security assessment",
+          "Practical: hands-on infrastructure penetration test"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "H Web technologies: web servers and applications, APIs, authentication, sessions, injection, request forgery"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "K Containerisation: container isolation and weaknesses",
+          "L Cloud security: assessing cloud environments"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "N Secure development operations: secure coding, security in the pipeline, infrastructure as code, code repositories"
+        ]
+      }
+    ],
     "examFormat": "hybrid",
     "cost": {
-      "amount": null,
+      "amount": 1600,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "GBP 1,600 CREST Certified-tier list price, excluding VAT/GST (checked 2026-12-16). CREST's pricing page marks every Certified exam as two parts booked separately but does not say whether the figure is per part or for both; Pearson VUE lists the parts as separate exams, CCTINF-MCS (multiple choice and scenario) and CCTINF-P (practical), with no public price. Member-company discount available."
     },
     "sources": [
-      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-infrastructure-tester/"
+      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-infrastructure-tester/",
+      "https://www.crest-approved.org/wp-content/uploads/2024/02/CREST-Certified-Tester-Infrastructure-CCT-INF_syllabus-24012024-v3.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/",
+      "https://find-seats.pearsonvue.com/clients/CREST/exams?locale=en-GB"
     ]
   },
   {
@@ -191,10 +466,10 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 70,
     "prerequisites": [
-      "Proven operational threat intelligence production experience"
+      "None formal; aimed at experienced threat intelligence leads"
     ],
     "renewal": {
       "required": true,
@@ -206,28 +481,62 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "crest-cctim",
     "name": "CCTIM",
     "fullName": "CREST Certified Threat Intelligence Manager",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-threat-intelligence-manager/",
     "domain": "threat-intel",
-    "level": 70,
-    "scoredBy": "Opus 5",
+    "level": 51,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 51: assessment 48 (depth advanced base 46 (Certified tier; 6h written) + format 2 (long: 3h+, 75+ Q)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Written scenario: running an intelligence-led engagement (120 marks)",
+      "Collection planning, sources and source reliability",
+      "Analysis, contextualisation and analytic consistency",
+      "Intelligence requirements, planning and project review",
+      "Reporting and intelligence sharing / handling",
+      "Managing a CTI team, clients and third parties",
+      "Regulator-mandated threat intelligence (CBEST, TIBER-EU)",
+      "Threat actors, attack methodology, C2 and attribution",
+      "Law, compliance and ethics"
+    ],
+    "domainNote": "Threat Intel & Hunting only: every syllabus appendix is running intelligence-led engagements and the intelligence cycle; the technical appendix is background knowledge for analysts, not a separate discipline.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "A Key concepts",
+          "B Direction and review",
+          "C Data collection",
+          "D Data analysis",
+          "E Product dissemination",
+          "F Management",
+          "G Legal and ethical",
+          "H Technical cyber security (supporting knowledge for intelligence)"
+        ]
+      }
+    ],
     "examFormat": "hybrid",
     "cost": {
-      "amount": null,
+      "amount": 1600,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "GBP 1,600 CREST Certified-tier list price, excluding VAT/GST (checked 2026-12-16). CREST's pricing page marks every Certified exam as two parts booked separately but does not say whether the figure is per part or for both; Pearson VUE lists the parts as separate exams, CCTIM1 and CCTIM2 (written exams 1 and 2), with no public price. Member-company discount available."
     },
     "sources": [
-      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-threat-intelligence-manager/"
+      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-threat-intelligence-manager/",
+      "https://www.crest-approved.org/wp-content/uploads/2022/06/CREST-Certified-Threat-Intelligence-Manager-Examination-Notes-for-Candidates-.pdf",
+      "https://www.crest-approved.org/wp-content/uploads/2022/06/CREST-Threat-Intelligence-Manager-Examination-Syllabus-.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/",
+      "https://find-seats.pearsonvue.com/clients/CREST/exams?locale=en-GB"
     ]
   },
   {
     "adjacentDomains": [
-      "forensics"
+      "soc",
+      "malware-re",
+      "incident-response"
     ],
     "span": "none",
     "courseCode": null,
@@ -235,7 +544,8 @@
     "examHours": 2.5,
     "passingScore": 60,
     "prerequisites": [
-      "CPIA"
+      "CPIA (valid, mandatory)",
+      "About 6,000 hours of relevant experience recommended"
     ],
     "renewal": {
       "required": true,
@@ -247,35 +557,72 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "crest-cria",
     "name": "CRIA",
     "fullName": "CREST Registered Intrusion Analyst",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/skills-certifications-careers/crest-registered-intrusion-analyst/",
-    "domain": "incident-response",
-    "level": 64,
-    "scoredBy": "Opus 5",
+    "domain": "forensics",
+    "level": 53,
+    "scoredBy": "Opus 5.5",
     "examFormat": "hybrid",
     "cost": {
-      "amount": null,
+      "amount": 600,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "CREST Registered-tier list price, excluding VAT/GST; booked through Pearson VUE. CREST member-company staff get a discount."
     },
     "sources": [
-      "https://www.crest-approved.org/skills-certifications-careers/crest-registered-intrusion-analyst/"
+      "https://www.crest-approved.org/skills-certifications-careers/crest-registered-intrusion-analyst/",
+      "https://www.crest-approved.org/wp-content/uploads/2022/06/crest-intrusion-analysis-incident-management-syllabus_v2.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Corrected on the evidence: this is a hands-on practical covering incident handling, network assessment, malware reverse engineering and host forensics, with a multiple-choice section attached — not the pure paper it was recorded as. Gated on holding CPIA."
+    "levelNote": "Score 53: assessment 48 (depth intermediate base 41 (Registered; analysis-derived answers) + format 7 (majority live hands-on (~50%))); course 0; gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Network intrusion analysis: packet capture, protocols, C2 traffic",
+      "Host intrusion analysis: Windows artefacts, timelines, persistence",
+      "Malware analysis and reverse engineering of RATs",
+      "Incident handling, evidence integrity and chronology",
+      "Core technical skills: protocols, cryptography, data formats",
+      "OSINT and infrastructure research (WHOIS, DNS)"
+    ],
+    "domainNote": "It sits in CREST's Incident Response track, but the exam is evidence analysis: main column Digital Forensics for E, Analysing host intrusions (about 14 skill items: acquisition, file systems, registry, memory, live malware artefacts). Appendix D, Network intrusion analysis (13 items), is mostly detection of beaconing, C2, exfiltration and reconnaissance plus IDS false-positive triage, so it puts it in SOC; the two counts are close and host analysis is kept as the main column. Also drawn in Malware Analysis & RE for Reverse engineering malware (F), and in Incident Response for the incident-handling appendix (A), of which only incident chronology and record keeping are examined.",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "E Analysing host intrusions (practical)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "D Network intrusion analysis (practical): detecting beaconing, command and control, exfiltration and incoming attacks; IDS false positives"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "F Reverse engineering malware (practical)"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "A Soft skills and incident handling: incident chronology and record keeping (practical items)"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": 60,
+    "examHours": 3,
+    "passingScore": 67,
     "prerequisites": [
-      "CPTIA"
+      "Two years' experience collecting, analysing and documenting threat intelligence expected"
     ],
     "renewal": {
       "required": true,
@@ -287,35 +634,65 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "crest-crtia",
     "name": "CRTIA",
     "fullName": "CREST Registered Threat Intelligence Analyst",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-registered-threat-intelligence-analyst/",
     "domain": "threat-intel",
-    "level": 62,
-    "scoredBy": "Opus 5",
+    "level": 45,
+    "scoredBy": "Opus 5.5",
     "examFormat": "hybrid",
     "cost": {
-      "amount": null,
+      "amount": 600,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "CREST Registered-tier list price, excluding VAT/GST; booked through Pearson VUE. CREST member-company staff get a discount."
     },
     "sources": [
-      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-registered-threat-intelligence-analyst/"
+      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-registered-threat-intelligence-analyst/",
+      "https://www.crest-approved.org/wp-content/uploads/2022/06/CREST-Registered-Threat-Intelligence-Analyst-Examination-Notes-for-Candidates.pdf",
+      "https://www.crest-approved.org/wp-content/uploads/2022/06/CREST-Registered-Threat-Intelligence-Analyst-Syllabus.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Corrected on the evidence: CREST's Registered tier is a practical assessment gated on the practitioner paper, not the pure multiple-choice exam it was recorded as."
+    "levelNote": "Score 45: assessment 42 (depth intermediate base 40 (Registered; 3h incl. long-form) + format 2 (long: 3h+, 75+ Q)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Collection planning, sources and source reliability",
+      "Analysis, hypothesis testing and cognitive bias",
+      "Threat actors, attack lifecycle and analytic models (Diamond, kill chain)",
+      "Reporting, dissemination and intelligence sharing (STIX/TAXII)",
+      "Requirements and engagement management",
+      "OSINT, DNS and registration-record research",
+      "Law, handling and ethics"
+    ],
+    "domainNote": "Threat Intel & Hunting only: every syllabus appendix is the intelligence cycle; the technical appendix is background knowledge for analysts, not a separate discipline.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "A Key concepts",
+          "B Direction and review",
+          "C Data collection",
+          "D Data analysis",
+          "E Product dissemination",
+          "F Management",
+          "G Legal and ethical",
+          "H Technical cyber security (supporting knowledge for intelligence)"
+        ]
+      }
+    ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "webapp"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": null,
     "examHours": 2.5,
     "passingScore": 60,
     "prerequisites": [
-      "CPSA"
+      "CPSA (valid, mandatory)"
     ],
     "renewal": {
       "required": true,
@@ -327,28 +704,66 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "crest-crt",
     "name": "CRT",
     "fullName": "CREST Registered Penetration Tester",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/skills-certifications-careers/crest-registered-penetration-tester/",
     "domain": "pentest",
-    "level": 58,
-    "scoredBy": "Opus 5",
+    "level": 55,
+    "scoredBy": "Opus 5.5",
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 600,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "CREST Registered-tier list price, excluding VAT/GST; booked through Pearson VUE. CREST member-company staff get a discount."
     },
     "sources": [
-      "https://www.crest-approved.org/skills-certifications-careers/crest-registered-penetration-tester/"
+      "https://www.crest-approved.org/skills-certifications-careers/crest-registered-penetration-tester/",
+      "https://www.crest-approved.org/wp-content/uploads/2023/11/CREST-CRT-Syllabus-V2.0.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Corrected on the evidence, not just re-scored: this is a 2.5-hour fully practical exam in a supplied Kali environment requiring 60% in both the infrastructure and web sections independently, gated on holding CPSA. It was recorded as a 4-hour hybrid."
+    "levelNote": "Formula score 54: assessment 49 (depth intermediate base 40 (CREST Registered) + format +9 (2.5h fully practical)); course 0; gating +2; proctoring +3. Adjusted to 55 by a three-reviewer expert panel (median of 55, 55, 56): Proctored practical; small bump.",
+    "topics": [
+      "Infrastructure testing: network services, Windows and Linux hosts (100 of 160 marks)",
+      "Web application and database testing (60 of 160 marks)",
+      "Internet information gathering and reconnaissance",
+      "Networks and routing manipulation",
+      "Microsoft Windows security (incl. Active Directory)",
+      "Linux/Unix security assessment",
+      "Core technical skills and tool use"
+    ],
+    "domainNote": "Main column Penetration Testing: infrastructure testing carries 100 of the 160 practical marks. Also drawn in Web & API Security for appendix G, Web technologies, which with databases carries the other 60 marks.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "A Core technical skills",
+          "B Internet information gathering and reconnaissance",
+          "C Networks",
+          "D Network services",
+          "E Microsoft Windows security assessment",
+          "F Linux / UNIX security assessment",
+          "H Databases",
+          "Practical: infrastructure testing (100 of 160 marks)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "G Web technologies: web application testing (practical web and database testing, 60 of 160 marks)"
+        ]
+      }
+    ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "soc",
+      "malware-re",
+      "incident-response",
+      "threat-intel"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": null,
@@ -365,25 +780,68 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "crest-cpia",
     "name": "CPIA",
     "fullName": "CREST Practitioner Intrusion Analyst",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-intrusion-analyst/",
-    "domain": "incident-response",
-    "level": 31,
-    "scoredBy": "Opus 5",
+    "domain": "forensics",
+    "level": 33,
+    "scoredBy": "Opus 5.5",
     "examFormat": "multiple-choice",
     "cost": {
-      "amount": null,
+      "amount": 275,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "CREST Practitioner-tier list price, excluding VAT/GST; booked through Pearson VUE. CREST member-company staff get a discount."
     },
     "sources": [
-      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-intrusion-analyst/"
+      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-intrusion-analyst/",
+      "https://www.crest-approved.org/wp-content/uploads/2024/01/CPIA-Syllabus-V8.1_Sep-23.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 120 multiple-choice questions in 2 hours at a 60% cut — CREST's practitioner paper, and the mandatory gate before CRIA."
+    "levelNote": "Score 33: assessment 30 (depth essentials base 30 (2h, 120 Q) + format 0 (short proctored paper)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Network intrusion analysis",
+      "Analysing host intrusions (Windows)",
+      "Malware analysis and reverse-engineering basics",
+      "Core technical skills: protocols, network architecture, cryptography",
+      "Soft skills and incident handling: chronology, evidence, law",
+      "Background information gathering and OSINT"
+    ],
+    "domainNote": "Main column Digital Forensics, on a close count: appendix E, Analysing host intrusions, has 14 skill items (acquisition, file systems, registry, memory, live malware artefacts) against 13 in appendix D, Network intrusion analysis, which is mostly detection of beaconing, C2, exfiltration and reconnaissance plus IDS false-positive triage and so goes to SOC. Also drawn in Malware Analysis & RE for Malware analysis / reverse engineering (F), in Incident Response for Soft skills and incident handling (A), and in Threat Intel for Background information gathering and open source (C).",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "E Analysing host intrusions (E1-E14): acquisition, file systems, registry, memory, live malware artefacts"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "D Network intrusion analysis (D1-D13): detecting beaconing, C2, exfiltration, incoming attacks and reconnaissance; IDS false positives"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "F Malware analysis / reverse engineering"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "A Soft skills and incident handling: incident chronology, law, record keeping, threat assessment"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "C Background information gathering and open source"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [],
@@ -391,7 +849,7 @@
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
-    "passingScore": 60,
+    "passingScore": 67,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -403,28 +861,56 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "crest-cptia",
     "name": "CPTIA",
     "fullName": "CREST Practitioner Threat Intelligence Analyst",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-threat-intelligence-analyst/",
     "domain": "threat-intel",
-    "level": 31,
-    "scoredBy": "Opus 5",
+    "level": 33,
+    "scoredBy": "Opus 5.5",
     "examFormat": "multiple-choice",
     "cost": {
-      "amount": null,
+      "amount": 275,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "CREST Practitioner-tier list price, excluding VAT/GST; booked through Pearson VUE. CREST member-company staff get a discount."
     },
     "sources": [
-      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-threat-intelligence-analyst/"
+      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-threat-intelligence-analyst/",
+      "https://www.crest-approved.org/wp-content/uploads/2022/06/CREST-Practitioner-Threat-Intelligence-Analyst-Notes-for-Candidates-.pdf",
+      "https://www.crest-approved.org/wp-content/uploads/2022/06/CREST-Practitioner-Threat-Intelligence-Analyst-Syllabus-.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 120 multiple-choice questions in 2 hours at a 60% cut."
+    "levelNote": "Score 33: assessment 30 (depth essentials base 30 (2h, 120 Q) + format 0 (short proctored paper)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Threat intelligence fundamentals: intelligence cycle, terminology, actors",
+      "Analytic models: Diamond Model, attack lifecycle, risk",
+      "Collection: sources, reliability grading, Boolean search, OPSEC",
+      "Analysis: hypotheses, facts vs assumptions, likelihood, cognitive bias",
+      "Dissemination: STIX/TAXII, need-to-know vs need-to-share",
+      "Terms of reference and intelligence gaps",
+      "Law, classification handling and ethics"
+    ],
+    "domainNote": "Threat Intel & Hunting only: every syllabus appendix is the intelligence cycle.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "A Key concepts",
+          "B Direction and review",
+          "C Data collection",
+          "D Data analysis",
+          "E Product dissemination",
+          "F Legal and ethical"
+        ]
+      }
+    ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "webapp"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": null,
@@ -441,24 +927,60 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "crest-cpsa",
     "name": "CPSA",
     "fullName": "CREST Practitioner Security Analyst",
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-security-analyst/",
     "domain": "pentest",
-    "level": 30,
-    "scoredBy": "Opus 5",
+    "level": 33,
+    "scoredBy": "Opus 5.5",
     "examFormat": "multiple-choice",
     "cost": {
-      "amount": null,
+      "amount": 275,
       "currency": "GBP",
-      "note": "CREST does not publish a single exam fee; cost varies by region and delivery partner."
+      "note": "CREST Practitioner-tier list price, excluding VAT/GST; booked through Pearson VUE. CREST member-company staff get a discount."
     },
     "sources": [
-      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-security-analyst/"
+      "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-security-analyst/",
+      "https://www.crest-approved.org/wp-content/uploads/2023/12/CREST-CPSA-Technical-Syllabus-V2.5-.pdf",
+      "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 120 multiple-choice questions in 2 hours at a 60% cut — CREST's entry paper, and the mandatory gate before CRT."
+    "levelNote": "Score 33: assessment 30 (depth essentials base 30 (broad technical survey; 2h, 120 Q) + format 0 (short proctored paper)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Core technical skills: networking, protocols, OS fundamentals",
+      "Microsoft Windows security assessment",
+      "Unix security assessment",
+      "Web technologies, web testing methodology and techniques",
+      "Network equipment and services",
+      "Databases",
+      "Background information gathering and OSINT",
+      "Cryptography",
+      "Soft skills, law and assessment management"
+    ],
+    "domainNote": "Main column Penetration Testing: seven of the ten syllabus appendices are infrastructure assessment. Also drawn in Web & API Security for appendices G, H and I (web technologies, web testing methodologies and techniques).",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "A Soft skills and assessment management",
+          "B Core technical skills",
+          "C Background information gathering and open source",
+          "D Networking equipment",
+          "E Microsoft Windows security assessment",
+          "F Unix security assessment",
+          "J Databases"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "G Web technologies",
+          "H Web testing methodologies",
+          "I Web testing techniques"
+        ]
+      }
+    ]
   }
 ]

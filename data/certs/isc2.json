@@ -1,96 +1,183 @@
 [
   {
-    "adjacentDomains": [
-      "cloud"
-    ],
+    "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 3,
     "passingScore": null,
     "prerequisites": [
-      "CISSP in good standing plus two years in the domain"
+      "CISSP in good standing plus two years in an ISSAP domain, or seven years cumulative experience in two or more ISSAP domains"
     ],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": 60
+      "ceCredits": 20
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "421 Database Administrator (Advanced)",
+        "521 Cyber Defense Infrastructure Support Specialist (Advanced)",
+        "621 Software Developer (Advanced)",
+        "651 Enterprise Architect (Advanced)",
+        "652 Security Architect (Advanced)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "isc2-issap",
     "name": "ISSAP",
-    "fullName": "ISC\u00b2 Information Systems Security Architecture Professional",
-    "vendor": "ISC\u00b2",
+    "fullName": "ISC² Information Systems Security Architecture Professional",
+    "vendor": "ISC²",
     "vendorUrl": "https://www.isc2.org/certifications/issap",
     "domain": "security-engineering",
-    "level": 57,
+    "level": 56,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 599,
       "currency": "USD",
-      "note": "Exam fee, Americas region. ISC2 also charges an annual maintenance fee. Pass mark is 700 on a 700\u20131000 scaled range, not a percentage."
+      "note": "Exam fee, Americas and other regions. ISC2 also charges an annual maintenance fee (US$135). Pass mark is 700 on a 1000-point scaled range, not a percentage."
     },
     "sources": [
-      "https://www.isc2.org/certifications/issap"
+      "https://www.isc2.org/certifications/issap",
+      "https://www.isc2.org/certifications/issap/issap-certification-exam-outline",
+      "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+      "https://www.isc2.org/policies-procedures/amfs-overview",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Raised. A CISSP concentration gated on holding CISSP plus two further years in the domain \u2014 the prerequisite chain is the real bar, not the 125-question paper. Exam-only score 55, +2 for the training."
+    "levelNote": "Formula score 60: assessment 46 (depth advanced base 44 (architecture concentration beyond CISSP) + format 2 (long: 3h+, 75+ Q)); course +4 (ISC2 official training (lecture) = depth advanced/expert x type light (video/reading/self-study) -> +4; optional (strict 0)); gating +7; proctoring +3. Adjusted to 56 by a three-reviewer expert panel (median of 55, 56, 58): Knowledge concentration; trim.",
+    "topics": [
+      "Infrastructure and system security architecture: network, cloud/hybrid, OT, shared services, monitoring (32%)",
+      "Identity and access management architecture: authentication protocols, federation, authorisation models (25%)",
+      "Security architecture modelling: frameworks (SABSA, TOGAF), reference architectures, threat modelling, design validation (22%)",
+      "Governance, risk and compliance: requirements, architecting for auditability and risk treatment (21%)"
+    ],
+    "domainNote": "Security Engineering only: all four domains are security architecture (infrastructure, cryptography, IAM, modelling and GRC requirements).",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Governance, risk and compliance (21%)",
+          "Security architecture modeling (22%)",
+          "Infrastructure and system security architecture, incl. cryptographic solutions (32%)",
+          "Identity and access management architecture (25%)"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 3,
     "passingScore": null,
     "prerequisites": [
-      "CISSP in good standing plus two years in the domain"
+      "CISSP in good standing plus two years in an ISSEP domain, or seven years cumulative experience in two or more ISSEP domains"
     ],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": 60
+      "ceCredits": 20
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "421 Database Administrator (Advanced)",
+        "461 Systems Security Analyst (Advanced)",
+        "521 Cyber Defense Infrastructure Support Specialist (Advanced)",
+        "611 Authorizing Official/Designated Representative (Advanced)",
+        "612 Security Control Assessor (Advanced)",
+        "622 Secure Software Assessor (Advanced)",
+        "631 Information Systems Security Developer (Advanced)",
+        "651 Enterprise Architect (Advanced)",
+        "652 Security Architect (Advanced)",
+        "802 IT Project Manager (Advanced)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "isc2-issep",
     "name": "ISSEP",
-    "fullName": "ISC\u00b2 Information Systems Security Engineering Professional",
-    "vendor": "ISC\u00b2",
+    "fullName": "ISC² Information Systems Security Engineering Professional",
+    "vendor": "ISC²",
     "vendorUrl": "https://www.isc2.org/certifications/issep",
     "domain": "security-engineering",
-    "level": 57,
+    "level": 56,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 599,
       "currency": "USD",
-      "note": "Exam fee, Americas region. ISC2 also charges an annual maintenance fee. Pass mark is 700 on a 700\u20131000 scaled range, not a percentage."
+      "note": "Exam fee, Americas and other regions. ISC2 also charges an annual maintenance fee (US$135). Pass mark is 700 on a 1000-point scaled range, not a percentage."
     },
     "sources": [
-      "https://www.isc2.org/certifications/issep"
+      "https://www.isc2.org/certifications/issep",
+      "https://www.isc2.org/certifications/issep/issep-certification-exam-outline",
+      "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+      "https://www.isc2.org/policies-procedures/amfs-overview",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Raised for the same reason as ISSAP: gated on CISSP plus two further years in security engineering. Exam-only score 55, +2 for the training."
+    "levelNote": "Formula score 60: assessment 46 (depth advanced base 44 (systems engineering concentration beyond CISSP) + format 2 (long: 3h+, 75+ Q)); course +4 (ISC2 official training (lecture) = depth advanced/expert x type light (video/reading/self-study) -> +4; optional (strict 0)); gating +7; proctoring +3. Adjusted to 56 by a three-reviewer expert panel (median of 55, 56, 58): Knowledge concentration; trim.",
+    "topics": [
+      "Systems security engineering foundations: SE processes, technical management, procurement, cost/resource analysis (24%)",
+      "Security planning and engineering: requirements, security design, functional analysis (22%)",
+      "Risk management for systems and operations (20%)",
+      "Systems security implementation, verification and validation (20%)",
+      "Secure operations, change management and disposal (14%)"
+    ],
+    "domainNote": "Security Engineering only: all five domains are systems security engineering across the system life cycle.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Systems security engineering foundations (24%)",
+          "Risk management (20%)",
+          "Security planning and engineering (22%)",
+          "Systems security implementation, verification and validation (20%)",
+          "Secure operations, change management and disposal (14%)"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Announced 15 July 2026 with a call for volunteers; a pilot exam is planned before the end of 2026 and operational availability is not expected until 2027. No acronym has been published, so the chart label is descriptive rather than invented. Provisionally scored just above ISC2's own CCSP (38) on the assumption of a comparable practitioner-level knowledge exam \u2014 a placeholder to be re-based once the exam outline exists. Status checked 2026-12-12: Still in development: ISC2 is moving to a pilot exam with about 3,000 volunteers; it becomes an operational certification only if the pilot succeeds.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 48: assessment 40 (depth intermediate base 38 (pilot, six AI domains) + format 2 (long: 3h+, 75+ Q)); course 0; gating +5; proctoring +3. Adjusted to 44 by a three-reviewer expert panel (median of 44, 44, 44): Knowledge MCQ, pilot.",
+    "topics": [
+      "AI data management, privacy and model security (19%)",
+      "Secure AI operations and incident response (19%)",
+      "Secure AI architecture, engineering and IAM (18%)",
+      "AI governance, ethics, risk and compliance (17%)",
+      "AI threats, testing and lifecycle management (17%)",
+      "AI concepts and security fundamentals (10%)"
+    ],
+    "domainNote": "AI / ML Security only: every domain of the pilot outline is about securing AI systems, including the AI-specific operations and incident response domain.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "AI concepts and security fundamentals (10%)",
+          "AI governance, ethics, risk and compliance (17%)",
+          "AI data management, privacy and model security (19%)",
+          "Secure AI architecture, engineering and IAM (18%)",
+          "AI threats, testing and lifecycle management (17%)",
+          "Secure AI operations and incident response (19%)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 3,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Four years paid experience in cybersecurity or AI (two in cybersecurity, one in two or more exam domains); an active CISSP, ISSAP, ISSEP, ISSMP, CCSP or CSSLP waives the whole requirement"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -101,37 +188,42 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "isc2-ai-security",
     "name": "ISC2 AI",
-    "fullName": "ISC2 AI Security Certification (name and acronym not yet announced)",
-    "vendor": "ISC\u00b2",
+    "fullName": "ISC2 AI Security Certification (pilot; name and acronym not yet announced)",
+    "vendor": "ISC²",
     "vendorUrl": "https://www.isc2.org/new-ai-certification",
     "domain": "ai-security",
-    "level": 42,
-    "examFormat": null,
+    "level": 44,
+    "examFormat": "multiple-choice",
     "cost": {
       "amount": null,
       "currency": "USD",
-      "note": "Unpublished; the credential is still in development."
+      "note": "Operational exam price unpublished. The pilot exam (160 multiple-choice items, 3 hours, Pearson VUE centres, from mid-December 2026) is free to selected volunteers; results follow 8-12 weeks after the pilot window. Checked 2026-12-16."
     },
     "sources": [
       "https://www.isc2.org/new-ai-certification",
+      "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/certifications/Certs/ai/EXAMS_AI_Security_Pilot_Exam_Outline.pdf",
       "https://www.isc2.org/Insights/2026/07/join-us-and-build-the-ISC2-ai-security-certification"
     ]
   },
   {
     "adjacentDomains": [
+      "appsec",
+      "ai-security",
+      "soc",
+      "forensics",
       "security-engineering"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 3,
     "passingScore": null,
     "prerequisites": [
-      "Five years IT experience including three in security and one in a CCSP domain"
+      "Five years IT experience including three in cybersecurity and one in a CCSP domain; a degree or CCSK can substitute one year"
     ],
     "renewal": {
       "required": true,
@@ -140,35 +232,112 @@
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "441 Network Operations Specialist (Advanced)",
+        "451 System Administrator (Advanced)",
+        "461 Systems Security Analyst (Intermediate)",
+        "531 Cyber Defense Incident Responder (Intermediate)",
+        "611 Authorizing Official/Designated Representative (Intermediate)",
+        "631 Information Systems Security Developer (Intermediate)",
+        "641 Systems Requirements Planner (Intermediate)",
+        "651 Enterprise Architect (Intermediate)",
+        "652 Security Architect (Intermediate)",
+        "671 System Testing and Evaluation Specialist (Advanced)",
+        "722 Information Systems Security Manager (Intermediate)",
+        "751 Cyber Workforce Developer and Manager (Advanced)",
+        "752 Cyber Policy and Strategy Planner (Advanced)",
+        "802 IT Project Manager (Advanced)",
+        "805 IT Program Auditor (Advanced)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "isc2-ccsp",
     "name": "CCSP",
-    "fullName": "ISC\u00b2 Certified Cloud Security Professional",
-    "vendor": "ISC\u00b2",
+    "fullName": "ISC² Certified Cloud Security Professional",
+    "vendor": "ISC²",
     "vendorUrl": "https://www.isc2.org/certifications/ccsp",
     "domain": "cloud",
-    "level": 38,
+    "level": 50,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 599,
       "currency": "USD",
-      "note": "Exam fee, Americas region. ISC2 also charges an annual maintenance fee. Pass mark is 700 on a 700\u20131000 scaled range, not a percentage."
+      "note": "Exam fee, Americas and other regions. ISC2 also charges an annual maintenance fee (US$135). Pass mark is 700 on a 1000-point scaled range, not a percentage."
     },
     "sources": [
-      "https://www.isc2.org/certifications/ccsp"
+      "https://www.isc2.org/certifications/ccsp",
+      "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
+      "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+      "https://www.isc2.org/policies-procedures/amfs-overview",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. A broad professional paper; the experience requirement is credited separately."
+    "levelNote": "Formula score 52: assessment 41 (depth intermediate base 39 (cloud professional) + format 2 (long: 3h+, 75+ Q)); course +3 (ISC2 official training (lecture) = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); gating +5; proctoring +3. Adjusted to 50 by a three-reviewer expert panel (median of 50, 50, 52): Knowledge MCQ.",
+    "topics": [
+      "Cloud data security: lifecycle, encryption, key and secrets management, DLP (20%)",
+      "Cloud concepts, architecture and design (17%)",
+      "Cloud platform and infrastructure security (17%)",
+      "Cloud security operations (17%)",
+      "Cloud application security (16%)",
+      "Legal, risk and compliance (13%)"
+    ],
+    "domainNote": "Main column Cloud & Container Security: five of the six domains are cloud architecture, data, platform and operations security. Also drawn in Secure Dev & DevSecOps for the Cloud application security objectives on the secure SDLC and software assurance (4.1-4.5), in AI / ML Security for 1.6 (AI/ML for cloud threat detection and SOAR) and 2.9 (protecting AI/ML data sets and models), in SOC for 5.6 Manage security operations, in Digital Forensics for 5.4 Support digital forensics, and in Security Engineering & Arch for 4.7 (designing IAM solutions).",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud concepts, architecture and design (17%, objective 1.6 excepted)",
+          "Cloud data security (20%, objective 2.9 excepted)",
+          "Cloud platform and infrastructure security (17%)",
+          "4.6 Comprehend and apply the specifics of cloud application architecture",
+          "Cloud security operations (17%, objectives 5.4 and 5.6 excepted)",
+          "Legal, risk and compliance (13%)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "4.1-4.5 Cloud application security: application security awareness, secure SDLC process and application, cloud software assurance and validation, verified secure software"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "1.6 Comprehend AI/ML: cloud threat detection and analysis, data source validation, SOAR",
+          "2.9 Comprehend data protection of AI and ML data: data set and model privacy and security"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "5.6 Manage security operations: SOC, monitoring of security controls, log capture and analysis (SIEM)"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "5.4 Support digital forensics: forensic data collection, evidence management, preserving digital evidence"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "4.7 Design appropriate identity and access management (IAM) solutions"
+        ]
+      }
+    ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "soc",
+      "incident-response"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 3,
     "passingScore": null,
     "prerequisites": [
       "Four years of software development lifecycle experience"
@@ -180,37 +349,90 @@
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "621 Software Developer (Intermediate)",
+        "622 Secure Software Assessor (Intermediate)",
+        "632 Systems Developer (Intermediate)",
+        "651 Enterprise Architect (Intermediate)",
+        "652 Security Architect (Intermediate)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "isc2-csslp",
     "name": "CSSLP",
-    "fullName": "ISC\u00b2 Certified Secure Software Lifecycle Professional",
-    "vendor": "ISC\u00b2",
+    "fullName": "ISC² Certified Secure Software Lifecycle Professional",
+    "vendor": "ISC²",
     "vendorUrl": "https://www.isc2.org/certifications/csslp",
     "domain": "appsec",
-    "level": 36,
+    "level": 50,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 599,
       "currency": "USD",
-      "note": "Exam fee, Americas region. ISC2 also charges an annual maintenance fee. Pass mark is 700 on a 700\u20131000 scaled range, not a percentage."
+      "note": "Exam fee, Americas and other regions. ISC2 also charges an annual maintenance fee (US$135). Pass mark is 700 on a 1000-point scaled range, not a percentage."
     },
     "sources": [
-      "https://www.isc2.org/certifications/csslp"
+      "https://www.isc2.org/certifications/csslp",
+      "https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline",
+      "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+      "https://www.isc2.org/policies-procedures/amfs-overview",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. A broad professional paper; the experience requirement is credited separately."
+    "levelNote": "Formula score 52: assessment 41 (depth intermediate base 39 (secure SDLC) + format 2 (long: 3h+, 75+ Q)); course +3 (ISC2 official training (lecture) = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); gating +5; proctoring +3. Adjusted to 50 by a three-reviewer expert panel (median of 48, 50, 52): Knowledge MCQ.",
+    "topics": [
+      "Secure software architecture and design, threat modelling (15%)",
+      "Secure software implementation and code analysis (14%)",
+      "Secure software testing (14%)",
+      "Secure software requirements (13%)",
+      "Secure software concepts (12%)",
+      "Secure software lifecycle management (11%)",
+      "Secure deployment, operations and maintenance (11%)",
+      "Secure software supply chain (10%)"
+    ],
+    "domainNote": "Main column Secure Dev & DevSecOps: all eight domains are the secure software life cycle. Also drawn, lightly, in SOC for objective 7.7 (perform information security continuous monitoring) and in Incident Response for objective 7.8 (execute the incident response plan), both in the deployment and operations domain. Each is one of thirteen objectives in an 11% domain.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Secure software concepts (12%)",
+          "Secure software lifecycle management (11%)",
+          "Secure software requirements (13%)",
+          "Secure software architecture and design (15%)",
+          "Secure software implementation (14%)",
+          "Secure software testing (14%)",
+          "Secure software deployment, operations, maintenance (11%, objectives 7.7 and 7.8 excepted)",
+          "Secure software supply chain (10%)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "7.7 Perform information security continuous monitoring"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "7.8 Execute the incident response plan"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
-      "soc"
+      "soc",
+      "incident-response",
+      "forensics",
+      "cloud",
+      "ot-ics-iot"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 2,
     "passingScore": null,
     "prerequisites": [
       "One year of paid work experience in an SSCP domain"
@@ -222,38 +444,114 @@
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "411 Technical Support Specialist (Advanced)",
+        "421 Database Administrator (Intermediate)",
+        "422 Data Analyst (Intermediate)",
+        "431 Knowledge Manager (Intermediate)",
+        "441 Network Operations Specialist (Intermediate)",
+        "451 System Administrator (Intermediate)",
+        "461 Systems Security Analyst (Basic)",
+        "521 Cyber Defense Infrastructure Support Specialist (Intermediate)",
+        "631 Information Systems Security Developer (Basic)",
+        "632 Systems Developer (Advanced)",
+        "641 Systems Requirements Planner (Intermediate)",
+        "671 System Testing and Evaluation Specialist (Intermediate)",
+        "722 Information Systems Security Manager (Intermediate)",
+        "805 IT Program Auditor (Intermediate)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "isc2-sscp",
     "name": "SSCP",
-    "fullName": "ISC\u00b2 Systems Security Certified Practitioner",
-    "vendor": "ISC\u00b2",
+    "fullName": "ISC² Systems Security Certified Practitioner",
+    "vendor": "ISC²",
     "vendorUrl": "https://www.isc2.org/certifications/sscp",
     "domain": "security-engineering",
-    "level": 31,
+    "level": 38,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 249,
       "currency": "USD",
-      "note": "Exam fee, Americas region. ISC2 also charges an annual maintenance fee. Pass mark is 700 on a 700\u20131000 scaled range, not a percentage."
+      "note": "Exam fee, Americas and other regions. ISC2 also charges an annual maintenance fee (US$135). Pass mark is 700 on a 1000-point scaled range, not a percentage."
     },
     "sources": [
-      "https://www.isc2.org/certifications/sscp"
+      "https://www.isc2.org/certifications/sscp",
+      "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline",
+      "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+      "https://www.isc2.org/policies-procedures/amfs-overview",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. A professional paper; the experience requirement is credited separately."
+    "levelNote": "Score 38: assessment 31 (depth essentials base 31 (practitioner survey) + format 0 (short proctored paper)); course +2 (ISC2 official training (lecture) = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Security concepts and practices (16%)",
+      "Network and communications security (16%)",
+      "Access controls (15%)",
+      "Risk identification, monitoring and analysis (15%)",
+      "Systems and application security (15%)",
+      "Incident response and recovery (14%)",
+      "Cryptography (9%)"
+    ],
+    "domainNote": "Main column Security Engineering: access control, network, systems, cryptography and security controls are most of the outline. Also drawn in SOC for 3.4 and 3.5 (operating security monitoring platforms and analysing the results), in Incident Response for 4.1 (incident response lifecycle), in Digital Forensics for 4.2 (forensic investigations), in Cloud & Container Security for 7.4 (configure cloud security) and in OT / ICS / IoT for 6.7 (secure and monitor IoT). Objective 7.1 (malicious code and activity) is malware awareness and countermeasures, not malware analysis, so Malware Analysis & RE is not drawn.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Security concepts and practices (16%)",
+          "Access controls (15%)",
+          "3.1-3.3 Risk management, legal and regulatory concerns, security assessments and vulnerability management",
+          "Cryptography (9%)",
+          "Network and communications security (16%, objective 6.7 excepted)",
+          "Systems and application security (15%, objective 7.4 excepted)",
+          "4.3 Business continuity and disaster recovery plans"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "3.4 Operate and monitor security platforms: log management, SIEM, continuous monitoring",
+          "3.5 Analyze monitoring results"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "4.1 Understand and support the incident response lifecycle"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "4.2 Understand and support forensic investigations: evidence handling, chain of custody"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "7.4 Understand and configure cloud security"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "6.7 Secure and monitor Internet of Things (IoT)"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
       "soc",
-      "incident-response"
+      "incident-response",
+      "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 2,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -263,26 +561,76 @@
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "511 Cyber Defense Analyst (Basic)",
+        "521 Cyber Defense Infrastructure Support Specialist (Basic)",
+        "531 Cyber Defense Incident Responder (Basic)",
+        "631 Information Systems Security Developer (Basic)",
+        "722 Information Systems Security Manager (Basic)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "isc2-cc",
     "name": "CC",
-    "fullName": "ISC\u00b2 Certified in Cybersecurity",
-    "vendor": "ISC\u00b2",
+    "fullName": "ISC² Certified in Cybersecurity",
+    "vendor": "ISC²",
     "vendorUrl": "https://www.isc2.org/certifications/cc",
     "domain": "security-engineering",
-    "level": 20,
+    "level": 24,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 199,
       "currency": "USD",
-      "note": "Exam fee, Americas region. ISC2 also charges an annual maintenance fee. Pass mark is 700 on a 700\u20131000 scaled range, not a percentage."
+      "note": "Exam fee, Americas and other regions. CC-only holders pay a US$50 annual maintenance fee. Pass mark is 700 on a 1000-point scaled range, not a percentage."
     },
     "sources": [
-      "https://www.isc2.org/certifications/cc"
+      "https://www.isc2.org/certifications/cc",
+      "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "https://www.isc2.org/insights/2026/08/inside-the-updated-isc2-cc-exam",
+      "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+      "https://www.isc2.org/policies-procedures/amfs-overview",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. An entry paper."
+    "levelNote": "Score 24: assessment 20 (depth fundamentals base 20 (entry) + format 0 (short proctored paper)); course +1 (ISC2 free course = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Security principles (24%)",
+      "Networking and cloud security concepts (21.3%)",
+      "Identity and access management concepts (20%)",
+      "Security governance (17.3%)",
+      "Security operations and incident response (17.3%)"
+    ],
+    "domainNote": "Main column Security Engineering: security principles, governance, IAM and network security architecture are most of the outline. Also drawn in SOC for 5.2 (logging, monitoring and event triage), in Incident Response for 5.3 (incident response) and in Cloud & Container Security for 4.3 (cloud security).",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Security principles (24%)",
+          "Security governance (17.3%)",
+          "Identity and access management concepts (20%)",
+          "4.1-4.2 Network security and network security architecture",
+          "5.1 Data security; 5.4 Asset protection; 5.5 Security testing"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "5.2 Understand security operations: logging and monitoring, security event triage"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "5.3 Understand incident response"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "4.3 Understand cloud security"
+        ]
+      }
+    ]
   }
 ]

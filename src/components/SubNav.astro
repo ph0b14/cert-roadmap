@@ -1,0 +1,36 @@
+---
+/** The roadmap's own views. Sits under the blog-wide header on every page of this site. */
+interface Props {
+  current?: 'roadmap' | 'table' | 'compare' | 'changes' | 'method'
+}
+const { current } = Astro.props
+const ITEMS = [
+  { id: 'roadmap', label: 'Roadmap', href: '/' },
+  { id: 'table', label: 'Table', href: '/table/' },
+  { id: 'compare', label: 'Compare', href: '/compare/' },
+  { id: 'changes', label: 'What changed', href: '/changes/' },
+  { id: 'method', label: 'How scoring works', href: '/method/' },
+]
+---
+
+<nav aria-label="Roadmap views" class="mx-auto max-w-[1600px] px-3 pt-3 sm:px-4">
+  <ul class="flex flex-wrap gap-1.5 text-xs">
+    {
+      ITEMS.map((i) => (
+        <li>
+          <a
+            href={i.href}
+            aria-current={current === i.id ? 'page' : undefined}
+            class:list={[
+              'lg-btn inline-block px-3 py-1.5',
+              current === i.id && 'font-semibold text-[var(--color-ink)]',
+            ]}
+            style={current === i.id ? 'outline: 1.5px solid var(--color-ink-faint)' : undefined}
+          >
+            {i.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

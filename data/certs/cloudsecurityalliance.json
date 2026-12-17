@@ -1,11 +1,57 @@
 [
   {
     "adjacentDomains": [
-      "security-engineering"
+      "soc",
+      "appsec",
+      "incident-response"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice, open book. 60 questions in 120 minutes, open book, 80% to pass. Knowledge-only, but the reference vendor-neutral cloud security credential. No training weight: CSA training is optional and the prep kit is free. Now on CCSK v5, based on CSA Security Guidance v5; format and price unchanged.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 30 (depth essentials base 30 (cloud guidance) + format 0 (short proctored paper)); course +2 (CSA training (lectures) = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Cloud computing concepts & architectures",
+      "Identity & access management",
+      "Security monitoring",
+      "Infrastructure & networking",
+      "Cloud workload security",
+      "Data security",
+      "Application security",
+      "Incident response & resilience",
+      "Cloud governance; risk, audit & compliance; organisation management",
+      "Related technologies & strategies (Zero Trust, AI)"
+    ],
+    "domainNote": "Main column Cloud & Container Security: nine of the twelve CCSK v5 domains are cloud architecture, identity, infrastructure, workload and data security. Dedicated domains on security monitoring (SOC), application security (Secure Dev & DevSecOps) and incident response (Incident Response) put it in those columns too. Zero Trust and AI are covered only inside 'Related technologies and strategies', so neither is drawn.",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud computing concepts and architectures",
+          "Identity and access management",
+          "Infrastructure and networking",
+          "Cloud workload security",
+          "Data security",
+          "Cloud governance; risk, audit and compliance; organization management"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Security monitoring"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Application security"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident response and resilience"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
@@ -21,14 +67,14 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "csa-ccsk",
     "name": "CCSK",
     "fullName": "Certificate of Cloud Security Knowledge",
     "vendor": "Cloud Security Alliance",
     "vendorUrl": "https://cloudsecurityalliance.org/education/ccsk",
     "domain": "cloud",
-    "level": 33,
+    "level": 28,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 445,
@@ -40,12 +86,33 @@
     ]
   },
   {
-    "adjacentDomains": [
-      "cloud"
-    ],
+    "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice, open book. 60 questions in 120 minutes, open book, 80% to pass. Narrower in scope than CCSK \u2014 zero trust architecture specifically. No training weight: the prep kit is free and no course is required.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 24: assessment 26 (depth essentials lower base 26 (zero trust concepts) + format 0 (short proctored paper)); course +2 (CSA training (lectures) = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Zero trust architecture",
+      "Software-defined perimeter",
+      "Zero trust foundational concepts",
+      "Zero trust implementation",
+      "Zero trust strategy",
+      "Zero trust planning",
+      "NIST & CISA best practices"
+    ],
+    "domainNote": "Main column Security Engineering & Arch: every published topic is Zero Trust architecture, strategy and implementation. None is dedicated to cloud, so Cloud is no longer drawn.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Zero trust architecture",
+          "Software-defined perimeter",
+          "Zero trust foundational concepts",
+          "Zero trust strategy and planning",
+          "Zero trust implementation",
+          "NIST and CISA best practices"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
@@ -61,14 +128,14 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "csa-cczt",
     "name": "CCZT",
     "fullName": "Certificate of Competence in Zero Trust",
     "vendor": "Cloud Security Alliance",
     "vendorUrl": "https://cloudsecurityalliance.org/education/cczt",
     "domain": "security-engineering",
-    "level": 31,
+    "level": 24,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 175,
@@ -84,7 +151,7 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
@@ -100,7 +167,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "csa-taise",
     "name": "TAISE",
     "fullName": "Trusted AI Safety Expert Certificate",
@@ -111,13 +178,44 @@
       "https://cloudsecurityalliance.org/blog/2025/10/22/introducing-taise-the-trusted-ai-safety-expert-certificate"
     ],
     "domain": "ai-security",
-    "level": 29,
+    "level": 22,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 795,
       "currency": "USD",
       "note": "Training plus exam (two attempts); no exam-only option."
     },
-    "levelNote": "Released October 2025 with Northeastern University. 60 multiple-choice questions in 120 minutes, 80% to pass, across ten modules of which about three are ethics, governance or privacy. Under CCSK (33) and CCZT (31): the same shape, on a younger syllabus with more non-technical content. Training is bundled but the exam is knowledge-only."
+    "levelNote": "Score 22: assessment 24 (depth fundamentals base 24 (AI safety survey) + format 0 (short proctored paper)); course +2 (CSA training (lectures) = depth essentials x type light (video/reading/self-study) -> +2); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "AI model lifecycle & threat taxonomy",
+      "AI security & safety",
+      "Cloud & AI security",
+      "Data security & privacy in AI systems",
+      "Generative AI architecture & design",
+      "Generative AI use cases & applications",
+      "Model governance, risk & compliance",
+      "Ethics, transparency & explainability",
+      "Introduction to AI",
+      "Continuous learning & adaptation"
+    ],
+    "domainNote": "Main column AI / ML Security: nine of the ten equally weighted modules are AI security, safety, governance and architecture. The 'Cloud and AI security' module is dedicated to cloud security for AI workloads, so it also appears in Cloud & Container Security.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "AI model lifecycle and threat taxonomy",
+          "Introduction to AI security and safety",
+          "Data security and privacy in AI systems",
+          "Generative AI architecture and design",
+          "Model governance, risk management and compliance"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud and AI security"
+        ]
+      }
+    ]
   }
 ]

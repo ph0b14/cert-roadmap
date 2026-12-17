@@ -81,6 +81,24 @@ for (const file of files) {
     if (cert.sources.length === 0) {
       warnings.push(`${file} [${cert.id}]: no sources cited`)
     }
+    // Every column a cert is drawn in must cite the objectives that put it
+    // there, and every cited column must be drawn. Without this, coverage is
+    // a guess again, which is how GX-IH lost its web objective.
+    if (cert.coverage.length) {
+      const drawnCols = new Set([cert.domain, ...cert.adjacentDomains])
+      const cited = new Set(cert.coverage.map((x) => x.domain))
+      for (const d of drawnCols)
+        if (!cited.has(d)) errors.push(`${file} [${cert.id}]: drawn in ${d} but coverage cites no objective for it`)
+      for (const d of cited)
+        if (!drawnCols.has(d)) errors.push(`${file} [${cert.id}]: coverage cites ${d} but the cert is not drawn there`)
+    } else if (cert.status === 'active' && cert.span !== 'full') {
+      warnings.push(`${file} [${cert.id}]: no coverage evidence for its columns`)
+    }
+    // The column is argued from what the exam tests; without topics there is
+    // nothing to argue it from, which is how name-based placement crept in.
+    if (cert.status === 'active' && cert.topics.length === 0) {
+      warnings.push(`${file} [${cert.id}]: no exam topics, so the domain placement is unsupported`)
+    }
     const age = Date.now() - Date.parse(cert.lastVerified)
     if (Number.isFinite(age) && age > 1000 * 60 * 60 * 24 * 365) {
       warnings.push(`${file} [${cert.id}]: not verified in over a year (${cert.lastVerified})`)

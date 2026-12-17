@@ -1,16 +1,49 @@
 [
   {
     "adjacentDomains": [
-      "appsec"
+      "appsec",
+      "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Unusual among platform certifications in being fully performance-based against a live Kubernetes cluster.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 64: assessment 51 (depth intermediate base 41 (LFS260) + format +10 (fully practical, single sitting <=8h (2h live clusters))); course +6 (LFS260 self-paced with labs = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); gating +4; proctoring +3. Adjusted to 63 by a three-reviewer expert panel (median of 63, 63, 66): Hard proctored hands-on; slight trim.",
+    "topics": [
+      "Minimise microservice vulnerabilities (20%)",
+      "Supply chain security (20%)",
+      "Monitoring, logging & runtime security (20%)",
+      "Cluster setup (15%)",
+      "Cluster hardening (15%)",
+      "System hardening (10%)"
+    ],
+    "domainNote": "Main column Cloud & Container Security: cluster setup, hardening and workload isolation are Kubernetes platform security. Supply chain security (20%) puts it in Secure Dev & DevSecOps, and Monitoring, logging and runtime security (20%), which asks for behavioral analytics to detect malicious activity, puts it in SOC.",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Minimize microservice vulnerabilities (20%)",
+          "Cluster setup (15%)",
+          "Cluster hardening (15%)",
+          "System hardening (10%)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Supply chain security (20%): SBOM, CI/CD, image signing, static analysis of workloads"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Monitoring, logging and runtime security (20%): behavioral analytics, threat detection, audit logs"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examFormat": "practical",
     "examHours": 2,
-    "passingScore": null,
+    "passingScore": 67,
     "prerequisites": [
       "Certified Kubernetes Administrator (CKA) in good standing"
     ],
@@ -24,27 +57,31 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "cncf-cks",
     "name": "CKS",
     "fullName": "Certified Kubernetes Security Specialist",
     "vendor": "CNCF",
-    "vendorUrl": "https://www.cncf.io/training/certification/cks/",
+    "vendorUrl": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
     "domain": "cloud",
-    "level": 55,
+    "level": 63,
     "cost": {
       "amount": 445,
       "currency": "USD",
-      "note": "Performance-based exam in a live cluster."
+      "note": "Exam with one retake; $625 with THRIVE-ONE, $645 with LFS260."
     },
     "sources": [
+      "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
+      "https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks",
       "https://www.cncf.io/training/certification/cks/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "appsec"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 1.5,
@@ -60,21 +97,50 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "cncf-kcsa",
     "name": "KCSA",
     "fullName": "Kubernetes and Cloud Native Security Associate",
     "vendor": "CNCF",
     "vendorUrl": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
     "domain": "cloud",
-    "level": 22,
+    "level": 21,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 250,
       "currency": "USD",
       "note": "Exam with one retake; $495 bundled with THRIVE-ONE."
     },
-    "levelNote": "90-minute online proctored multiple-choice exam, no prerequisites; the associate rung below CKS (55). Entry syllabus on the knowledge scale. No training weight.",
+    "levelNote": "Score 21: assessment 18 (depth fundamentals base 18 (pre-professional) + format 0 (short proctored paper)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Kubernetes cluster component security (22%)",
+      "Kubernetes security fundamentals (22%)",
+      "Kubernetes threat model (16%)",
+      "Platform security (16%)",
+      "Overview of cloud native security (14%)",
+      "Compliance & security frameworks (10%)"
+    ],
+    "domainNote": "Main column Cloud & Container Security: every domain is Kubernetes and cloud-native platform security. The published supply chain security and supply chain compliance competencies put it in Secure Dev & DevSecOps as well.",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Kubernetes cluster component security (22%)",
+          "Kubernetes security fundamentals (22%)",
+          "Kubernetes threat model (16%)",
+          "Platform security (16%)",
+          "Overview of cloud native security (14%)",
+          "Compliance and security frameworks (10%)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Platform security: supply chain security",
+          "Compliance and security frameworks: supply chain compliance"
+        ]
+      }
+    ],
     "sources": [
       "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/"
     ]

@@ -1,19 +1,48 @@
 [
   {
     "adjacentDomains": [
-      "soc"
+      "threat-intel"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "ATT&CK-mapped assessment combining knowledge and hands-on work. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: MAD20 courses are self-paced with labs. Exam-only score 50, +5 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 37: assessment 36 (depth intermediate (light courses) base 36 (MAD20 Intermediate, 21 CPE) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Adversary emulation fundamentals",
+      "TTP research from threat intelligence",
+      "Emulation planning (CTID emulation library)",
+      "TTP implementation",
+      "Execution and reporting to improve defences",
+      "ATT&CK fundamentals"
+    ],
+    "domainNote": "Main column Penetration Testing: four of the six badges are planning, implementing and executing adversary emulation. Also drawn in Threat Intel for the TTP research badge (selecting an adversary and building a TTP outline from intelligence) and ATT&CK fundamentals.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Adversary emulation fundamentals",
+          "Planning",
+          "TTP implementation",
+          "Execution"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "TTP research: researching adversary TTPs from threat intelligence",
+          "ATT&CK fundamentals"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": null,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Six MAD20 badges, each with its own assessment (incl. ATT&CK Fundamentals)"
+    ],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 1,
       "ceCredits": null
     },
     "accreditation": {
@@ -21,22 +50,232 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "mad20-adem",
     "name": "MAD ADEM",
     "fullName": "MAD20 ATT&CK Adversary Emulation",
     "vendor": "MAD20",
     "vendorUrl": "https://mad20.com/adversary-emulation-methodology",
     "domain": "pentest",
-    "level": 55,
-    "examFormat": "hybrid",
+    "level": 37,
+    "examFormat": "multiple-choice",
     "cost": {
-      "amount": null,
+      "amount": 579,
       "currency": "USD",
-      "note": "Sold through a MAD20 subscription."
+      "note": "Basic annual subscription (all learning tracks and the right to earn every MAD20 certification). Credentials stay active only with a subscription or the $129/year maintenance fee."
     },
     "sources": [
-      "https://mad20.com/adversary-emulation-methodology"
+      "https://mad20.com/adversary-emulation-methodology",
+      "https://mad20.com/faqs",
+      "https://mad20.com/individuals"
+    ]
+  },
+  {
+    "adjacentDomains": [
+      "soc"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 36: assessment 35 (depth intermediate (light) base 35 (9 CPE) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "TTP-based threat hunting fundamentals",
+      "Developing hunting hypotheses",
+      "Data collection requirements",
+      "Addressing data collection gaps",
+      "Tuning analytics (detection engineering)",
+      "ATT&CK fundamentals"
+    ],
+    "domainNote": "Moved from SOC: four of the six badges teach MITRE's hypothesis-driven, TTP-based hunting methodology. Main column Threat Intel & Hunting; also drawn in SOC for the Addressing data collection gaps and Tuning analytics badges, which are telemetry and detection engineering.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat hunting fundamentals",
+          "Hypotheses",
+          "Data collection requirements",
+          "ATT&CK fundamentals"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Addressing data collection gaps: reconfiguring tools, deploying sensors, new data flows",
+          "Tuning analytics: detection engineering for precision and recall"
+        ]
+      }
+    ],
+    "courseCode": null,
+    "examCode": null,
+    "examHours": null,
+    "passingScore": null,
+    "prerequisites": [
+      "Six MAD20 badges, each with its own assessment (incl. ATT&CK Fundamentals)"
+    ],
+    "renewal": {
+      "required": true,
+      "years": 1,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "id": "mad20-thde",
+    "name": "MAD THDE",
+    "fullName": "MAD20 ATT&CK Threat Hunting and Detection Engineering",
+    "vendor": "MAD20",
+    "vendorUrl": "https://mad20.com/threat-hunting-and-detection-engineering",
+    "domain": "threat-intel",
+    "level": 36,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 579,
+      "currency": "USD",
+      "note": "Basic annual subscription (all learning tracks and the right to earn every MAD20 certification). Credentials stay active only with a subscription or the $129/year maintenance fee."
+    },
+    "sources": [
+      "https://mad20.com/threat-hunting-and-detection-engineering",
+      "https://mad20.com/faqs",
+      "https://mad20.com/individuals"
+    ]
+  },
+  {
+    "adjacentDomains": [],
+    "span": "none",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 37: assessment 36 (depth intermediate (light) base 36 (MAD20 Intermediate) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Mapping narrative threat reports to ATT&CK",
+      "Mapping raw data and behaviours to TTPs",
+      "Storage and analysis: Navigator layers, heatmaps, comparisons",
+      "ATT&CK-based defensive recommendations",
+      "ATT&CK fundamentals"
+    ],
+    "domainNote": "Threat Intel & Hunting only: all five badges are producing and applying ATT&CK-mapped intelligence.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "ATT&CK fundamentals",
+          "Narrative reporting: mapping finished threat reports to ATT&CK",
+          "Raw data: mapping raw data and behaviours to TTPs",
+          "Storage and analysis: Navigator layers, heatmaps, comparing groups",
+          "Defense recommendations from ATT&CK-mapped intelligence"
+        ]
+      }
+    ],
+    "courseCode": null,
+    "examCode": null,
+    "examHours": null,
+    "passingScore": null,
+    "prerequisites": [
+      "Five MAD20 badges, each with its own assessment (incl. ATT&CK Fundamentals)"
+    ],
+    "renewal": {
+      "required": true,
+      "years": 1,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "id": "mad20-cti",
+    "name": "MAD CTI",
+    "fullName": "MAD20 ATT&CK Cyber Threat Intelligence",
+    "vendor": "MAD20",
+    "vendorUrl": "https://mad20.com/cyber-threat-intelligence",
+    "domain": "threat-intel",
+    "level": 37,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 579,
+      "currency": "USD",
+      "note": "Basic annual subscription (all learning tracks and the right to earn every MAD20 certification). Credentials stay active only with a subscription or the $129/year maintenance fee."
+    },
+    "sources": [
+      "https://mad20.com/cyber-threat-intelligence",
+      "https://mad20.com/faqs",
+      "https://mad20.com/individuals"
+    ]
+  },
+  {
+    "adjacentDomains": [
+      "soc",
+      "pentest"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 37: assessment 36 (depth intermediate (light) base 36 (MAD20 Intermediate) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Purple-team planning and execution",
+      "Emulating adversary behaviour for defensive testing",
+      "Turning red and blue results into defensive recommendations",
+      "Adversary emulation, threat hunting and CTI fundamentals",
+      "ATT&CK fundamentals"
+    ],
+    "domainNote": "Moved from SOC on a badge count: of the five badges, three are Threat Intel & Hunting (ATT&CK fundamentals, Threat hunting fundamentals, CTI defense recommendations), one is SOC (Purple teaming fundamentals: using red and blue teams together to deliver detection, data-collection and analytic improvements) and one is Penetration Testing (Adversary emulation fundamentals). The purple teaming capstone keeps it in SOC as an extra column.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat hunting fundamentals",
+          "CTI defense recommendations",
+          "ATT&CK fundamentals"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Purple teaming fundamentals: preparing, executing and leveraging purple teams for defensive improvements"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Adversary emulation fundamentals"
+        ]
+      }
+    ],
+    "courseCode": null,
+    "examCode": null,
+    "examHours": null,
+    "passingScore": null,
+    "prerequisites": [
+      "Four MAD20 badges, each with its own assessment, spanning emulation, hunting and CTI"
+    ],
+    "renewal": {
+      "required": true,
+      "years": 1,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "id": "mad20-pt",
+    "name": "MAD PT",
+    "fullName": "MAD20 ATT&CK Purple Teaming",
+    "vendor": "MAD20",
+    "vendorUrl": "https://mad20.com/purple-teaming",
+    "domain": "threat-intel",
+    "level": 37,
+    "examFormat": "multiple-choice",
+    "cost": {
+      "amount": 579,
+      "currency": "USD",
+      "note": "Basic annual subscription (all learning tracks and the right to earn every MAD20 certification). Credentials stay active only with a subscription or the $129/year maintenance fee."
+    },
+    "sources": [
+      "https://mad20.com/purple-teaming",
+      "https://mad20.com/faqs",
+      "https://mad20.com/individuals"
     ]
   },
   {
@@ -44,94 +283,41 @@
       "threat-intel"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "ATT&CK-mapped assessment combining knowledge and hands-on work. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: MAD20 courses are self-paced with labs. Exam-only score 50, +5 for the training.",
-    "courseCode": null,
-    "examCode": null,
-    "examHours": null,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": false,
-      "years": null,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-08-04",
-    "id": "mad20-thde",
-    "name": "MAD THDE",
-    "fullName": "MAD20 ATT&CK Threat Hunting and Detection Engineering",
-    "vendor": "MAD20",
-    "vendorUrl": "https://mad20.com/threat-hunting-and-detection-engineering",
-    "domain": "soc",
-    "level": 55,
-    "examFormat": "hybrid",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Sold through a MAD20 subscription."
-    },
-    "sources": [
-      "https://mad20.com/threat-hunting-and-detection-engineering"
-    ]
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "ATT&CK-mapped assessment combining knowledge and hands-on work. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: MAD20 courses are self-paced with labs. Exam-only score 45, +6 for the training.",
-    "courseCode": null,
-    "examCode": null,
-    "examHours": null,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": false,
-      "years": null,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-08-04",
-    "id": "mad20-cti",
-    "name": "MAD CTI",
-    "fullName": "MAD20 ATT&CK Cyber Threat Intelligence",
-    "vendor": "MAD20",
-    "vendorUrl": "https://mad20.com/cyber-threat-intelligence",
-    "domain": "threat-intel",
-    "level": 51,
-    "examFormat": "hybrid",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Sold through a MAD20 subscription."
-    },
-    "sources": [
-      "https://mad20.com/cyber-threat-intelligence"
-    ]
-  },
-  {
-    "adjacentDomains": [
-      "pentest"
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 36: assessment 35 (depth intermediate (light) base 35 (9h course) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "SOC assessment fundamentals",
+      "Analysing SOC tools and data sources against ATT&CK",
+      "Synthesis: coverage heatmaps and defensive recommendations",
+      "ATT&CK fundamentals"
     ],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "ATT&CK-mapped assessment combining knowledge and hands-on work. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: MAD20 courses are self-paced with labs. Exam-only score 44, +6 for the training.",
+    "domainNote": "Main column SOC: three of the four badges are assessing a SOC's detection coverage against ATT&CK. Also drawn in Threat Intel for the ATT&CK fundamentals badge, the adversary-behaviour model the assessment is built on.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "SOC assessment fundamentals",
+          "Analysis: mapping SOC tools, data sources and analytics to ATT&CK",
+          "Synthesis: coverage heatmaps and prioritised recommendations"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "ATT&CK fundamentals: ATT&CK as a model of real-world adversary TTPs"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": null,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Five MAD20 badges, each with its own assessment (incl. ATT&CK Fundamentals)"
+    ],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 1,
       "ceCredits": null
     },
     "accreditation": {
@@ -139,75 +325,55 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
-    "id": "mad20-pt",
-    "name": "MAD PT",
-    "fullName": "MAD20 ATT&CK Purple Teaming",
-    "vendor": "MAD20",
-    "vendorUrl": "https://mad20.com/individuals",
-    "domain": "soc",
-    "level": 50,
-    "examFormat": "hybrid",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Sold through a MAD20 subscription."
-    },
-    "sources": [
-      "https://mad20.com/individuals"
-    ]
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Held in the Associate band. A genuine hands-on assessment and clear of every knowledge exam in its column, but a first defensive credential rather than a professional one. A SOC-focused ATT&CK assessment.",
-    "courseCode": null,
-    "examCode": null,
-    "examHours": null,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": false,
-      "years": null,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "mad20-soc",
     "name": "MAD SOC",
     "fullName": "MAD20 ATT&CK SOC Assessments",
     "vendor": "MAD20",
     "vendorUrl": "https://mad20.com/soc-assessment",
     "domain": "soc",
-    "level": 40,
-    "examFormat": "hybrid",
+    "level": 36,
+    "examFormat": "multiple-choice",
     "cost": {
-      "amount": null,
+      "amount": 579,
       "currency": "USD",
-      "note": "Sold through a MAD20 subscription."
+      "note": "Basic annual subscription (all learning tracks and the right to earn every MAD20 certification). Credentials stay active only with a subscription or the $129/year maintenance fee."
     },
     "sources": [
-      "https://mad20.com/soc-assessment"
+      "https://mad20.com/soc-assessment",
+      "https://mad20.com/faqs",
+      "https://mad20.com/individuals"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A fundamentals-level assessment. ATT&CK-mapped assessment combining knowledge and hands-on work. This body does not publish full exam specifications; level rests on format and scope. Score weights the required training: MAD20 courses are self-paced with labs.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 11: assessment 14 (depth fundamentals base 14 (ATT&CK intro) + format 0 (short proctored paper)); course +1 (MAD20 ATT&CK Fundamentals = depth beginner/foundations x type light (video/reading/self-study) -> +1); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Structure of ATT&CK: tactics, techniques, sub-techniques, procedures",
+      "Philosophy and data model of ATT&CK",
+      "ATT&CK resources and common use cases"
+    ],
+    "domainNote": "A single-course credential, moved from SOC: every course goal is about ATT&CK as a model of real-world adversary tactics, techniques and procedures, which is Threat Intel & Hunting. The line on identifying ATT&CK resources and operational use cases is general, not a SOC objective, so SOC is no longer drawn.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Introduce ATT&CK as a knowledge base and cyber adversary behavior model based on real-world observations",
+          "How the ATT&CK knowledge base documents real-world adversary TTPs",
+          "Use that understanding of adversary TTPs to address operational and strategic threats"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": null,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 1,
       "ceCredits": null
     },
     "accreditation": {
@@ -215,21 +381,23 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "mad20-fund",
     "name": "MAD FUND",
     "fullName": "MAD20 ATT&CK Fundamentals",
     "vendor": "MAD20",
-    "vendorUrl": "https://mad20.com/individuals",
-    "domain": "soc",
-    "level": 28,
-    "examFormat": "hybrid",
+    "vendorUrl": "https://mad20.com/fundamentals",
+    "domain": "threat-intel",
+    "level": 11,
+    "examFormat": "multiple-choice",
     "cost": {
-      "amount": null,
+      "amount": 579,
       "currency": "USD",
-      "note": "Sold through a MAD20 subscription."
+      "note": "Basic annual subscription (all learning tracks and the right to earn every MAD20 certification). Credentials stay active only with a subscription or the $129/year maintenance fee."
     },
     "sources": [
+      "https://mad20.com/fundamentals",
+      "https://mad20.com/faqs",
       "https://mad20.com/individuals"
     ]
   }

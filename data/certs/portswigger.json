@@ -8,19 +8,42 @@
     "domain": "webapp",
     "adjacentDomains": [],
     "span": "none",
-    "level": 65,
-    "scoredBy": "Opus 5",
-    "levelNote": "Four-hour proctored practical against two applications, each needing a foothold, privilege escalation to admin and data exfiltration — all six stages must be completed to pass, which is an unusually unforgiving bar for a short exam. Tool-coupled rather than vendor-neutral: it requires a Burp Suite Professional licence, though what it tests is web security skill rather than product administration. Score weights the required training as well as the exam: the Web Security Academy is free, self-paced and very large, comparable in substance to an intermediate course. Exam-only score 58, +7 for the training.",
+    "level": 67,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 68: assessment 57 (depth advanced base 46 (expert-level Academy labs) + format +11 (fully practical, single sitting <=8h (4h, 6 stages))); course +8 (PortSwigger Web Security Academy (free, self-paced, up to Expert labs) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring +3. Adjusted to 67 by a three-reviewer expert panel (median of 67, 67, 70): Small trim; below CWEE.",
+    "topics": [
+      "Stage 1, user access: authentication flaws, username enumeration, XSS session theft",
+      "Stage 2, admin access: access-control flaws, privilege escalation, CSRF, OAuth and JWT attacks",
+      "Stage 3, server file read: SSRF, XXE, SSTI, OS command injection, insecure deserialization, path traversal",
+      "SQL injection (including blind and out-of-band)",
+      "HTTP request smuggling, web cache poisoning and Host header attacks",
+      "Bypassing filters with encoding and obfuscation",
+      "Targeted scanning with Burp Scanner and Burp Suite workflow"
+    ],
+    "domainNote": "Web & API Security only: the exam is three stages of web application exploitation.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Stage 1: gain user access",
+          "Stage 2: escalate to administrator",
+          "Stage 3: read a file from the server",
+          "SQL injection, XSS, CSRF, SSRF, XXE, SSTI, deserialization",
+          "HTTP request smuggling, web cache poisoning, Host header attacks",
+          "Authentication, access control, OAuth and JWT attacks"
+        ]
+      }
+    ],
     "cost": {
       "amount": 99,
       "currency": "USD",
-      "note": "Per attempt. A Burp Suite Professional subscription is required to sit it, which is a separate annual cost."
+      "note": "Per attempt; also priced in GBP and EUR. Purchases do not expire. Requires an active Burp Suite Professional licence ($499/year) at the time of the exam."
     },
     "courseCode": null,
     "examCode": null,
     "examFormat": "practical",
     "examHours": 4,
-    "passingScore": 100,
+    "passingScore": null,
     "prerequisites": [
       "Active Burp Suite Professional subscription"
     ],
@@ -34,9 +57,14 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://portswigger.net/web-security/certification"
+      "https://portswigger.net/web-security/certification",
+      "https://portswigger.net/web-security/certification/how-it-works",
+      "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "https://portswigger.net/web-security/certification/how-to-prepare",
+      "https://portswigger.net/burp/pro"
     ]
   }
 ]

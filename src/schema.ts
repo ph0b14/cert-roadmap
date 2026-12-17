@@ -32,7 +32,7 @@ export const certSchema = z
     vendor: z.string().min(1),
     vendorUrl: z.string().url().nullable(),
     domain: domainId,
-    adjacentDomains: z.array(domainId).max(2).default([]),
+    adjacentDomains: z.array(domainId).max(12).default([]),
     /**
      * How wide the chart draws this credential.
      *
@@ -62,6 +62,27 @@ export const certSchema = z
      * will "correct" a deliberate exception straight back out again.
      */
     levelNote: z.string().nullable().default(null),
+    /**
+     * What the exam actually tests, read off the body's published objectives
+     * or exam guide — not inferred from the credential's name. Short phrases,
+     * most heavily weighted first. This is the evidence `domain` is argued from.
+     */
+    topics: z.array(z.string().min(1)).max(10).default([]),
+    /**
+     * Why the cert sits in its column when the name suggests another, e.g. an
+     * "incident handler" exam that is mostly attacker techniques.
+     */
+    domainNote: z.string().nullable().default(null),
+    /**
+     * The evidence for every column the cert is drawn in: for its `domain` and
+     * each of its `adjacentDomains`, the published exam objectives that test
+     * that discipline, named as the body names them. A column is covered when
+     * at least one objective is dedicated to it; a passing mention inside an
+     * objective about something else does not count.
+     */
+    coverage: z
+      .array(z.object({ domain: domainId, objectives: z.array(z.string().min(1)).min(1) }))
+      .default([]),
     cost: costSchema,
     /**
      * The training course, where the body sells one: SANS SEC504, OffSec

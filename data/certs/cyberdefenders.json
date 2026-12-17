@@ -1,21 +1,20 @@
 [
   {
     "adjacentDomains": [
-      "incident-response",
-      "threat-intel"
+      "forensics"
     ],
-    "span": "adjacent",
-    "scoredBy": "Opus 5",
+    "span": "none",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [
-      "One year of SOC or security analyst experience recommended"
+      "1+ years' cybersecurity or IT experience recommended"
     ],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 4,
       "ceCredits": null
     },
     "accreditation": {
@@ -23,42 +22,71 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "cd-ccdl2",
     "name": "CCDL2",
     "fullName": "Certified CyberDefender Level 2",
     "vendor": "CyberDefenders",
     "vendorUrl": "https://cyberdefenders.org/certifications/certified-cyberdefender-level2/",
-    "domain": "forensics",
-    "level": 70,
+    "domain": "threat-intel",
+    "level": 56,
     "examFormat": "practical",
     "cost": {
-      "amount": 849,
+      "amount": 1700,
       "currency": "USD",
-      "note": "Exam-only path; $1,199 with the course. Renamed from CCD in March 2026."
+      "note": "Training, certification labs, CyberRange labs and two exam attempts, 4 months access. An exam-only option exists; its price is not shown publicly."
     },
     "sources": [
-      "https://cyberdefenders.org/certifications/certified-cyberdefender-level2/"
+      "https://cyberdefenders.org/certifications/certified-cyberdefender-level2/",
+      "https://help.cyberdefenders.org/en/articles/18537223-ccdl2-exam-outline",
+      "https://help.cyberdefenders.org/en/articles/8926108-ccdl2-exam-format-and-domains",
+      "https://help.cyberdefenders.org/en/articles/8922969-ccdl2-training-overview",
+      "https://cyberdefenders.org/pricing/"
     ],
-    "levelNote": "Score weights the required training as well as the exam: the CCDL2 course, described by CyberDefenders as intermediate, 8 modules. Exam-only score 65, +5 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 56: assessment 53 (depth intermediate base 40 (CyberDefenders Intermediate) + format +13 (48h unpausable lab)); course +6 (CyberDefenders CCDL2 Intermediate course, 25+ labs = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Threat hunting in Elastic SIEM with KQL (51.7%)",
+      "Disk forensics: Windows artefacts and execution evidence (16.7%)",
+      "Network forensics: PCAP, NetFlow, C2 and exfiltration (16.7%)",
+      "Memory forensics with Volatility (15.0%)",
+      "Persistence, credential theft and lateral-movement investigation",
+      "Evidence collection and triage imaging"
+    ],
+    "domainNote": "Threat Intel & Hunting: CyberDefenders' exam outline weights 'Threat Hunting' at 51.67%, the largest domain. Digital Forensics is drawn for Disk, Network and Memory Forensics (48.33% together). Incident Response was dropped in December 2026: none of the four published domains is incident handling; the compromise investigation sits inside the Threat Hunting domain. Without it the two columns are not neighbours, so the cert draws as separate cells rather than one wide one.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat Hunting in SIEM: persistence, credential theft, lateral movement (51.67%)"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Disk Forensics (16.67%)",
+          "Network Forensics (16.67%)",
+          "Memory Forensics (15.00%)"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
       "incident-response",
-      "forensics"
+      "threat-intel",
+      "forensics",
+      "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "examHours": 48,
-    "passingScore": null,
-    "prerequisites": [
-      "Windows and Linux fundamentals, command line, networking"
-    ],
+    "examHours": 6.5,
+    "passingScore": 70,
+    "prerequisites": [],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 4,
       "ceCredits": null
     },
     "accreditation": {
@@ -66,7 +94,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "cd-ccdl1",
     "name": "CCDL1",
     "fullName": "Certified CyberDefender Level 1",
@@ -74,15 +102,70 @@
     "vendorUrl": "https://cyberdefenders.org/certifications/certified-cyberdefender-level1/",
     "domain": "soc",
     "level": 44,
-    "examFormat": "practical",
+    "examFormat": "hybrid",
     "cost": {
-      "amount": null,
+      "amount": 600,
       "currency": "USD",
-      "note": "Price not published on the certification page."
+      "note": "Training, certification labs, CyberRange labs and two exam attempts, 4 months access. An exam-only option exists; its price is not shown publicly."
     },
     "sources": [
-      "https://cyberdefenders.org/certifications/certified-cyberdefender-level1/"
+      "https://cyberdefenders.org/certifications/certified-cyberdefender-level1/",
+      "https://help.cyberdefenders.org/en/articles/14880875-ccdl1-exam-outline",
+      "https://help.cyberdefenders.org/en/articles/18682458-ccdl1-exam-requirements",
+      "https://cyberdefenders.org/pricing/"
     ],
-    "levelNote": "Held in the Associate band. A genuine hands-on assessment and clear of every knowledge exam in its column, but a first defensive credential rather than a professional one. A 48-hour exam whose answers require the analysis to have been done, across six modules including DFIR and cloud forensics — the broadest of the entry defensive credentials, and the top of the band."
+    "levelNote": "Score 44: assessment 37 (depth essentials base 31 (associate; 60% practical investigations) + format 6 (majority live hands-on)); course +4 (CyberDefenders prep labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Practical investigations: 45 evidence-based questions (60%)",
+      "Tabletop SOC decision scenarios: 25 questions (40%)",
+      "Email and phishing investigation",
+      "Network traffic analysis (incl. OT/ICS traffic)",
+      "Endpoint and forensic investigation",
+      "SIEM and log analysis (Splunk SPL)",
+      "Cloud and identity investigation (Azure sign-ins, KQL)",
+      "Detection-rule interpretation",
+      "Alert triage, enrichment, threat-intel use and escalation"
+    ],
+    "domainNote": "SOC & Detection Engineering: seven of the thirteen published tabletop and practical areas are alert triage, SIEM, email, network and detection work. Incident Response is drawn for escalation and runbooks, incident documentation and alert & incident analysis; Threat Intel & Hunting for 'Threat Intelligence Consumption'; Digital Forensics for 'Endpoint & Forensic Investigation'; Cloud & Container Security for the 'Cloud Security' area.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Alert Monitoring & Triage (tabletop)",
+          "Alert Enrichment & Context (tabletop)",
+          "Email Threat Investigation",
+          "Network Traffic Analysis",
+          "Identity & Access Investigation",
+          "SIEM & Log Analysis",
+          "Threat Detection & Defensive Controls"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Escalation & Runbook Execution (tabletop)",
+          "Incident Documentation & Communication (tabletop)",
+          "Alert & Incident Analysis: scope and sequence"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat Intelligence Consumption (tabletop)"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Endpoint & Forensic Investigation"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud Security: cloud sign-ins, SaaS and storage access, cloud control outcomes"
+        ]
+      }
+    ]
   }
 ]

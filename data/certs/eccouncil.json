@@ -7,14 +7,16 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/licensed-penetration-tester-lpt-master/",
     "domain": "pentest",
     "adjacentDomains": [
-      "exploitdev"
+      "webapp",
+      "exploitdev",
+      "ot-ics-iot"
     ],
-    "level": 73,
-    "scoredBy": "Opus 5",
+    "level": 66,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": null,
       "currency": "USD",
-      "note": "earned through CPENT exam (same exam + range bundle $999); awarded automatically to candidates scoring 90%+ on the CPENT 24-hour practical exam; no separate purchase"
+      "note": "No separate purchase: awarded automatically for scoring 90%+ on the CPENT exam (CPENT Exam + Range US$999 on the EC-Council Store, checked 2026-12-16; the store lists no LPT product). Renewed annually with a US$250 continuing-education fee."
     },
     "span": "none",
     "courseCode": null,
@@ -27,7 +29,7 @@
     ],
     "renewal": {
       "required": true,
-      "years": 3,
+      "years": 1,
       "ceCredits": null
     },
     "accreditation": {
@@ -35,12 +37,54 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/licensed-penetration-tester-lpt-master/",
-      "https://www.eccouncil.org/train-certify/certified-penetration-testing-professional-cpent/"
+      "https://cert.eccouncil.org/licensed-penetration-tester.html",
+      "https://cert.eccouncil.org/certified-penetration-testing-professional-cpent.html",
+      "https://store.eccouncil.org/product/cpent-exam-range/",
+      "https://cert.eccouncil.org/images/doc/CPENTv2-Exam-Blueprint.pdf"
     ],
-    "levelNote": "Not a separate exam. EC-Council awards LPT (Master) automatically to anyone scoring 90% or above on the same CPENT sitting, so the gap over CPENT reflects a higher cut line on one exam — real, but worth a few points, not a rank above CREST's certification exams and Zero-Point's CRTL. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. Exam-only score 68, +5 for the training."
+    "levelNote": "Formula score 68: assessment 59 (depth intermediate base 42 (CPENT) + format +17 (fully practical, 24h+ / multi-host with graded report at 90% cut (+3 for the higher cut))); course +6 (EC-Council CPENT course + iLabs (no published level: intermediate, conservative) = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3. Adjusted to 66 by a three-reviewer expert panel (median of 63, 66, 66): Portfolio above CPENT (60).",
+    "topics": [
+      "Same CPENT 24-hour exam and report, at a 90% cut",
+      "Multi-level pivoting, SSH tunnelling, filtered and hidden networks",
+      "Windows / Active Directory and Linux exploitation, privilege escalation",
+      "Web application exploitation: file upload, SQL injection, parameter manipulation",
+      "Binary exploitation",
+      "IoT penetration testing",
+      "Reporting (mandatory report approval)"
+    ],
+    "domainNote": "Not a separate exam: LPT (Master) is the CPENT exam passed at 90% or above, so it is drawn in the same columns. Main column Penetration Testing: five of the eight CPENT v2 blueprint domains (64%) are network, Active Directory and perimeter testing, reconnaissance and reporting. Also drawn in Web & API Security for Web application and API penetration testing (14%), in Exploit Dev & Vuln Research for Reverse engineering and binary exploitation (11%), and in OT / ICS / IoT for IoT penetration testing (11%).",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Penetration testing methodologies, scoping and engagement (13%)",
+          "Information gathering and attack surface mapping, incl. social engineering testing (13%)",
+          "Endpoint exploitation, privilege escalation and lateral movement: Windows, Active Directory, Linux, pivoting (13%)",
+          "Perimeter defense evasion: firewalls, IDS, routers, switches (12%)",
+          "Reporting and post-testing actions (13%)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application and API penetration testing (14%)"
+        ]
+      },
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Reverse engineering and binary exploitation: Linux and Windows binaries, buffer overflows, fuzzing (11%)"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "IoT penetration testing: firmware, IoT software, IoT networks and protocols (11%)"
+        ]
+      }
+    ]
   },
   {
     "id": "cpent",
@@ -49,13 +93,17 @@
     "vendor": "EC-Council",
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-penetration-testing-professional-cpent/",
     "domain": "pentest",
-    "adjacentDomains": [],
-    "level": 69,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [
+      "webapp",
+      "exploitdev",
+      "ot-ics-iot"
+    ],
+    "level": 62,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 999,
       "currency": "USD",
-      "note": "exam + 90-day practice range bundle from EC-Council Store; training bundles start at $1,999"
+      "note": "exam + practice range bundle from the EC-Council Store"
     },
     "span": "none",
     "courseCode": null,
@@ -63,9 +111,7 @@
     "examFormat": "practical",
     "examHours": 24,
     "passingScore": 70,
-    "prerequisites": [
-      "Two years information security experience, or CEH"
-    ],
+    "prerequisites": [],
     "renewal": {
       "required": true,
       "years": 3,
@@ -76,34 +122,82 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-penetration-testing-professional-cpent/",
+      "https://cert.eccouncil.org/certified-penetration-testing-professional-cpent.html",
+      "https://cert.eccouncil.org/images/doc/CPENTv2-Exam-Blueprint.pdf",
+      "https://cert.eccouncil.org/licensed-penetration-tester.html",
       "https://store.eccouncil.org/product/cpent-exam-range/",
-      "https://cert.eccouncil.org/accreditations.html"
+      "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf"
     ],
-    "levelNote": "A genuine 24-hour practical across five ranges with a report due within seven days, at a 70% cut. Re-based off a 24-hour exam rather than the breadth of the syllabus: it is comparable to OSCP in what it asks of a candidate on the day, and cannot outrank credentials examined over 160 hours or more. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. 40 hours of instruction and 110+ labs supports intermediate weight. Exam-only score 62, +7 for the training."
+    "levelNote": "Formula score 65: assessment 56 (depth intermediate (course level unpublished) base 42 (CPENT) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (EC-Council CPENT course + iLabs (no published level: intermediate, conservative) = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3. Adjusted to 62 by a three-reviewer expert panel (median of 60, 63, 62): Proctored 24h practical but practitioners rank it below OSCP.",
+    "topics": [
+      "Web application penetration testing (14%)",
+      "Penetration testing principles, scoping and rules of engagement (13%)",
+      "Information gathering and OSINT (13%)",
+      "Endpoint & Active Directory exploitation, Linux exploitation, pivoting and tunnelling (13%)",
+      "Reporting and post-engagement (13%)",
+      "Perimeter testing: firewalls, IDS, filtered networks (12%)",
+      "Binary analysis and exploitation, buffer overflows (11%)",
+      "IoT penetration testing: firmware, protocols (11%)"
+    ],
+    "domainNote": "Main column Penetration Testing: five of the eight v2 blueprint domains (64%) are network, Active Directory and perimeter testing, reconnaissance and reporting. Also drawn in Web & API Security for Web application and API penetration testing (14%), in Exploit Dev & Vuln Research for Reverse engineering and binary exploitation (11%), and in OT / ICS / IoT for IoT penetration testing (11%).",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Penetration testing methodologies, scoping and engagement (13%)",
+          "Information gathering and attack surface mapping, incl. social engineering testing (13%)",
+          "Endpoint exploitation, privilege escalation and lateral movement: Windows, Active Directory, Linux, pivoting (13%)",
+          "Perimeter defense evasion: firewalls, IDS, routers, switches (12%)",
+          "Reporting and post-testing actions (13%)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application and API penetration testing (14%)"
+        ]
+      },
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Reverse engineering and binary exploitation: Linux and Windows binaries, buffer overflows, fuzzing (11%)"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "IoT penetration testing: firmware, IoT software, IoT networks and protocols (11%)"
+        ]
+      }
+    ]
   },
   {
     "id": "ceh-master",
     "name": "CEH Master",
     "fullName": "Certified Ethical Hacker Master",
     "vendor": "EC-Council",
-    "vendorUrl": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh-practical/",
+    "vendorUrl": "https://www.eccouncil.org/train-certify/ceh-master/",
     "domain": "pentest",
-    "adjacentDomains": [],
-    "level": 56,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [
+      "webapp",
+      "ot-ics-iot",
+      "cloud",
+      "security-engineering"
+    ],
+    "level": 50,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": null,
       "currency": "USD",
-      "note": "no separate purchase; earned automatically when holder passes both CEH knowledge (312-50v13) and CEH Practical exams"
+      "note": "No separate purchase or exam: earned by passing both the four-hour CEH knowledge exam (VUE voucher US$1,199 on the EC-Council Store) and the six-hour CEH Practical (US$550). The store lists no CEH Master product (checked 2026-12-16)."
     },
     "span": "none",
     "courseCode": null,
     "examCode": null,
     "examFormat": "hybrid",
-    "examHours": null,
+    "examHours": 10,
     "passingScore": null,
     "prerequisites": [
       "ceh",
@@ -115,23 +209,66 @@
       "ceCredits": 120
     },
     "accreditation": {
-      "ansiIso17024": true,
-      "dod8140": [
-        "111",
-        "141",
-        "511",
-        "531",
-        "541",
-        "661"
-      ]
+      "ansiIso17024": false,
+      "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh-practical/",
-      "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
+      "https://www.eccouncil.org/train-certify/ceh-master/",
+      "https://cert.eccouncil.org/certified-ethical-hacker.html",
+      "https://cert.eccouncil.org/certified-ethical-hacker-practical.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf",
+      "https://store.eccouncil.org/?s=CEH+practical&post_type=product",
+      "https://cert.eccouncil.org/wp-content/uploads/2024/04/CEH-Exam-Blueprint-v5.pdf"
     ],
-    "levelNote": "Composite credential, awarded for holding CEH and CEH Practical. No training weight applied — that would count the same courseware twice. Tracks its components. Exam-only score 56; no training weight."
+    "levelNote": "Portfolio: awarded for holding CEH and CEH Practical. Sits above both (CEH Practical is 47). Total 50.",
+    "topics": [
+      "Union of the CEH knowledge exam and the CEH Practical; no separate assessment",
+      "Network & perimeter hacking (24-25% in both blueprints)",
+      "Reconnaissance: footprinting, scanning, enumeration (15-17%)",
+      "System hacking and malware (15%)",
+      "Web application hacking (14-15%)",
+      "Mobile, IoT & OT, wireless, cloud and cryptography (remainder)"
+    ],
+    "domainNote": "Awarded for holding CEH and CEH Practical, whose blueprints share the same nine domains, so it is drawn in the same columns as both. Main column Penetration Testing: reconnaissance, system hacking, network and perimeter hacking and wireless hacking are about two-thirds of each blueprint. Also drawn in Web & API Security for Web application hacking (web servers, web apps, SQL injection), in OT / ICS / IoT for the IoT and OT hacking sub-domain, in Cloud & Container Security for Cloud computing (5%) and in Security Engineering for Cryptography (5%). The Malware Threats sub-domain is malware awareness and countermeasures rather than malware analysis, so Malware Analysis & RE is not drawn.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Information security and ethical hacking overview (5-6%)",
+          "Reconnaissance techniques: footprinting, scanning, enumeration (15-17%)",
+          "System hacking phases: vulnerability analysis, system hacking, malware threats (15%)",
+          "Network and perimeter hacking: sniffing, social engineering, DoS, session hijacking, IDS/firewall evasion (24-25%)",
+          "Wireless network hacking (5%)",
+          "Hacking mobile platforms (part of the 10% mobile, IoT and OT domain)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application hacking: web servers, web applications, SQL injection (14-15%)"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "IoT and OT hacking (part of the 10% mobile, IoT and OT domain)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud computing: cloud concepts, containers, serverless, cloud threats, cloud hacking and cloud security (5%)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Cryptography: algorithms, PKI, email and disk encryption, cryptanalysis (5%)"
+        ]
+      }
+    ]
   },
   {
     "id": "ceh-practical",
@@ -140,9 +277,14 @@
     "vendor": "EC-Council",
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh-practical/",
     "domain": "pentest",
-    "adjacentDomains": [],
-    "level": 50,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [
+      "webapp",
+      "ot-ics-iot",
+      "cloud",
+      "security-engineering"
+    ],
+    "level": 47,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 550,
       "currency": "USD",
@@ -155,7 +297,7 @@
     "examHours": 6,
     "passingScore": null,
     "prerequisites": [
-      "ceh"
+      "Two years information security experience, or official EC-Council CEH training"
     ],
     "renewal": {
       "required": true,
@@ -165,22 +307,71 @@
     "accreditation": {
       "ansiIso17024": true,
       "dod8140": [
-        "111",
-        "141",
-        "511",
-        "531",
-        "541",
-        "661"
+        "511 Cyber Defense Analyst (Intermediate)",
+        "531 Cyber Defense Incident Responder (Intermediate)",
+        "541 Vulnerability Assessment Analyst (Intermediate)"
       ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh-practical/",
+      "https://cert.eccouncil.org/certified-ethical-hacker-practical.html",
+      "https://cert.eccouncil.org/images/doc/CEH-Practical-Exam-Blueprintv1.pdf",
       "https://store.eccouncil.org/product/ceh-practical-exam/",
-      "https://www.eccouncil.org/accreditations/"
+      "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Six hours, 20 challenges, no report. Above the short practicals, below anything demanding a written deliverable. 20 challenges in 6 hours on the Aspen range at a 70% cut, with no report. Re-based hard: at 62 it sat level with CRTO (96 hours) and above PNPT (five days plus a report), which a six-hour challenge exam cannot support. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. The 221 labs behind CEH are substantial and carry intermediate weight."
+    "levelNote": "Formula score 49: assessment 40 (depth essentials base 30 (CEH) + format +10 (fully practical, single sitting <=8h (6h iLabs))); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Adjusted to 47 by a three-reviewer expert panel (median of 46, 47, 47): Proctored but widely regarded as easy; below PNPT.",
+    "topics": [
+      "Network & perimeter hacking: sniffing, social engineering, DoS, session hijacking, evasion (25%)",
+      "Reconnaissance: footprinting, scanning, enumeration (15%)",
+      "System hacking: vulnerability analysis, system hacking, malware (15%)",
+      "Web application hacking: web servers, web apps, SQL injection (15%)",
+      "Mobile, IoT & OT hacking (10%)",
+      "Information security & ethical hacking (5%)",
+      "Wireless hacking (5%)",
+      "Cloud computing (5%)",
+      "Cryptography (5%)"
+    ],
+    "domainNote": "Main column Penetration Testing: reconnaissance, system hacking, network and perimeter hacking and wireless hacking are 65% of the practical blueprint. Also drawn in Web & API Security for Web application hacking (web servers, web apps, SQL injection), in OT / ICS / IoT for the IoT and OT hacking sub-domain, in Cloud & Container Security for Cloud computing (5%) and in Security Engineering for Cryptography (5%). The Malware Threats sub-domain is malware awareness and countermeasures rather than malware analysis, so Malware Analysis & RE is not drawn.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Information security and ethical hacking overview (5%)",
+          "Reconnaissance techniques: footprinting, scanning, enumeration (15%)",
+          "System hacking phases: vulnerability analysis, system hacking, malware threats (15%)",
+          "Network and perimeter hacking: sniffing, social engineering, DoS, session hijacking, IDS/firewall evasion (25%)",
+          "Wireless network hacking (5%)",
+          "Hacking mobile platforms (part of the 10% mobile, IoT and OT domain)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application hacking: web servers, web applications, SQL injection (15%)"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "IoT and OT hacking (part of the 10% mobile, IoT and OT domain)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud computing: cloud concepts, containers, serverless, cloud threats, cloud hacking and cloud security (5%)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Cryptography: algorithms, PKI, email and disk encryption, cryptanalysis (5%)"
+        ]
+      }
+    ]
   },
   {
     "id": "ecsa",
@@ -190,10 +381,12 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/",
     "domain": "pentest",
     "adjacentDomains": [
-      "security-engineering"
+      "webapp",
+      "ot-ics-iot",
+      "cloud"
     ],
-    "level": 48,
-    "scoredBy": "Opus 5",
+    "level": 39,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -216,11 +409,115 @@
       "dod8140": []
     },
     "status": "retired",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://ecsa-grandfathering.eccouncil.org/",
-      "https://iclass.eccouncil.org/courses/ec-council-certified-security-analyst-ecsa-v10/",
-      "https://cert.eccouncil.org/retired-certification.html"
+      "https://cert.eccouncil.org/retired-certification.html",
+      "https://ecsa-grandfathering.eccouncil.org/"
+    ],
+    "levelNote": "Score 39: assessment 32 (depth essentials (assumed) base 32 (format unpublished) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4); gating +5; proctoring 0 (unproctored or not stated); discount −2 (Proctoring neither stated nor denied: half discount). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Penetration testing methodology, scoping and engagement planning",
+      "OSINT and social engineering penetration testing",
+      "Network penetration testing: external, internal, perimeter devices",
+      "Web application penetration testing",
+      "Wireless, IoT, OT/SCADA, cloud and database penetration testing",
+      "Penetration test reporting"
+    ],
+    "domainNote": "Retired. Main column Penetration Testing: the v10 programme was network, perimeter, wireless, cloud and database penetration testing with methodology and reporting. Also drawn in Web & API Security for its web application penetration testing module, in OT / ICS / IoT for its IoT and OT/SCADA penetration testing modules, and in Cloud & Container Security for its cloud penetration testing module (attacking cloud counts for Cloud too). Security Engineering, drawn before December 2026, had no module of its own. EC-Council no longer publishes the ECSA blueprint, so the module list is taken from the v10 programme recorded in topics.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Penetration testing methodology, scoping and engagement planning",
+          "OSINT and social engineering penetration testing",
+          "Network penetration testing: external, internal, perimeter devices",
+          "Wireless and database penetration testing",
+          "Penetration test reporting"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application penetration testing"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "IoT and OT/SCADA penetration testing"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud penetration testing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wahs",
+    "name": "WAHS",
+    "fullName": "Web Application Hacking and Security (Certified Web Application Associate / Professional / Expert)",
+    "vendor": "EC-Council",
+    "vendorUrl": "https://cert.eccouncil.org/web-application-hacking-and-security.html",
+    "domain": "webapp",
+    "adjacentDomains": [],
+    "level": 43,
+    "scoredBy": "Opus 5.5",
+    "cost": {
+      "amount": 999,
+      "currency": "USD",
+      "note": "WAHS package on EC-Council iClass (video course, Break The Code challenges and the Aspen exam dashboard code): US$999, read 2026-12-16. Not listed on the EC-Council Store. Annual continuing-education fee US$80."
+    },
+    "span": "none",
+    "courseCode": null,
+    "examCode": null,
+    "examFormat": "practical",
+    "examHours": 6,
+    "passingScore": 60,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": 120
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cert.eccouncil.org/web-application-hacking-and-security.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2023/07/WAHS-Exam-Blueprint-v1.pdf",
+      "https://iclass.eccouncil.org/our-courses/web-application-hacking-and-security/",
+      "https://iclass.eccouncil.org/web-application-hacking-security/wahs-single-video-course/"
+    ],
+    "levelNote": "Formula score 45: assessment 40 (depth essentials base 30 (WAHS) + format +10 (fully practical, single sitting <=8h (6h))); course +2 (WAHS videos + challenges = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Adjusted to 43 by a three-reviewer expert panel (median of 42, 43, 45): EC-Council web practical.",
+    "topics": [
+      "Broken access control and privilege escalation (20%)",
+      "Identification and authentication failures (20%)",
+      "Cryptographic failures (16%)",
+      "Insecure design (16%)",
+      "Injection: SQL, command and code injection (12%)",
+      "Security misconfiguration (12%)",
+      "Vulnerable and outdated components (4%)"
+    ],
+    "domainNote": "Web & API Security only: all seven blueprint domains are OWASP Top 10 web application vulnerability classes, tested by attacking a web application.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Broken access control (20%)",
+          "Identification and authentication failures (20%)",
+          "Cryptographic failures (16%)",
+          "Insecure design (16%)",
+          "Injection (12%)",
+          "Security misconfiguration (12%)",
+          "Vulnerable and outdated components (4%)"
+        ]
+      }
     ]
   },
   {
@@ -230,56 +527,82 @@
     "vendor": "EC-Council",
     "vendorUrl": "https://www.eccouncil.org/ai-courses/certified-offensive-ai-security-professional-coasp/",
     "domain": "ai-security",
-    "adjacentDomains": [
-      "pentest"
-    ],
-    "level": 42,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [],
+    "level": 46,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": null,
+      "amount": 650,
       "currency": "USD",
-      "note": "training bundles start at $1,699 on-demand; standalone exam voucher price not verified from primary source"
+      "note": "RPS exam voucher from the EC-Council Store; e-courseware + labs sold separately (US$849)"
     },
     "span": "none",
     "courseCode": null,
     "examCode": null,
     "examFormat": "hybrid",
-    "examHours": null,
+    "examHours": 6,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Two years information security experience, or official EC-Council COASP training"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
       "ceCredits": null
     },
     "accreditation": {
-      "ansiIso17024": false,
+      "ansiIso17024": true,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/ai-courses/certified-offensive-ai-security-professional-coasp/",
-      "https://certificationpractice.com/exam-overviews/ec-council-certified-offensive-ai-security-professional-quick-facts"
+      "https://cert.eccouncil.org/certified-offensive-ai-security-professional.html",
+      "https://cert.eccouncil.org/images/doc/coasp-exam-blueprint-v1.pdf",
+      "https://store.eccouncil.org/product/coasp-exam-voucher-rps/",
+      "https://store.eccouncil.org/product/coasp-ecourseware-lab/",
+      "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. A hybrid assessment on a young syllabus. AI security is roughly three years old as a discipline and its credentials have not yet accumulated the depth of the established expert-tier certs. The whole column was re-rated together on that basis. EC-Council courseware with a hybrid exam; scope is broad rather than deep."
+    "levelNote": "Formula score 52: assessment 41 (depth intermediate base 38 (offensive AI practitioner; 5 of 70 hands-on) + format 3 (minority live hands-on)); course +6 (EC-Council COASP courseware + lab = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); gating +2; proctoring +3. Adjusted to 46 by a three-reviewer expert panel (median of 46, 45, 48): EC-Council; trim.",
+    "topics": [
+      "AI system attacks: output handling, agent hijacking, malicious plugins and AI supply chain (31%)",
+      "AI reconnaissance & enumeration, prompt injection (22%)",
+      "AI model & training-time attacks: data poisoning, model theft and extraction (20%)",
+      "AI governance, AI-specific testing and defensive input/output controls (16%)",
+      "Foundations: AI security and LLM internals (11%)"
+    ],
+    "domainNote": "AI / ML Security only: every blueprint domain is about attacking or defending AI systems (prompt injection, agent hijacking, AI supply chain, poisoning, model extraction). The reconnaissance and exploitation domains are offensive, but against AI targets only, with no generic network or host testing, so Penetration Testing, drawn before December 2026, has no objective of its own.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Foundations of offensive AI security; LLM and agent architectures (11%)",
+          "AI reconnaissance and threat profiling; prompt injection and context exploitation (22%)",
+          "AI system exploitation: output exploitation and memory manipulation, agent hijacking, supply chain and plugin attacks (31%)",
+          "AI model and lifecycle attacks: training-time attacks, model theft, extraction and evasion (20%)",
+          "Governance, risk and compliance; defensive engineering and mitigation for AI (16%)"
+        ]
+      }
+    ]
   },
   {
     "id": "ceh",
     "name": "CEH",
-    "fullName": "Certified Ethical Hacker v13",
+    "fullName": "Certified Ethical Hacker",
     "vendor": "EC-Council",
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
     "domain": "pentest",
     "adjacentDomains": [
+      "webapp",
+      "ot-ics-iot",
+      "cloud",
       "security-engineering"
     ],
-    "level": 37,
-    "scoredBy": "Opus 5",
+    "level": 40,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1199,
       "currency": "USD",
-      "note": "exam voucher via Pearson VUE; RPS (remote-proctored) voucher also available, pricing differs; training bundles start at $1,699"
+      "note": "Pearson VUE exam voucher from the EC-Council Store; a US$100 application fee applies to candidates without official training"
     },
     "span": "none",
     "courseCode": null,
@@ -287,7 +610,9 @@
     "examFormat": "multiple-choice",
     "examHours": 4,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Two years information security experience, or official EC-Council CEH training"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -296,23 +621,77 @@
     "accreditation": {
       "ansiIso17024": true,
       "dod8140": [
-        "111",
-        "141",
-        "511",
-        "531",
-        "541",
-        "661"
+        "441 Network Operations Specialist (Intermediate)",
+        "511 Cyber Defense Analyst (Basic)",
+        "521 Cyber Defense Infrastructure Support Specialist (Intermediate)",
+        "531 Cyber Defense Incident Responder (Intermediate)",
+        "541 Vulnerability Assessment Analyst (Basic)",
+        "661 Research & Development Specialist (Advanced)",
+        "671 System Testing and Evaluation Specialist (Intermediate)"
       ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
+      "https://cert.eccouncil.org/certified-ethical-hacker.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2024/04/CEH-Exam-Blueprint-v5.pdf",
+      "https://cert.eccouncil.org/ceh-announcement-update.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2026/12/Exam-Content-CEH-V6.pdf",
       "https://store.eccouncil.org/product/ceh-vue-exam-voucher/",
-      "https://cert.eccouncil.org/accreditations.html",
-      "https://www.eccouncil.org/accreditations/"
+      "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 125 questions in 4 hours on a broad professional syllabus, with no published fixed cut score. 125 multiple-choice questions in 4 hours. EC-Council does not publish a fixed cut score for it — their own guidance puts the range at 60–85% depending on exam form — so the assessment guarantee is weaker than a body that publishes one per exam. Re-based below PenTest+, which carries performance-based questions. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. 20 modules and 221 labs is real content and carries intermediate weight, capped at +5 because the exam is pure multiple choice."
+    "levelNote": "Formula score 43: assessment 34 (depth essentials, broad survey base 32 (CEH breadth; 4h, 125 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Adjusted to 40 by a three-reviewer expert panel (median of 38, 40, 40): Knowledge MCQ; below PenTest+.",
+    "topics": [
+      "Network & perimeter hacking: sniffing, social engineering, DoS, session hijacking, IDS/firewall evasion (24%)",
+      "Reconnaissance: footprinting, scanning, enumeration (17%)",
+      "System hacking: vulnerability analysis, system hacking, malware threats (15%)",
+      "Web application hacking: web servers, web apps, SQL injection (14%)",
+      "Mobile, IoT & OT hacking (10%)",
+      "Information security & ethical hacking overview (6%)",
+      "Wireless network hacking (5%)",
+      "Cloud computing (5%)",
+      "Cryptography (5%)"
+    ],
+    "domainNote": "Main column Penetration Testing: reconnaissance, system hacking, network and perimeter hacking and wireless hacking are about two-thirds of the live blueprint (v5). Also drawn in Web & API Security for Web application hacking (web servers, web apps, SQL injection), in OT / ICS / IoT for the IoT and OT hacking sub-domain, in Cloud & Container Security for Cloud computing (5%) and in Security Engineering for Cryptography (5%). The Malware Threats sub-domain is malware awareness and countermeasures rather than malware analysis, so Malware Analysis & RE is not drawn. Blueprint v6, live from 1 February 2027, adds a 10% AI Security and AI-Assisted Ethical Hacking domain, which will qualify the cert for AI / ML Security when the record moves to v6.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Information security and ethical hacking overview (6%)",
+          "Reconnaissance techniques: footprinting, scanning, enumeration (17%)",
+          "System hacking phases: vulnerability analysis, system hacking, malware threats (15%)",
+          "Network and perimeter hacking: sniffing, social engineering, DoS, session hijacking, IDS/firewall evasion (24%)",
+          "Wireless network hacking (5%)",
+          "Hacking mobile platforms (part of the 10% mobile, IoT and OT domain)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application hacking: web servers, web applications, SQL injection (14%)"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "IoT and OT hacking (part of the 10% mobile, IoT and OT domain)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud computing: cloud concepts, containers, serverless, cloud threats, cloud hacking and cloud security (5%)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Cryptography: algorithms, PKI, email and disk encryption, cryptanalysis (5%)"
+        ]
+      }
+    ]
   },
   {
     "id": "chfi",
@@ -322,10 +701,10 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/computer-hacking-forensic-investigator-chfi/",
     "domain": "forensics",
     "adjacentDomains": [
-      "incident-response"
+      "malware-re"
     ],
-    "level": 37,
-    "scoredBy": "Opus 5",
+    "level": 42,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 650,
       "currency": "USD",
@@ -346,19 +725,51 @@
     "accreditation": {
       "ansiIso17024": true,
       "dod8140": [
-        "211",
-        "212",
-        "221"
+        "211 Forensics Analyst (Intermediate)",
+        "212 Cyber Defense Forensics Analyst (Intermediate)",
+        "221 Cyber Crime Investigator (Intermediate)"
       ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/computer-hacking-forensic-investigator-chfi/",
+      "https://cert.eccouncil.org/computer-hacking-forensic-investigator.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2024/04/CHFI-Exam-Blueprint-v4.pdf",
       "https://store.eccouncil.org/product/chfi-ecc-exam-voucher/",
-      "https://www.eccouncil.org/accreditations/"
+      "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Four hours of multiple choice on a broad syllabus. The training bonus is capped for a pure multiple-choice exam: a deep course can lift a knowledge exam, but it remains a knowledge exam."
+    "levelNote": "Formula score 45: assessment 36 (depth essentials, upper base 34 (broad forensics survey; 4h, 150 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Adjusted to 42 by a three-reviewer expert panel (median of 40, 43, 42): EC-Council knowledge MCQ; below GCFE.",
+    "topics": [
+      "Digital forensics across OS, network, web, email, cloud, malware, mobile and IoT; anti-forensics (29%)",
+      "Digital evidence: types, acquisition, duplication, file systems (18%)",
+      "Forensic investigation procedures and methodology (17%)",
+      "Forensic science and computer crime fundamentals (15%)",
+      "Forensic tools, systems and programs (11%)",
+      "Regulations, policies, rules of evidence and ethics (10%)"
+    ],
+    "domainNote": "Main column Digital Forensics: all six blueprint domains are forensic science, evidence handling and investigation. Also drawn in Malware Analysis & RE for two sub-domains of the Digital Forensics domain: static and dynamic malware analysis in a sandbox, and analysing malware behaviour, persistence and fileless malware. Incident Response, drawn before December 2026, has no objective of its own; it appears only as context for forensic readiness.",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Forensic science (15%)",
+          "Regulations, policies and ethics (10%)",
+          "Digital evidence (18%)",
+          "Procedures and methodology (17%)",
+          "Digital forensics: anti-forensics; Windows, Linux, macOS, mobile, network, web, database, dark web, email, cloud and IoT forensics (29%, malware sub-domains excepted)",
+          "Tools, systems and programs (11%)"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Perform static and dynamic malware analysis in a sandboxed environment",
+          "Analyze malware behavior on system and network level, malware persistence and fileless malware"
+        ]
+      }
+    ]
   },
   {
     "id": "cnd",
@@ -368,10 +779,14 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-network-security-course/",
     "domain": "security-engineering",
     "adjacentDomains": [
-      "soc"
+      "soc",
+      "incident-response",
+      "cloud",
+      "threat-intel",
+      "ot-ics-iot"
     ],
     "level": 36,
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 550,
       "currency": "USD",
@@ -392,20 +807,84 @@
     "accreditation": {
       "ansiIso17024": true,
       "dod8140": [
-        "511",
-        "521",
-        "531"
+        "411 Technical Support Specialist (Intermediate)",
+        "441 Network Operations Specialist (Basic)",
+        "451 System Administrator (Basic)",
+        "461 Systems Security Analyst (Basic)",
+        "521 Cyber Defense Infrastructure Support Specialist (Basic)",
+        "631 Information Systems Security Developer (Basic)",
+        "632 Systems Developer (Basic)",
+        "641 Systems Requirements Planner (Basic)",
+        "651 Enterprise Architect (Basic)",
+        "671 System Testing and Evaluation Specialist (Basic)"
       ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-network-security-course/",
+      "https://cert.eccouncil.org/certified-network-defender.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2024/04/CND-Exam-Blueprint-v4.pdf",
       "https://store.eccouncil.org/product/cnd-ecc-exam-voucher/",
       "https://store.eccouncil.org/product/cnd-vue-exam-voucher/",
-      "https://www.eccouncil.org/accreditations/"
+      "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Four hours of multiple choice. 4 hours of multiple choice. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. A defensive networking programme at essentials level."
+    "levelNote": "Formula score 40: assessment 32 (depth essentials base 30 (network defence; 4h) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +1; proctoring +3. Adjusted to 36 by a three-reviewer expert panel (median of 36, 36, 38): EC-Council knowledge.",
+    "topics": [
+      "Endpoint protection: Windows, Linux, mobile and IoT hardening (20%)",
+      "Enterprise virtual, cloud and wireless network protection (15%)",
+      "Incident prediction: risk management, attack-surface and threat assessment, threat intelligence (15%)",
+      "Network defence management: attacks, defence strategies, administrative controls (10%)",
+      "Network perimeter protection: technical controls, firewalls, IDS/IPS (10%)",
+      "Application and data protection (10%)",
+      "Incident detection: network traffic and log monitoring (10%)",
+      "Incident response and forensic investigation (10%)"
+    ],
+    "domainNote": "Main column Security Engineering: network defence, perimeter and endpoint hardening, and application and data protection are most of the blueprint. Also drawn in SOC for the network traffic and log monitoring sub-domains, in Incident Response for Incident response and forensic investigation, in Cloud & Container Security for Enterprise cloud network security, in Threat Intel for Threat prediction with cyber threat intelligence, and in OT / ICS / IoT for the Endpoint security for IoT devices sub-domain.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Network defense management: attacks, defense strategies, administrative controls (10%)",
+          "Network perimeter protection: technical controls, firewalls, IDS/IPS (10%)",
+          "Endpoint protection: Windows, Linux and mobile devices (20%, IoT sub-domain excepted)",
+          "Application and data protection (10%)",
+          "Enterprise virtual and wireless network security (part of 15%)",
+          "Risk anticipation with risk management; threat assessment with attack surface analysis (part of 15%)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Incident detection: network traffic monitoring and analysis; network logs monitoring and analysis (10%)"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident response and forensic investigation (10%)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Enterprise cloud network security: AWS, Azure, GCP (part of 15%)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat prediction with cyber threat intelligence, incl. threat hunting (part of 15%)"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "Endpoint protection: Endpoint security for IoT devices (sub-domain)"
+        ]
+      }
+    ]
   },
   {
     "id": "ecde",
@@ -413,24 +892,27 @@
     "fullName": "EC-Council Certified DevSecOps Engineer",
     "vendor": "EC-Council",
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-devsecops-engineer-ecde/",
-    "domain": "security-engineering",
+    "domain": "appsec",
     "adjacentDomains": [
-      "appsec"
+      "cloud",
+      "ai-security"
     ],
-    "level": 36,
-    "scoredBy": "Opus 5",
+    "level": 43,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": null,
+      "amount": 550,
       "currency": "USD",
-      "note": "exam voucher price not cleanly verified from primary store; third-party sources list ~$393 for RPS voucher; training bundles pricing varies"
+      "note": "ECDE v2 RPS exam voucher from the EC-Council Store"
     },
     "span": "none",
     "courseCode": null,
     "examCode": "312-97",
     "examFormat": "multiple-choice",
     "examHours": 4,
-    "passingScore": null,
-    "prerequisites": [],
+    "passingScore": 70,
+    "prerequisites": [
+      "Two years information security experience, or official EC-Council ECDE training"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -441,12 +923,51 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-devsecops-engineer-ecde/",
+      "https://cert.eccouncil.org/ec-council-certified-devsecops-engineer.html",
+      "https://cert.eccouncil.org/images/doc/ECDEv2-Exam-Blueprint.pdf",
+      "https://store.eccouncil.org/product/ecdev2-exam-voucher-rps/",
       "https://cert.eccouncil.org/retired-certification.html"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Four hours of multiple choice. 4 hours of multiple choice. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. A three-day DevSecOps programme is essentials-level, and the paper is not evidence of pipeline engineering skill."
+    "levelNote": "Score 43: assessment 34 (depth essentials base 32 (DevSecOps; 4h, 100 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Introduction to DevSecOps: pipeline, culture, tools, AI in DevSecOps (15%)",
+      "Plan stage: threat modelling, security requirements, pre-commit checks (15%)",
+      "Code stage: IDE security plugins, repository scanning, secrets management, SCA (15%)",
+      "Build & test stage: SAST and DAST integration on AWS, Azure and GCP, manual code review (15%)",
+      "Release & deploy stage: IaC and container scanning, secure cloud deployment (15%)",
+      "Operate & monitor stage: WAF, RASP, logging and monitoring (15%)",
+      "Understanding DevOps culture and maturity models (10%)"
+    ],
+    "domainNote": "Main column Secure Dev & DevSecOps: all seven blueprint modules are DevSecOps culture and the pipeline stage by stage (plan, code, build and test, release and deploy, operate and monitor). The operate and monitor stage has dedicated sub-domains on securing containers, container vulnerability scanning and AWS, Azure and Google Cloud monitoring features, so it also appears in Cloud & Container Security, and the Introduction module has a dedicated sub-domain on leveraging AI in DevSecOps, so it also appears in AI / ML Security.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Understanding DevOps culture (10%)",
+          "Introduction to DevSecOps (15%)",
+          "DevSecOps pipeline: plan stage (15%)",
+          "DevSecOps pipeline: code stage (15%)",
+          "DevSecOps pipeline: build and test stage (15%)",
+          "DevSecOps pipeline: release and deploy stage (15%)",
+          "DevSecOps pipeline: operate and monitor stage (15%)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Operate and monitor stage: Learn to Secure Containers; Integrate Container Vulnerability Scanning Tools",
+          "Operate and monitor stage: Understand Monitoring Features in AWS, Azure and Google Cloud"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Introduction to DevSecOps: Leveraging Artificial Intelligence (AI) in DevSecOps"
+        ]
+      }
+    ]
   },
   {
     "id": "ecih",
@@ -456,10 +977,10 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/ec-council-certified-incident-handler-ecih/",
     "domain": "incident-response",
     "adjacentDomains": [
-      "soc"
+      "forensics"
     ],
-    "level": 35,
-    "scoredBy": "Opus 5",
+    "level": 41,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -480,17 +1001,53 @@
     "accreditation": {
       "ansiIso17024": true,
       "dod8140": [
-        "531"
+        "531 Cyber Defense Incident Responder (Intermediate)"
       ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/ec-council-certified-incident-handler-ecih/",
+      "https://cert.eccouncil.org/ec-council-certified-incident-handler.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2024/01/ECIH-Exam-Blueprint-v2.pdf",
       "https://store.eccouncil.org/product/ecih-ecc-exam-voucher/",
-      "https://www.eccouncil.org/accreditations/"
+      "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Three hours of multiple choice. 3 hours of multiple choice. Re-based: at 49 it sat within three points of OSIR, an 8-hour hands-on incident-response exam. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. A three-day programme is essentials-level, not intermediate."
+    "levelNote": "Score 41: assessment 33 (depth essentials base 31 (process knowledge; 3h, 100 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +1; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Email security incident handling (12%)",
+      "Network-level incident handling (12%)",
+      "Incident handling and response process (11%)",
+      "First response and evidence handling (11%)",
+      "Malware incident handling (11%)",
+      "Web application incident handling (11%)",
+      "Insider threat incident handling (11%)",
+      "Endpoint security incident handling (11%)",
+      "Cloud incident handling (10%)"
+    ],
+    "domainNote": "Main column Incident Response: eight of the nine blueprint domains are incident handling, by process and by incident type. Also drawn in Digital Forensics for First response (11%), which is evidence collection and preservation. SOC, drawn before December 2026, has no objective of its own; detection is one step inside each incident-handling domain.",
+    "coverage": [
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident handling and response process (11%)",
+          "Handling and responding to malware incidents (11%)",
+          "Handling and responding to email security incidents (12%)",
+          "Handling and responding to network security incidents (12%)",
+          "Handling and responding to web application security incidents (11%)",
+          "Handling and responding to cloud security incidents (10%)",
+          "Handling and responding to insider threats (11%)",
+          "Handling and responding to endpoint security incidents (11%)"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "First response: securing and documenting the scene, collecting, preserving and transporting evidence (11%)"
+        ]
+      }
+    ]
   },
   {
     "id": "ccse",
@@ -500,22 +1057,27 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-cloud-security-engineer-course/",
     "domain": "cloud",
     "adjacentDomains": [
-      "security-engineering"
+      "appsec",
+      "pentest",
+      "incident-response",
+      "forensics"
     ],
-    "level": 34,
-    "scoredBy": "Opus 5",
+    "level": 40,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 550,
       "currency": "USD",
-      "note": "CCSE v2 RPS exam voucher from EC-Council Store"
+      "note": "CCSE v2 RPS exam voucher from the EC-Council Store"
     },
     "span": "none",
     "courseCode": null,
     "examCode": "312-40",
     "examFormat": "multiple-choice",
     "examHours": 4,
-    "passingScore": null,
-    "prerequisites": [],
+    "passingScore": 70,
+    "prerequisites": [
+      "Two years information security experience, or official EC-Council CCSE training"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -526,12 +1088,64 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-cloud-security-engineer-course/",
+      "https://cert.eccouncil.org/certified-cloud-security-engineer.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2023/12/CCSEv2-Exam-Blueprint.pdf",
       "https://store.eccouncil.org/product/ccse-ecc-exam-voucher/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Four hours of multiple choice across three providers. 4 hours of multiple choice on cloud security across three providers. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. Breadth of syllabus is not depth of assessment."
+    "levelNote": "Formula score 42: assessment 33 (depth essentials base 31 (cloud; 4h, 125 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Adjusted to 40 by a three-reviewer expert panel (median of 40, 40, 40): EC-Council knowledge.",
+    "topics": [
+      "Cloud platform and infrastructure security (12%)",
+      "Cloud application security (12%)",
+      "Cloud data security (12%)",
+      "Cloud computing fundamentals (8%)",
+      "Cloud security operations (8%)",
+      "Cloud penetration testing (8%)",
+      "Cloud incident response (8%)",
+      "Cloud forensic investigation (8%)",
+      "Business continuity and disaster recovery (8%)",
+      "Cloud GRC, standards, policies and legal issues (16%)"
+    ],
+    "domainNote": "Main column Cloud & Container Security: seven of the eleven blueprint domains (64%) are securing and governing AWS, Azure and GCP. Also drawn in Secure Dev & DevSecOps for Application security in cloud (12%), in Penetration Testing for Penetration testing in cloud (8%), in Incident Response for Incident response in cloud (8%) and in Digital Forensics for Forensic investigation in cloud (8%). Security Engineering, drawn before December 2026, has no domain of its own.",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Introduction to cloud security (8%)",
+          "Platform and infrastructure security in cloud (12%)",
+          "Data security in cloud (12%)",
+          "Security operations in cloud (8%)",
+          "Business continuity and disaster recovery in cloud (8%)",
+          "Governance, risk management and compliance in cloud (8%)",
+          "Standards, policies and legal issues in cloud (8%)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Application security in cloud: secure SDLC of cloud applications, CI/CD (12%)"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Penetration testing in cloud (8%)"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident response in cloud (8%)"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Forensic investigation in cloud (8%)"
+        ]
+      }
+    ]
   },
   {
     "id": "csa",
@@ -541,10 +1155,13 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-soc-analyst-csa/",
     "domain": "soc",
     "adjacentDomains": [
-      "threat-intel"
+      "incident-response",
+      "threat-intel",
+      "forensics",
+      "malware-re"
     ],
-    "level": 34,
-    "scoredBy": "Opus 5",
+    "level": 40,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -555,7 +1172,7 @@
     "examCode": "312-39",
     "examFormat": "multiple-choice",
     "examHours": 3,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -567,13 +1184,61 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-soc-analyst-csa/",
+      "https://cert.eccouncil.org/certified-soc-analyst.html",
+      "https://cert.eccouncil.org/images/doc/CSAv2-Exam-Blueprint.pdf",
       "https://store.eccouncil.org/product/csav2-exam-voucher-rps/",
       "https://cert.eccouncil.org/retired-certification.html"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Three hours of multiple choice. 3 hours of multiple choice. Re-based: at 41 it outranked BTL1, a 24-hour hands-on defensive exam, and sat close to CCDL1 at 48 hours. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor."
+    "levelNote": "Score 40: assessment 32 (depth essentials base 30 (tier I/II SOC; 3h, 100 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +1; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Incident detection with SIEM: use cases, correlation, alert triage (25%)",
+      "Incident response (25%)",
+      "Log management (15%)",
+      "Proactive threat hunting (12%)",
+      "Cyber threats, IoCs and attack methodology (8%)",
+      "Security operations and SOC fundamentals (5%)",
+      "Forensic investigation (5%)",
+      "SOC for cloud environments (5%)"
+    ],
+    "domainNote": "Main column SOC: log management, SIEM detection and triage, SOC operations and cloud SOC are 58% of the blueprint. Also drawn in Incident Response for Incident response (25%), in Threat Intel for Proactive threat detection (12%: threat intelligence and threat hunting), and in Digital Forensics and Malware Analysis & RE for the 5% Forensic investigation and malware analysis domain, which asks for forensic investigation of incidents and static and dynamic malware analysis.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Security operations and management (5%)",
+          "Understanding cyber threats, IoCs and attack methodology (8%)",
+          "Log management (15%)",
+          "Incident detection and triage: SIEM, use cases, alert triage (25%)",
+          "SOC for cloud environments (5%)"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident response (25%)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Proactive threat detection: threat intelligence and threat hunting (12%)"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Forensic investigation (half of the 5% forensics and malware analysis domain)"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Malware analysis: static and dynamic (half of the 5% forensics and malware analysis domain)"
+        ]
+      }
+    ]
   },
   {
     "id": "ctia",
@@ -582,11 +1247,9 @@
     "vendor": "EC-Council",
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-threat-intelligence-analyst-ctia/",
     "domain": "threat-intel",
-    "adjacentDomains": [
-      "soc"
-    ],
-    "level": 34,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [],
+    "level": 40,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -597,7 +1260,7 @@
     "examCode": "312-85",
     "examFormat": "multiple-choice",
     "examHours": 2,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -609,12 +1272,39 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-threat-intelligence-analyst-ctia/",
+      "https://cert.eccouncil.org/certified-threat-intelligence-analyst.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2024/02/CTIA-v2-Exam-Blueprint.pdf",
       "https://store.eccouncil.org/product/ctia-ecc-exam-center-voucher/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice. 2 hours of multiple choice. Re-based: at 48 it sat exactly level with PORP, a 72-hour practical with a report. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. Three days of instruction is essentials-level."
+    "levelNote": "Score 40: assessment 31 (depth essentials base 31 (CTI lifecycle; 2h, 50 Q) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Data collection and processing (24%)",
+      "Data analysis (16%)",
+      "Requirements, planning, direction and review (14%)",
+      "Intelligence reporting and dissemination (14%)",
+      "Introduction to threat intelligence (12%)",
+      "Cyber threats and the kill chain (8%)",
+      "Threat hunting and detection (6%)",
+      "Threat intelligence in SOC, IR and risk management (6%)"
+    ],
+    "domainNote": "Threat Intel & Hunting only: all eight blueprint domains are the intelligence cycle plus threat hunting. The last domain applies threat intelligence to SOC operations, incident response and risk management; it tests how intelligence is used, not SOC work itself, so SOC, drawn before December 2026, is not drawn.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Introduction to threat intelligence (12%)",
+          "Cyber threats and attack frameworks (8%)",
+          "Requirements, planning, direction and review (14%)",
+          "Data collection and processing (24%)",
+          "Data analysis (16%)",
+          "Intelligence reporting and dissemination (14%)",
+          "Threat hunting and detection (6%)",
+          "Threat intelligence in SOC operations, incident response and risk management (6%)"
+        ]
+      }
+    ]
   },
   {
     "id": "case-net",
@@ -623,11 +1313,9 @@
     "vendor": "EC-Council",
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-application-security-engineer-case-net/",
     "domain": "appsec",
-    "adjacentDomains": [
-      "security-engineering"
-    ],
-    "level": 32,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [],
+    "level": 40,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -638,9 +1326,9 @@
     "examCode": null,
     "examFormat": "multiple-choice",
     "examHours": 2,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [
-      "Two years .NET development experience"
+      "Two years InfoSec or software development experience, official CASE training, or an equivalent certification"
     ],
     "renewal": {
       "required": true,
@@ -652,12 +1340,43 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-application-security-engineer-case-net/",
+      "https://cert.eccouncil.org/ec-certified-application-security-engineer.html",
+      "https://cert.eccouncil.org/images/doc/CASE-.NET-Exam-Blueprint-v1.pdf",
       "https://store.eccouncil.org/product/case-dotnet-exam-voucher/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice. 2 hours of multiple choice on secure .NET development. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. Three days of instruction is essentials-level."
+    "levelNote": "Score 40: assessment 31 (depth essentials base 31 (secure coding) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Secure coding for input validation in ASP.NET (18%)",
+      "Secure coding for authentication and authorisation (16%)",
+      "Secure coding for cryptography (12%)",
+      "Secure application design and architecture, threat modelling (10%)",
+      "Secure coding for error handling and logging (10%)",
+      "Application security, threats and attacks (8%)",
+      "Security requirements gathering (8%)",
+      "Secure deployment and maintenance (8%)",
+      "SAST and DAST (6%)",
+      "Secure coding for session management (4%)"
+    ],
+    "domainNote": "Secure Dev & DevSecOps only: every blueprint domain is secure software development (security requirements, secure design and threat modelling, secure coding areas, SAST and DAST, secure deployment). Secure application design here is software design, not systems architecture, so Security Engineering, drawn before December 2026, has no objective of its own.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Understanding application security, threats and attacks (8%)",
+          "Security requirements gathering (8%)",
+          "Secure application design and architecture (10%)",
+          "Secure coding practices for input validation (18%)",
+          "Secure coding practices for authentication and authorization (16%)",
+          "Secure coding practices for cryptography (12%)",
+          "Secure coding practices for session management (4%)",
+          "Secure coding practices for error handling (10%)",
+          "Static and dynamic application security testing (6%)",
+          "Secure deployment and maintenance (8%)"
+        ]
+      }
+    ]
   },
   {
     "id": "case-java",
@@ -666,11 +1385,9 @@
     "vendor": "EC-Council",
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-application-security-engineer-case-java/",
     "domain": "appsec",
-    "adjacentDomains": [
-      "security-engineering"
-    ],
-    "level": 32,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [],
+    "level": 40,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -681,9 +1398,9 @@
     "examCode": null,
     "examFormat": "multiple-choice",
     "examHours": 2,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [
-      "Two years Java development experience"
+      "Two years InfoSec or software development experience, official CASE training, or an equivalent certification"
     ],
     "renewal": {
       "required": true,
@@ -695,12 +1412,152 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/certified-application-security-engineer-case-java/",
+      "https://cert.eccouncil.org/ec-certified-application-security-engineer.html",
+      "https://cert.eccouncil.org/images/doc/CASE-Java-Exam-Blueprint-v1.pdf",
       "https://store.eccouncil.org/product/case-java-exam-voucher/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice. 2 hours of multiple choice on secure Java development. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor. Three days of instruction is essentials-level."
+    "levelNote": "Score 40: assessment 31 (depth essentials base 31 (secure coding) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Application security, threats and attacks, secure SDLC (18%)",
+      "Secure coding for error handling and logging (16%)",
+      "Secure application design and architecture, threat modelling (12%)",
+      "Secure coding for session management (10%)",
+      "Secure deployment and maintenance (10%)",
+      "Security requirements gathering (8%)",
+      "Secure coding for input validation in Spring and Struts (8%)",
+      "SAST and DAST (8%)",
+      "Secure coding for cryptography (6%)",
+      "Secure coding for authentication and authorisation (4%)"
+    ],
+    "domainNote": "Secure Dev & DevSecOps only: every blueprint domain is secure software development (security requirements, secure design and threat modelling, secure coding areas, SAST and DAST, secure deployment). Secure application design here is software design, not systems architecture, so Security Engineering, drawn before December 2026, has no objective of its own.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Understanding application security, threats and attacks (18%)",
+          "Security requirements gathering (8%)",
+          "Secure application design and architecture (12%)",
+          "Secure coding practices for input validation (8%)",
+          "Secure coding practices for authentication and authorization (4%)",
+          "Secure coding practices for cryptography (6%)",
+          "Secure coding practices for session management (10%)",
+          "Secure coding practices for error handling (16%)",
+          "Static and dynamic application security testing (8%)",
+          "Secure deployment and maintenance (10%)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cct",
+    "name": "CCT",
+    "fullName": "Certified Cybersecurity Technician",
+    "vendor": "EC-Council",
+    "vendorUrl": "https://cert.eccouncil.org/certified-cybersecurity-technician-certification.html",
+    "domain": "security-engineering",
+    "adjacentDomains": [
+      "soc",
+      "forensics",
+      "incident-response",
+      "cloud",
+      "appsec",
+      "ot-ics-iot"
+    ],
+    "level": 34,
+    "scoredBy": "Opus 5.5",
+    "cost": {
+      "amount": 499,
+      "currency": "USD",
+      "note": "RPS exam voucher from the EC-Council Store"
+    },
+    "span": "none",
+    "courseCode": null,
+    "examCode": null,
+    "examFormat": "hybrid",
+    "examHours": 3,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": true,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cert.eccouncil.org/certified-cybersecurity-technician-certification.html",
+      "https://cert.eccouncil.org/wp-content/uploads/2024/08/CCTv1-Exam-Blueprint.pdf",
+      "https://store.eccouncil.org/product/cct-ecc-exam-voucher/",
+      "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf"
+    ],
+    "levelNote": "Score 34: assessment 29 (depth fundamentals base 22 (entry technician; 50% practical marks) + format 7 (majority live hands-on (~50%))); course +2 (EC-Council entry course = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Network security controls: access control, firewalls, IDS/IPS, endpoint hardening (23%)",
+      "Network traffic and log monitoring (16%)",
+      "Incident handling, risk management and business continuity (13%)",
+      "Information security threats, attacks and vulnerabilities (11%)",
+      "Wireless, mobile, IoT and OT device security (11%)",
+      "Data security: cryptography, backup, data loss prevention (10%)",
+      "Application security, virtualisation and cloud (9%)",
+      "Network security fundamentals: identification, authentication, authorisation (7%)"
+    ],
+    "domainNote": "Main column Security Engineering: network security controls, fundamentals, data security and device security are most of the blueprint. Also drawn in SOC for the traffic and log monitoring sub-domains, in Digital Forensics for Computer forensics, in Incident Response for Incident response, in Cloud & Container Security for 4.2 Virtualization and cloud computing, in Secure Dev & DevSecOps for 4.1 Application security, and in OT / ICS / IoT for 5.3 IoT and OT security.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Information security threats, vulnerabilities and attacks (11%)",
+          "Network security fundamentals; identification, authentication and authorization (7%)",
+          "Network security controls: administrative, physical, technical; assessment techniques and tools (23%)",
+          "Wireless network security; mobile device security (part of 11%)",
+          "Data security and cryptography (10%)",
+          "Network troubleshooting (part of 16%)",
+          "Business continuity and disaster recovery; risk management (part of 13%)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Network traffic monitoring; network logs monitoring and analysis (part of 16%)"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Computer forensics (part of 13%)"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident response (part of 13%)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Virtualization and cloud computing (part of 9%)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "4.1 Application Security (part of 9%)"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "5.3 IoT and OT Security (part of 11%)"
+        ]
+      }
+    ]
   },
   {
     "id": "eces",
@@ -710,8 +1567,8 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/ec-council-certified-encryption-specialist-eces/",
     "domain": "security-engineering",
     "adjacentDomains": [],
-    "level": 31,
-    "scoredBy": "Opus 5",
+    "level": 27,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 249,
       "currency": "USD",
@@ -722,7 +1579,7 @@
     "examCode": "212-81",
     "examFormat": "multiple-choice",
     "examHours": 2,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -734,11 +1591,111 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.eccouncil.org/train-certify/ec-council-certified-encryption-specialist-eces/",
+      "https://cert.eccouncil.org/ec-council-certified-encryption-specialist.html",
+      "https://cert.eccouncil.org/images/doc/ECES-Exam-Blueprint-v1.pdf",
       "https://store.eccouncil.org/product/eces-rp-exam-voucher/"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice on applied cryptography. 2 hours of multiple choice on applied cryptography. EC-Council publishes no difficulty rating for its courses, so the weight here is read off what the programme actually is rather than assumed from the vendor."
+    "levelNote": "Score 27: assessment 22 (depth fundamentals base 22 (crypto basics) + format 0 (short proctored paper)); course +2 (EC-Council entry course = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Symmetric cryptography and hashes (44%)",
+      "Applications of cryptography: digital signatures, PKI, protocols (24%)",
+      "Number theory and asymmetric cryptography (14%)",
+      "Cryptanalysis (10%)",
+      "Introduction and history of cryptography (8%)"
+    ],
+    "domainNote": "Security Engineering only: all five blueprint domains are cryptography, which that column covers as cryptography engineering.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Introduction and history of cryptography (8%)",
+          "Symmetric cryptography and hashes (44%)",
+          "Number theory and asymmetric cryptography (14%)",
+          "Applications of cryptography (24%)",
+          "Cryptanalysis (10%)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ics-scada",
+    "name": "ICS/SCADA",
+    "fullName": "ICS/SCADA Cybersecurity",
+    "vendor": "EC-Council",
+    "vendorUrl": "https://cert.eccouncil.org/ics-scada-cybersecurity.html",
+    "domain": "ot-ics-iot",
+    "adjacentDomains": [
+      "soc",
+      "pentest"
+    ],
+    "level": 36,
+    "scoredBy": "Opus 5.5",
+    "cost": {
+      "amount": 699,
+      "currency": "USD",
+      "note": "ICS/SCADA Cybersecurity v1 RPS exam voucher from the EC-Council Store"
+    },
+    "span": "none",
+    "courseCode": null,
+    "examCode": null,
+    "examFormat": "multiple-choice",
+    "examHours": 2,
+    "passingScore": 70,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cert.eccouncil.org/ics-scada-cybersecurity.html",
+      "https://cert.eccouncil.org/images/doc/ICS-SCADA-Exam-Blueprint.pdf",
+      "https://store.eccouncil.org/product/ics-scada-exam-voucher/"
+    ],
+    "levelNote": "Formula score 37: assessment 29 (depth essentials base 29 (ICS basics) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +1; proctoring +3. Adjusted to 36 by a three-reviewer expert panel (median of 37, 35, 36): trim (37->35).",
+    "topics": [
+      "ICS/SCADA network defence: architectures, protocols (Modbus, BACnet), risk and threat modelling (16%)",
+      "Introduction to hacking: methodology, scanning, enumeration, ICS testing (16%)",
+      "Securing the ICS/SCADA network: protocol security, IPsec, firewalls, segmentation (16%)",
+      "TCP/IP and ICS protocol fundamentals (14%)",
+      "Vulnerability management: ICS scanning, Metasploit against Modbus/BACnet, CVSS (13%)",
+      "Intrusion detection and prevention, log analysis, ICS malware (13%)",
+      "Standards and regulation: IEC 62443, NIST SP 800-82 (6%)",
+      "Bridging the air gap: zone monitoring, SIEM, incident investigation (6%)"
+    ],
+    "domainNote": "Main column OT / ICS / IoT: ICS/SCADA defence, protocols, vulnerability management and standards are 65% of the blueprint. Also drawn in SOC for Introduction to IDS/IPS (13%) and Bridging the air gap (6%: zone monitoring and SIEM), and in Penetration Testing for Introduction to hacking (16%).",
+    "coverage": [
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "Introduction to ICS/SCADA network defense (16%)",
+          "TCP/IP 101, incl. ICS/SCADA protocols (14%)",
+          "Vulnerability management: ICS/SCADA scanning, Metasploit against Modbus and BACnet (13%)",
+          "Standards and regulation for cybersecurity: IEC 62443, NIST SP 800-82 (6%)",
+          "Securing the ICS/SCADA network (16%)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Introduction to IDS and IPS: intrusion analysis, log analysis, event correlation (13%)",
+          "Bridging the air gap: zone monitoring, SIEM, reports and alerts, incident investigation (6%)"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Introduction to hacking: methodology, footprinting, scanning, enumeration, penetration testing (16%)"
+        ]
+      }
+    ]
   }
 ]

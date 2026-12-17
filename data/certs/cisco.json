@@ -1,15 +1,80 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "cloud",
+      "soc",
+      "ai-security",
+      "appsec",
+      "threat-intel"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. An eight-hour hands-on lab; among the most demanding practical exams in networking security.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 75: assessment 62 (depth advanced base 50 (CCIE) + format +12 (fully practical, single sitting <=8h (8h expert lab))); course +8 (Cisco expert training = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); gating +2; proctoring +3. Adjusted to 78 by a three-reviewer expert panel (median of 78, 78, 80): 8h proctored expert lab, notoriously hard; above GX and OSEP tier.",
+    "topics": [
+      "8-hour practical: design, deploy, operate & optimise end-to-end security on a dual-stack (IPv4/IPv6) enterprise network, including programmability and automation (v6.1)",
+      "Lab: identity management, information exchange & access control (25%)",
+      "Lab: perimeter security & intrusion prevention (20%)",
+      "Lab: secure connectivity & segmentation (20%)",
+      "Lab: advanced threat protection & content security (20%)",
+      "Lab: security infrastructure (15%)",
+      "Qualifier: network security (25%), security concepts (20%)",
+      "Qualifier: cloud, endpoint & access/visibility (15% each), secure service edge (10%)"
+    ],
+    "domainNote": "Main column Security Engineering & Arch: the eight-hour lab is designing, deploying and operating enterprise network security. The SCOR qualifier, a required published exam, adds dedicated objectives for five more columns: its Cloud security domain (15%) puts it in Cloud & Container Security; security monitoring and telemetry, malware detection events and Splunk SIEM/SOAR in SOC; AI/LLM model vulnerabilities and AI guardrails in AI / ML Security; DevSecOps in Secure Dev & DevSecOps; and objective 1.7, security intelligence authoring, sharing and consumption, in Threat Intel & Hunting.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Lab: identity management, information exchange and access control (25%)",
+          "Lab: perimeter security and intrusion prevention (20%)",
+          "Lab: secure connectivity and segmentation (20%)",
+          "Lab: advanced threat protection and content security (20%)",
+          "Lab: security infrastructure (15%)",
+          "Qualifier (SCOR): network security (25%), security concepts (20%)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Qualifier (SCOR): cloud security (15%)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Qualifier (SCOR) 2.2 Describe security monitoring and telemetry technologies",
+          "Qualifier (SCOR) 5.6 Interpret Cisco Secure Endpoint malware detection events",
+          "Qualifier (SCOR) 6.8 Managing, orchestrating and automating security information and events with Splunk (SIEM/SOAR)"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Qualifier (SCOR) 1.3 Describe vulnerabilities in AI/LLM models such as prompt injection",
+          "Qualifier (SCOR) 4.4 Configure data loss prevention and AI guardrails for secure internet access"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Qualifier (SCOR) 3.7 Describe DevSecOps (IaC security, CI/CD pipeline, container orchestration, secure software development)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Qualifier (SCOR) 1.7 Describe security intelligence authoring, sharing, and consumption"
+        ]
+      }
+    ],
     "courseCode": null,
-    "examCode": null,
+    "examCode": "350-701 SCOR v2.0 + CCIE Security lab v6.1",
     "examFormat": "practical",
     "examHours": 8,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Pass the 350-701 SCOR qualifying exam before booking the lab"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -20,72 +85,229 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "cisco-ccie-security",
     "name": "CCIE Security",
     "fullName": "Cisco Certified Internetwork Expert Security",
     "vendor": "Cisco",
-    "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/",
+    "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccie-security/index.html",
     "domain": "security-engineering",
-    "level": 88,
+    "level": 78,
     "cost": {
-      "amount": 1900,
+      "amount": 2000,
       "currency": "USD",
-      "note": "Eight-hour hands-on lab plus a written qualifying exam."
+      "note": "Lab US$1,600 plus the US$400 SCOR qualifying exam, per Cisco's certification page."
     },
     "sources": [
-      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/"
-    ]
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A Cisco professional-level paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone.",
-    "courseCode": null,
-    "examCode": "350-701 SCOR + concentration",
-    "examFormat": "multiple-choice",
-    "examHours": null,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": true,
-      "years": 3,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-08-04",
-    "id": "cisco-ccnp-security",
-    "name": "CCNP Security",
-    "fullName": "Cisco Certified Network Professional Security",
-    "vendor": "Cisco",
-    "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/",
-    "domain": "security-engineering",
-    "level": 36,
-    "cost": {
-      "amount": 700,
-      "currency": "USD",
-      "note": "Two exams: core plus a concentration."
-    },
-    "sources": [
-      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/"
+      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccie-security/index.html",
+      "https://learningnetwork.cisco.com/s/scor-v2-exam-topics",
+      "https://learningnetwork.cisco.com/s/ccie-security-exam-topics",
+      "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-701-SCOR-v2.0.pdf"
     ]
   },
   {
     "adjacentDomains": [
-      "incident-response"
+      "cloud",
+      "soc",
+      "ai-security",
+      "appsec",
+      "threat-intel"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A Cisco professional-level paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Formerly Cisco Certified CyberOps Professional; core 350-201 CBRCOR (120 minutes, $400) plus a forensics (CBRFIR) or threat-hunting (CBRTHD) concentration.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 49: assessment 40 (depth intermediate base 40 (two ~2h exams, sims not live) + format 0 (short proctored paper)); course +6 (Cisco professional courses with labs = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3. Adjusted to 52 by a three-reviewer expert panel (median of 49, 52, 52): Proctored, hard; small raise (49->52).",
+    "topics": [
+      "Network security (25%)",
+      "Security concepts incl. AI/LLM threats & crypto (20%)",
+      "Cloud security (15%)",
+      "Endpoint protection & detection (15%)",
+      "Network access, visibility & enforcement (15%)",
+      "Secure service edge / SASE (10%)",
+      "Concentration: firewalls (SNCF), ISE (SISE), secure cloud access (300-740) or security design (SDSI)"
+    ],
+    "domainNote": "Main column Security Engineering & Arch: the SCOR core and every concentration are about designing and configuring network, endpoint and access security. SCOR's Cloud security domain puts it in Cloud & Container Security, its monitoring, malware-event and Splunk SIEM/SOAR objectives in SOC, its AI/LLM vulnerabilities and AI guardrails objectives in AI / ML Security, its DevSecOps objective in Secure Dev & DevSecOps, and objective 1.7 (security intelligence authoring, sharing and consumption) in Threat Intel & Hunting.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Network security (25%): IPS, segmentation, AAA, firewall policy, VPN",
+          "Security concepts (20%): crypto, VPN, zero trust, defense in depth",
+          "Endpoint protection and detection (15%)",
+          "Network access, visibility and enforcement (15%)",
+          "Secure service edge (10%)",
+          "Concentration exam: firewalls, ISE, secure cloud access or security design"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud security (15%): shared responsibility, cloud security solutions, application and workload security"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "SCOR 2.2 Describe security monitoring and telemetry technologies",
+          "SCOR 5.6 Interpret Cisco Secure Endpoint malware detection events",
+          "SCOR 6.8 Managing, orchestrating and automating security information and events with Splunk (SIEM/SOAR)"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "SCOR 1.3 Describe vulnerabilities in AI/LLM models such as prompt injection",
+          "SCOR 4.4 Configure data loss prevention and AI guardrails for secure internet access"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "SCOR 3.7 Describe DevSecOps (IaC security, CI/CD pipeline, container orchestration, secure software development)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "SCOR 1.7 Describe security intelligence authoring, sharing, and consumption"
+        ]
+      }
+    ],
+    "courseCode": null,
+    "examCode": "350-701 SCOR v2.0 + one of 300-710 SNCF, 300-715 SISE, 300-740, 300-745 SDSI",
+    "examFormat": "hybrid",
+    "examHours": 3.5,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": [
+        "411 Technical Support Specialist (Advanced)",
+        "421 Database Administrator (Advanced)",
+        "441 Network Operations Specialist (Advanced)",
+        "451 System Administrator (Advanced)"
+      ]
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "id": "cisco-ccnp-security",
+    "name": "CCNP Security",
+    "fullName": "Cisco Certified Network Professional Security",
+    "vendor": "Cisco",
+    "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html",
+    "domain": "security-engineering",
+    "level": 52,
+    "cost": {
+      "amount": 700,
+      "currency": "USD",
+      "note": "SCOR US$400 plus a US$300 concentration exam."
+    },
+    "sources": [
+      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html",
+      "https://learningnetwork.cisco.com/s/scor-v2-exam-topics",
+      "https://blogs.cisco.com/learning/ccnp-security-news-march-2026",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx",
+      "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-701-SCOR-v2.0.pdf"
+    ]
+  },
+  {
+    "adjacentDomains": [
+      "incident-response",
+      "security-engineering",
+      "threat-intel",
+      "forensics",
+      "malware-re",
+      "ai-security",
+      "appsec",
+      "cloud"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 49: assessment 40 (depth intermediate base 40 (two ~2h exams, sims not live) + format 0 (short proctored paper)); course +6 (Cisco professional courses with labs = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Techniques: threat analysis, hunting, malware & forensics methods (30%)",
+      "Processes: IR playbooks, SOAR, vulnerability & risk workflows (30%)",
+      "Fundamentals: SOC architecture, cloud & endpoint telemetry (20%)",
+      "Automation: APIs, scripting, orchestration (20%)",
+      "Concentration: forensic analysis & IR (CBRFIR) or threat hunting & defending (CBRTHD)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: SIEM analytics, UEBA, detection tuning and SOAR automation are the largest share of the CBRCOR core. Playbooks, the IR workflow and intrusion investigation put it in Incident Response; the hardening, segmentation and vulnerability-mitigation objectives in Security Engineering & Arch; the TIP and TTP objectives plus the CBRTHD hunting concentration in Threat Intel & Hunting; the CBRFIR concentration in Digital Forensics; objective 3.3, the malware analysis process (reverse engineering, sandbox and static analysis), in Malware Analysis & RE; the AI-powered analytics, AI-driven threat intelligence and predictive AI objectives in AI / ML Security; DevSecOps and CI/CD in Secure Dev & DevSecOps; and the cloud platform security operations objectives (1.9, 1.10) in Cloud & Container Security.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Techniques: SIEM analytics, UEBA, packet capture analysis, detection rule tuning",
+          "Automation (20%): SOAR, scripting, APIs"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Fundamentals: playbooks and the incident response workflow",
+          "Processes: investigating cases and endpoint intrusions",
+          "CBRFIR concentration: incident response techniques and processes (45%)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Techniques: hardening machine images, security posture evaluation, patching, segmentation, network hardening, DLP",
+          "Processes: vulnerability mitigation and triage"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "2.11 Describe use and concepts related to using a Threat Intelligence Platform (TIP) to automate intelligence",
+          "2.25 Determine the TTPs from an attack",
+          "CBRTHD concentration: threat hunting and defending"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "CBRFIR concentration: forensics fundamentals, techniques and processes"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "3.3 Apply the concepts and sequence of steps in the malware analysis process: reverse engineering, dynamic sandbox analysis, static analysis",
+          "3.7 Determine IOCs in a sandbox environment"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "2.1 Recommend AI-powered data analytic techniques",
+          "2.12 Apply AI-driven threat intelligence using tools",
+          "3.4 Interpret the sequence of events during an attack based on predictive AI analysis of traffic patterns"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "2.10 Determine DevSecOps recommendations",
+          "4.11-4.13 CI/CD pipeline components, DevOps practices, Infrastructure as Code"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "1.9 Describe types of cloud environments",
+          "1.10 Compare security operations considerations of cloud platforms such as IaaS, PaaS"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": "350-201 CBRCOR + 300-215 CBRFIR or 300-220 CBRTHD",
-    "examFormat": "multiple-choice",
-    "examHours": null,
+    "examFormat": "hybrid",
+    "examHours": 3.5,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -98,14 +320,14 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "cisco-cyberops-professional",
     "name": "CCNP Cybersecurity",
     "fullName": "Cisco Certified Network Professional Cybersecurity",
     "vendor": "Cisco",
     "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccnp-cybersecurity/index.html",
     "domain": "soc",
-    "level": 34,
+    "level": 49,
     "cost": {
       "amount": 700,
       "currency": "USD",
@@ -113,51 +335,109 @@
     },
     "sources": [
       "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccnp-cybersecurity/index.html",
-      "https://blogs.cisco.com/learning/certifications-and-training-for-secure-networking-in-the-ai-era"
+      "https://blogs.cisco.com/learning/certifications-and-training-for-secure-networking-in-the-ai-era",
+      "https://learningnetwork.cisco.com/s/cbrcor-exam-topics",
+      "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-201-CBRCOR-v1.2_02July2025.pdf",
+      "https://learningcontent.cisco.com/documents/marketing/exam-topics/300-215-CBRFIR-v1.2_02July2025.pdf"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "incident-response",
+      "forensics",
+      "malware-re"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A two-hour associate paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Renamed from CyberOps Associate to CCNA Cybersecurity in February 2026; existing holders were migrated automatically.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 37: assessment 30 (depth essentials base 30 (associate) + format 0 (short proctored paper)); course +4 (Cisco CBROPS (Cisco U with labs) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Security monitoring (25%)",
+      "Security concepts (20%)",
+      "Host-based analysis (20%)",
+      "Network intrusion analysis (20%)",
+      "Security policies & procedures (15%)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: security monitoring, intrusion analysis and host-based log analysis are most of the exam. Three NIST SP 800-61 incident handling objectives put it in Incident Response, the evidence-type and SP 800-86 forensic process objectives put it in Digital Forensics, and interpreting sandbox malware analysis reports puts it in Malware Analysis & RE.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Security monitoring (25%)",
+          "Network intrusion analysis (20%)",
+          "Security concepts (20%)",
+          "Host-based analysis (20%): endpoint technologies, OS logs, SIEM/SOAR logs"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Describe the elements in an incident response plan (NIST SP 800-61)",
+          "Apply the incident handling process to an event",
+          "Map elements to the steps of analysis in NIST SP 800-61"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Identify type of evidence used based on provided logs",
+          "Describe concepts as documented in NIST SP 800-86"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Interpret the output report of malware analysis tools such as a detonation chamber or sandbox"
+        ]
+      }
+    ],
     "courseCode": null,
-    "examCode": "200-201 CBROPS",
-    "examFormat": "multiple-choice",
+    "examCode": "200-201 CCNACBR",
+    "examFormat": "hybrid",
     "examHours": 2,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": null
+      "ceCredits": 30
     },
     "accreditation": {
       "ansiIso17024": false,
-      "dod8140": []
+      "dod8140": [
+        "511 Cyber Defense Analyst (Advanced)",
+        "531 Cyber Defense Incident Responder (Intermediate)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "cisco-ccna-cybersecurity",
     "name": "CCNA Cyber",
     "fullName": "Cisco Certified Network Associate Cybersecurity",
     "vendor": "Cisco",
-    "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/",
+    "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/index.html",
     "domain": "soc",
-    "level": 30,
+    "level": 37,
     "cost": {
       "amount": 300,
       "currency": "USD",
-      "note": "120-minute exam."
+      "note": "US$450 with Exam Safeguard Plus (second attempt within 90 days)."
     },
     "sources": [
-      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/"
+      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/index.html",
+      "https://learningnetwork.cisco.com/s/ccnacbr-exam-topics",
+      "https://blogs.cisco.com/learning/certifications-and-training-for-secure-networking-in-the-ai-era",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx",
+      "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-201-CCNACBR-v1.2_02July2025.pdf"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering",
+      "soc"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": "810-115 OTSEC",
     "examHours": 1,
@@ -173,23 +453,54 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "cisco-ot-security-practitioner",
     "name": "Cisco OT Practitioner",
     "fullName": "Cisco OT Security Practitioner",
     "vendor": "Cisco",
     "vendorUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ot-practitioner.html",
     "domain": "ot-ics-iot",
-    "level": 24,
-    "examFormat": "multiple-choice",
+    "level": 30,
+    "examFormat": "hybrid",
     "cost": {
       "amount": 150,
       "currency": "USD",
       "note": "Exam, or Cisco Learning Credits."
     },
-    "levelNote": "Launches 3 February 2027. 60-minute proctored knowledge exam on OT/ICS architectures, segmentation, asset visibility, monitoring and incident response (IEC 62443, NIST). Cisco's practitioner rung; product-practitioner range on the knowledge scale. Question format and cut score not yet published.",
+    "levelNote": "Score 30: assessment 28 (depth essentials base 28 (1h OT practitioner) + format 0 (short proctored paper)); course +2 (Cisco official OT training = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Visibility & risk assessment (30%)",
+      "OT security fundamentals: ICS architectures, IEC 62443, NIST (25%)",
+      "Secure network infrastructure & segmentation (25%)",
+      "Authentication & access control (20%)"
+    ],
+    "domainNote": "Main column OT / ICS / IoT: the exam is entirely about industrial environments, and the fundamentals and visibility domains are OT-specific. Network hardening, segmentation and access control on industrial networks (45% together) put it in Security Engineering & Arch, and the objectives on detecting anomalies and interpreting events from OT visibility tools put it in SOC. By weight the engineering domains are larger, but they are all applied to OT, so the OT column stays primary.",
+    "coverage": [
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "OT security fundamentals (25%): Purdue model, ICS/SCADA components, industrial protocols, IEC 62443",
+          "Visibility and risk assessment (30%): OT visibility tools, asset risk profiles, remediating vulnerable OT devices"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Secure network infrastructure (25%): switch hardening, segmentation, OT/IT boundary",
+          "Authentication and access control (20%): remote access, zero-trust access"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Identify anomalous behavior and unauthorized devices using OT visibility",
+          "Interpret an event generated by OT visibility tools"
+        ]
+      }
+    ],
     "sources": [
-      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ot-practitioner.html"
+      "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ot-practitioner.html",
+      "https://learningnetwork.cisco.com/s/otsec-exam-topics"
     ]
   }
 ]

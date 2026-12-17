@@ -2,41 +2,72 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "A 45-minute written paper plus three practical case studies requiring full forensic reports — the practicals carry the weight, not the paper. Long established in law enforcement. Below CFCE, which gates on a four-month mentored peer review on top of its practicals. No training weight: the ISFCE course is one route in, but documented experience is an alternative.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 52: assessment 48 (depth essentials upper base 34 (core forensic examination) + format +14 (long peer-reviewed / multi-stage practical, high pass mark)); course +4 (ISFCE self-paced course (or 5-day bootcamp) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring 0 (unproctored or not stated); discount −2 (Unproctored take-home; independent review is the control: capped at -2). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Forensic examination of three media with full written reports",
+      "Evidence handling, acquisition & chain of custody",
+      "File systems (FAT/exFAT, NTFS, HFS+/APFS, EXT4)",
+      "Windows, Linux & macOS artefacts",
+      "Data recovery techniques",
+      "PC hardware & networking fundamentals",
+      "Report writing & presentation of findings"
+    ],
+    "domainNote": "Main column Digital Forensics: the practical and written exams are computer forensic examination, evidence handling and reporting.",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Forensic examination of three media with written reports",
+          "Evidence handling, acquisition and chain of custody",
+          "File systems (FAT/exFAT, NTFS, HFS+/APFS, EXT4)",
+          "Windows, Linux and macOS artifacts",
+          "Data recovery techniques",
+          "Report writing and presentation of findings"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": 0.75,
-    "passingScore": 70,
+    "examHours": 2160,
+    "passingScore": 80,
     "prerequisites": [
-      "18 months of forensic examination experience, or ISFCE training"
+      "ISFCE online or bootcamp training, 18 months of verifiable forensic experience, or another recognised forensic certification",
+      "18 months of verifiable experience for full CCE status (Associate until then); background check and notarised statement"
     ],
     "renewal": {
       "required": true,
       "years": 2,
-      "ceCredits": 40
+      "ceCredits": null
     },
     "accreditation": {
       "ansiIso17024": false,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "isfce-cce",
     "name": "CCE",
     "fullName": "ISFCE Certified Computer Examiner",
     "vendor": "ISFCE",
     "vendorUrl": "https://isfce.com/cce-certification.html",
     "domain": "forensics",
-    "level": 60,
+    "level": 52,
     "examFormat": "hybrid",
     "cost": {
-      "amount": 395,
+      "amount": null,
       "currency": "USD",
-      "note": "Exam fee. ISFCE training is priced separately."
+      "note": "The ISFCE store (checked 2026-12-17) lists only the CCE Digital Forensics Course, US$4,995 (US$3,996 with an early-bird coupon), which ISFCE requires before the exam unless the board accepts another forensic certification. A standalone exam fee (previously US$495) is no longer shown."
     },
     "sources": [
-      "https://isfce.com/cce-certification.html"
+      "https://isfce.com/certification.html",
+      "https://isfce.com/cce-certification.html",
+      "https://isfce.com/store.html",
+      "https://isfce.com/training.html",
+      "https://isfce.com/policies/cce-certification-attempts-policy.html",
+      "https://isfce.com/policies/cce-certification-time-to-complete-and-extension-policy.html",
+      "https://isfce.com/policies/cce-exam-evaluation-standards.html",
+      "https://isfce.com/faq.html"
     ]
   }
 ]

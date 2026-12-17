@@ -1,6 +1,7 @@
 import { useMemo, useState, useEffect, useCallback, useRef } from 'react'
 import type { Cert } from '../schema'
 import { downloadRoadmapPng } from '../lib/exportImage'
+import { formatHours } from '../lib/format'
 import FilterBuilder, { QuickFilter } from './FilterBuilder'
 import {
   EMPTY_FILTER,
@@ -88,6 +89,26 @@ interface Placement {
   slot: number
   start: number
   span: number
+  /**
+   * False for the cert's home cell; true for the copy drawn in another column
+   * the exam also covers. GX-IH is examined on attacker technique and on
+   * incident handling, so it appears under Penetration Testing and under
+   * Incident Response, not just in whichever column holds the majority.
+   */
+  secondary: boolean
+  /** How many columns this cert appears in, counting a wide cell as one. */
+  copies: number
+}
+
+/**
+ * Columns a cert is drawn in beyond its home cell: every adjacent domain the
+ * home cell does not already cover.
+ */
+function extraColumns(cert: Cert, colIndex: Map<string, number>, home: { start: number; span: number }) {
+  if (cert.span === 'full') return []
+  return cert.adjacentDomains
+    .map((d) => colIndex.get(d))
+    .filter((i): i is number => i !== undefined && (i < home.start || i >= home.start + home.span))
 }
 
 interface Band extends Tier {
@@ -96,41 +117,44 @@ interface Band extends Tier {
 }
 
 /**
- * Where a cert sits horizontally, driven by its explicit `span`. An "adjacent"
- * span silently falls back to a single cell if the domains it names are not
- * neighbours, since a cell cannot straddle a gap.
+ * Where a cert's main cell sits horizontally.
+ *
+ * Every column a cert covers that sits next to its main column, directly or
+ * through another covered column, is merged into one wide cell: GX-FA covers
+ * Digital Forensics, Incident Response and Threat Intel side by side, so it is
+ * drawn as one straight bar across all three rather than three boxes. Covered
+ * columns separated from that run by an unrelated column get outlined copies
+ * instead (see `extraColumns`), since a cell cannot straddle a gap.
  */
 function spanFor(cert: Cert, colIndex: Map<string, number>, columns: number) {
   const home = colIndex.get(cert.domain)
   if (home === undefined) return null
-
   if (cert.span === 'full') return { start: 0, span: columns }
-  if (cert.span !== 'adjacent') return { start: home, span: 1 }
 
-  const idx = [home, ...cert.adjacentDomains.map((d) => colIndex.get(d))].filter(
-    (i): i is number => i !== undefined,
+  const covered = new Set(
+    cert.adjacentDomains.map((d) => colIndex.get(d)).filter((i): i is number => i !== undefined),
   )
-  const uniq = [...new Set(idx)].sort((a, b) => a - b)
-  const contiguous = uniq[uniq.length - 1] - uniq[0] + 1 === uniq.length
-
-  return contiguous && uniq.length > 1
-    ? { start: uniq[0], span: uniq.length }
-    : { start: home, span: 1 }
+  let start = home
+  let end = home
+  while (covered.has(start - 1)) start--
+  while (covered.has(end + 1)) end++
+  return { start, span: end - start + 1 }
 }
 
 /**
- * Lay the chart out on a single proportional axis: one row per level point,
- * top to bottom.
+ * Lay the chart out top to bottom, one band of rows per level point.
  *
- * This replaces a per-tier layout that sized each band to its own population.
- * That kept every cert inside its tier, but gave each band a different
- * pixels-per-point scale — so GSOA (75) and CCTIM (70) landed on the same row
- * while eCTHP (70) and GCTI (69) sat two rows apart. Vertical distance has to
- * mean the same thing everywhere, so the scale is now global.
+ * Each level gets at least one row, so an empty stretch of the scale still
+ * takes up space and vertical distance stays roughly proportional. A level
+ * with more cells than one row holds in some column gets extra rows, across
+ * every column so the bands stay aligned. Cells are only ever placed inside
+ * their own level's band, which guarantees the one thing the chart promises:
+ * a higher score is never drawn below a lower one, in any column.
  *
- * Collisions nudge to the nearest free row but are clamped inside the cert's
- * own tier, so a crowded band still cannot push a credential across a boundary
- * into a tier it does not belong to.
+ * This replaces a nudge-to-nearest-free-row scheme that, in crowded columns,
+ * moved lower-scored cells up past higher ones (418 inversions once copies of
+ * multi-column certs were drawn). Tier boundaries fall between level bands,
+ * so a cell can no longer spill into a neighbouring tier either.
  */
 function layoutGrid(
   certs: Cert[],
@@ -140,81 +164,82 @@ function layoutGrid(
   axis: { top: number; bottom: number },
 ) {
   const { top, bottom } = axis
-  const rowOf = (level: number) => Math.round((top - level) * ROWS_PER_POINT)
-  const totalRows = Math.max(1, rowOf(bottom) + 1)
 
-  const occupied: boolean[][][] = Array.from({ length: columns }, () => [])
-  const rowAt = (col: number, row: number) => {
-    while (occupied[col].length <= row) occupied[col].push(new Array(SLOTS).fill(false))
-    return occupied[col][row]
-  }
-  const fits = (start: number, width: number, row: number) =>
-    row >= 0 &&
-    (width > 1
-      ? Array.from({ length: width }, (_, k) => rowAt(start + k, row)).every(
-          (r) => !r.some(Boolean),
-        )
-      : rowAt(start, row).indexOf(false) !== -1)
-
-  const tierFor = (level: number) =>
-    tiers.find((t) => level >= t.min && level <= t.max) ?? tiers[0]
-
-  const placements: Placement[] = []
-  const ordered = [...certs].sort((a, b) => b.level - a.level || a.name.localeCompare(b.name))
-
-  for (const cert of ordered) {
+  // Every cell to draw: each cert's main cell plus a copy in every covered
+  // column that the main cell does not already span.
+  type Job = { cert: Cert; start: number; width: number; secondary: boolean; copies: number }
+  const byLevel = new Map<number, Job[]>()
+  for (const cert of certs) {
     const where = spanFor(cert, colIndex, columns)
     if (!where) continue
-    const { start, span: width } = where
-
-    const tier = tierFor(cert.level)
-    // Never leave the tier: clamp the search to the rows this tier owns.
-    const hi = rowOf(Math.min(tier.max, top))
-    const lo = rowOf(Math.max(tier.min, bottom))
-    const ideal = rowOf(cert.level)
-
-    let row = -1
-    for (let d = 0; d <= totalRows && row === -1; d++) {
-      for (const cand of d === 0 ? [ideal] : [ideal + d, ideal - d]) {
-        if (cand < hi || cand > lo) continue
-        if (fits(start, width, cand)) {
-          row = cand
-          break
-        }
-      }
-    }
-    // Only if the whole tier is full: fall back to anywhere at or below ideal.
-    if (row === -1) {
-      row = ideal
-      while (!fits(start, width, row)) row++
-    }
-
-    let slot = 0
-    if (width > 1) {
-      for (let k = 0; k < width; k++) rowAt(start + k, row).fill(true)
-    } else {
-      slot = rowAt(start, row).indexOf(false)
-      rowAt(start, row)[slot] = true
-    }
-    placements.push({ cert, row, slot, start, span: width })
+    const more = extraColumns(cert, colIndex, where)
+    const copies = 1 + more.length
+    const lvl = Math.min(top, Math.max(bottom, cert.level))
+    const list = byLevel.get(lvl) ?? []
+    list.push({ cert, start: where.start, width: where.span, secondary: false, copies })
+    for (const col of more) list.push({ cert, start: col, width: 1, secondary: true, copies })
+    byLevel.set(lvl, list)
   }
 
-  const maxRow = placements.reduce((m, p) => Math.max(m, p.row), 0)
-  const rows = Math.max(totalRows, maxRow + 1)
+  const placements: Placement[] = []
+  const levelStart = new Map<number, number>()
+  const levelRows = new Map<number, number>()
+  let cursor = 0
 
-  // Bands are read off the same scale, so the dashed boundaries land exactly
-  // where the tier's score range does.
+  for (let lvl = top; lvl >= bottom; lvl--) {
+    levelStart.set(lvl, cursor)
+    const jobs = (byLevel.get(lvl) ?? []).sort(
+      // Wide cells first (they need whole rows), then home cells before copies.
+      (x, y) =>
+        y.width - x.width ||
+        Number(x.secondary) - Number(y.secondary) ||
+        x.cert.name.localeCompare(y.cert.name),
+    )
+    // occupancy[r][col] = slots used in that row of this level's band
+    const occ: number[][] = [new Array(columns).fill(0)]
+    for (const job of jobs) {
+      let r = 0
+      const fits = (row: number) =>
+        job.width > 1
+          ? Array.from({ length: job.width }, (_, k) => occ[row][job.start + k] === 0).every(Boolean)
+          : occ[row][job.start] < SLOTS
+      while (r < occ.length && !fits(r)) r++
+      if (r === occ.length) occ.push(new Array(columns).fill(0))
+      let slot = 0
+      if (job.width > 1) {
+        for (let k = 0; k < job.width; k++) occ[r][job.start + k] = SLOTS
+      } else {
+        slot = occ[r][job.start]
+        occ[r][job.start] += 1
+      }
+      placements.push({
+        cert: job.cert,
+        row: cursor + r,
+        slot,
+        start: job.start,
+        span: job.width,
+        secondary: job.secondary,
+        copies: job.copies,
+      })
+    }
+    const rowsHere = Math.max(1, occ.length)
+    levelRows.set(lvl, rowsHere)
+    cursor += rowsHere * ROWS_PER_POINT
+  }
+
+  const rows = Math.max(1, cursor)
+  const firstRow = (lvl: number) => levelStart.get(Math.min(top, Math.max(bottom, lvl))) ?? 0
+  const lastRow = (lvl: number) => {
+    const l = Math.min(top, Math.max(bottom, lvl))
+    return (levelStart.get(l) ?? 0) + (levelRows.get(l) ?? 1) - 1
+  }
+
   const bands: Band[] = [...tiers]
     .sort((a, b) => b.max - a.max)
-    // Belt and braces. The axis now spans the whole catalogue, so every tier
-    // has rows and nothing is dropped — but when the axis was derived from the
-    // filtered set, tiers outside it all clamped to the same edge row and
-    // stacked their labels in the gutter. Kept so a future change to the axis
-    // cannot bring that back silently.
     .filter((t) => t.max >= bottom && t.min <= top)
     .map((t) => {
-      const startRow = rowOf(Math.min(t.max, top))
-      const endRow = rowOf(Math.max(t.min, bottom))
+      const startRow = firstRow(Math.min(t.max, top))
+      const endRow = lastRow(Math.max(t.min, bottom))
       return { ...t, startRow, rows: Math.max(1, endRow - startRow + 1) }
     })
 
@@ -226,6 +251,8 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
   const [filter, setFilter] = useState<FilterState>(EMPTY_FILTER)
   const [editorOpen, setEditorOpen] = useState(false)
   const [showRetired, setShowRetired] = useState(false)
+  /** Print each cert's level inside its cell, so the chart can be read without hovering. */
+  const [showScores, setShowScores] = useState(true)
   const [selected, setSelected] = useState<Cert | null>(null)
   /**
    * Chart zoom. The chart is one artefact at every width — a phone gets the
@@ -243,6 +270,22 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
   const [exportError, setExportError] = useState<string | null>(null)
 
   const [hydrated, setHydrated] = useState(false)
+
+  /*
+   * The chart is its own scrolling viewport sized to the screen below the
+   * sticky toolbar, so its column headers can stay pinned while the certs
+   * scroll under them. The toolbar wraps on narrow screens, so its height is
+   * measured rather than assumed.
+   */
+  const toolbarRef = useRef<HTMLDivElement>(null)
+  const [toolbarH, setToolbarH] = useState(72)
+  useEffect(() => {
+    const el = toolbarRef.current
+    if (!el) return
+    const ro = new ResizeObserver(() => setToolbarH(el.getBoundingClientRect().height))
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [])
 
   // Restore after mount rather than in useState, so the server-rendered markup
   // and the first client render agree.
@@ -357,7 +400,8 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
       const m = new Map<string, number>()
       for (const c of visible) {
         const v = f.get(c, filterCtx)
-        if (typeof v === 'string' && v) m.set(v, (m.get(v) ?? 0) + 1)
+        for (const one of Array.isArray(v) ? v : [v])
+          if (typeof one === 'string' && one) m.set(one, (m.get(one) ?? 0) + 1)
       }
       out.set(key, m)
     }
@@ -367,35 +411,28 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
   const colIndex = useMemo(() => new Map(domains.map((d, i) => [d.id, i])), [domains])
 
   /**
-   * Two different counts, and the header must show the one you can verify.
-   *
-   * `drawn` is how many cells the column actually contains — its own certs plus
-   * any wide cell passing through it. `alsoCovers` is certs that name the domain
-   * in `adjacentDomains` but are drawn elsewhere, which is real coverage but
-   * invisible here. Adding them together produced a header saying 67 above a
-   * column holding 51 cells, and a number you cannot count is worse than a
-   * narrow one. So `drawn` goes in the header and `alsoCovers` in the tooltip.
+   * Cells per column, counted off the layout itself so the header always
+   * matches what is drawn: home cells, wide cells passing through, and copies
+   * of certs that cover this column from elsewhere. `visiting` is the share of
+   * those that are copies, for the tooltip.
    */
-  const { drawn, alsoCovers } = useMemo(() => {
+  const placementsForCounts = useMemo(
+    () => layoutGrid(visible, colIndex, domains.length, tiers, { top: 100, bottom: 0 }).placements,
+    [visible, colIndex, domains.length, tiers],
+  )
+  const { drawn, visiting } = useMemo(() => {
     const drawn = new Map<string, number>()
-    const alsoCovers = new Map<string, number>()
-    for (const c of visible) {
-      const s = spanFor(c, colIndex, domains.length)
-      const inCell = new Set<string>()
-      if (s) {
-        for (let i = s.start; i < s.start + s.span; i++) {
-          const id = domains[i]?.id
-          if (id) {
-            inCell.add(id)
-            drawn.set(id, (drawn.get(id) ?? 0) + 1)
-          }
-        }
+    const visiting = new Map<string, number>()
+    for (const p of placementsForCounts) {
+      for (let i = p.start; i < p.start + p.span; i++) {
+        const id = domains[i]?.id
+        if (!id) continue
+        drawn.set(id, (drawn.get(id) ?? 0) + 1)
+        if (p.secondary) visiting.set(id, (visiting.get(id) ?? 0) + 1)
       }
-      for (const a of c.adjacentDomains)
-        if (!inCell.has(a)) alsoCovers.set(a, (alsoCovers.get(a) ?? 0) + 1)
     }
-    return { drawn, alsoCovers }
-  }, [visible, colIndex, domains])
+    return { drawn, visiting }
+  }, [placementsForCounts, domains])
 
   /**
    * The vertical axis spans the whole catalogue and never moves.
@@ -450,7 +487,8 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
           placements: all.placements.map((p) => ({
             id: p.cert.id,
             name: p.cert.name,
-            domain: p.cert.domain,
+            domain: p.secondary ? (domains[p.start]?.id ?? p.cert.domain) : p.cert.domain,
+            secondary: p.secondary,
             retired: p.cert.status === 'retired',
             row: p.row,
             slot: p.slot,
@@ -509,7 +547,7 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
     <div className="w-full">
       {/* ---- controls ---- */}
       {/* Base.astro's site header scrolls away like the blog's, so this sticks to the top. */}
-      <div className="lg-toolbar sticky z-30">
+      <div ref={toolbarRef} className="lg-toolbar sticky z-30">
         <div className="mx-auto flex max-w-[1600px] flex-col gap-2.5">
           {/* Row one: finding things. Row two: narrowing them down.
               Wraps rather than overflowing: the same controls have to fit a
@@ -564,6 +602,16 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
                 className="accent-[var(--pri-color)]"
               />
               Retired
+            </label>
+
+            <label className="flex items-center gap-1.5 whitespace-nowrap text-xs text-[var(--color-ink-dim)]">
+              <input
+                type="checkbox"
+                checked={showScores}
+                onChange={(e) => setShowScores(e.target.checked)}
+                className="accent-[var(--pri-color)]"
+              />
+              Scores
             </label>
 
             <div className="ml-auto flex items-center gap-2">
@@ -713,11 +761,13 @@ export default function RoadmapChart({ certs, domains, tiers }: Props) {
           byDomain={byDomain}
           placements={placements}
           tierBands={tierBands}
-          alsoCovers={alsoCovers}
+          visiting={visiting}
           drawn={drawn}
           height={height}
+          viewportTop={toolbarH + 10}
           owned={owned}
           picking={picking}
+          showScores={showScores}
           onSelect={(c) => (picking ? toggleOwned(c.id) : setSelected(c))}
         />
       )}
@@ -743,11 +793,13 @@ function Chart({
   byDomain,
   placements,
   tierBands,
-  alsoCovers,
+  visiting,
   drawn,
   height,
+  viewportTop,
   owned,
   picking,
+  showScores,
   onSelect,
 }: {
   zoom: number
@@ -756,21 +808,24 @@ function Chart({
   byDomain: Map<string, Cert[]>
   placements: Placement[]
   tierBands: Band[]
-  alsoCovers: Map<string, number>
+  visiting: Map<string, number>
   drawn: Map<string, number>
   height: number
+  /** Pixels taken above the chart viewport by the sticky toolbar. */
+  viewportTop: number
   owned: Set<string>
   picking: boolean
+  showScores: boolean
   onSelect: (c: Cert) => void
 }) {
   /**
-   * Which cert the pointer is over. Only 7 of the 96 certs with adjacent
-   * domains sit in neighbouring columns, so almost none can be drawn as one
-   * wide cell — SAL2 covers SOC and Incident Response with Digital Forensics
-   * between them. Marking all 89 permanently would be noise, so coverage is
-   * revealed on hover instead: the columns a cert reaches into light up.
+   * Which cert the pointer is over. Every column a cert covers already holds a
+   * copy of it; hovering any copy lights up the others and their column
+   * headers, so the link between them is visible without reading tooltips.
    */
   const [hovered, setHovered] = useState<Cert | null>(null)
+  const scrollRef = useRef<HTMLDivElement>(null)
+  const [scrollX, setScrollX] = useState(0)
   const covered = new Set(hovered ? [hovered.domain, ...hovered.adjacentDomains] : [])
 
   const step = (d: number) => onZoom(Math.min(1.5, Math.max(0.25, Math.round((zoom + d) * 20) / 20)))
@@ -780,7 +835,7 @@ function Chart({
   }
 
   return (
-    <div className="chart-scroll overflow-x-auto px-4 pb-16 pt-4">
+    <div className="pb-16 pt-4">
       {/* Zoom. Pinned to the viewport rather than the chart, so it stays put
           while the chart is panned. */}
       <div
@@ -818,7 +873,48 @@ function Chart({
         headers — and those headers are the only thing telling you which column
         you are looking at once the chart is wider than the screen.
       */}
-      <div className="mx-auto" style={{ width: 'max-content', minWidth: '100%', zoom }}>
+      <div className="px-4">
+      {/* Legend: what the cell styles mean. Kept outside the zoomed area so it
+          stays readable at any zoom. */}
+      <ul className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] text-[var(--color-ink-dim)]">
+        <li className="inline-flex items-center gap-1.5">
+          <span className="inline-block h-3 w-6 rounded-sm border" style={{ background: 'color-mix(in oklab, var(--color-band-defensive) 14%, var(--color-surface-2))', borderColor: 'color-mix(in oklab, var(--color-band-defensive) 45%, var(--color-edge))' }} />
+          Main column
+        </li>
+        <li className="inline-flex items-center gap-1.5">
+          <span className="relative inline-block h-3 w-6 rounded-sm" style={{ border: '1.5px solid color-mix(in oklab, var(--color-band-defensive) 60%, var(--color-edge))' }}>
+            <span className="absolute right-[2px] top-[2px] h-[3px] w-[3px] rounded-full" style={{ background: 'var(--color-band-defensive)' }} />
+          </span>
+          Also covers this column; neighbouring columns merge into one wide cell
+        </li>
+        <li className="inline-flex items-center gap-1.5">
+          <span className="inline-block h-3 w-6 rounded-sm border border-dashed" style={{ borderColor: 'var(--color-ink-faint)' }} />
+          Announced
+        </li>
+        <li className="inline-flex items-center gap-1.5">
+          <span className="inline-block h-3 w-6 rounded-sm" style={{ background: 'var(--color-band-defensive)' }} />
+          Held (Select my certs)
+        </li>
+      </ul>
+
+      </div>
+
+      {/*
+        Headers live outside the sideways-scrolling chart so they can stick to
+        the screen while the page scrolls (an overflow container would trap
+        them), and follow the chart's horizontal scroll by translation.
+      */}
+      <div
+        className="sticky z-20 overflow-hidden px-4 pt-3"
+        style={{
+          top: viewportTop,
+          background: 'color-mix(in oklab, var(--color-surface) 90%, transparent)',
+          backdropFilter: 'blur(10px)',
+          WebkitBackdropFilter: 'blur(10px)',
+        }}
+      >
+        <div style={{ transform: `translateX(${-scrollX}px)` }}>
+          <div className="mx-auto" style={{ width: 'max-content', minWidth: '100%', zoom }}>
         {/* band headers */}
         <div className="flex" style={{ marginLeft: GUTTER }}>
           {groupByBand(domains).map((g) => (
@@ -843,10 +939,7 @@ function Chart({
           it the sticky containing block, so any positive offset would push this
           row *down* over the top of the plot and bury the master-tier certs.
         */}
-        <div
-          className="lg-colhead flex sticky top-0 z-20"
-          style={{ marginLeft: GUTTER }}
-        >
+        <div className="lg-colhead flex" style={{ marginLeft: GUTTER }}>
           {domains.map((d) => (
             <div
               key={d.id}
@@ -868,8 +961,8 @@ function Chart({
               <span
                 className="ml-1 font-normal text-[var(--color-ink-faint)]"
                 title={
-                  alsoCovers.get(d.id)
-                    ? `${drawn.get(d.id) ?? 0} certifications shown in ${d.label}, and ${alsoCovers.get(d.id)} more cover it from another column`
+                  visiting.get(d.id)
+                    ? `${drawn.get(d.id) ?? 0} certifications shown in ${d.label}: ${(drawn.get(d.id) ?? 0) - (visiting.get(d.id) ?? 0)} based here, ${visiting.get(d.id)} also covering it from another column (outlined)`
                     : `${drawn.get(d.id) ?? 0} certifications shown in ${d.label}`
                 }
               >
@@ -879,6 +972,17 @@ function Chart({
           ))}
         </div>
 
+
+          </div>
+        </div>
+      </div>
+
+      <div
+        ref={scrollRef}
+        className="chart-scroll overflow-x-auto px-4"
+        onScroll={(e) => setScrollX(e.currentTarget.scrollLeft)}
+      >
+        <div className="mx-auto" style={{ width: 'max-content', minWidth: '100%', zoom }}>
         {/* plot */}
         <div
           className="relative"
@@ -918,19 +1022,24 @@ function Chart({
 
           {placements.map((p) => (
             <CertCell
-              key={p.cert.id}
+              key={`${p.cert.id}@${p.start}`}
               placement={p}
               band={
                 p.cert.span === 'full'
                   ? 'portfolio'
-                  : (domains.find((d) => d.id === p.cert.domain)?.band ?? 'offensive')
+                  : // A copy takes the colour of the column it sits in: GX-IH under
+                    // Incident Response is part of that column, not a guest.
+                    ((p.secondary ? domains[p.start] : domains.find((d) => d.id === p.cert.domain))?.band ?? 'offensive')
               }
+              linked={hovered?.id === p.cert.id}
               owned={owned.has(p.cert.id)}
               picking={picking}
+              showScores={showScores}
               onSelect={onSelect}
               onHover={setHovered}
             />
           ))}
+        </div>
         </div>
       </div>
     </div>
@@ -942,17 +1051,21 @@ function CertCell({
   band,
   owned,
   picking,
+  showScores,
   onSelect,
   onHover,
+  linked,
 }: {
   placement: Placement
   band: string
+  linked: boolean
   owned: boolean
   picking: boolean
+  showScores: boolean
   onSelect: (c: Cert) => void
   onHover: (c: Cert | null) => void
 }) {
-  const { cert, row, slot, start, span } = placement
+  const { cert, row, slot, start, span, secondary, copies } = placement
   const retired = cert.status === 'retired'
   const announced = cert.status === 'announced'
   const spanning = span > 1
@@ -973,7 +1086,7 @@ function CertCell({
         picking
           ? `${owned ? 'Remove' : 'Mark as held'}: ${cert.fullName}`
           : `${cert.fullName} — ${cert.vendor} · level ${cert.level} · ${formatCost(cert)}` +
-            (cert.adjacentDomains.length ? ` · also covers ${cert.adjacentDomains.length} more domain${cert.adjacentDomains.length > 1 ? 's' : ''}` : '')
+            (copies > 1 ? ` · shown in ${copies} columns${secondary ? ' (outlined copy; solid cell is its main column)' : ' (main column)'}` : '')
       }
       className="lg-cell absolute grid place-items-center overflow-hidden border px-1 text-center text-[10px] leading-tight transition-colors hover:z-10 hover:brightness-125"
       style={{
@@ -983,12 +1096,17 @@ function CertCell({
         height: CELL_H,
         // A wide cell already says "this spans several columns"; tinting and
         // bolding it as well made breadth read as importance, which it is not.
-        borderColor: owned
+        // Home cell: tinted fill. Copy in another covered column: outline only,
+        // so a column's own certs still read first.
+        borderColor: owned || linked
           ? BAND_VAR[band]
-          : `color-mix(in oklab, ${BAND_VAR[band]} 45%, var(--color-edge))`,
+          : `color-mix(in oklab, ${BAND_VAR[band]} ${secondary ? 60 : 45}%, var(--color-edge))`,
         background: owned
           ? BAND_VAR[band]
-          : `color-mix(in oklab, ${BAND_VAR[band]} 14%, var(--color-surface-2))`,
+          : secondary
+            ? `color-mix(in oklab, ${BAND_VAR[band]} ${linked ? 18 : 3}%, var(--color-surface))`
+            : `color-mix(in oklab, ${BAND_VAR[band]} ${linked ? 30 : 14}%, var(--color-surface-2))`,
+        borderWidth: secondary && !owned ? 1.5 : 1,
         color: owned ? 'var(--color-owned-ink)' : retired ? 'var(--color-ink-faint)' : 'var(--color-ink)',
         textDecoration: retired ? 'line-through' : undefined,
         borderStyle: announced ? 'dashed' : 'solid',
@@ -999,7 +1117,22 @@ function CertCell({
         cursor: picking ? 'pointer' : undefined,
       }}
     >
-      <span className="w-full truncate">{cert.name}</span>
+      <span className="flex w-full items-baseline justify-center gap-1 overflow-hidden">
+        <span className="truncate">{cert.name}</span>
+        {showScores ? (
+          <span className="shrink-0 tabular-nums opacity-60" style={{ fontSize: '9px' }}>
+            {cert.level}
+          </span>
+        ) : null}
+      </span>
+      {/* Marks a cert drawn in more than one column. */}
+      {copies > 1 ? (
+        <span
+          aria-hidden
+          className="absolute right-[3px] top-[3px] h-[4px] w-[4px] rounded-full"
+          style={{ background: owned ? 'var(--color-owned-ink)' : BAND_VAR[band] }}
+        />
+      ) : null}
     </button>
   )
 }
@@ -1018,7 +1151,13 @@ function DetailPanel({
   const domain = domains.find((d) => d.id === cert.domain)
   const rows: [string, string][] = [
     ['Vendor', cert.vendor],
-    ['Domain', domain?.label ?? cert.domain],
+    ['Main column', domain?.label ?? cert.domain],
+    [
+      'Also shown in',
+      cert.adjacentDomains.length
+        ? cert.adjacentDomains.map((id) => domains.find((d) => d.id === id)?.label ?? id).join(', ')
+        : '—',
+    ],
     [
       'Level',
       `${cert.level} / 100 · ${tier.label}` +
@@ -1028,14 +1167,7 @@ function DetailPanel({
     ['Course code', cert.courseCode ?? '—'],
     ['Exam code', cert.examCode ?? '—'],
     ['Format', cert.examFormat ?? '—'],
-    [
-      'Exam length',
-      cert.examHours === null
-        ? '—'
-        : cert.examHours >= 48 && cert.examHours % 24 === 0
-          ? `${cert.examHours / 24} days`
-          : `${cert.examHours} hours`,
-    ],
+    ['Exam length', formatHours(cert.examHours)],
     ['Prerequisites', cert.prerequisites.length ? cert.prerequisites.join(', ') : 'None'],
     [
       'Renewal',
@@ -1048,7 +1180,9 @@ function DetailPanel({
     ['ANSI/ISO 17024', cert.accreditation.ansiIso17024 ? 'Accredited' : 'No'],
     [
       'DoD 8140',
-      cert.accreditation.dod8140.length ? cert.accreditation.dod8140.join(', ') : 'Not listed',
+      cert.accreditation.dod8140.length
+        ? `${cert.accreditation.dod8140.length} work role${cert.accreditation.dod8140.length > 1 ? 's' : ''} (see full page)`
+        : 'Not listed',
     ],
     ['Status', cert.status],
     ['Last verified', cert.lastVerified],
@@ -1081,6 +1215,40 @@ function DetailPanel({
           </button>
         </div>
 
+        {cert.topics.length ? (
+          <div className="lg-note mb-4">
+            <h3 className="mb-1.5 text-[11px] font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">
+              What the exam tests
+            </h3>
+            <ul className="list-disc space-y-0.5 pl-4 text-[12.5px] leading-snug text-[var(--color-ink)]">
+              {cert.topics.map((t) => (
+                <li key={t}>{t}</li>
+              ))}
+            </ul>
+            {cert.domainNote ? (
+              <p className="mt-2 text-[11.5px] leading-relaxed text-[var(--color-ink-dim)]">
+                <strong className="text-[var(--color-ink)]">Placement:</strong> {cert.domainNote}
+              </p>
+            ) : null}
+          </div>
+        ) : null}
+
+        {cert.coverage.length > 1 ? (
+          <div className="mb-4 text-[12px]">
+            <h3 className="mb-1.5 text-[11px] font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">
+              Why each column
+            </h3>
+            <ul className="space-y-1">
+              {cert.coverage.map((cv) => (
+                <li key={cv.domain}>
+                  <strong>{domains.find((d) => d.id === cv.domain)?.label ?? cv.domain}</strong>
+                  <span className="text-[var(--color-ink-dim)]">: {cv.objectives.join('; ')}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
+
         <dl className="mb-4 grid grid-cols-[125px_1fr] gap-x-3 gap-y-2 text-[13px]">
           {rows.map(([k, v]) => (
             <div key={k} className="contents">
@@ -1098,16 +1266,24 @@ function DetailPanel({
           </p>
         ) : null}
 
-        {cert.vendorUrl ? (
-          <a
-            href={cert.vendorUrl}
-            target="_blank"
-            rel="noopener noreferrer nofollow"
-            className="lg-btn mb-4 inline-block py-2 text-sm font-medium"
-          >
-            Official page ↗
+        <div className="mb-4 flex flex-wrap gap-2">
+          <a href={`/cert/${cert.id}/`} className="lg-btn inline-block py-2 text-sm font-medium">
+            Full details & next steps →
           </a>
-        ) : null}
+          <a href={`/compare/?c=${cert.id}`} className="lg-btn inline-block py-2 text-sm">
+            Compare
+          </a>
+          {cert.vendorUrl ? (
+            <a
+              href={cert.vendorUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+              className="lg-btn inline-block py-2 text-sm"
+            >
+              Official page ↗
+            </a>
+          ) : null}
+        </div>
 
         {cert.sources.length ? (
           <div className="border-t border-[var(--color-edge)] pt-3">

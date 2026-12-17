@@ -1,52 +1,47 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "pentest"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "72 hours of active lab time spread over eight days, gated on holding CRTO.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 65: assessment 62 (depth advanced base 48 (RTO II) + format +14 (fully practical, 24h+ / multi-host with graded report (multi-day))); course +8 (ZPS RTO II (Registered, above Practitioner) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + unlimited free attempts (-2)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Operating against EDR telemetry with OPSEC-scored actions",
+      "Load-time and runtime evasion (memory, threads, module loads)",
+      "Post-exploitation evasion",
+      "User impersonation and stealthy lateral movement",
+      "Vulnerable-driver (BYOVD) abuse",
+      "Bypassing App Control for Business (WDAC)",
+      "Credential Guard",
+      "C2 infrastructure with Cobalt Strike"
+    ],
+    "domainNote": "Moved from Penetration Testing to Exploit Dev & Vuln Research after counting the nine course sections in the published RTO II outline: five are EDR internals and writing evasive loaders, syscall, BOF and vulnerable-driver tooling, against four operational sections (C2 redirectors, user impersonation and lateral movement, App Control, Credential Guard). This matches how Altered Security CETP and WKL ODPC are placed. Penetration Testing stays drawn for the operational sections and the exam.",
+    "coverage": [
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "EDR Telemetry (API hooking, call stacks, kernel callbacks, ETW-TI)",
+          "Load-Time Evasion (writing and hardening loaders)",
+          "Runtime Evasion (call stacks, indirect syscalls, memory obfuscation)",
+          "Post-Exploitation Evasion (BOFs, fork and run, Process Inject Kit, Postex Kit)",
+          "Vulnerable Drivers (disabling kernel telemetry)"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "C2 Infrastructure (Apache and NGINX redirectors)",
+          "User Impersonation & Lateral Movement",
+          "App Control for Business (weaponising policy misconfigurations)",
+          "Credential Guard",
+          "Exam: Red Team Lead practical exam"
+        ]
+      }
+    ],
     "courseCode": "RTO II",
     "examCode": null,
-    "examHours": 192,
-    "passingScore": null,
-    "prerequisites": [
-      "zps-crto"
-    ],
-    "renewal": {
-      "required": false,
-      "years": null,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-12-12",
-    "id": "zps-crtl",
-    "name": "CRTL",
-    "fullName": "Zero-Point Certified Red Team Lead",
-    "vendor": "Zero-Point Security",
-    "vendorUrl": "https://www.zeropointsecurity.co.uk/course/red-team-ops-ii",
-    "domain": "pentest",
-    "level": 75,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "GBP",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://www.zeropointsecurity.co.uk/course/red-team-ops-ii"
-    ]
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "48 hours of lab time across four days, six of eight flags to pass, behind a 20-hour course.",
-    "courseCode": "RTO",
-    "examCode": null,
-    "examHours": 96,
+    "examHours": null,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -59,22 +54,99 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "id": "zps-crtl",
+    "name": "CRTL",
+    "fullName": "Zero-Point Certified Red Team Lead",
+    "vendor": "Zero-Point Security",
+    "vendorUrl": "https://www.zeropointsecurity.co.uk/course/red-team-ops-ii",
+    "domain": "exploitdev",
+    "level": 65,
+    "examFormat": "practical",
+    "cost": {
+      "amount": 449,
+      "currency": "GBP",
+      "note": "Course, labs and exam bundled; exam retakes are free and unlimited; the exam unlocks 7 days after purchase. RTO and RTO II together: £765. Prices are adjusted at checkout for purchasing-power parity. Certifications do not expire."
+    },
+    "sources": [
+      "https://www.zeropointsecurity.co.uk/course/red-team-ops-ii",
+      "https://www.zeropointsecurity.co.uk/program/red-team-operations",
+      "https://www.zeropointsecurity.co.uk/faq",
+      "https://web.archive.org/web/20260207165222/https://www.zeropointsecurity.co.uk/blog/new-site-launch",
+      "https://static.fortra.com/cobalt-strike/pdfs/datasheets/2026/fta-cbs-red-team-operations-training-ii-ds.pdf"
+    ]
+  },
+  {
+    "adjacentDomains": [],
+    "span": "none",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 55: assessment 54 (depth intermediate base 40 (RTO Practitioner) + format +14 (fully practical, 24h+ / multi-host with graded report (multi-day))); course +6 (ZPS RTO (Practitioner) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + unlimited free attempts (-2)). Adjusted to 56 by a three-reviewer expert panel (median of 55, 56, 58): Well regarded practical; slight raise (55->56).",
+    "topics": [
+      "Adversary simulation with Cobalt Strike against an AD estate",
+      "Initial access, persistence and privilege escalation",
+      "Credential access, user impersonation and lateral movement",
+      "Kerberos abuse, AD CS and Microsoft SQL Server attacks",
+      "Domain dominance and forest/domain trust abuse",
+      "Defence evasion and AppLocker bypass",
+      "OPSEC-aware operation scored alongside the objective"
+    ],
+    "domainNote": "Penetration Testing only: every course section is red team operation against an Active Directory estate with Cobalt Strike. The Defence Evasion section is mostly operating Beacon quietly (command behaviour, blending post-ex, command-line detections) with the vendor's Artifact Kit, and Malware Essentials is background, so neither is drawn under Exploit Dev.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Cobalt Strike Primer",
+          "Defence Evasion",
+          "Initial Access",
+          "Persistence and Elevated Persistence",
+          "Post-Exploitation",
+          "Privilege Escalation",
+          "Credential Access and User Impersonation",
+          "Discovery, Lateral Movement and Pivoting",
+          "Kerberos",
+          "Microsoft SQL Server",
+          "Domain Dominance",
+          "Active Directory Certificate Services",
+          "Forest & Domain Trusts",
+          "AppLocker",
+          "Reporting"
+        ]
+      }
+    ],
+    "courseCode": "RTO",
+    "examCode": null,
+    "examHours": null,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
     "id": "zps-crto",
     "name": "CRTO",
     "fullName": "Zero-Point Certified Red Team Operator",
     "vendor": "Zero-Point Security",
     "vendorUrl": "https://www.zeropointsecurity.co.uk/course/red-team-ops",
     "domain": "pentest",
-    "level": 62,
+    "level": 56,
     "examFormat": "practical",
     "cost": {
       "amount": 399,
       "currency": "GBP",
-      "note": "Course and exam bundle."
+      "note": "Course, labs and exam bundled; exam retakes are free and unlimited; the exam unlocks 7 days after purchase. RTO and RTO II together: £765. Prices are adjusted at checkout for purchasing-power parity. Certifications do not expire."
     },
     "sources": [
-      "https://www.zeropointsecurity.co.uk/course/red-team-ops"
+      "https://www.zeropointsecurity.co.uk/course/red-team-ops",
+      "https://www.zeropointsecurity.co.uk/program/red-team-operations",
+      "https://www.zeropointsecurity.co.uk/faq",
+      "https://web.archive.org/web/20260207165222/https://www.zeropointsecurity.co.uk/blog/new-site-launch"
     ]
   }
 ]

@@ -4,6 +4,7 @@ import RoadmapChart from '../components/RoadmapChart.tsx'
 import { allCerts, loadIssues } from '../lib/certs'
 import { DOMAINS, TIERS } from '../schema'
 import { ADD_CERT_URL, REPO_URL } from '../site'
+import SubNav from '../components/SubNav.astro'
 
 const active = allCerts.filter((c) => c.status === 'active')
 const vendors = new Set(allCerts.map((c) => c.vendor)).size
@@ -51,6 +52,7 @@ if (loadIssues.length && import.meta.env.DEV) {
 ---
 
 <Base title={title} description={description} canonical={Astro.site} jsonLd={jsonLd}>
+  <SubNav current="roadmap" />
   <header class="px-3 py-4 sm:px-4">
     <div class="lg-hero mx-auto max-w-[1600px]">
       <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">

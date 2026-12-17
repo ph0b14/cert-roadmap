@@ -8,9 +8,34 @@
     "domain": "pentest",
     "adjacentDomains": [],
     "span": "none",
-    "level": 55,
-    "scoredBy": "Opus 5",
-    "levelNote": "A 6-hour practical against a wireless range in which at least four of five access points must be compromised, followed by a 24-hour window to submit a write-up explaining how each was taken. Scored well above OSWP: it runs longer, requires a report where OSWP does not, sets a higher bar at four of five, and examines WPA3, PMKID and enterprise EAP attacks that the older syllabus predates. Held level with PNPT rather than above it \u2014 the cut line is harder but the scope is one discipline against a five-day full-network engagement. Every candidate receives written feedback whether they pass or fail. The 202-lesson course is bundled with the exam voucher and carries intermediate weight. Exam-only score 46, +9 for the training. WiFiChallenge Academy is now SecurityPaths Academy; 6-hour practical exam unchanged.",
+    "level": 32,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 32: assessment 32 (depth fundamentals base 22 (SecurityPaths Beginner) + format +10 (fully practical, single sitting <=8h (6h))); course +2 (SecurityPaths Beginner course + lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −2 (Proctoring neither stated nor denied: half discount). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "WPA2/WPA3-Enterprise (MGT) attacks: EAP methods, rogue AP, credential capture",
+      "802.1X/EAP authentication flows and certificate analysis",
+      "WPA2-PSK attacks: handshake and PMKID capture, cracking",
+      "WPA3-SAE attacks",
+      "Open, OWE and WEP network attacks",
+      "Offensive Wi-Fi reconnaissance and hidden networks",
+      "Remediation priorities for enterprise wireless",
+      "Written walkthrough report within 24 hours"
+    ],
+    "domainNote": "Filed under Penetration Testing: wireless attacks are offensive network work, and the exam is to exploit at least four of five Wi-Fi networks. Remediation is only discussed inside the report, so no defensive column is drawn.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Offensive Wi-Fi recon and hidden networks",
+          "Attacks on OPN, WEP and OWE networks",
+          "WPA2-PSK attacks (handshake, PMKID, cracking)",
+          "WPA3-SAE attacks",
+          "Recon MGT: identities, certificates, EAP methods",
+          "WPA2/WPA3-Enterprise (MGT) attacks: rogue AP, credential capture",
+          "Exploit 4 of 5 APs in 6 hours, with report"
+        ]
+      }
+    ],
     "examFormat": "practical",
     "examCode": null,
     "courseCode": null,
@@ -32,18 +57,22 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://academy.securitypaths.com/courses/certified-wifichallenge-professional-cwp",
-      "https://academy.securitypaths.com/exams"
+      "https://academy.securitypaths.com/exams/cwp-exam",
+      "https://academy.securitypaths.com/exams",
+      "https://academy.securitypaths.com/courses"
     ]
   },
   {
     "adjacentDomains": [
-      "threat-intel"
+      "webapp",
+      "cloud",
+      "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": null,
@@ -59,23 +88,72 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "securitypaths-crp",
     "name": "CRP",
     "fullName": "SecurityPaths Certified Recon Professional",
     "vendor": "SecurityPaths Academy",
     "vendorUrl": "https://academy.securitypaths.com/courses/certified-recon-professional-crp",
     "domain": "pentest",
-    "level": 45,
+    "level": 32,
     "examFormat": "practical",
     "cost": {
       "amount": 399,
       "currency": "EUR",
       "note": "Course plus one exam attempt; voucher valid one year."
     },
-    "levelNote": "Practical against an individual target with a scope document: prioritised findings, an action record and a reconnaissance report, checked automatically and by human review of the report. The exam opens after the course; rules, length and attempt limits are not yet published, so the score is positioning-led and should be re-based at launch. level measures the depth a credential demands, not only how the exam checks it.",
+    "levelNote": "Score 32: assessment 32 (depth fundamentals base 22 (SecurityPaths Beginner) + format +10 (recon report (unreleased))); course +2 (SecurityPaths Beginner course + lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −2 (Proctoring neither stated nor denied: half discount). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Passive OSINT and organisation attribution",
+      "Subdomain enumeration, validation and wildcard filtering",
+      "Host, service and network discovery",
+      "Web and API surface mapping",
+      "Cloud, mobile and specialised targets",
+      "Recon-to-vulnerability prioritisation",
+      "Automation and continuous recon (reconFTW and similar tools)",
+      "Scope compliance, OPSEC and evidence handling",
+      "Reconnaissance report"
+    ],
+    "domainNote": "Filed under Penetration Testing: the course turns a company name into a prioritized attack surface for testing. The passive OSINT chapter is reconnaissance for that attack surface, not intelligence production, so it stays in Penetration Testing and the cert is no longer drawn in Threat Intel & Hunting. Also drawn in Web & API Security for the web chapter, in Cloud & Container Security for the cloud recon chapter (storage, tenants, exposed control planes), and in AI/ML Security for the AI-assisted recon chapter.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Ch1 Foundations (DNS, ASN, scope and rules of engagement)",
+          "Ch2 Passive / OSINT (org mapping, certificates, dorking, leaks, people and breaches)",
+          "Ch3 Subdomains (enumeration, validation, takeovers)",
+          "Ch4 Hosts and network (discovery, ports, services)",
+          "Ch6 Cloud recon (storage, tenants, control planes)",
+          "Ch7 Internal network recon",
+          "Ch8 Mobile and specialized targets",
+          "Ch9 Recon to vuln (prioritization)",
+          "Ch10 Automation (reconFTW)",
+          "Ch11 Data and continuous recon",
+          "Ch13 OPSEC, reporting and exam"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Ch5 Web: crawling, content discovery, JavaScript recon, REST/GraphQL API surface mapping, authenticated recon"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Ch6 Cloud: provider attribution, object storage and registries, SaaS misconfiguration, tenant and identity, exposed control planes"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Ch12 AI-assisted recon"
+        ]
+      }
+    ],
     "sources": [
-      "https://academy.securitypaths.com/courses/certified-recon-professional-crp"
+      "https://academy.securitypaths.com/courses/certified-recon-professional-crp",
+      "https://academy.securitypaths.com/courses"
     ]
   }
 ]

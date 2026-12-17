@@ -5,26 +5,28 @@
     "fullName": "Blue Team Level 2",
     "vendor": "Centri",
     "vendorUrl": "https://www.centri.org/certifications/blue-team-level-2",
-    "domain": "incident-response",
+    "domain": "malware-re",
     "adjacentDomains": [
       "threat-intel",
-      "malware-re"
+      "security-engineering",
+      "soc",
+      "incident-response"
     ],
-    "level": 74,
-    "scoredBy": "Opus 5",
+    "level": 57,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 2659,
-      "currency": "USD",
-      "note": "\u00a31,999 GBP; converted at ~1.33 GBP/USD (Aug 2026); includes course, labs, and 2 exam attempts"
+      "amount": 1999,
+      "currency": "GBP",
+      "note": "List price: course (231 lessons, 28 labs, 5 months), exam and resit. Promotional discounts are common."
     },
-    "span": "adjacent",
+    "span": "none",
     "courseCode": null,
     "examCode": null,
     "examFormat": "practical",
     "examHours": 72,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [
-      "Two years security operations experience recommended"
+      "2-4 years security operations experience recommended; BTL1 advised"
     ],
     "renewal": {
       "required": false,
@@ -36,12 +38,52 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.centri.org/certifications/blue-team-level-2",
-      "https://www.centri.org/"
+      "https://www.centri.org/certifications/blue-team-level-2"
     ],
-    "levelNote": "Score weights the required training as well as the exam: the BTL2 course, 50 hours of content and 28 labs, described as advanced. Exam-only score 64, +10 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 57: assessment 54 (depth intermediate base 40 (Centri, 2+ yrs pitch) + format +14 (fully practical, 24h+ / multi-host with graded report (72h + report))); course +6 (Centri course for 2+ yrs + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Proctoring not stated; sibling exams from this body are unproctored). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Malware analysis: static and dynamic (PE, PDF, Office)",
+      "Threat hunting on hosts and at scale (Velociraptor, GRR, KAPE)",
+      "Advanced SIEM: adversary emulation to find detection gaps, dashboards",
+      "Vulnerability management (OpenVAS, Nmap NSE, Nikto)",
+      "Threat intelligence and threat modelling",
+      "Intrusion investigation with a hand-marked written report"
+    ],
+    "domainNote": "Main column Malware Analysis & RE, changed from Incident Response: the syllabus has four modules and Malware Analysis is the largest by far (107 of 256 topics, with assembly and reverse engineering), ahead of Threat Hunting (68), Vulnerability Management (47) and Advanced SIEM (34). Each module is drawn in its column. The exam itself is a 72-hour practical incident response exam, so it also appears in Incident Response.",
+    "coverage": [
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Malware Analysis: static, dynamic, Windows internals, assembly, reverse engineering C constructs (107 topics)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat Hunting: endpoint, network, hunting at scale (68 topics)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Vulnerability Management (47 topics)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Advanced SIEM: dashboards, detection gaps via adversary emulation (34 topics)"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "BTL2 exam: 72-hour practical incident response exam, investigating an advanced intrusion as an incident responder"
+        ]
+      }
+    ]
   },
   {
     "id": "csom",
@@ -53,21 +95,21 @@
     "adjacentDomains": [
       "incident-response"
     ],
-    "level": 57,
-    "scoredBy": "Opus 5",
+    "level": 45,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 2659,
-      "currency": "USD",
-      "note": "\u00a31,999 GBP; converted at ~1.33 GBP/USD (Aug 2026); includes course, labs, and 2 exam attempts"
+      "amount": 1999,
+      "currency": "GBP",
+      "note": "List price: course (200+ lessons, tests and labs, 6 months) and the hybrid exam, either part retakable free."
     },
     "span": "none",
     "courseCode": null,
     "examCode": null,
     "examFormat": "hybrid",
     "examHours": 28,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [
-      "Two years security operations experience"
+      "2+ years' security operations experience recommended"
     ],
     "renewal": {
       "required": false,
@@ -79,12 +121,40 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://www.centri.org/certifications/certified-security-operations-manager",
-      "https://www.centri.org/"
+      "https://support.centri.org/hc/en-gb/articles/28445717603612-CSOM-Exam-Format"
     ],
-    "levelNote": "Score weights the required training as well as the exam: the CSOM course, an intermediate security operations programme. Exam-only score 50, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 45: assessment 42 (depth essentials upper base 36 (management scenarios) + format +6 (majority live hands-on)); course +6 (Centri course for 2+ yrs + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "SOC design: people, process and technology",
+      "Security operations functions and capability development",
+      "SOC tooling: EDR, SIEM and detection engineering, SOAR",
+      "Maturity assessment (SOC-CMM, Hunting Maturity Model, CTI-MAS)",
+      "Metrics and measuring success",
+      "Risk management, legal considerations and threat modelling",
+      "Practical exam element: incident investigation",
+      "Theory exam element: SOC-management scenario"
+    ],
+    "domainNote": "Main column SOC: all four syllabus modules are about running a security operations function (operating models, team, capability, metrics and maturity). The practical assessment lists incident handling at the management level as a tested topic, so it also appears in Incident Response. Borderline for scope: most of the syllabus is SOC management rather than hands-on work.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Modern Security Operations",
+          "Building a Security Operations Team",
+          "Capability Development",
+          "Metrics, Maturity, and Measuring Success"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Practical assessment: incident handling at the management level"
+        ]
+      }
+    ]
   },
   {
     "id": "cjde",
@@ -94,22 +164,27 @@
     "vendorUrl": "https://www.centri.org/certifications/certified-detection-engineering-associate",
     "domain": "soc",
     "adjacentDomains": [
-      "threat-intel"
+      "threat-intel",
+      "malware-re",
+      "incident-response",
+      "ai-security"
     ],
-    "level": 45,
-    "scoredBy": "Opus 5",
+    "level": 44,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 531,
-      "currency": "USD",
-      "note": "\u00a3399 GBP; converted at ~1.33 GBP/USD (Aug 2026); launched September 2025"
+      "amount": 399,
+      "currency": "GBP",
+      "note": "List price: course (about 40 hours, 4 months access), labs and exam. Launched September 2025."
     },
     "span": "none",
     "courseCode": null,
     "examCode": null,
     "examFormat": "practical",
     "examHours": 24,
-    "passingScore": null,
-    "prerequisites": [],
+    "passingScore": 70,
+    "prerequisites": [
+      "1-3 years' cybersecurity experience recommended; no strict prerequisites"
+    ],
     "renewal": {
       "required": false,
       "years": null,
@@ -120,11 +195,60 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.centri.org/certifications/certified-detection-engineering-associate"
+      "https://www.centri.org/certifications/certified-detection-engineering-associate",
+      "https://support.centri.org/hc/en-gb/articles/28444729758492-CDEA-Exam-Format"
     ],
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 24-hour practical, narrower in scope than BTL1. Formerly CJDE (Certified Junior Detection Engineer); the old URL now lands on the CDEA page. Practical exam, no renewal."
+    "levelNote": "Score 44: assessment 43 (depth essentials base 31 (Centri entry/junior) + format +12 (fully practical, 24h+ / multi-host with graded report (no report))); course +4 (Centri junior/entry course + labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Detection rule creation and tuning in Splunk (incl. AWS logs)",
+      "Sigma and YARA rule writing",
+      "Network detection with Zeek, Wireshark and tshark",
+      "Malware analysis for IoCs and detection logic",
+      "Threat-intelligence-driven detection",
+      "Behavioural analytics (UEBA)",
+      "Detection-as-code with Git and GitHub Actions",
+      "AI and ML in detection pipelines"
+    ],
+    "domainNote": "Main column SOC: most modules are detection engineering (rule creation and tuning, YARA and Sigma, Zeek, network analysis, behavioural analytics, detection-as-code). Single dedicated modules also put it in Threat Intel (threat-intelligence integration), Malware Analysis (malware analysis for detection), Incident Response (IR essentials) and AI / ML Security (AI for Defenders).",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Detection Rule Creation and Tuning",
+          "Yara & Sigma Essentials",
+          "Zeek Essentials",
+          "Network Analysis Essentials",
+          "Behavioural Analytics for Threat Detection",
+          "Git Workflows for Detection Engineering"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat Intelligence Integration for Detection"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Malware Analysis for Detection Engineering"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident Response Essentials"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "AI for Defenders"
+        ]
+      }
+    ]
   },
   {
     "id": "btl1",
@@ -135,14 +259,15 @@
     "domain": "soc",
     "adjacentDomains": [
       "incident-response",
-      "forensics"
+      "forensics",
+      "threat-intel"
     ],
-    "level": 43,
-    "scoredBy": "Opus 5",
+    "level": 42,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 531,
-      "currency": "USD",
-      "note": "\u00a3399 GBP; converted at ~1.33 GBP/USD (Aug 2026); includes course, labs, and 2 exam attempts"
+      "amount": 399,
+      "currency": "GBP",
+      "note": "List price: course (330+ lessons, 23 labs, 4 months), one 24-hour exam and one free resit. Promotional discounts are common."
     },
     "span": "none",
     "courseCode": null,
@@ -161,23 +286,60 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://www.centri.org/certifications/blue-team-level-1",
-      "https://www.centri.org/"
+      "https://support.centri.org/hc/en-gb/articles/11316638140444-BTL1-Exam-Format"
     ],
-    "levelNote": "Held in the Associate band. A genuine hands-on assessment and clear of every knowledge exam in its column, but a first defensive credential rather than a professional one. A 24-hour hands-on investigation of a live compromised network, 20 evidence-derived tasks at a 70% cut, behind 330+ lessons and 23 labs across six domains. Below CCDL1, which examines a wider curriculum over twice the window."
+    "levelNote": "Formula score 43: assessment 42 (depth essentials base 30 (Centri Junior) + format +12 (fully practical, 24h+ / multi-host with graded report (24h, 20 Qs, no report))); course +4 (Centri junior/entry course + labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 42, 42, 42): Small trim.",
+    "topics": [
+      "Phishing analysis",
+      "Threat intelligence (MISP, OpenCTI)",
+      "Digital forensics (FTK Imager, KAPE, Autopsy, Volatility)",
+      "SIEM investigation (Splunk)",
+      "Incident response (PICERL) and case management",
+      "Security fundamentals: networking, AD and controls"
+    ],
+    "domainNote": "Main column SOC: phishing analysis and SIEM investigation are the two largest analyst modules. The Incident Response, Digital Forensics and Threat Intelligence modules are each dedicated, so it also appears in those columns; the 24-hour exam is a practical incident-response scenario. Security Fundamentals is a general primer (soft skills, networking, management, AD) and is not drawn as its own column.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Phishing Analysis",
+          "Security Information and Event Monitoring"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident Response"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Digital Forensics"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat Intelligence"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
-      "webapp"
+      "webapp",
+      "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 24,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -189,23 +351,65 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "centri-cpta",
     "name": "CPTA",
     "fullName": "Centri Certified Penetration Testing Associate",
     "vendor": "Centri",
     "vendorUrl": "https://www.centri.org/certifications/certified-penetration-testing-associate-cpta",
     "domain": "pentest",
-    "level": 43,
+    "level": 40,
     "examFormat": "practical",
     "cost": {
       "amount": 399,
       "currency": "GBP",
       "note": "Training (4 months, 600+ lessons, 60+ labs), exam and one resit."
     },
-    "levelNote": "Three-part practical exam after ~100 hours of associate-level training (network and AD enumeration, Linux and Windows privilege escalation, lateral movement, web attacks, AWS, reporting). Exam length and pass mark unpublished. Held in the Associate band level with BTL1 (43), Centri's own first practical. Not the CyberWarFare Labs credential of the same acronym. level measures the depth a credential demands, not only how the exam checks it.",
+    "levelNote": "Formula score 44: assessment 43 (depth essentials base 31 (Centri entry/junior) + format +12 (3 x 8h labs, no report)); course +4 (Centri junior/entry course + labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 40 by a three-reviewer expert panel (median of 40, 42, 40): Associate-level unproctored.",
+    "topics": [
+      "Network discovery, enumeration and vulnerability assessment",
+      "Active Directory attacks (Kerberoasting, ACL and delegation abuse, DCSync, ticket attacks)",
+      "Windows and Linux privilege escalation",
+      "Lateral movement and persistence",
+      "Password attacks and exploitation (Metasploit)",
+      "Web application attacks (SQLi, XSS, IDOR, command injection, file inclusion)",
+      "AWS public-asset discovery and IAM basics",
+      "C2 with Sliver",
+      "Pentest process, scoping and reporting"
+    ],
+    "domainNote": "Main column Penetration Testing: nearly all modules are network, AD, privilege-escalation and C2 work. Introduction to Web Application Attacks is a dedicated module, so it also appears in Web & API Security, and Introduction to AWS Penetration Testing attacks a cloud platform, so it also appears in Cloud & Container Security.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Network Discovery",
+          "Vulnerability Assessment",
+          "Password Attacks",
+          "Exploitation Essentials",
+          "Linux and Windows Privilege Escalation",
+          "Lateral Movement Essentials",
+          "Introduction to Active Directory Attacks",
+          "Persistence Essentials",
+          "Introduction to AWS Penetration Testing",
+          "Introduction to C2 & Red Teaming"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Introduction to Web Application Attacks"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Introduction to AWS Penetration Testing"
+        ]
+      }
+    ],
     "sources": [
-      "https://www.centri.org/certifications/certified-penetration-testing-associate-cpta"
+      "https://www.centri.org/certifications/certified-penetration-testing-associate-cpta",
+      "https://support.centri.org/hc/en-gb/articles/30018640324252-CPTA-Exam-Format"
     ]
   }
 ]

@@ -2,13 +2,42 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "80 questions — 60 multiple choice and 20 practical against a supplied image — untimed and unproctored, which is why this sits below a proctored forensics exam of the same scope rather than beside one. The practical half is genuine analysis, so the discount is smaller than an unproctored format alone would suggest. The training is the strongest part of the credential and is weighted at tier 2, above the Essentials rating SANS gives FOR500. Gold, Silver and Bronze tiers reflect which attempt you passed on. Does not expire. Exam-only score 50, +7 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 44: assessment 46 (depth intermediate, specialist base 40 (deep Windows artefacts) + format 6 (majority live hands-on)); course +3 (13Cubed ~10h video + evidence images = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Windows event logs",
+      "Registry analysis",
+      "Evidence of execution",
+      "Persistence, privilege escalation and lateral-movement artefacts",
+      "NTFS internals",
+      "File deletion and recovery",
+      "LNK files and jump lists",
+      "Timelining",
+      "Practical analysis of supplied disk images"
+    ],
+    "domainNote": "Digital Forensics only: every course section is Windows disk and log artefact analysis.",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Windows Event Logs",
+          "The Registry",
+          "Evidence of Execution",
+          "Persistence, Privilege Escalation, and Lateral Movement artefacts",
+          "Anatomy of NTFS",
+          "File Deletion and Recovery",
+          "LNK Files and Jump Lists",
+          "Timelining"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": null,
-    "passingScore": 70,
-    "prerequisites": [],
+    "passingScore": null,
+    "prerequisites": [
+      "Basic understanding of Windows 10/11"
+    ],
     "renewal": {
       "required": false,
       "years": null,
@@ -19,22 +48,23 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "13cubed-iwe",
     "name": "IWE",
     "fullName": "13Cubed Investigating Windows Endpoints",
     "vendor": "13Cubed",
     "vendorUrl": "https://training.13cubed.com/certifications",
     "domain": "forensics",
-    "level": 57,
+    "level": 44,
     "examFormat": "hybrid",
     "cost": {
       "amount": 795,
       "currency": "USD",
-      "note": "Certification is included in the course price; no separate exam fee."
+      "note": "Course price; the certification attempt is included, no separate exam fee. 365 days access."
     },
     "sources": [
-      "https://training.13cubed.com/certifications"
+      "https://training.13cubed.com/certifications",
+      "https://training.13cubed.com/investigating-windows-endpoints"
     ]
   },
   {
@@ -42,13 +72,45 @@
       "malware-re"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Same structure and standard as IWE, on memory rather than endpoint artefacts: untimed and unproctored, with a practical half that is real analysis, behind training weighted at tier 2. Exam-only score 50, +7 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 45: assessment 47 (depth intermediate, specialist base 41 (memory forensics) + format 6 (majority live hands-on)); course +3 (13Cubed ~10h video + evidence images = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Memory forensics foundations",
+      "Memory acquisition",
+      "Volatility analysis",
+      "Malware memory analysis with Volatility",
+      "MemProcFS analysis, including malware",
+      "Introduction to WinDbg",
+      "Practical analysis of supplied memory images"
+    ],
+    "domainNote": "Main column Digital Forensics: most sections are memory acquisition and analysis. Two sections are dedicated to analysing malware in memory, so it also appears in Malware Analysis.",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Foundations of Memory Forensics",
+          "Acquiring Memory",
+          "Poor Man's Memory Forensics",
+          "Memory Analysis with Volatility",
+          "Memory Analysis with MemProcFS",
+          "Introduction to WinDbg"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Malware Memory Analysis with Volatility",
+          "Malware Memory Analysis with MemProcFS"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": null,
-    "passingScore": 70,
-    "prerequisites": [],
+    "passingScore": null,
+    "prerequisites": [
+      "Investigating Windows Endpoints, or equivalent knowledge, recommended"
+    ],
     "renewal": {
       "required": false,
       "years": null,
@@ -59,33 +121,60 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "13cubed-iwm",
     "name": "IWM",
     "fullName": "13Cubed Investigating Windows Memory",
     "vendor": "13Cubed",
     "vendorUrl": "https://training.13cubed.com/certifications",
     "domain": "forensics",
-    "level": 57,
+    "level": 45,
     "examFormat": "hybrid",
     "cost": {
       "amount": 795,
       "currency": "USD",
-      "note": "Certification is included in the course price; no separate exam fee."
+      "note": "Course price; the certification attempt is included, no separate exam fee. 365 days access."
     },
     "sources": [
-      "https://training.13cubed.com/certifications"
+      "https://training.13cubed.com/certifications",
+      "https://training.13cubed.com/investigating-windows-memory"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Same format and training weight as IWE, scored a little lower for scope: a narrower artefact set than the Windows endpoint course. Exam-only score 46, +9 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 44: assessment 46 (depth intermediate, specialist base 40 (Linux) + format 6 (majority live hands-on)); course +3 (13Cubed ~10h video + evidence images = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Linux logs",
+      "Linux file systems",
+      "Persistence mechanisms",
+      "Evidence collection",
+      "Timelining",
+      "Linux memory forensics",
+      "Live response",
+      "Analysing a compromised system"
+    ],
+    "domainNote": "Digital Forensics only: every section is Linux artefact, memory and evidence analysis. Live Response is evidence collection with UAC, not incident handling, so it is not drawn in Incident Response.",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Linux Logs",
+          "Linux File Systems",
+          "Persistence Mechanisms",
+          "Evidence Collection",
+          "Timelining",
+          "Linux Memory Forensics",
+          "Live Response: collection with UAC",
+          "Analyzing a Compromised System: disk and memory images"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": null,
-    "passingScore": 70,
+    "passingScore": null,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -97,34 +186,61 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "13cubed-ild",
     "name": "ILD",
     "fullName": "13Cubed Investigating Linux Devices",
     "vendor": "13Cubed",
     "vendorUrl": "https://training.13cubed.com/certifications",
     "domain": "forensics",
-    "level": 55,
+    "level": 44,
     "examFormat": "hybrid",
     "cost": {
-      "amount": 795,
+      "amount": 895,
       "currency": "USD",
-      "note": "Certification is included in the course price; no separate exam fee."
+      "note": "Course price; the certification attempt is included, no separate exam fee. 365 days access."
     },
     "sources": [
-      "https://training.13cubed.com/certifications"
+      "https://training.13cubed.com/certifications",
+      "https://training.13cubed.com/investigating-linux-devices"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Same format and training weight as IWE, scored a little lower for scope. macOS forensics is a smaller published corpus to be examined on. Exam-only score 46, +9 for the training.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 44: assessment 46 (depth intermediate, specialist base 40 (macOS) + format 6 (majority live hands-on)); course +3 (13Cubed ~10h video + evidence images = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "macOS logs",
+      "macOS file systems",
+      "Core macOS forensic artefacts",
+      "Persistence mechanisms",
+      "Evidence collection",
+      "Timelining",
+      "Analysing a compromised system"
+    ],
+    "domainNote": "Digital Forensics only: every section is macOS artefact analysis and evidence handling.",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "macOS Logs",
+          "macOS File Systems",
+          "macOS Core Forensic Artifacts",
+          "Persistence Mechanisms",
+          "Evidence Collection",
+          "Timelining",
+          "Analyzing a Compromised System"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": null,
-    "passingScore": 70,
-    "prerequisites": [],
+    "passingScore": null,
+    "prerequisites": [
+      "Basic understanding of macOS"
+    ],
     "renewal": {
       "required": false,
       "years": null,
@@ -135,22 +251,89 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "13cubed-ime",
     "name": "IME",
     "fullName": "13Cubed Investigating macOS Endpoints",
     "vendor": "13Cubed",
     "vendorUrl": "https://training.13cubed.com/certifications",
     "domain": "forensics",
-    "level": 55,
+    "level": 44,
     "examFormat": "hybrid",
     "cost": {
-      "amount": 795,
+      "amount": 895,
       "currency": "USD",
-      "note": "Certification is included in the course price; no separate exam fee."
+      "note": "Course price; the certification attempt is included, no separate exam fee. 365 days access."
     },
     "sources": [
+      "https://training.13cubed.com/certifications",
+      "https://training.13cubed.com/investigating-macos-endpoints"
+    ]
+  },
+  {
+    "id": "13cubed-xpfi",
+    "name": "XPFI",
+    "fullName": "13Cubed XPlat Forensic Investigator",
+    "vendor": "13Cubed",
+    "vendorUrl": "https://training.13cubed.com/certifications",
+    "domain": "forensics",
+    "adjacentDomains": [
+      "malware-re"
+    ],
+    "span": "none",
+    "level": 48,
+    "scoredBy": "Opus 5.5",
+    "cost": {
+      "amount": null,
+      "currency": "USD",
+      "note": "No separate fee: issued automatically once IWE, IWM, ILD and IME are all held. The four courses list at $795, $795, $895 and $895; bundles exist."
+    },
+    "courseCode": null,
+    "examCode": null,
+    "examFormat": "portfolio",
+    "examHours": null,
+    "passingScore": null,
+    "prerequisites": [
+      "IWE, IWM, ILD and IME certifications, any tier"
+    ],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "sources": [
       "https://training.13cubed.com/certifications"
+    ],
+    "levelNote": "Portfolio: awarded automatically for holding all four 13Cubed certifications. Sits above each of them. Total 48.",
+    "topics": [
+      "Windows endpoint forensics (IWE)",
+      "Windows memory forensics (IWM)",
+      "Linux forensics and live response (ILD)",
+      "macOS forensics (IME)"
+    ],
+    "domainNote": "Digital Forensics: awarded automatically for holding all four 13Cubed certifications, with no exam of its own, so its objectives are theirs combined. Nearly all of that is forensics; IWM's two dedicated malware memory analysis sections also put it in Malware Analysis. ILD's Live Response section is evidence collection with UAC, so it does not add Incident Response.",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "IWE: Windows endpoint forensics",
+          "IWM: Windows memory forensics",
+          "ILD: Linux forensics and live response",
+          "IME: macOS forensics"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "IWM: Malware Memory Analysis with Volatility and MemProcFS"
+        ]
+      }
     ]
   }
 ]

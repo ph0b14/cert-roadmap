@@ -1,23 +1,30 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering",
+      "incident-response",
+      "soc",
+      "threat-intel"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": "SOT-001",
     "examHours": 1.5,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Three years hands-on in OT plus two implementing OT security (recommended)"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": null
+      "ceCredits": 50
     },
     "accreditation": {
       "ansiIso17024": false,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "comptia-secot-plus",
     "name": "SecOT+",
     "fullName": "CompTIA SecOT+",
@@ -25,22 +32,72 @@
     "vendorUrl": "https://www.comptia.org/en-us/certifications/secot/",
     "domain": "ot-ics-iot",
     "level": 40,
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": null,
+      "amount": 439,
       "currency": "USD",
-      "note": "Sold as a voucher or in CertMaster bundles; CompTIA's page lists bundles without a standalone exam price."
+      "note": "SecOT+ V1 (SOT-001, launched 8 December 2026) voucher US$439; Voucher Plus Retake Assurance US$579; Complete Bundle with Retake US$1,058. US list price read on CompTIA's store 2026-12-16 (no discount applied)."
     },
     "examFormat": "hybrid",
     "sources": [
       "https://www.comptia.org/en-us/certifications/",
-      "https://www.comptia.org/en-us/certifications/secot/"
+      "https://www.comptia.org/en-us/certifications/secot/",
+      "https://www.comptia.org/en-us/resources/ce/choose/renewing-with-multiple-activities/training-and-higher-education/",
+      "https://shop.comptia.org/en-us/search/?q=secot%2B"
     ],
-    "levelNote": "V1 (SOT-001), launched 8 December 2026. Maximum 95 questions, multiple-choice and performance-based, in 90 minutes, 750 on a 100-900 scale (scaled, so passingScore stays null). CompTIA recommends 3+ years in OT plus 2+ years implementing OT security, but does not gate on it. Re-based at launch from a positioning-only 45 onto the hybrid knowledge band: the same shape as CySA+ and PenTest+, so it sits with them at the top of the paper tier (40), no higher. No training weight: CertMaster is optional."
+    "levelNote": "Formula score 45: assessment 39 (depth intermediate base 39 (OT security, 90 min) + format 0 (short proctored paper)); course +3 (CompTIA CertMaster = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 40 by a three-reviewer expert panel (median of 38, 40, 42): CompTIA associate.",
+    "topics": [
+      "OT systems & safety foundations",
+      "OT risk management",
+      "OT threat intelligence",
+      "OT security architecture, design & engineering",
+      "OT security operations",
+      "OT incident management"
+    ],
+    "domainNote": "Main column OT / ICS / IoT: the whole exam is set in OT, and the foundations and risk domains are OT-specific. CompTIA publishes no weights, but three domains are dedicated to other disciplines applied to OT: architecture and engineering (Security Engineering & Arch), incident management (Incident Response), security operations with SIEM and threat hunting (SOC) and OT threat intelligence (Threat Intel & Hunting).",
+    "coverage": [
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "OT systems and safety foundations: control theory, OT protocols, infrastructure",
+          "OT risk management"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "OT cybersecurity architecture, design and engineering: segmentation, hardware and host security, IAM"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "OT incident management: PICERL/ICS4ICS, containment, eradication and recovery"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "OT security operations: log analysis, SIEM/SOAR, asset and vulnerability management"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "OT threat intelligence: frameworks, threat landscape, feeds and IOCs"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
-      "cloud"
+      "soc",
+      "threat-intel",
+      "incident-response",
+      "cloud",
+      "appsec",
+      "ai-security",
+      "ot-ics-iot"
     ],
     "span": "none",
     "courseCode": null,
@@ -48,7 +105,7 @@
     "examHours": 2.75,
     "passingScore": null,
     "prerequisites": [
-      "Ten years IT administration including five in security (recommended)"
+      "Ten years hands-on IT including five in security (recommended)"
     ],
     "renewal": {
       "required": true,
@@ -57,39 +114,128 @@
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "221 Cyber Crime Investigator (Advanced)",
+        "411 Technical Support Specialist (Advanced)",
+        "421 Database Administrator (Advanced)",
+        "441 Network Operations Specialist (Advanced)",
+        "451 System Administrator (Advanced)",
+        "612 Security Control Assessor (Intermediate)",
+        "631 Information Systems Security Developer (Intermediate)",
+        "641 Systems Requirements Planner (Advanced)",
+        "651 Enterprise Architect (Intermediate)",
+        "652 Security Architect (Intermediate)",
+        "661 Research & Development Specialist (Advanced)",
+        "722 Information Systems Security Manager (Intermediate)",
+        "751 Cyber Workforce Developer and Manager (Advanced)",
+        "752 Cyber Policy and Strategy Planner (Advanced)",
+        "801 Program Manager (Intermediate)",
+        "802 IT Project Manager (Intermediate)",
+        "805 IT Program Auditor (Intermediate)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-10-26",
+    "lastVerified": "2026-12-16",
     "id": "comptia-securityx",
     "name": "SecurityX",
     "fullName": "CompTIA SecurityX",
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/securityx/",
     "domain": "security-engineering",
-    "level": 44,
-    "scoredBy": "Opus 5",
+    "level": 50,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": 417,
+      "amount": 544,
       "currency": "USD",
-      "note": "Single-attempt voucher. Formerly CASP+; renamed SecurityX in December 2024."
+      "note": "Formerly CASP+; renamed SecurityX in December 2024. SecurityX V5 voucher US$544; Voucher Plus Retake Assurance US$709. US list price read on CompTIA's store 2026-12-16 (no discount applied)."
     },
     "examFormat": "hybrid",
     "sources": [
-      "https://www.comptia.org/en-us/certifications/securityx/"
+      "https://www.comptia.org/en-us/certifications/securityx/",
+      "https://www.comptia.org/en-us/resources/comptia-framework-alignment/",
+      "https://www.comptia.org/en-us/resources/ce/choose/renewing-with-multiple-activities/training-and-higher-education/",
+      "https://www.comptia.org/en/lp/pricing-updates/",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx",
+      "https://shop.comptia.org/en-us/search/?q=securityx%20voucher",
+      "https://onlc.com/comptia/securityx-cas-005-exam-objectives-(3-0).pdf"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 2h45 with performance-based questions, advanced syllabus \u2014 the top of the hybrid tier."
+    "levelNote": "Formula score 51: assessment 44 (depth advanced floor base 44 (architecture/engineering, 165 min) + format 0 (short proctored paper)); course +4 (CompTIA CertMaster = depth advanced/expert x type light (video/reading/self-study) -> +4; optional (strict 0)); proctoring +3. Adjusted to 50 by a three-reviewer expert panel (median of 48, 50, 50): Trim.",
+    "topics": [
+      "Security engineering (31%)",
+      "Security architecture (27%)",
+      "Security operations: monitoring, hunting, vuln response (22%)",
+      "Governance, risk & compliance (20%)"
+    ],
+    "domainNote": "Main column Security Engineering & Arch: the Security engineering (31%) and Security architecture (27%) domains are controls, architecture, identity and cryptography. Security operations (22%) has three dedicated objectives, for monitoring (SOC), threat hunting and intelligence (Threat Intel & Hunting) and incident response artifacts (Incident Response); 2.5 'securely implement cloud capabilities' puts it in Cloud & Container Security, 2.2 (security throughout the systems life cycle) in Secure Dev & DevSecOps, 1.5 (security challenges of AI adoption) in AI / ML Security, and 3.5 (securing specialized and legacy systems such as OT and IoT) in OT / ICS / IoT.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Security engineering (31%): IAM, endpoint/server, network infrastructure, hardware security, automation, cryptography",
+          "Security architecture (27%): resilient systems, control integration, access design, Zero Trust",
+          "Analyze vulnerabilities and attacks, and recommend solutions"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Analyze data to enable monitoring and response activities (SIEM)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Apply threat-hunting and threat intelligence concepts"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Analyze data and artifacts in support of incident response activities"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Securely implement cloud capabilities in an enterprise environment"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "2.2 Implement security in the early stages of the systems life cycle and throughout subsequent stages"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "1.5 Summarize the information security challenges associated with artificial intelligence (AI) adoption"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "3.5 Secure specialized and legacy systems against threats"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
-      "incident-response"
+      "security-engineering",
+      "incident-response",
+      "threat-intel",
+      "ai-security"
     ],
     "span": "none",
     "courseCode": null,
     "examCode": "CS0-004",
     "examHours": 2.75,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "About four years as a SOC or vulnerability analyst (recommended)"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -97,38 +243,103 @@
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "111 All-Source Analyst (Advanced)",
+        "211 Forensics Analyst (Advanced)",
+        "212 Cyber Defense Forensics Analyst (Advanced)",
+        "221 Cyber Crime Investigator (Advanced)",
+        "461 Systems Security Analyst (Advanced)",
+        "511 Cyber Defense Analyst (Advanced)",
+        "521 Cyber Defense Infrastructure Support Specialist (Intermediate)",
+        "531 Cyber Defense Incident Responder (Advanced)",
+        "541 Vulnerability Assessment Analyst (Advanced)",
+        "612 Security Control Assessor (Advanced)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-10-26",
+    "lastVerified": "2026-12-16",
     "id": "comptia-cysa-plus",
     "name": "CySA+",
     "fullName": "CompTIA Cybersecurity Analyst",
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/",
     "domain": "soc",
-    "level": 40,
-    "scoredBy": "Opus 5",
+    "level": 42,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 439,
       "currency": "USD",
-      "note": "Single-attempt voucher, US pricing as of 1 June 2026. CompTIA reports a scaled pass mark (750 of 100\u2013900 for SY0-701/CS0-003/PT0-003), not a percentage."
+      "note": "CySA+ V4 and V3 vouchers are both US$439; Voucher Plus Retake Assurance US$579. CompTIA reports a scaled pass mark (750 on 100-900), not a percentage. US list price read on CompTIA's store 2026-12-16 (no discount applied)."
     },
     "examFormat": "hybrid",
     "sources": [
       "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/",
-      "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/"
+      "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/",
+      "https://www.comptia.org/en-us/blog/the-new-comptia-cybersecurity-analyst-cysa-your-questions-answered/",
+      "https://www.comptia.org/en-us/resources/comptia-framework-alignment/",
+      "https://www.comptia.org/en-us/resources/ce/choose/renewing-with-multiple-activities/training-and-higher-education/",
+      "https://www.comptia.org/en/lp/pricing-updates/",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx",
+      "https://shop.comptia.org/en-us/search/?q=cysa%2B%20voucher"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 2h45 with performance-based questions \u2014 a real hybrid, and the top of the paper tier, but not a substitute for an investigation."
+    "levelNote": "Formula score 45: assessment 39 (depth intermediate base 39 (analyst syllabus, 165 min) + format 0 (short proctored paper)); course +3 (CompTIA CertMaster = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 42 by a three-reviewer expert panel (median of 42, 42, 44): Knowledge-heavy.",
+    "topics": [
+      "Security operations: monitoring, SIEM/SOAR, threat hunting (34%)",
+      "Vulnerability management & EPSS prioritisation (26%)",
+      "Incident response & management (24%)",
+      "Reporting & communication (16%)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: Security operations is the heaviest domain (34%). Vulnerability management (26%) is defensive vulnerability management, so it also appears in Security Engineering & Arch; Incident response and management (24%) puts it in Incident Response; the threat intelligence and threat-hunting objective puts it in Threat Intel & Hunting; and the objective on AI in security operations puts it in AI / ML Security.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Security operations (34%): architecture, indicators of malicious activity, tools (SIEM, EDR, packet analysis), process improvement"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Vulnerability management (26%): scanning, analyzing output, prioritizing and mitigating vulnerabilities, controls",
+          "Reporting and communication: vulnerability management reporting"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident response and management (24%): attack frameworks, IR process, IR techniques",
+          "Reporting and communication: incident response reporting"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Explain threat intelligence and threat-hunting concepts"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Summarize concepts related to the use of AI in security operations"
+        ]
+      }
+    ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "webapp",
+      "cloud",
+      "ai-security"
+    ],
     "span": "none",
     "courseCode": null,
     "examCode": "PT0-003",
     "examHours": 2.75,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Three to four years as a penetration tester; Network+ and Security+ or equivalent (recommended)"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -136,40 +347,98 @@
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "121 Exploitation Analyst (Advanced)",
+        "211 Forensics Analyst (Intermediate)",
+        "212 Cyber Defense Forensics Analyst (Advanced)",
+        "221 Cyber Crime Investigator (Intermediate)",
+        "511 Cyber Defense Analyst (Intermediate)",
+        "521 Cyber Defense Infrastructure Support Specialist (Intermediate)",
+        "531 Cyber Defense Incident Responder (Intermediate)",
+        "541 Vulnerability Assessment Analyst (Intermediate)",
+        "612 Security Control Assessor (Intermediate)",
+        "671 System Testing and Evaluation Specialist (Intermediate)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-10-26",
+    "lastVerified": "2026-12-16",
     "id": "comptia-pentest-plus",
     "name": "PenTest+",
     "fullName": "CompTIA PenTest+",
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/pentest/",
     "domain": "pentest",
-    "level": 40,
-    "scoredBy": "Opus 5",
+    "level": 42,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 439,
       "currency": "USD",
-      "note": "Single-attempt voucher, US pricing as of 1 June 2026. CompTIA reports a scaled pass mark (750 of 100\u2013900 for SY0-701/CS0-003/PT0-003), not a percentage."
+      "note": "PenTest+ V3 voucher US$439; Voucher Plus Retake Assurance US$579. CompTIA reports a scaled pass mark (750 on 100-900), not a percentage. US list price read on CompTIA's store 2026-12-16 (no discount applied)."
     },
     "examFormat": "hybrid",
     "sources": [
-      "https://www.comptia.org/en-us/certifications/pentest/"
+      "https://www.comptia.org/en-us/certifications/pentest/",
+      "https://www.comptia.org/en-us/resources/comptia-framework-alignment/",
+      "https://www.comptia.org/en-us/resources/ce/choose/renewing-with-multiple-activities/training-and-higher-education/",
+      "https://www.comptia.org/en/lp/pricing-updates/",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx",
+      "https://shop.comptia.org/en-us/search/?q=pentest%2B%20voucher"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 2h45 with performance-based questions \u2014 a genuine hybrid, so above the pure papers and below anything with a report."
+    "levelNote": "Formula score 45: assessment 39 (depth intermediate base 39 (pentest syllabus, 165 min) + format 0 (short proctored paper)); course +3 (CompTIA CertMaster = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 42 by a three-reviewer expert panel (median of 42, 40, 42): Knowledge-heavy; below CRTP.",
+    "topics": [
+      "Attacks & exploits (35%)",
+      "Reconnaissance & enumeration (21%)",
+      "Vulnerability discovery & analysis (17%)",
+      "Post-exploitation & lateral movement (14%)",
+      "Engagement management (13%)"
+    ],
+    "domainNote": "Main column Penetration Testing: every PT0-003 domain is planning, reconnaissance, exploitation or post-exploitation. Inside Attacks and exploits, CompTIA publishes dedicated objectives for web application attacks (Web & API Security), cloud-based attacks (Cloud & Container Security, since attacking cloud counts for Cloud too) and AI attacks (AI / ML Security).",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Attacks and exploits (35%): network, authentication and host-based attacks",
+          "Reconnaissance and enumeration (21%)",
+          "Vulnerability discovery and analysis (17%)",
+          "Post-exploitation and lateral movement (14%)",
+          "Engagement management (13%)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Attacks and exploits: web application attacks"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Attacks and exploits: cloud-based attacks (exploiting containers and cloud services)"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Attacks and exploits: AI attacks"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
       "soc",
-      "incident-response"
+      "incident-response",
+      "ai-security"
     ],
     "span": "none",
     "courseCode": null,
     "examCode": "SY0-801",
     "examHours": 1.5,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Two years hands-on as a security administrator (recommended)"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
@@ -177,29 +446,95 @@
     },
     "accreditation": {
       "ansiIso17024": true,
-      "dod8140": []
+      "dod8140": [
+        "411 Technical Support Specialist (Intermediate)",
+        "421 Database Administrator (Intermediate)",
+        "431 Knowledge Manager (Intermediate)",
+        "441 Network Operations Specialist (Intermediate)",
+        "451 System Administrator (Intermediate)",
+        "461 Systems Security Analyst (Intermediate)",
+        "511 Cyber Defense Analyst (Intermediate)",
+        "521 Cyber Defense Infrastructure Support Specialist (Intermediate)",
+        "531 Cyber Defense Incident Responder (Intermediate)",
+        "541 Vulnerability Assessment Analyst (Intermediate)",
+        "612 Security Control Assessor (Intermediate)",
+        "622 Secure Software Assessor (Intermediate)",
+        "641 Systems Requirements Planner (Intermediate)",
+        "661 Research & Development Specialist (Intermediate)",
+        "671 System Testing and Evaluation Specialist (Intermediate)",
+        "722 Information Systems Security Manager (Intermediate)",
+        "751 Cyber Workforce Developer and Manager (Intermediate)",
+        "752 Cyber Policy and Strategy Planner (Intermediate)",
+        "802 IT Project Manager (Intermediate)",
+        "805 IT Program Auditor (Intermediate)"
+      ]
     },
     "status": "active",
-    "lastVerified": "2026-10-26",
+    "lastVerified": "2026-12-16",
     "id": "comptia-security-plus",
     "name": "Security+",
     "fullName": "CompTIA Security+",
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/security/",
     "domain": "security-engineering",
-    "level": 33,
-    "scoredBy": "Opus 5",
+    "level": 34,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 439,
       "currency": "USD",
-      "note": "Single-attempt voucher, US pricing as of 1 June 2026. CompTIA reports a scaled pass mark (750 of 100\u2013900 for SY0-701/CS0-003/PT0-003), not a percentage."
+      "note": "Security+ V8 (SY0-801, launched 17 November 2026) and V7 (SY0-701, English retires 11 June 2027) vouchers are both US$439; Voucher Plus Retake Assurance US$579. CompTIA reports a scaled pass mark (750 on 100-900), not a percentage. US list price read on CompTIA's store 2026-12-16 (no discount applied)."
     },
     "examFormat": "hybrid",
     "sources": [
       "https://www.comptia.org/en-us/certifications/security/",
-      "https://www.comptia.org/en-us/certifications/security/v8/"
+      "https://www.comptia.org/en-us/certifications/security/v8/",
+      "https://www.comptia.org/en-us/resources/comptia-framework-alignment/",
+      "https://www.comptia.org/en-us/resources/ce/choose/renewing-with-multiple-activities/training-and-higher-education/",
+      "https://www.comptia.org/en/lp/pricing-updates/",
+      "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
+      "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx",
+      "https://shop.comptia.org/en-us/search/?q=security%2B%20voucher"
     ],
-    "levelNote": "Recorded on V8 (SY0-801), which CompTIA dates to on or around 17 November 2026 \u2014 a few weeks ahead of this entry, so the code leads the live exam until then; V7 (SY0-701) is what sits in test centres today. V8 is 90 questions in 90 minutes at 750 on a 100-900 scale, the same shape as V7, so the score is unchanged by the version bump. The scaled cut is not a percentage, so passingScore stays null rather than recording a misleading 83%."
+    "levelNote": "Formula score 35: assessment 30 (depth essentials base 30 (Security+ broad survey, 90 min) + format 0 (short proctored paper)); course +2 (CompTIA CertMaster = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Adjusted to 34 by a three-reviewer expert panel (median of 32, 34, 35): Entry/associate boundary.",
+    "topics": [
+      "Security operations (27%)",
+      "Threats, vulnerabilities & attacks (24%)",
+      "Security architecture (19%)",
+      "General security concepts (16%)",
+      "Security program management & oversight (14%)"
+    ],
+    "domainNote": "Main column Security Engineering & Arch: most SY0-801 objectives are controls, architecture, cryptography, hardening and identity. Monitoring and alerting, analyzing indicators of malicious activity and investigation data sources put it in SOC & Detection Engineering; 'Implement incident response activities' puts it in Incident Response; and a dedicated objective on the security risks of AI puts it in AI / ML Security.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "General security concepts (16%): security controls, change management, cryptographic solutions",
+          "Security architecture (19%): architecture models, enterprise infrastructure, data protection, resilience",
+          "Security operations (27%): securing computing resources, asset management, vulnerability mitigation, identity and access",
+          "Threats, vulnerabilities and attacks (24%): threat actors, vectors and vulnerabilities"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Analyze indicators of malicious activity",
+          "Describe security monitoring and alerting concepts",
+          "Use data sources to support investigations"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Implement incident response activities"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Explain the security risks associated with artificial intelligence (AI)"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [],
@@ -208,35 +543,57 @@
     "examCode": "CY0-001",
     "examHours": 1,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Three to four years in IT including two hands-on in cybersecurity; Security+, CySA+ or PenTest+ (recommended)"
+    ],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": null
+      "ceCredits": 15
     },
     "accreditation": {
       "ansiIso17024": false,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-10-26",
+    "lastVerified": "2026-12-16",
     "id": "comptia-secai-plus",
     "name": "SecAI+",
     "fullName": "CompTIA SecAI+",
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/secai/",
     "domain": "ai-security",
-    "level": 30,
-    "scoredBy": "Opus 5",
+    "level": 38,
+    "scoredBy": "Opus 5.5",
     "cost": {
-      "amount": null,
+      "amount": 298,
       "currency": "USD",
-      "note": "Pricing not published on the certification page. CompTIA reports a scaled pass mark (750 of 100\u2013900 for SY0-701/CS0-003/PT0-003), not a percentage."
+      "note": "SecAI+ voucher US$298; Voucher Plus Retake Assurance US$332; Complete Bundle with Retake US$628. US list price read on CompTIA's store 2026-12-16 (no discount applied)."
     },
     "examFormat": "hybrid",
     "sources": [
-      "https://www.comptia.org/en-us/certifications/secai/"
+      "https://www.comptia.org/en-us/certifications/secai/",
+      "https://www.comptia.org/en-us/resources/ce/choose/renewing-with-multiple-activities/training-and-higher-education/",
+      "https://shop.comptia.org/en-us/search/?q=secai%2B"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. A one-hour hybrid on a young syllabus. AI security is roughly three years old as a discipline and its credentials have not yet accumulated the depth of the established expert-tier certs. The whole column was re-rated together on that basis. 60 questions in 60 minutes, CompTIA's shortest security exam."
+    "levelNote": "Formula score 44: assessment 38 (depth intermediate base 38 (securing AI, 60 min) + format 0 (short proctored paper)); course +3 (CompTIA CertMaster = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 38 by a three-reviewer expert panel (median of 38, 38, 40): 1h CompTIA associate.",
+    "topics": [
+      "Securing AI systems (40%)",
+      "AI-assisted security (24%)",
+      "AI governance, risk & compliance (19%)",
+      "Basic AI concepts for cybersecurity (17%)"
+    ],
+    "domainNote": "Main column AI / ML Security: every domain is either securing AI systems or applying AI to security work. The AI-assisted security domain covers detection and response, but always as AI applied to security, so no other column is drawn.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Securing AI systems (40%)",
+          "AI-assisted security (24%): detection and response, automating workflows",
+          "AI governance, risk and compliance (19%)",
+          "Basic AI concepts related to cybersecurity (17%)"
+        ]
+      }
+    ]
   }
 ]

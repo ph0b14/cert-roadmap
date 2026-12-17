@@ -1,14 +1,57 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering",
+      "cloud"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "All Practical DevSecOps exams are task-oriented against live infrastructure. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 59: assessment 53 (depth intermediate base 40 (PDSO expert tier) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +6 (PDSO expert-tier course + browser labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); gating +3; proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 56 by a three-reviewer expert panel (median of 56, 54, 58): Unproctored; slight trim.",
+    "topics": [
+      "Advanced SAST in CI/CD (custom rules, false-positive triage)",
+      "Advanced DAST in CI/CD",
+      "Runtime analysis (RASP/IAST) in the pipeline",
+      "Security requirements and threat modeling as code",
+      "Infrastructure-as-code security and hardening",
+      "Container (Docker) security",
+      "Secrets management on mutable and immutable infrastructure",
+      "Advanced vulnerability management",
+      "Report with solutions"
+    ],
+    "domainNote": "Filed under Secure Dev & DevSecOps: five of the nine course chapters the practical exam draws on are pipeline security (secure SDLC, threat modeling as code, SAST, DAST, RASP/IAST). Also drawn in Security Engineering for the infrastructure-as-code hardening, secrets management and vulnerability management chapters, and in Cloud & Container Security for the Docker security chapter.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch1 Overview of DevSecOps (secure SDLC, DSOMM levels 3-4)",
+          "Ch2 Security Requirements and Threat Modeling as code",
+          "Ch3 Advanced SAST in CI/CD (custom rules)",
+          "Ch4 Advanced DAST in CI/CD (ZAP, Zest, APIs)",
+          "Ch5 Runtime Analysis (RASP/IAST) in CI/CD"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Ch6 Infrastructure as Code and its security (Ansible hardening, Packer golden images)",
+          "Ch8 Secrets management on mutable and immutable infra (Vault/Consul)",
+          "Ch9 Advanced vulnerability management (DefectDojo)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Ch7 Container (Docker) security: image scanning, namespaces, seccomp/AppArmor, daemon audit"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
-    "prerequisites": [],
+    "examHours": 24,
+    "passingScore": 70,
+    "prerequisites": [
+      "pdso-cdp"
+    ],
     "renewal": {
       "required": false,
       "years": null,
@@ -19,33 +62,77 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-cde",
     "name": "CDE",
     "fullName": "Practical DevSecOps Certified DevSecOps Expert",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
+    "vendorUrl": "https://www.practical-devsecops.com/certified-devsecops-expert/",
     "domain": "appsec",
-    "level": 68,
+    "level": 56,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 1199,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-devsecops-expert/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "pentest",
+      "appsec"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "All Practical DevSecOps exams are task-oriented against live infrastructure. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 53: assessment 50 (depth intermediate base 40 (Kubernetes expert tier) + format +10 (fully practical, single sitting <=8h + report)); course +6 (PDSO expert-tier course + browser labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 53, 50, 52): Unproctored; trim (53->50).",
+    "topics": [
+      "Attacking Kubernetes clusters",
+      "Kubernetes authentication and authorization (RBAC)",
+      "Admission controllers and policy enforcement",
+      "Kubernetes network security",
+      "Kubernetes data and secrets security",
+      "Container security",
+      "Microservices architecture security",
+      "Defending Kubernetes clusters",
+      "Report with solutions"
+    ],
+    "domainNote": "Filed under Cloud & Container Security: eight of the ten chapters secure containers and Kubernetes. Also drawn in Penetration Testing for the dedicated Hacking Kubernetes Cluster chapter, and in Secure Dev & DevSecOps for the microservices chapter on CI/CD and SCA/SAST/DAST of APIs.",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Ch1 Cloud-native concepts and security (4Cs)",
+          "Ch3 Containers and container security",
+          "Ch4 Introduction to Kubernetes",
+          "Ch6 Kubernetes authentication and authorization",
+          "Ch7 Kubernetes admission controllers",
+          "Ch8 Kubernetes data security",
+          "Ch9 Kubernetes network security",
+          "Ch10 Defending Kubernetes cluster"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Ch5 Hacking Kubernetes cluster (kubelet API, privileged containers, secrets, poisoned images)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch2 Microservices architecture: CI/CD, OWASP API Top 10, SCA/SAST/DAST of APIs"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -57,33 +144,70 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-ccnse",
     "name": "CCNSE",
     "fullName": "Practical DevSecOps Certified Cloud-Native Security Expert",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
+    "vendorUrl": "https://www.practical-devsecops.com/certified-cloud-native-security-expert/",
     "domain": "cloud",
-    "level": 60,
+    "level": 52,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 999,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-cloud-native-security-expert/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "12-hour hands-on exam. All Practical DevSecOps exams are task-oriented against live infrastructure. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 42, 42): trim (43->42).",
+    "topics": [
+      "Building secure CI/CD pipelines (GitLab CI, GitHub Actions, Jenkins)",
+      "Software composition analysis (SCA) in the pipeline",
+      "SAST and secrets scanning in the pipeline",
+      "DAST (ZAP) in the pipeline",
+      "Infrastructure as code and hardening (Ansible)",
+      "Compliance as code (InSpec/OpenSCAP)",
+      "Vulnerability management (DefectDojo)",
+      "Secure SDLC and DevSecOps maturity (DSOMM)",
+      "Report with solutions"
+    ],
+    "domainNote": "Filed under Secure Dev & DevSecOps: six of the nine chapters build security gates into CI/CD pipelines (secure SDLC, SCA, SAST, DAST). Also drawn in Security Engineering for the infrastructure hardening with Ansible, compliance-as-code and vulnerability management chapters.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch1 Introduction to DevOps and CI/CD",
+          "Ch2 Tools of the trade (GitLab CI, GitHub Actions, Jenkins, ZAP)",
+          "Ch3 Secure SDLC and CI/CD pipeline (DSOMM)",
+          "Ch4 Software Component Analysis (SCA) in CI/CD",
+          "Ch5 SAST and secrets scanning in CI/CD",
+          "Ch6 DAST in CI/CD"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Ch7 Infrastructure as Code and its security (Ansible hardening, golden images)",
+          "Ch8 Compliance as code (InSpec/OpenSCAP)",
+          "Ch9 Vulnerability management (DefectDojo)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": 12,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -95,33 +219,74 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-cdp",
     "name": "CDP",
     "fullName": "Practical DevSecOps Certified DevSecOps Professional",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
+    "vendorUrl": "https://www.practical-devsecops.com/certified-devsecops-professional/",
     "domain": "appsec",
-    "level": 58,
+    "level": 42,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 899,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-devsecops-professional/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "cloud",
+      "pentest"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "All Practical DevSecOps exams are task-oriented against live infrastructure. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 42, 42): trim (43->42).",
+    "topics": [
+      "Attacking code and application supply chains",
+      "Attacking container supply chains",
+      "Attacking Kubernetes/cluster supply chains",
+      "Attacking cloud supply chains",
+      "SBOM generation (Syft, Tern) and dependency validation",
+      "Image signing and SLSA provenance",
+      "Running a secure software supply chain programme",
+      "Report with solutions"
+    ],
+    "domainNote": "Filed under Secure Dev & DevSecOps: software supply chain security, with four of the seven chapters on code, SCM and CI/CD supply chains and the defenses and programme around them. Also drawn in Cloud & Container Security for the container, Kubernetes and cloud supply chain chapters, and in Penetration Testing for the chapter on attacking AWS, Azure and GCP services.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch1 Introduction to supply chain security",
+          "Ch2 Attacking code and application supply chain (SCM, package managers, CI/CD)",
+          "Ch6 Common defenses against supply chain attacks (SBOM, signing, SLSA)",
+          "Ch7 Managing a secure software supply chain program"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Ch3 Attacking container supply chain (malicious images, registries, image signing)",
+          "Ch4 Attacking Kubernetes/cluster supply chain (Helm, admission controllers, RBAC)",
+          "Ch5 Attacking cloud supply chain (AWS, Azure, GCP managed services, serverless)"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Ch5 Attacking cloud supply chain (AWS, Azure, GCP managed services, serverless)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -133,33 +298,69 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-csse",
     "name": "CSSE",
     "fullName": "Practical DevSecOps Certified Software Supply Chain Security Expert",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
+    "vendorUrl": "https://www.practical-devsecops.com/certified-software-supply-chain-security-expert/",
     "domain": "appsec",
-    "level": 58,
+    "level": 42,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 799,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-software-supply-chain-security-expert/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "webapp"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "All Practical DevSecOps exams are task-oriented against live infrastructure. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 42, 42): trim (43->42).",
+    "topics": [
+      "API authentication attacks and defenses (OAuth, JWT)",
+      "API authorization attacks and defenses (BOLA, RBAC)",
+      "Input validation threats and defenses",
+      "Implementing API security mechanisms (rate limiting, gateways)",
+      "Other API threats and defenses",
+      "API security in CI/CD (the DevSecOps way)",
+      "API security tooling",
+      "Report with solutions"
+    ],
+    "domainNote": "Moved from Web & API Security to Secure Dev & DevSecOps: each attack chapter is paired with its defense, and the defense, implementation and DevSecOps chapters slightly outnumber the attack chapters. It is a builder's credential. Still drawn in Web & API Security for the four chapters on attacking API authentication, authorization, input validation and the OWASP API Top 10.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch1 Introduction to API security",
+          "Ch2 API security tools of the trade (API toolchain, gateways)",
+          "Ch7 Other API security defenses",
+          "Ch8 Implementing API security mechanisms (rate limiting, gateways)",
+          "Ch9 API security, the DevSecOps way"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Ch3 Authentication attacks and defenses (OAuth, JWT)",
+          "Ch4 Authorization attacks and defenses (BOLA)",
+          "Ch5 Input validation threats and defenses",
+          "Ch6 Other API security threats (OWASP API Top 10, GraphQL, SOAP attacks)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -171,33 +372,69 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-casp",
     "name": "CASP",
     "fullName": "Practical DevSecOps Certified API Security Professional",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
-    "domain": "webapp",
-    "level": 55,
+    "vendorUrl": "https://www.practical-devsecops.com/certified-api-security-professional/",
+    "domain": "appsec",
+    "level": 42,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 899,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-api-security-professional/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "pentest",
+      "soc"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "6-hour hands-on exam. All Practical DevSecOps exams are task-oriented against live infrastructure. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 43: assessment 42 (depth essentials base 32 (containers) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Container reconnaissance",
+      "Attacking containers and containerized apps",
+      "Defending containers at scale (image scanning, admission control with Trivy/OPA)",
+      "Runtime security monitoring (Falco)",
+      "CIS benchmark compliance and RBAC hardening",
+      "Report with solutions"
+    ],
+    "domainNote": "Filed under Cloud & Container Security: the course and exam are about securing containers. Also drawn in Penetration Testing for the container reconnaissance and attacking-containers chapters, and in SOC & Detection Engineering for the container security monitoring chapter (Wazuh, Falco, Tracee).",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Ch1 Introduction to containers",
+          "Ch4 Defending containers and containerized apps at scale"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Ch2 Container reconnaissance",
+          "Ch3 Attacking containers and containerized apps"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Ch5 Security monitoring of containers (Wazuh, Falco, Tracee, auditd)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 6,
-    "passingScore": null,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -209,22 +446,24 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-ccse",
     "name": "PDSO-CCSE",
     "fullName": "Practical DevSecOps Certified Container Security Expert",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
+    "vendorUrl": "https://www.practical-devsecops.com/certified-container-security-expert/",
     "domain": "cloud",
-    "level": 55,
+    "level": 43,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 599,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-container-security-expert/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
@@ -232,7 +471,7 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 6,
@@ -250,34 +489,97 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "pdso-caase",
     "name": "CAASE",
     "fullName": "Practical DevSecOps Certified Agentic AI Security Expert",
     "vendor": "Practical DevSecOps",
     "vendorUrl": "https://www.practical-devsecops.com/certified-agentic-ai-security-expert/",
     "domain": "ai-security",
-    "level": 55,
+    "level": 42,
     "examFormat": "practical",
     "cost": {
       "amount": 899,
       "currency": "USD",
-      "note": "Course, 60 days of labs and one exam attempt."
+      "note": "List price: course, 60 days of browser labs and one exam attempt. Listed as Coming Soon."
     },
-    "levelNote": "Listed as Coming Soon. 6-hour task-based practical (five challenges) followed by 24 hours to submit a written report; 80% to pass. Above CAISP (52) and CMCPSE (50), its siblings in the AI column, and well under CDE (68). level measures the depth a credential demands, not only how the exam checks it.",
+    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 40, 42): trim (43->40).",
+    "topics": [
+      "Attacking and defending agent reasoning, goals and prompt boundaries",
+      "Attacking and defending agent memory, context and tool use",
+      "Computer-use, browser and coding agent security",
+      "Multi-agent systems and agent identity",
+      "MCP and agent communication protocol threat modeling",
+      "Tool-execution sandboxing and capability allow-listing",
+      "Operationalizing agentic AI security",
+      "Report with solutions"
+    ],
+    "domainNote": "Filed under AI/ML Security: six of the seven chapters attack and defend AI agents. Also drawn in Secure Dev & DevSecOps for the chapter on operationalizing it through SAST/DAST release gates, CI/CD integration and AI bills of materials.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Ch1 Introduction to MCP and the agentic ecosystem",
+          "Ch2 Attacking and defending agent reasoning, goals and prompt boundaries",
+          "Ch3 Attacking and defending agent memory, context and tool use",
+          "Ch4 Attacking and defending computer-use, browser and coding agents",
+          "Ch5 Multi-agent systems and agent identity",
+          "Ch7 Threat modeling agentic AI systems and agent communication protocols"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch6 Operationalizing agentic AI security (SAST/DAST gates, CI/CD integration, AIBOM, signing)"
+        ]
+      }
+    ],
     "sources": [
-      "https://www.practical-devsecops.com/certified-agentic-ai-security-expert/"
+      "https://www.practical-devsecops.com/certified-agentic-ai-security-expert/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "appsec"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "AI security is roughly three years old as a discipline and its credentials have not yet accumulated the depth of the established expert-tier certs. The whole column was re-rated together on that basis. Task-oriented hands-on exam from Practical DevSecOps, focused on securing AI pipelines rather than attacking models.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 40, 42): trim (43->40).",
+    "topics": [
+      "Attacking large language models (prompt injection, model attacks)",
+      "OWASP LLM Top 10 vulnerabilities",
+      "AI attacks and defenses in DevOps pipelines",
+      "AI supply chain attacks (poisoned models and pipelines)",
+      "Threat modeling AI systems",
+      "Emerging threats, governance and compliance in AI",
+      "Report with solutions"
+    ],
+    "domainNote": "Filed under AI/ML Security: six of the seven chapters are about attacking and defending LLMs and AI systems. Also drawn in Secure Dev & DevSecOps for the chapter on DevSecOps tooling (SCA, SAST, DAST) for AI projects and pipelines.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Ch1 Introduction to AI security",
+          "Ch2 Understanding and attacking large language models",
+          "Ch3 LLM Top 10 vulnerabilities",
+          "Ch5 Threat modeling AI systems",
+          "Ch6 Supply chain attacks in AI",
+          "Ch7 Emerging threats, governance and compliance in AI"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch4 AI attacks and defenses using DevOps (SCA, SAST, DAST for AI projects)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -289,33 +591,64 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-caisp",
     "name": "CAISP",
     "fullName": "Practical DevSecOps Certified AI Security Professional",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
+    "vendorUrl": "https://www.practical-devsecops.com/certified-ai-security-professional/",
     "domain": "ai-security",
-    "level": 52,
+    "level": 42,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 1099,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-ai-security-professional/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "appsec"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "AI security is roughly three years old as a discipline and its credentials have not yet accumulated the depth of the established expert-tier certs. The whole column was re-rated together on that basis. Hands-on exam covering Model Context Protocol security, a narrow if timely scope.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 42: assessment 41 (depth essentials base 31 (narrow MCP scope) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 41 by a three-reviewer expert panel (median of 42, 40, 41): trim (42->40).",
+    "topics": [
+      "Attacking MCP servers (tool poisoning, injection, insufficient validation)",
+      "Threat modeling MCP architectures (STRIDE, MITRE ATLAS)",
+      "Defending and hardening MCP servers",
+      "DevSecOps practices for MCP",
+      "MCP supply chain security and governance",
+      "Report with solutions"
+    ],
+    "domainNote": "Filed under AI/ML Security: the course and exam attack and defend Model Context Protocol servers used by AI agents. Also drawn in Secure Dev & DevSecOps for the chapter on integrating DevSecOps practices for MCP.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Ch1 Introduction to MCP and the agentic ecosystem",
+          "Ch2 Understanding and attacking MCP servers",
+          "Ch3 Threat modeling MCP architectures (STRIDE, MITRE ATLAS)",
+          "Ch4 Defending and hardening MCP servers",
+          "Ch6 Supply chain security and governance of MCP servers"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch5 Integrating DevSecOps practices for MCP security"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -327,33 +660,64 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-cmcpse",
     "name": "CMCPSE",
     "fullName": "Practical DevSecOps Certified MCP Security Expert",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
+    "vendorUrl": "https://www.practical-devsecops.com/certified-mcp-security-expert/",
     "domain": "ai-security",
-    "level": 50,
+    "level": 41,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 699,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-mcp-security-expert/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "All Practical DevSecOps exams are task-oriented against live infrastructure. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 41: assessment 40 (depth essentials base 30 (threat-model design) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Threat modeling methodologies (STRIDE, data-flow diagrams, UML)",
+      "Agile threat modeling and threat modeling as code",
+      "Secure design principles",
+      "Threat modeling native and cloud-native applications",
+      "AI threat modeling",
+      "Validating threat models against controls (OWASP ASVS)",
+      "Threat modeling reports and deliverables"
+    ],
+    "domainNote": "Main column Secure Dev & DevSecOps, changed from Security Engineering. Close call by chapter count, 3 to 2: the basics, Agile and reporting chapters threat-model software (applications, workflows, threat models as code inside the delivery process), while the overview chapter's risk strategies and the secure design principles chapter (Saltzer-Schroeder principles, AWS S3 and Kubernetes case studies) are system design, drawn in Security Engineering. AI threat modeling is a lab inside the reporting chapter, not a chapter of its own, so it is not drawn in AI / ML Security.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch2 Threat modeling basics (STRIDE, attack trees, PASTA, DREAD; DFDs of applications and workflows)",
+          "Ch3 Agile threat modeling (threat modeling in Agile/DevOps, threat modeling as code, security requirements)",
+          "Ch4 Reporting, deliverables and AI threat modeling (tools, validating models)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Ch1 Threat modeling overview (frameworks, risk management strategies)",
+          "Ch5 Secure design principles and threat modeling for native and cloud-native applications"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -365,33 +729,64 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-ctmp",
     "name": "CTMP",
     "fullName": "Practical DevSecOps Certified Threat Modeling Professional",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
-    "domain": "security-engineering",
-    "level": 50,
+    "vendorUrl": "https://www.practical-devsecops.com/certified-threat-modeling-professional/",
+    "domain": "appsec",
+    "level": 41,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 899,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-threat-modeling-professional/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "All Practical DevSecOps exams are task-oriented against live infrastructure. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 31: assessment 32 (depth fundamentals base 22 (champion basics) + format +10 (fully practical, single sitting <=8h + report)); course +2 (PDSO Security Champion course + labs = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "AppSec basics (OWASP Top 10, input validation)",
+      "Secure code review",
+      "Threat modeling",
+      "DevSecOps basics (SAST/DAST in CI/CD)",
+      "Infrastructure-as-code security",
+      "Risk management primer",
+      "Collaboration and soft skills for security champions"
+    ],
+    "domainNote": "Filed under Secure Dev & DevSecOps: secure coding, code review, threat modeling and DevSecOps basics for developers acting as security champions. Also drawn in Security Engineering for the infrastructure-as-code chapter on hardening infrastructure with Ansible. The risk management and soft-skills chapters do not map to a technical column.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Ch1 AppSec basics (OWASP Top 10)",
+          "Ch2 Secure code review",
+          "Ch4 Threat modeling",
+          "Ch5 DevSecOps basics (SAST/DAST in CI/CD)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Ch6 Infrastructure as Code and its security (hardening infrastructure with Ansible)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 6,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -403,22 +798,24 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "pdso-csc",
     "name": "CSC",
     "fullName": "Practical DevSecOps Certified Security Champion",
     "vendor": "Practical DevSecOps",
-    "vendorUrl": "https://www.practical-devsecops.com/",
+    "vendorUrl": "https://www.practical-devsecops.com/certified-security-champion/",
     "domain": "appsec",
-    "level": 35,
+    "level": 31,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 599,
       "currency": "USD",
-      "note": "Course and exam sold together."
+      "note": "List price: course, 60 days of browser labs and one exam attempt."
     },
     "sources": [
-      "https://www.practical-devsecops.com/"
+      "https://www.practical-devsecops.com/certified-security-champion/",
+      "https://www.practical-devsecops.com/exam-and-certification/",
+      "https://www.practical-devsecops.com/pricing/"
     ]
   }
 ]

@@ -1,9 +1,42 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "appsec"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "3-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 64: assessment 59 (depth advanced base 45 (TCM advanced web) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (TCM advanced web course + labs = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 60 by a three-reviewer expert panel (median of 60, 60, 60): Unproctored; below CWEE/BSCP.",
+    "topics": [
+      "Chaining smaller bugs & misconfigurations into high/critical impact",
+      "Advanced web attacks: prototype pollution, web cache poisoning",
+      "GraphQL & OAuth attacks",
+      "Out-of-band (OAST) exploitation",
+      "Source code review & front-end JavaScript analysis",
+      "Open-ended scope: finding what to look for",
+      "Professional written report"
+    ],
+    "domainNote": "Web & API Security: the exam is a three-day expert web pentest in which the candidate chains vulnerabilities to high or critical impact, and nearly all of the Advanced Web Hacking course it is built from is web attack technique (prototype pollution, GraphQL, OAuth, web cache poisoning, OAST, front-end JS analysis). Also drawn under Secure Dev & DevSecOps because the course has a dedicated code review module.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Assess the target application for impactful (chained) vulnerabilities",
+          "Advanced web attacks",
+          "Prototype pollution",
+          "GraphQL attacks",
+          "Out-of-band application security testing (OAST)",
+          "OAuth",
+          "Web cache poisoning",
+          "Frontend JS analysis"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Code review"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 72,
@@ -19,29 +52,58 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "tcm-pwpe",
     "name": "PWPE",
     "fullName": "TCM Security Practical Web Pentest Expert",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/pwpe/",
     "domain": "webapp",
-    "level": 70,
+    "level": 60,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 799,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; Advanced Web Hacking course (11+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/pwpe/",
+      "https://certifications.tcm-sec.com/product-category/exams"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "soc"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "5-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (TCM professional) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 56, 54, 55): Unproctored; trim (56->54).",
+    "topics": [
+      "Applying malware analysis methodology to multiple samples",
+      "Static & dynamic analysis (PE analysis, Cutter, capa, INetSim)",
+      "Documenting each sample's key technical facts",
+      "Writing detection rules from malware characteristics",
+      "Professional malware analysis report"
+    ],
+    "domainNote": "Malware Analysis & RE: the exam is malware analysis and triage of several samples, documented in a report. Also drawn under SOC & Detection Engineering because writing detection rules from the malware's characteristics is one of the three things the candidate must do to pass.",
+    "coverage": [
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Apply malware analysis methodologies to document samples",
+          "Safe malware handling",
+          "Fundamentals of malware analysis",
+          "Advanced analysis techniques",
+          "Malware analysis report of each sample's key technical facts"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Create detection rules based on malware characteristics"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 120,
@@ -57,33 +119,59 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "tcm-pmrp",
     "name": "PMRP",
     "fullName": "TCM Security Practical Malware Research Professional",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/pmrp/",
     "domain": "malware-re",
-    "level": 60,
+    "level": 55,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 499,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; Practical Malware Analysis & Triage course (9+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/pmrp/",
+      "https://tcm-sec.com/tcm-security-announces-certification-realignment/"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 72-hour OSINT practical with a report, previously level with a two-hour paper. 3-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 54: assessment 51 (depth intermediate base 38 (TCM professional OSINT) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 50 by a three-reviewer expert panel (median of 48, 50, 50): Unproctored OSINT.",
+    "topics": [
+      "People, email, username & phone-number OSINT",
+      "Search-engine & image OSINT",
+      "Breached-data OSINT",
+      "Social-media & website OSINT",
+      "Wireless network OSINT",
+      "Sock-puppet creation & note-keeping",
+      "OSINT tooling & automation",
+      "Report of findings (80/100 to pass)"
+    ],
+    "domainNote": "OSINT investigation of people and organisations rather than threat hunting or CTI production. Filed under Threat Intel & Hunting as the nearest column for intelligence collection. Every published course topic is an OSINT technique, so it is drawn in no other column.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "People, email, username and phone number OSINT",
+          "Search engine and image OSINT",
+          "Breached data OSINT",
+          "Social media and website OSINT",
+          "Wireless network OSINT",
+          "Sock puppets and note-keeping",
+          "OSINT with tools and automation"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 72,
-    "passingScore": null,
+    "passingScore": 80,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -95,29 +183,72 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "tcm-porp",
     "name": "PORP",
     "fullName": "TCM Security Practical OSINT Research Professional",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/porp/",
     "domain": "threat-intel",
-    "level": 58,
+    "level": 50,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 399,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; OSINT Fundamentals course (9+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/porp/",
+      "https://tcm-sec.com/tcm-security-announces-certification-realignment/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "threat-intel",
+      "forensics"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 72-hour practical with a report. 3-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (TCM intermediate) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 52, 53, 52): Unproctored; trim.",
+    "topics": [
+      "Investigating an intrusion in a live corporate network",
+      "Reconstructing the intrusion timeline, attacker methods & impact",
+      "Threat hunting with MITRE ATT&CK",
+      "Evidence collection & handling at scale",
+      "PowerShell for incident response",
+      "Anomaly identification & data transformation",
+      "Root-cause analysis",
+      "Report of affected systems, evidence & recommended response"
+    ],
+    "domainNote": "Despite the 'SOC Analyst' name, TCM describes this as an intermediate threat-hunting and incident-response exam: the candidate investigates an intrusion, rebuilds its timeline and recommends containment, eradication and recovery. There is no alert triage, so it sits under Incident Response. Also drawn under Threat Intel & Hunting (threat hunting and hunting ATT&CK TTPs are dedicated SOC 201 topics) and Digital Forensics (evidence collection and handling at scale).",
+    "coverage": [
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Investigate an intrusion and identify affected systems",
+          "Reconstruct the intrusion timeline and attacker impact",
+          "Developing an investigator's methodology",
+          "Using PowerShell for incident response",
+          "Incident investigation and root cause analysis",
+          "Recommend containment, eradication and recovery"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat hunting",
+          "Hunting advanced threats following MITRE ATT&CK TTPs",
+          "Understanding and identifying anomalies",
+          "Data transformation techniques"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Evidence collection and handling at scale"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 72,
@@ -133,29 +264,54 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "tcm-psap",
     "name": "PSAP",
     "fullName": "TCM Security Practical SOC Analyst Professional",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
-    "domain": "soc",
-    "level": 58,
+    "vendorUrl": "https://certifications.tcm-sec.com/psap/",
+    "domain": "incident-response",
+    "level": 52,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 499,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; SOC 201 course (25+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/psap/",
+      "https://tcm-sec.com/tcm-soc-analyst-certification-roadmap/"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "5-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 57: assessment 54 (depth intermediate base 39 (TCM professional) + format +15 (fully practical, 24h+ / multi-host with graded report (5 days + debrief))); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 54 by a three-reviewer expert panel (median of 52, 54, 54): Practitioners rank PNPT below OSCP and CPTS.",
+    "topics": [
+      "OSINT to plan the external attack",
+      "External network penetration testing",
+      "Active Directory exploitation to Domain Controller compromise",
+      "Lateral & vertical movement",
+      "A/V and egress bypass",
+      "Professional written pentest report",
+      "Live 15-minute debrief with assessors"
+    ],
+    "domainNote": "Penetration Testing only: the exam is an external-to-internal network and Active Directory engagement. The OSINT is reconnaissance for the attack, not intelligence production. The bundled Practical Ethical Hacking course has web and wireless modules, but the exam's published requirements do not test them.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "OSINT to plan the attack",
+          "External network penetration testing",
+          "Active Directory exploitation to Domain Controller compromise",
+          "A/V and egress bypass",
+          "Lateral and vertical movement",
+          "Windows and Linux privilege escalation",
+          "Report and live debrief"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 120,
@@ -171,29 +327,55 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "tcm-pnpt",
     "name": "PNPT",
     "fullName": "TCM Security Practical Network Penetration Tester",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/pnpt/",
     "domain": "pentest",
-    "level": 55,
+    "level": 54,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 499,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Voucher with one free retake, valid 12 months, including 45+ hours of TCM Academy training. Also sold as the $2,999 Ethical Hacker Bootcamp (live training) and the $1,099 PNPT with Career Services (PCRP) package."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/pnpt/",
+      "https://certifications.tcm-sec.com/product-category/exams"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "3-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (TCM professional) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 52, 52, 56): Unproctored professional.",
+    "topics": [
+      "NoSQL injection",
+      "Race conditions",
+      "Mass assignment",
+      "Server-side request forgery (SSRF)",
+      "Server-side template injection",
+      "API enumeration, authN/authZ & injection attacks",
+      "Professional written report"
+    ],
+    "domainNote": "Web & API Security only: the Practical Web Hacking and Practical API Hacking courses the exam is built from are entirely web and API attack technique.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Authentication attacks and broken access control",
+          "SQL and NoSQL injection",
+          "Server-side request forgery",
+          "File inclusion and XXE",
+          "XSS and filter bypasses",
+          "Attacking JSON Web Tokens",
+          "Mass assignment, open redirects and race conditions",
+          "API enumeration, authorization and injection attacks"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 72,
@@ -209,29 +391,52 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "tcm-pwpp",
     "name": "PWPP",
     "fullName": "TCM Security Practical Web Pentest Professional",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/pwpp/",
     "domain": "webapp",
-    "level": 55,
+    "level": 52,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 499,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; Practical Web Hacking and Practical API Hacking courses included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/pwpp/",
+      "https://tcm-sec.com/tcm-security-announces-certification-realignment/"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 48-hour practical with a report. 2-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 42, 42): trim (44->42).",
+    "topics": [
+      "Firmware extraction & review of an embedded Linux IoT device",
+      "Review of logic-analyser captures of communication ports (UART, SPI)",
+      "Review of high-level design documents",
+      "Hardware hacking tools & serial shells",
+      "Professional written report"
+    ],
+    "domainNote": "OT / ICS / IoT & Hardware only: the exam is a firmware, logic-capture and design review of an embedded Linux IoT device, and every course topic is hardware or firmware work. No published objective is network or infrastructure pentesting, so it is no longer drawn under Penetration Testing.",
+    "coverage": [
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "Firmware review of an embedded Linux IoT device",
+          "Review of logic analyser captures of communication ports",
+          "Review of high-level design documents",
+          "Hardware hacking tools (multimeters, logic analysers, flash programmers)",
+          "OSINT and recon on hardware",
+          "UART and SPI; serial shells",
+          "Firmware extraction, analysis and reverse engineering"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -247,29 +452,57 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "tcm-pipa",
     "name": "PIPA",
     "fullName": "TCM Security Practical IoT Pentest Associate",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/pipa/",
     "domain": "ot-ics-iot",
-    "level": 50,
+    "level": 42,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 249,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; Beginner's Guide to IoT & Hardware Hacking course (13+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/pipa/",
+      "https://tcm-sec.com/tcm-security-announces-certification-realignment/"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 48-hour practical with a report. AI security is roughly three years old as a discipline and its credentials have not yet accumulated the depth of the established expert-tier certs. The whole column was re-rated together on that basis. Two-day practical from TCM, explicitly an associate-tier credential.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 42, 42): trim (44->42).",
+    "topics": [
+      "Prompt injection",
+      "Excessive agency in agentic applications",
+      "RAG & vector-database attacks",
+      "System prompt leakage",
+      "Sensitive data disclosure",
+      "Improper output handling",
+      "Reconnaissance of AI applications",
+      "Professional written report"
+    ],
+    "domainNote": "AI / ML Security only: the exam is a penetration test of an agentic AI application, and every topic in AI 100 and AI Hacking 101 is about attacking or understanding LLMs. Attacking AI is the AI column's own discipline, and no objective covers network pentesting, so it is no longer drawn under Penetration Testing.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Exploit an agentic AI application",
+          "Prompt injection and jailbreaking",
+          "Sensitive information disclosure / data exfiltration",
+          "Improper output handling",
+          "System prompt leakage",
+          "Excessive agency and logic manipulation",
+          "RAG and vector DB attacks",
+          "Reconnaissance and model fingerprinting",
+          "Neural network and LLM fundamentals"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -285,29 +518,52 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "tcm-papa",
     "name": "PAPA",
     "fullName": "TCM Security Practical AI Pentest Associate",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/papa/",
     "domain": "ai-security",
-    "level": 48,
+    "level": 42,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 249,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; AI 100 and AI Hacking 101 courses (10+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/papa/"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 48-hour practical with a report, previously below a two-hour paper. 2-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 40, 42, 44): Associate web.",
+    "topics": [
+      "Authentication & authorization attacks",
+      "Injection attacks",
+      "Reconnaissance & information gathering",
+      "Common web vulnerabilities",
+      "Web application technologies",
+      "Automated tools",
+      "Professional written report"
+    ],
+    "domainNote": "Web & API Security only: the Practical Bug Bounty course the exam is built from is entirely web testing.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web application security and technologies",
+          "Reconnaissance and information gathering",
+          "Authentication and authorization attacks",
+          "Injection attacks",
+          "Common vulnerabilities",
+          "Automated tools"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -323,29 +579,50 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "tcm-pwpa",
     "name": "PWPA",
     "fullName": "TCM Security Practical Web Pentest Associate",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/pwpa/",
     "domain": "webapp",
-    "level": 48,
+    "level": 42,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 249,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; Practical Bug Bounty course (9+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/pwpa/",
+      "https://tcm-sec.com/tcm-security-announces-certification-realignment/"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 48-hour practical with a written report — it was sitting below CEH. 2-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 40 by a three-reviewer expert panel (median of 38, 40, 40): Junior pentest; below PNPT.",
+    "topics": [
+      "Active Directory exploitation",
+      "Lateral & vertical movement to Domain Controller compromise",
+      "Internal network scanning & enumeration",
+      "Exploitation basics",
+      "Professional written report"
+    ],
+    "domainNote": "Penetration Testing only: the exam is an internal Active Directory pentest. The Practical Ethical Hacking course it comes with also has web application and wireless modules, but the exam's published requirements test only internal network and AD compromise.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Active Directory exploitation to Domain Controller compromise",
+          "Lateral and vertical network movement",
+          "Reconnaissance, scanning and enumeration",
+          "Exploitation basics",
+          "Report writing"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -361,29 +638,57 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "tcm-pjpt",
     "name": "PJPT",
     "fullName": "TCM Security Practical Junior Penetration Tester",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/pjpt/",
     "domain": "pentest",
-    "level": 46,
+    "level": 40,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 249,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; Practical Ethical Hacking course included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/pjpt/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "webapp"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 48-hour mobile practical with a report. 2-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 42, 44, 42): Associate mobile.",
+    "topics": [
+      "Static analysis of an Android application",
+      "Dynamic analysis & runtime instrumentation",
+      "Basic web/API testing of the app's backend",
+      "Compromising a simulated organisation via its mobile app",
+      "Professional written report (exam is Android only)"
+    ],
+    "domainNote": "Penetration Testing, where mobile pentesting lives: the exam is static and dynamic analysis of an Android app to compromise a simulated organisation. Also drawn under Web & API Security because the exam requirements explicitly include basic web application penetration testing of the app's backend.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Exploit a mobile application using static and dynamic analysis",
+          "Manual analysis for URLs, storage buckets, Firebase databases and secrets",
+          "Automated analysis with MobSF",
+          "Breaking SSL pinning with Objection and Frida",
+          "OWASP Mobile Top Ten"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Basic web application penetration testing of the app's backend"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -399,29 +704,76 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "tcm-pmpa",
     "name": "PMPA",
     "fullName": "TCM Security Practical Mobile Pentest Associate",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/pmpa/",
     "domain": "pentest",
-    "level": 46,
+    "level": 42,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 249,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; Mobile Application Penetration Testing course (9+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/pmpa/",
+      "https://tcm-sec.com/tcm-security-announces-certification-realignment/"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "incident-response",
+      "forensics",
+      "threat-intel"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Held in the Associate band. A genuine hands-on assessment and clear of every knowledge exam in its column, but a first defensive credential rather than a professional one. A 48-hour practical with a written report.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 42, 40): Unproctored; trim (44->42).",
+    "topics": [
+      "Phishing analysis",
+      "Network security monitoring & traffic analysis",
+      "Endpoint security monitoring & EDR",
+      "Log analysis & SIEM",
+      "Investigating and responding to realistic incidents",
+      "Threat intelligence, forensics & IR fundamentals",
+      "Professional written report"
+    ],
+    "domainNote": "SOC & Detection Engineering: most of the SOC 101 course the exam is built from is monitoring, phishing analysis, EDR, log analysis and SIEM, and the exam drops the candidate into a SOC to work alerts and reports. Also drawn under Incident Response (the exam asks the candidate to respond to incidents, and IR is a course module), Digital Forensics and Threat Intel & Hunting (each a dedicated course module).",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Security operations fundamentals",
+          "Phishing analysis",
+          "Network security monitoring and traffic analysis",
+          "Endpoint security monitoring and EDR",
+          "Log analysis and management",
+          "SIEM"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident response",
+          "Identify, analyse and respond to realistic attacks and incidents"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Digital forensics"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat intelligence"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -437,32 +789,54 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "tcm-psaa",
     "name": "PSAA",
     "fullName": "TCM Security Practical SOC Analyst Associate",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/psaa/",
     "domain": "soc",
     "level": 42,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 249,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; SOC 101 course (30+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/psaa/",
+      "https://tcm-sec.com/tcm-security-announces-certification-realignment/"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "A practical, but a help-desk-level one. 1-day practical assessment plus a two-day reporting window. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 27: assessment 28 (depth fundamentals base 18 (help desk) + format +10 (fully practical, single sitting <=8h)); course +2 (TCM beginner help-desk course = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Resolving support tickets in Windows, Linux & Active Directory",
+      "Windows & Linux administration",
+      "Networking troubleshooting",
+      "Remote support & ticketing workflow",
+      "Knowledge-base documentation for each ticket"
+    ],
+    "domainNote": "A general IT help-desk credential, not a security-engineering one: candidates resolve support tickets in Windows, Linux and AD and document each fix. Filed under Security Engineering & Architecture as the nearest systems column, and borderline for the roadmap's scope.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Resolve support tickets in Windows, Linux and Active Directory",
+          "Operating systems and virtualization",
+          "Windows and Linux",
+          "Networking",
+          "Security",
+          "Remote support and ticketing"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
-    "examHours": 24,
+    "examHours": 8,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -475,22 +849,22 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "tcm-phda",
     "name": "PHDA",
     "fullName": "TCM Security Practical Help Desk Associate",
     "vendor": "TCM Security",
-    "vendorUrl": "https://certifications.tcm-sec.com/",
+    "vendorUrl": "https://certifications.tcm-sec.com/phda/",
     "domain": "security-engineering",
-    "level": 24,
+    "level": 27,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 199,
       "currency": "USD",
-      "note": "Sold as a voucher; TCM Academy training is separate."
+      "note": "Exam voucher with one free retake, valid 12 months; Practical Help Desk course (17+ hours) included."
     },
     "sources": [
-      "https://certifications.tcm-sec.com/"
+      "https://certifications.tcm-sec.com/phda/"
     ]
   }
 ]

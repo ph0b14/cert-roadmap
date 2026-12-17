@@ -1,17 +1,46 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Altered Security rates the associated lab as Advanced. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 69: assessment 64 (depth advanced base 48 (GCB multi-forest, High difficulty) + format +16 (fully practical, 24h+ / multi-host with graded report)); course +8 (Altered GCB lab (High difficulty) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 68 by a three-reviewer expert panel (median of 69, 67, 68): Unproctored 48h; slight trim (69->67).",
+    "topics": [
+      "Multi-forest Active Directory compromise from a beachhead",
+      "Cross-forest trust abuse and the Kerberos double-hop problem",
+      "Bypassing LAPS, JEA, WDAC, ASR, CLM and Credential Guard",
+      "Delegation (RBCD) and enterprise application abuse",
+      "Low-alert operations against simulated users",
+      "Hardening the candidate's own forest (defensive half of the exam)",
+      "Report on attacks and on the controls implemented"
+    ],
+    "domainNote": "Penetration Testing: almost all of it is multi-forest Active Directory compromise. Also drawn under Security Engineering because the exam requires hardening your own forest and documenting the controls.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Sections 1-12: compromise multiple forests, abuse defence mechanisms, delegation, trusts and enterprise applications",
+          "Exam: compromise target forests with a minimal footprint"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Exam: secure the home forest and report the controls implemented"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "CRTP/CRTE-level Active Directory red-team experience recommended"
+    ],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 3,
       "ceCredits": null
     },
     "accreditation": {
@@ -19,22 +48,25 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "as-crtm",
     "name": "CRTM",
     "fullName": "Altered Security Certified Red Team Master",
     "vendor": "Altered Security",
-    "vendorUrl": "https://www.alteredsecurity.com/",
+    "vendorUrl": "https://www.alteredsecurity.com/gcb",
     "domain": "pentest",
-    "level": 75,
+    "level": 68,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 399,
       "currency": "USD",
-      "note": "Priced as a lab bundle; see the vendor page."
+      "note": "30 days of lab access, course material and one exam attempt; 60/90 days $599/$749. Re-attempt $99."
     },
     "sources": [
-      "https://www.alteredsecurity.com/"
+      "https://www.alteredsecurity.com/gcb",
+      "https://www.alteredsecurity.com/certifications",
+      "https://www.alteredsecurity.com/post/renewal-process-for-altered-security-certifications",
+      "https://www.alteredsecurity.com/online-labs"
     ]
   },
   {
@@ -42,16 +74,47 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Altered Security rates the associated lab as Advanced. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Filed under Penetration Testing with Cloud & Container Security as an adjacent domain: the exam tests offensive tradecraft, and the cloud is the terrain it is tested on. GCPN was already filed this way, so the rest of the cloud red-team credentials now match it.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 66: assessment 61 (depth advanced base 46 (Advanced Azure) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (Altered Advanced Azure lab (>200h) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 64 by a three-reviewer expert panel (median of 64, 63, 64): Unproctored; below CRTM.",
+    "topics": [
+      "Red teaming hardened multi-tenant Azure and Entra ID",
+      "Device-code and dynamic device-code phishing; FOCI token abuse",
+      "Conditional Access gap analysis; MFA and phishing-resistant MFA evasion",
+      "PIM, Temporary Access Pass, ABAC and application-permission abuse",
+      "Cross-tenant movement (B2B, cross-tenant access settings)",
+      "Hybrid identity: cloud sync abuse and cloud-to-on-prem pivoting",
+      "GitHub Actions and automation-account abuse",
+      "Token theft and M365 data mining",
+      "Report with proof of compromise"
+    ],
+    "domainNote": "Penetration Testing: all 18 learning objectives are Azure attack chains. Also drawn under Cloud & Container Security because every kill chain attacks Entra ID and Azure services, and attacking a cloud platform counts for the cloud column too.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Kill Chain 1: device code phishing, FOCI, ABAC and PIM abuse, Conditional Access gaps, cross-tenant movement",
+          "Kill Chain 2: claims abuse, Logic Apps, B2B and cloud sync to on-prem",
+          "Kill Chain 3: GitHub Actions, phishing-resistant MFA evasion, token data mining, Entra Kerberos",
+          "Kill Chain 4: illicit consent grant, AiTM, Azure Lighthouse, Arc and SAML SSO abuse"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Kill Chains 1-4: Entra ID, Azure, PIM, Conditional Access, Logic Apps, Arc, Lighthouse and cross-tenant abuse"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
     "passingScore": null,
-    "prerequisites": [],
+    "prerequisites": [
+      "Azure security or red-team experience (CARTP recommended)"
+    ],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 3,
       "ceCredits": null
     },
     "accreditation": {
@@ -59,37 +122,167 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "as-carte",
     "name": "CARTE",
     "fullName": "Altered Security Certified Azure Red Team Expert",
     "vendor": "Altered Security",
-    "vendorUrl": "https://www.alteredsecurity.com/",
+    "vendorUrl": "https://www.alteredsecurity.com/carte",
     "domain": "pentest",
-    "level": 70,
+    "level": 64,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 499,
       "currency": "USD",
-      "note": "Priced as a lab bundle; see the vendor page."
+      "note": "30 days of lab access, course material and one exam attempt; 60/90 days $699/$899. Re-attempt $99."
     },
     "sources": [
-      "https://www.alteredsecurity.com/"
+      "https://www.alteredsecurity.com/carte",
+      "https://www.alteredsecurity.com/certifications",
+      "https://www.alteredsecurity.com/post/renewal-process-for-altered-security-certifications",
+      "https://www.alteredsecurity.com/online-labs"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering",
+      "soc"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Altered Security rates the associated lab as Intermediate. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 60: assessment 57 (depth intermediate base 42 (Advanced Red Team Lab) + format +15 (fully practical, 24h+ / multi-host with graded report (48h multi-forest))); course +6 (Altered intermediate lab = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Active Directory enumeration across multiple domains and forests",
+      "Offensive .NET and PowerShell tradecraft; AV/EDR evasion",
+      "Local and domain privilege escalation",
+      "Kerberos delegation abuse and lateral movement",
+      "Cross-domain and cross-forest trust attacks",
+      "Application allowlisting bypass",
+      "SQL Server links and Azure hybrid identity abuse",
+      "Domain dominance and persistence",
+      "MDE/MDI detection bypass and deception",
+      "Solutions report with practical mitigations"
+    ],
+    "domainNote": "Penetration Testing: most learning objectives attack Active Directory across domains and forests. Also drawn under Security Engineering (Defenses and Deception objectives) and SOC & Detection (the objective on detecting each attack).",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Offensive .Net Tradecraft",
+          "PowerShell Tradecraft and Active Directory Enumeration",
+          "Local and Domain Privilege Escalation",
+          "Lateral Movement",
+          "Domain Dominance and Persistence",
+          "Cross Domain and Cross Forest Attacks",
+          "Defenses and Bypass: MDE EDR and MDI"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Defenses (tiering, PAW, JIT/JEA, Credential Guard, WDAC, LAPS, Protected Users)",
+          "Deception"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Detection & Detection Bypasses (ways to detect the attacks covered)"
+        ]
+      }
+    ],
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 48,
+    "passingScore": null,
+    "prerequisites": [
+      "CRTP-level Active Directory knowledge recommended"
+    ],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "id": "as-crte",
+    "name": "CRTE",
+    "fullName": "Altered Security Certified Red Team Expert",
+    "vendor": "Altered Security",
+    "vendorUrl": "https://www.alteredsecurity.com/redteamlab",
+    "domain": "pentest",
+    "level": 60,
+    "examFormat": "practical",
+    "cost": {
+      "amount": 299,
+      "currency": "USD",
+      "note": "30 days of lab access, course material and one exam attempt; 60/90 days $499/$699. Re-attempt $99."
+    },
+    "sources": [
+      "https://www.alteredsecurity.com/redteamlab",
+      "https://www.alteredsecurity.com/certifications",
+      "https://www.alteredsecurity.com/post/renewal-process-for-altered-security-certifications",
+      "https://www.alteredsecurity.com/online-labs"
+    ]
+  },
+  {
+    "adjacentDomains": [
+      "pentest"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 69: assessment 64 (depth advanced base 49 (kernel/EDR evasion) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (Altered evasion lab = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 67 by a three-reviewer expert panel (median of 66, 67, 68): Strong evasion lab but unproctored; just under CRTM/CAPE.",
+    "topics": [
+      "EDR evasion against MDE, Elastic EDR and Sysmon",
+      "Windows and EDR internals",
+      "Kernel driver programming and vulnerable-driver (BYOVD) exploitation",
+      "Attacking EDR kernel callbacks and ETW",
+      "PP/PPL and driver signature enforcement bypass",
+      "Static detection bypass, custom rootkits and anti-analysis",
+      "ASR rule and UAC bypass",
+      "C2 traffic tunnelling and blocking EDR telemetry"
+    ],
+    "domainNote": "Moved from Penetration Testing to Exploit Dev & Vuln Research: most of the 17 learning objectives are writing kernel drivers, rootkit and EDR-killing code, the same tooling-development work as WKL ODPC. Penetration Testing stays drawn for the operational objectives (initial access, C2 tunnelling, ASR and UAC bypass).",
+    "coverage": [
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Static Detection Bypass",
+          "Introduction to Windows Kernel Programming",
+          "Road to Kernel (vulnerable-driver exploitation)",
+          "EDR Killing",
+          "Attack on EDR's Kernel Callbacks",
+          "Attack on ETW",
+          "PP & PPL Bypass",
+          "Extra Offensive Rootkit Techniques",
+          "Anti-Analysis",
+          "Windows Internals and EDR Internals"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Initial Access Techniques",
+          "C2 Traffic Tunneling",
+          "Block EDR's Traffic",
+          "ASR rules Bypass",
+          "Attack on Sysmon",
+          "UAC Bypass"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 3,
       "ceCredits": null
     },
     "accreditation": {
@@ -97,79 +290,44 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
-    "id": "as-crte",
-    "name": "CRTE",
-    "fullName": "Altered Security Certified Red Team Expert",
-    "vendor": "Altered Security",
-    "vendorUrl": "https://www.alteredsecurity.com/",
-    "domain": "pentest",
-    "level": 68,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Priced as a lab bundle; see the vendor page."
-    },
-    "sources": [
-      "https://www.alteredsecurity.com/"
-    ]
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Altered Security rates the associated lab as Intermediate. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
-    "courseCode": null,
-    "examCode": null,
-    "examHours": 24,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": false,
-      "years": null,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "as-cetp",
     "name": "CETP",
     "fullName": "Altered Security Certified Evasion Techniques Professional",
     "vendor": "Altered Security",
-    "vendorUrl": "https://www.alteredsecurity.com/",
-    "domain": "pentest",
-    "level": 62,
+    "vendorUrl": "https://www.alteredsecurity.com/evasionlab",
+    "domain": "exploitdev",
+    "level": 67,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 449,
       "currency": "USD",
-      "note": "Priced as a lab bundle; see the vendor page."
+      "note": "30 days of lab access, course material and one exam attempt; 60/90 days $649/$849. Re-attempt $99."
     },
     "sources": [
-      "https://www.alteredsecurity.com/"
+      "https://www.alteredsecurity.com/evasionlab",
+      "https://www.alteredsecurity.com/certifications",
+      "https://www.alteredsecurity.com/post/renewal-process-for-altered-security-certifications",
+      "https://www.alteredsecurity.com/online-labs"
     ]
   },
   {
     "adjacentDomains": [
-      "cloud",
-      "pentest"
+      "pentest",
+      "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
     "passingScore": null,
     "prerequisites": [
-      "Basic understanding of Azure and Azure red teaming (CARTP recommended)"
+      "Basic Azure and Azure red teaming required (CARTP course recommended)"
     ],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 3,
       "ceCredits": null
     },
     "accreditation": {
@@ -177,7 +335,7 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "altsec-cairtp",
     "name": "CAIRTP",
     "fullName": "Altered Security Certified AI Red Team Professional",
@@ -185,33 +343,105 @@
     "vendorUrl": "https://www.alteredsecurity.com/cairtp",
     "sources": [
       "https://www.alteredsecurity.com/cairtp",
-      "https://www.alteredsecurity.com/cairtp-bootcamp"
+      "https://www.alteredsecurity.com/cairtp-bootcamp",
+      "https://www.alteredsecurity.com/certifications",
+      "https://www.alteredsecurity.com/online-labs"
     ],
     "domain": "ai-security",
-    "level": 60,
+    "level": 45,
     "examFormat": "practical",
     "cost": {
       "amount": 499,
       "currency": "USD",
       "note": "30-day lab with one exam attempt; 60/90-day options $699/$899; re-attempt $99."
     },
-    "levelNote": "Course 'AI Red Team Tactics for M365, Copilot and Enterprise AI'; access from the third week of December 2026. 24-hour hands-on exam against a patched M365/Azure lab with AI agents and Copilot instances, finished with a detailed report. Scored above CARTP (57), the Azure practical it builds on, and level with GAIPS (60); AI security is young and its credentials sit below the established expert tier. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 45: assessment 45 (depth essentials base 32 (beginner-friendly course, 24h exam) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +2 (Altered beginner-friendly AI red team course + live lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); gating +1; proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Prompt injection: direct, indirect, and via agent tool chaining",
+      "Copilot, Copilot Studio, Microsoft Foundry and Agent 365 attack surface",
+      "Agent identity abuse (Entra Agent ID, workload identities, multitenant blueprints)",
+      "Illicit consent grants and rogue agents",
+      "Copilot Cowork skill and plugin poisoning; C2 through agents",
+      "Data mining through the Copilot Chat API and Work IQ",
+      "Lateral movement across M365, Azure and Entra ID",
+      "Phishing-resistant MFA bypass (pass-the-passkey)",
+      "Defenses for each attack; report with final flag"
+    ],
+    "domainNote": "AI / ML Security: nearly every learning objective attacks Copilot, agents or prompts. Also drawn under Penetration Testing for the objective dedicated to Entra ID multitenant app-role abuse, and under Cloud & Container Security because that objective and the Entra Agent ID chain attack Microsoft's cloud identity platform.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Introduction to AI attacks and the Microsoft AI ecosystem",
+          "Kill Chain 1: CoPhish, indirect prompt injection, rogue agents, Copilot Chat API abuse",
+          "Kill Chain 2: prompt injection via agent tool chaining, Work IQ and Copilot Studio abuse, Copilot Cowork skill and plugin poisoning",
+          "Kill Chain 3: Entra Agent ID and agent blueprint abuse, AutoGen swarm code execution, agent user impersonation"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Learning Objective 12: abuse of app roles in multitenant Entra ID applications"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Learning Objective 12: abuse of app roles in multitenant Entra ID applications",
+          "Kill Chain 3: Entra Agent ID and agent blueprint abuse"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Altered Security rates the associated lab as Beginner. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Filed under Penetration Testing with Cloud & Container Security as an adjacent domain: the exam tests offensive tradecraft, and the cloud is the terrain it is tested on. GCPN was already filed this way, so the rest of the cloud red-team credentials now match it.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 46: assessment 45 (depth essentials base 32 (Azure Beginner lab) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (Altered Azure Beginner lab (>140h, 77 tasks) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 47 by a three-reviewer expert panel (median of 46, 47, 47): level with CRTP (46->47).",
+    "topics": [
+      "Azure and Entra ID reconnaissance and discovery",
+      "Initial access into Azure tenants",
+      "Entra ID and Azure resource enumeration",
+      "Privilege escalation through Azure RBAC and Entra roles",
+      "Lateral movement across tenants and hybrid identity (Entra Connect)",
+      "Persistence",
+      "Data mining from cloud resources",
+      "Defenses and defense bypass",
+      "Report with proof of compromise of all resources"
+    ],
+    "domainNote": "Penetration Testing: the exam and most learning objectives are Azure attack work. Also drawn under Cloud & Container Security because those objectives attack Azure and Entra ID, and one learning objective is dedicated to Azure defences.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Recon & Discovery",
+          "Initial Access",
+          "Enumeration",
+          "Privilege Escalation",
+          "Lateral Movement",
+          "Persistence",
+          "Data Mining",
+          "Defenses Bypass"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Recon, Enumeration, Privilege Escalation and Lateral Movement in Azure and Entra ID",
+          "Defenses (Conditional Access, PIM, Identity Protection, Defender for Cloud JIT and adaptive hardening, MFA enforcement)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 3,
       "ceCredits": null
     },
     "accreditation": {
@@ -219,37 +449,82 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "as-cartp",
     "name": "CARTP",
     "fullName": "Altered Security Certified Azure Red Team Professional",
     "vendor": "Altered Security",
-    "vendorUrl": "https://www.alteredsecurity.com/",
+    "vendorUrl": "https://www.alteredsecurity.com/cartp",
     "domain": "pentest",
-    "level": 57,
+    "level": 47,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 449,
       "currency": "USD",
-      "note": "Priced as a lab bundle; see the vendor page."
+      "note": "30 days of lab access, course material and one exam attempt; 60/90 days $649/$849. Re-attempt $99."
     },
     "sources": [
-      "https://www.alteredsecurity.com/"
+      "https://www.alteredsecurity.com/cartp",
+      "https://www.alteredsecurity.com/certifications",
+      "https://www.alteredsecurity.com/post/renewal-process-for-altered-security-certifications",
+      "https://www.alteredsecurity.com/online-labs"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering",
+      "soc"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Altered Security rates the associated lab as Beginner. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 46: assessment 45 (depth essentials base 32 (entry AD lab) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (Altered entry lab + videos = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 47, 48): Well-regarded AD exam; small bump over CARTP.",
+    "topics": [
+      "Active Directory enumeration and trust mapping",
+      "Offensive PowerShell and .NET tradecraft",
+      "Local and domain privilege escalation",
+      "Kerberos attacks (Golden/Silver tickets, delegation)",
+      "Domain persistence and dominance",
+      "Cross-trust attacks and SQL Server trust abuse",
+      "AD CS abuse",
+      "MDE and MDI evasion; defenses, monitoring and deception",
+      "Solutions report with mitigations"
+    ],
+    "domainNote": "Penetration Testing: most learning objectives attack Active Directory. Also drawn under Security Engineering (architecture changes and deception) and SOC & Detection (the monitoring objective).",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Active Directory Enumeration",
+          "Offensive PowerShell and .NET Tradecraft",
+          "Local and Domain Privilege Escalation",
+          "Domain Persistence and Dominance",
+          "Cross Trust Attacks",
+          "Abusing AD CS",
+          "Defenses and bypass: MDE EDR and MDI"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Defenses and bypass: Architecture and Work Culture Changes (LAPS, SID filtering, Credential Guard, tiering)",
+          "Defenses and Bypass: Deception (deploying decoy objects)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Defenses: Monitoring (events logged by each attack)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 3,
       "ceCredits": null
     },
     "accreditation": {
@@ -257,37 +532,155 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "as-crtp",
     "name": "CRTP",
     "fullName": "Altered Security Certified Red Team Professional",
     "vendor": "Altered Security",
-    "vendorUrl": "https://www.alteredsecurity.com/",
+    "vendorUrl": "https://www.alteredsecurity.com/adlab",
+    "domain": "pentest",
+    "level": 48,
+    "examFormat": "practical",
+    "cost": {
+      "amount": 249,
+      "currency": "USD",
+      "note": "30 days of lab access, course material and one exam attempt; 60/90 days $379/$499. Re-attempt $99."
+    },
+    "sources": [
+      "https://www.alteredsecurity.com/adlab",
+      "https://www.alteredsecurity.com/certifications",
+      "https://www.alteredsecurity.com/post/renewal-process-for-altered-security-certifications",
+      "https://www.alteredsecurity.com/online-labs"
+    ]
+  },
+  {
+    "adjacentDomains": [
+      "security-engineering",
+      "cloud"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 40 (AD CS specialist) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +6 (Altered intermediate lab = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 56, 53, 55): Unproctored; trim (56->53).",
+    "topics": [
+      "AD CS enumeration",
+      "Certificate template abuse for local and domain privilege escalation",
+      "Pivoting and lateral movement with certificates",
+      "Certificate theft and collection",
+      "Certificate-based local and domain persistence",
+      "Abusing cross-forest and external trusted CAs",
+      "Azure certificate-based authentication abuse",
+      "Evasion, prevention and detection",
+      "Report with evidence of compromise"
+    ],
+    "domainNote": "Penetration Testing: AD CS attack techniques throughout. Also drawn under Security Engineering for the learning objective on hardening and auditing AD CS, and under Cloud & Container Security for the learning objective that abuses Azure (Entra ID) certificate-based authentication.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "AD CS Enumeration",
+          "AD CS Local and Domain Privilege Escalation",
+          "AD CS Pivoting and Lateral Movement",
+          "AD CS Theft and Collection",
+          "AD CS Local and Domain Persistence",
+          "Abusing Cross Forest and External Trusted CAs",
+          "Abusing Azure CBA",
+          "Evasion and Bypasses"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "AD CS Defence: Prevention and Detection (hardening CA and templates, auditing)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Abusing Azure CBA (Entra ID certificate-based authentication)"
+        ]
+      }
+    ],
+    "courseCode": null,
+    "examCode": null,
+    "examHours": 24,
+    "passingScore": null,
+    "prerequisites": [
+      "CRTP-level Active Directory knowledge recommended"
+    ],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "id": "as-cespadcs",
+    "name": "CESP-ADCS",
+    "fullName": "Altered Security Certified Enterprise Security Professional — AD CS",
+    "vendor": "Altered Security",
+    "vendorUrl": "https://www.alteredsecurity.com/adcs",
     "domain": "pentest",
     "level": 55,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 249,
       "currency": "USD",
-      "note": "Priced as a lab bundle; see the vendor page."
+      "note": "30 days of lab access, course material and one exam attempt; 60/90 days $379/$499. Re-attempt $99."
     },
     "sources": [
-      "https://www.alteredsecurity.com/"
+      "https://www.alteredsecurity.com/adcs",
+      "https://www.alteredsecurity.com/certifications",
+      "https://www.alteredsecurity.com/post/renewal-process-for-altered-security-certifications",
+      "https://www.alteredsecurity.com/online-labs"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Altered Security rates the associated lab as Beginner. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 45: assessment 44 (depth essentials base 31 (entry lab) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (Altered entry lab + videos = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Initial access and enumeration across Linux and Windows hosts",
+      "Linux and Windows privilege escalation",
+      "Antivirus evasion",
+      "Tunnelling and pivoting through a segmented network",
+      "Looting Windows machines for credentials",
+      "Domain privilege escalation",
+      "NTLM relaying",
+      "AD CS and SQL Server abuse",
+      "NetExec, including custom modules",
+      "Report with final flag"
+    ],
+    "domainNote": "Penetration Testing only: every learning objective is network and Active Directory attack work.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Initial Access",
+          "Enumeration",
+          "Privilege Escalation",
+          "Anti Virus Evasion",
+          "Tunnelling and Pivoting",
+          "Looting Windows machines",
+          "Domain Privilege Escalation",
+          "Relaying",
+          "Abusing AD CS and SQL Servers",
+          "Custom module development for NetExec"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
-      "required": false,
-      "years": null,
+      "required": true,
+      "years": 3,
       "ceCredits": null
     },
     "accreditation": {
@@ -295,60 +688,25 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
-    "id": "as-cespadcs",
-    "name": "CESP-ADCS",
-    "fullName": "Altered Security Certified Enterprise Security Professional \u2014 AD CS",
-    "vendor": "Altered Security",
-    "vendorUrl": "https://www.alteredsecurity.com/",
-    "domain": "pentest",
-    "level": 52,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Priced as a lab bundle; see the vendor page."
-    },
-    "sources": [
-      "https://www.alteredsecurity.com/"
-    ]
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 24-hour practical. Altered Security rates the associated lab as Elementary. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
-    "courseCode": null,
-    "examCode": null,
-    "examHours": 24,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": false,
-      "years": null,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "as-acpt",
     "name": "ACPT",
-    "fullName": "Altered Security Attacking and Compromising Perimeter Targets",
+    "fullName": "Altered Security Certified Penetration Tester",
     "vendor": "Altered Security",
-    "vendorUrl": "https://www.alteredsecurity.com/",
+    "vendorUrl": "https://www.alteredsecurity.com/acpt",
     "domain": "pentest",
     "level": 45,
     "examFormat": "practical",
     "cost": {
-      "amount": null,
+      "amount": 249,
       "currency": "USD",
-      "note": "Priced as a lab bundle; see the vendor page."
+      "note": "30 days of lab access, course material and one exam attempt; 60/90 days $379/$499. Re-attempt $99."
     },
     "sources": [
-      "https://www.alteredsecurity.com/"
+      "https://www.alteredsecurity.com/acpt",
+      "https://www.alteredsecurity.com/certifications",
+      "https://www.alteredsecurity.com/post/renewal-process-for-altered-security-certifications",
+      "https://www.alteredsecurity.com/online-labs"
     ]
   }
 ]

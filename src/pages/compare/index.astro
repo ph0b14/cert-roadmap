@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro'
+import SubNav from '../../components/SubNav.astro'
+import Compare from '../../components/Compare.tsx'
+import { allCerts } from '../../lib/certs'
+import { DOMAINS, TIERS } from '../../schema'
+
+const title = 'Compare certifications | Technical Security Certification Roadmap'
+const description = 'Compare up to four security certifications side by side: difficulty, price, exam format and length, prerequisites, renewal and what each exam actually tests.'
+---
+
+<Base title={title} description={description} canonical={new URL('/compare/', Astro.site)}>
+  <SubNav current="compare" />
+  <main class="mx-auto max-w-[1300px] px-3 py-5 sm:px-4">
+    <h1 class="mb-1 text-2xl font-bold tracking-tight">Compare certifications</h1>
+    <p class="mb-4 max-w-3xl text-sm text-[var(--color-ink-dim)]">
+      Up to four side by side, including what each exam actually tests. When prices are in USD,
+      the cheapest is in bold.
+    </p>
+    <Compare client:load certs={allCerts} domains={DOMAINS} tiers={TIERS} />
+  </main>
+</Base>

@@ -2,7 +2,7 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 1.5,
@@ -18,7 +18,7 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "lf-saia",
     "name": "SAIA",
     "fullName": "Linux Foundation Secure AI Associate",
@@ -29,13 +29,35 @@
       "https://openssf.org/training/"
     ],
     "domain": "ai-security",
-    "level": 20,
+    "level": 22,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 250,
       "currency": "USD",
       "note": "Exam with one retake, 12-month eligibility."
     },
-    "levelNote": "With OpenSSF. On sale since 24 November 2026; scheduling opens at the end of December 2026. 90-minute beginner multiple-choice exam across secure AI design, MLOps supply chain, data governance and monitoring. Entry syllabus on the knowledge scale. No training weight."
+    "levelNote": "Score 22: assessment 18 (depth fundamentals base 18 (beginner) + format 0 (short proctored paper)); course +1 (free LF/OpenSSF course = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Secure AI application, RAG & agent design (20%)",
+      "Monitoring, incident response & governance (20%)",
+      "AI/ML security foundations & threat modelling (16%)",
+      "Secure MLOps, deployment & supply chain (16%)",
+      "Secure data & dataset governance (14%)",
+      "Secure model development & evaluation (14%)"
+    ],
+    "domainNote": "Main column AI / ML Security: every domain is securing AI applications, agents, data, models or ML pipelines, including AI-specific incident response and MLOps supply chain, so no other column is drawn.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Secure AI application, RAG and agent design (20%)",
+          "Monitoring, incident response and governance (20%)",
+          "AI/ML security foundations and threat modeling (16%)",
+          "Secure MLOps, deployment and supply chain (16%)",
+          "Secure data and dataset governance (14%)",
+          "Secure model development and evaluation (14%)"
+        ]
+      }
+    ]
   }
 ]

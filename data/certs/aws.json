@@ -1,9 +1,44 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "soc",
+      "incident-response"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A 170-minute specialty paper on one provider. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Simplified Chinese, Spanish (Latin America) and Portuguese (Brazil) versions retire after 31 December 2026; English, Japanese and Korean continue.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 45: assessment 39 (depth intermediate, specialist base 39 (deep AWS scenarios; 170 min, 65 Q) + format 0 (short proctored paper)); course +3 (AWS Skill Builder exam prep = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 46 by a three-reviewer expert panel (median of 47, 45, 46): Hard specialty MCQ; small bump.",
+    "topics": [
+      "Identity & access management (20%)",
+      "Infrastructure security (18%)",
+      "Data protection (18%)",
+      "Detection (16%)",
+      "Incident response (14%)",
+      "Security foundations & governance (14%)"
+    ],
+    "domainNote": "Main column Cloud & Container Security: IAM, infrastructure security, data protection and governance are all AWS platform security. The Detection domain (monitoring, alerting and logging) puts it in SOC, and the Incident response domain (IR plans and responding to security events) puts it in Incident Response. Generative AI guardrails appear only as one skill inside compute security, so AI is not drawn.",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Identity and access management (20%)",
+          "Infrastructure security (18%)",
+          "Data protection (18%)",
+          "Security foundations and governance (14%)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Detection (16%): monitoring and alerting, logging, troubleshooting security monitoring"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident response (14%): design and test an IR plan, respond to security events"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": "SCS-C03",
     "examFormat": "multiple-choice",
@@ -22,21 +57,23 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "aws-security-specialty",
     "name": "AWS Security",
-    "fullName": "AWS Certified Security \u2014 Specialty",
+    "fullName": "AWS Certified Security — Specialty",
     "vendor": "AWS",
     "vendorUrl": "https://aws.amazon.com/certification/certified-security-specialty/",
     "domain": "cloud",
-    "level": 36,
+    "level": 46,
     "cost": {
       "amount": 300,
       "currency": "USD",
       "note": "65 questions in 170 minutes."
     },
     "sources": [
-      "https://aws.amazon.com/certification/certified-security-specialty/"
+      "https://aws.amazon.com/certification/certified-security-specialty/",
+      "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03.html",
+      "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03-appendix-b.html"
     ]
   }
 ]

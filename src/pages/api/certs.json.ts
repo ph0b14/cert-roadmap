@@ -11,11 +11,11 @@ import { DOMAINS, TIERS } from '../../schema'
  * dataset instead of re-scraping it — which is how it stays useful when this
  * particular site eventually stops being maintained.
  */
-export const GET: APIRoute = () => {
+export const GET: APIRoute = ({ site }) => {
+  const origin = site?.origin ?? 'https://certs.pyaeheinnkyaw.com'
   const body = {
-    $schema: 'https://certroadmap.dev/api/schema.json',
-    license: 'CC-BY-4.0',
-    attribution: 'Technical Security Certification Roadmap — https://certroadmap.dev',
+        license: 'CC-BY-4.0',
+    attribution: `Technical Security Certification Roadmap — ${origin}`,
     generatedAt: new Date().toISOString(),
     counts: {
       total: allCerts.length,

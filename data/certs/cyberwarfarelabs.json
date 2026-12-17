@@ -1,50 +1,52 @@
 [
   {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Assessed as a 30-day lab. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
-    "courseCode": null,
-    "examCode": null,
-    "examHours": null,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": false,
-      "years": null,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-08-03",
     "id": "cwl-csco",
     "name": "CSCO",
     "fullName": "CyberWarFare Labs Certified Stealth Cyber Operator",
     "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
+    "vendorUrl": "https://cyberwarfare.live/certifications/stealth-cyber-operator-csco/",
     "domain": "pentest",
-    "level": 65,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://cyberwarfare.live/certifications/"
-    ]
-  },
-  {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "exploitdev"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Assessed as a exam-based. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "level": 56,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 63: assessment 58 (depth advanced floor (CWL 'Advance') base 44 (CWL course rating) + format +14 (72h + report)); course +8 (CWL 'Advance' course (12h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 56 by a three-reviewer expert panel (median of 56, 55, 58), for consistency with comparable certs in its column.",
+    "topics": [
+      "Red team infrastructure and OPSEC-aware C2 design",
+      "Offensive C# tradecraft and .NET tooling",
+      "Windows API use for code execution and process injection",
+      "Host and directory security controls and how they are bypassed (AMSI, CLM, ASR, WDAC, EDR)",
+      "Initial access simulation against an enterprise lab"
+    ],
+    "domainNote": "Penetration Testing: red team infrastructure and initial access in a hardened estate. Also drawn under Exploit Dev & Vuln Research for the modules on building offensive .NET tooling and EDR evasion.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Initial Access Defenses",
+          "Red Team Infrastructure Development",
+          "Initial Access Methods"
+        ]
+      },
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Tradecraft Development (.NET weaponisation, obfuscation, stagers)",
+          "Evading Host Based Security Controls (AV, EDR, ETW)"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 49,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 72,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -57,31 +59,51 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/stealth-cyber-operator-csco/",
+      "https://cyberwarfare.live/api/products/page/csco"
+    ]
+  },
+  {
     "id": "cwl-cedp",
     "name": "CEDP",
     "fullName": "CyberWarFare Labs Certified Exploit Development Professional",
     "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
+    "vendorUrl": "https://cyberwarfare.live/certifications/exploit-development-professional-cedp/",
     "domain": "exploitdev",
-    "level": 62,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://cyberwarfare.live/certifications/"
-    ]
-  },
-  {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Assessed as a exam-based. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "level": 52,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 55: assessment 52 (depth intermediate (CWL 'Advance' label, but syllabus is classic stack exploitation / Windows internals) base 40 (CWL course rating) + format +12 (12-24h exam)); course +8 (CWL 'Advance' course (7h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Adjusted to 52 by a three-reviewer expert panel (median of 50, 52, 52): Unproctored CWL; trim (55->52).",
+    "topics": [
+      "Linux stack buffer overflows",
+      "ret2libc and ROP to bypass NX",
+      "ASLR bypass",
+      "Win32 stack exploitation",
+      "Debugging with GDB and Windows debuggers"
+    ],
+    "domainNote": "Exploit Dev & Vuln Research only: stack exploitation on Linux and Windows.",
+    "coverage": [
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Linux Exploit Development Fundamentals",
+          "Advanced Linux Exploitation Techniques (ret2libc, ROP, ASLR)",
+          "Win32 Exploit Development Fundamentals",
+          "Advanced Win32 Exploitation Techniques (SEH, SafeSEH)"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 29,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
+    "examFormat": "practical",
     "examHours": null,
     "passingScore": null,
     "prerequisites": [],
@@ -95,33 +117,53 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/exploit-development-professional-cedp/",
+      "https://cyberwarfare.live/api/products/page/cedp"
+    ]
+  },
+  {
     "id": "cwl-crts",
     "name": "CRTS",
     "fullName": "CyberWarFare Labs Certified Red Team Specialist (V2)",
     "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
+    "vendorUrl": "https://cyberwarfare.live/certifications/red-team-specialist-crts-v2/",
     "domain": "pentest",
-    "level": 58,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://cyberwarfare.live/certifications/"
-    ]
-  },
-  {
-    "adjacentDomains": [
-      "cloud"
-    ],
+    "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 48,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 54: assessment 51 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +13 (24h exam + report)); course +6 (CWL 'Intermediate' course (5.1h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 47, 50): CWL 24h unproctored; trim.",
+    "topics": [
+      "End-to-end enterprise red team kill chain",
+      "Initial access via web apps, CI runners and AiTM",
+      "Advanced AD attacks: Kerberos delegation, S4U, gMSA, diamond/sapphire tickets",
+      "AD CS, Exchange, SSO and MFA abuse",
+      "Linux credential and Kerberos attacks in AD",
+      "Pivoting across segmented networks and VDI"
+    ],
+    "domainNote": "Penetration Testing only: enterprise red team kill chain throughout.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Attack Simulation (OSINT, VDI and remote access exploitation)",
+          "Abusing Microsoft Enterprise Services (Exchange, AD CS, gMSA)",
+          "Lateral Movement Techniques",
+          "Abusing Enterprise Grade Software"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 99,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": 12,
+    "examFormat": "practical",
+    "examHours": 24,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -134,35 +176,63 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/red-team-specialist-crts-v2/",
+      "https://cyberwarfare.live/api/products/page/crts-v2"
+    ]
+  },
+  {
     "id": "cwl-chmrts",
     "name": "CHMRTS",
     "fullName": "CyberWarFare Labs Hybrid Multi-Cloud Red Team Specialist",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/hybrid-multi-cloud-red-team-specialist-chmrts/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/hybrid-multi-cloud-red-team-specialist-chmrts/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "pentest",
-    "level": 58,
-    "examFormat": "practical",
+    "adjacentDomains": [
+      "cloud"
+    ],
+    "span": "none",
+    "level": 48,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 53: assessment 50 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +12 (12-24h exam)); course +6 (CWL 'Intermediate' course (12h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 46, 50): CWL 12h unproctored; trim.",
+    "topics": [
+      "Enumeration of AWS, Azure, GCP and on-premises AD",
+      "Initial access and privilege escalation across clouds",
+      "Credential access and persistence",
+      "Lateral movement between cloud and on-premises",
+      "OSINT for cloud targets"
+    ],
+    "domainNote": "Penetration Testing: every module attacks AWS, Azure, GCP and hybrid environments. Also drawn under Cloud & Container Security because attacking a cloud platform counts for the cloud column too.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Attacking AWS Environment",
+          "Attacking Azure Environment",
+          "Attacking GCP Environment",
+          "Attacking Hybrid Multi-Cloud Environments"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Attacking AWS Environment",
+          "Attacking Azure Environment",
+          "Attacking GCP Environment",
+          "Attacking Hybrid Multi-Cloud Environments"
+        ]
+      }
+    ],
     "cost": {
       "amount": 199,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $49 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $49 on 2026-12-16."
     },
-    "levelNote": "Scheduled 12-hour practical exam across hybrid and multi-cloud targets. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [
-      "pentest"
-    ],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 12,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -175,33 +245,60 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/hybrid-multi-cloud-red-team-specialist-chmrts/",
+      "https://cyberwarfare.live/api/products/page/chmrts"
+    ]
+  },
+  {
     "id": "cwl-cwi-rto",
     "name": "CWI-RTO",
     "fullName": "CyberWarFare Labs Windows Internals Red Team Operator",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/windows-internals-red-team-operator-cwi-rto/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/windows-internals-red-team-operator-cwi-rto/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "exploitdev",
-    "level": 58,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course, lab and exam sold together; price not captured on 2026-12-12."
-    },
-    "levelNote": "Task-based exam with no fixed end date, plus a PDF report. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "malware-re"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 52,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 56: assessment 51 (depth intermediate (CWL 'Advance' label, but syllabus is classic stack exploitation / Windows internals) base 40 (CWL course rating) + format +11 (12h exam + report)); course +8 (CWL 'Advance' course (17h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 52, 52, 54): Unproctored CWL; trim (56->52).",
+    "topics": [
+      "Windows architecture, kernel and privilege rings",
+      "Interrupts, exceptions and system calls",
+      "APCs, objects and handles",
+      "Process and thread internals (EPROCESS, KPROCESS)",
+      "Analysing malware behaviour with WinDbg"
+    ],
+    "domainNote": "Exploit Dev & Vuln Research: kernel and internals work in a debugger plus implant and exploit development. Also drawn under Malware Analysis & RE for the published objective on analysing how malware abuses Windows APIs. Not drawn under Penetration Testing: the red team cycle and token manipulation are single topics inside the internals and implant-development modules.",
+    "coverage": [
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Windows Internals Foundations",
+          "Object Security and Token Internals",
+          "Process, Thread, and System Call Internals",
+          "Malware Development and Adversary Simulation (custom implants, CVE root cause to exploit)"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Analyze how malware abuses Win32/NT APIs and Windows internals"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 29,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": 24,
+    "examFormat": "practical",
+    "examHours": null,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -214,35 +311,53 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/windows-internals-red-team-operator-cwi-rto/",
+      "https://cyberwarfare.live/api/products/page/cwi-rto"
+    ]
+  },
+  {
     "id": "cwl-celms",
     "name": "CELMS",
     "fullName": "CyberWarFare Labs Enterprise Lateral Movement Specialist",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/enterprise-lateral-movement-specialist-celms/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/enterprise-lateral-movement-specialist-celms/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "pentest",
-    "level": 56,
-    "examFormat": "practical",
+    "adjacentDomains": [],
+    "span": "none",
+    "level": 48,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 54: assessment 51 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +13 (24h exam + report)); course +6 (CWL 'Intermediate' course (14h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 47, 50): CWL 24h unproctored; trim.",
+    "topics": [
+      "Windows lateral movement: WMI, PsExec, WinRM, SCShell",
+      "Pass-the-hash, overpass-the-hash and Kerberos ticket attacks",
+      "Linux lateral movement via SSH, keys and Kerberos ccache",
+      "NTLM relaying",
+      "Remote desktop gateway abuse"
+    ],
+    "domainNote": "Penetration Testing only: lateral movement across Windows and Linux.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Remote Protocol Fundamentals",
+          "External Lateral Movement",
+          "Internal Lateral Movement",
+          "Cyber Range Lab"
+        ]
+      }
+    ],
     "cost": {
       "amount": 29,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "24-hour hands-on exam, then a PDF report within the next 24 hours. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Assessed as a 30-day flag-based. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examFormat": "practical",
+    "examHours": 24,
+    "passingScore": 75,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -254,32 +369,54 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/enterprise-lateral-movement-specialist-celms/",
+      "https://cyberwarfare.live/api/products/page/celms"
+    ]
+  },
+  {
     "id": "cwl-adrts",
     "name": "AD-RTS",
     "fullName": "CyberWarFare Labs Active Directory Red Team Specialist",
     "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
+    "vendorUrl": "https://cyberwarfare.live/certifications/active-directory-red-team-specialist-ad-rts/",
     "domain": "pentest",
-    "level": 55,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://cyberwarfare.live/certifications/"
-    ]
-  },
-  {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Assessed as a 30-day lab. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "level": 39,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 39: assessment 42 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +10 (30-day flag lab, no report)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Active Directory components and authentication",
+      "Highly privileged AD roles and abuse paths",
+      "AD Certificate Services misconfigurations",
+      "Exchange server role abuse",
+      "Virtualisation infrastructure in AD estates"
+    ],
+    "domainNote": "Penetration Testing only: every module attacks Active Directory and its integrated services. No longer drawn under Security Engineering: no module is dedicated to defence or hardening.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Active Directory Security",
+          "Certificate Services Security",
+          "Abusing Exchange Server Roles",
+          "ESXi Integrated with Active Directory",
+          "Challenge Lab Path 1: Unauthenticated Adversary",
+          "Challenge Lab Path 2: Authenticated Adversary"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 49,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -292,32 +429,74 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/active-directory-red-team-specialist-ad-rts/",
+      "https://cyberwarfare.live/api/products/page/ad-rts"
+    ]
+  },
+  {
     "id": "cwl-cpta",
     "name": "CPTA",
     "fullName": "CyberWarFare Labs Certified Purple Team Analyst (V2)",
     "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
+    "vendorUrl": "https://cyberwarfare.live/certifications/purple-team-analyst-cpta-v2/",
     "domain": "soc",
-    "level": 55,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://cyberwarfare.live/certifications/"
-    ]
-  },
-  {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "pentest",
+      "threat-intel",
+      "forensics"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Assessed as a 6-hour CTF. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "level": 42,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 44: assessment 44 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +12 (12-24h exam)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 40, 42): Unproctored CWL; trim (44->40).",
+    "topics": [
+      "Purple team methodology",
+      "Executing offensive techniques against on-premises targets",
+      "Detecting the same techniques with defensive tooling",
+      "Detection gap analysis"
+    ],
+    "domainNote": "SOC & Detection Engineering: the assessed output is detection coverage. Also drawn under Penetration Testing (the offensive module and attack simulation), Threat Intel & Hunting and Digital Forensics, each from a published objective dedicated to it.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Introduction to Purple Teaming",
+          "Defensive Security Strategies and Tooling (SIEM, MITRE D3FEND)",
+          "Security Testing Scenarios: web, network, host and AD exploitation and detection",
+          "Develop custom detection rules across security solutions"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Offensive Security Techniques (red team lifecycle, ATT&CK adversary simulation)",
+          "Perform realistic breach and attack simulations"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Hunt threats in enterprise environments"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Collect and analyze evidence using DFIR techniques"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 69,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 24,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -330,34 +509,51 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/purple-team-analyst-cpta-v2/",
+      "https://cyberwarfare.live/api/products/page/cpta-v2"
+    ]
+  },
+  {
     "id": "cwl-crtid",
     "name": "CRT-ID",
     "fullName": "CyberWarFare Labs Certified Red Team Infra Developer",
     "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
+    "vendorUrl": "https://cyberwarfare.live/certifications/red-team-infra-developer-crt-id/",
     "domain": "pentest",
-    "level": 55,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://cyberwarfare.live/certifications/"
-    ]
-  },
-  {
-    "adjacentDomains": [
-      "cloud"
-    ],
+    "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Assessed as a flag-based across AWS, Azure and GCP. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Filed under Penetration Testing with Cloud & Container Security as an adjacent domain: the exam tests offensive tradecraft, and the cloud is the terrain it is tested on. GCPN was already filed this way, so the rest of the cloud red-team credentials now match it.",
+    "level": 30,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 30: assessment 31 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +9 (<=8h flag exam)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Red team infrastructure components",
+      "C2 server selection and OPSEC-safe Mythic setup",
+      "Cloud and on-premises redirectors (CDN fronting, rules)",
+      "Payload and phishing servers"
+    ],
+    "domainNote": "Penetration Testing only: red team infrastructure and initial access.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "OPSEC Safe Infrastructure",
+          "Full-Fledged Initial Access Operations",
+          "Credential Capture and MFA Bypass via AiTM",
+          "Cloud and On-Premise Traffic Redirection"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 29,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 6,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -370,32 +566,60 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/red-team-infra-developer-crt-id/",
+      "https://cyberwarfare.live/api/products/page/crt-id"
+    ]
+  },
+  {
     "id": "cwl-mcrta",
     "name": "MCRTA",
     "fullName": "CyberWarFare Labs Multi-Cloud Red Team Analyst",
     "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
+    "vendorUrl": "https://cyberwarfare.live/certifications/multi-cloud-red-team-analyst-mcrta/",
     "domain": "pentest",
-    "level": 52,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://cyberwarfare.live/certifications/"
-    ]
-  },
-  {
     "adjacentDomains": [
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 28,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Red teaming in AWS",
+      "Red teaming in Azure / Entra ID",
+      "Red teaming in GCP",
+      "IAM misconfiguration abuse across providers"
+    ],
+    "domainNote": "Penetration Testing: every module attacks AWS, Azure and Google Cloud. Also drawn under Cloud & Container Security because attacking a cloud platform counts for the cloud column too.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Introduction to Multi-Cloud Red Teaming",
+          "Red Teaming in AWS Cloud",
+          "Red Teaming in Azure Cloud",
+          "Red Teaming in Google Cloud"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Red Teaming in AWS Cloud",
+          "Red Teaming in Azure Cloud",
+          "Red Teaming in Google Cloud"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 29,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
+    "examFormat": "practical",
     "examHours": null,
     "passingScore": null,
     "prerequisites": [],
@@ -409,35 +633,65 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/multi-cloud-red-team-analyst-mcrta/",
+      "https://cyberwarfare.live/api/products/page/mcrta"
+    ]
+  },
+  {
     "id": "cwl-carts-v2",
     "name": "CARTS-V2",
     "fullName": "CyberWarFare Labs AWS Cloud Red Team Specialist V2",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/aws-cloud-red-team-specialist-v2-carts-v2/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/aws-cloud-red-team-specialist-v2-carts-v2/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "pentest",
-    "level": 52,
-    "examFormat": "practical",
-    "cost": {
-      "amount": 149,
-      "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $49 on 2026-12-12."
-    },
-    "levelNote": "30-day AWS lab; submit 15+ flags. Supersedes CARTS v1, which is still listed and not recorded separately. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
     "adjacentDomains": [
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 50,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 56: assessment 54 (depth advanced floor (CWL 'Advance') base 44 (CWL course rating) + format +10 (30-day flag lab, no report)); course +8 (CWL 'Advance' course (18h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 50 by a three-reviewer expert panel (median of 50, 48, 50): 720h unproctored lab window; trim (56->48).",
+    "topics": [
+      "AWS Organizations and Identity Center (SSO) abuse",
+      "IAM privilege escalation",
+      "Amazon Cognito abuse",
+      "AWS service misconfiguration exploitation",
+      "Persistence and lateral movement in AWS"
+    ],
+    "domainNote": "Penetration Testing: AWS attack work throughout. Also drawn under Cloud & Container Security, because attacking AWS counts for the cloud column too, and one module (AWS Account & IAM Fundamentals) covers the platform's own architecture.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Introduction to AWS & Cloud Threat Landscape",
+          "AWS Organizations (SCP bypass, red team ops)",
+          "AWS Identity Center (SSO) abuse",
+          "Advanced IAM & Access Mechanisms (STS, cross-account, Roles Anywhere, federation)",
+          "Amazon Cognito Security & Abuse"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "AWS Account & IAM Fundamentals (account boundaries, policy types, permission boundaries)",
+          "AWS Organizations (SCP bypass)",
+          "AWS Identity Center (SSO) abuse",
+          "Advanced IAM & Access Mechanisms",
+          "Amazon Cognito Security & Abuse"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 149,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $49 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -450,35 +704,63 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/aws-cloud-red-team-specialist-v2-carts-v2/",
+      "https://cyberwarfare.live/api/products/page/carts-v2"
+    ]
+  },
+  {
     "id": "cwl-azrts",
     "name": "AzRTS",
     "fullName": "CyberWarFare Labs Azure Red Team Specialist",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/azure-red-team-specialist-azrts/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/azure-red-team-specialist-azrts/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "pentest",
-    "level": 52,
-    "examFormat": "practical",
-    "cost": {
-      "amount": 149,
-      "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $49 on 2026-12-12."
-    },
-    "levelNote": "30-day Azure lab; submit 15+ flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
     "adjacentDomains": [
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 50,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 56: assessment 54 (depth advanced floor (CWL 'Advance') base 44 (CWL course rating) + format +10 (30-day flag lab, no report)); course +8 (CWL 'Advance' course (15h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 50 by a three-reviewer expert panel (median of 50, 48, 50): 720h unproctored lab window; trim (56->48).",
+    "topics": [
+      "Entra ID enumeration and abuse",
+      "Azure Resource Manager attack paths",
+      "Microsoft 365 attack surface",
+      "Hybrid identity and lateral movement",
+      "Microsoft Graph API abuse"
+    ],
+    "domainNote": "Penetration Testing: Azure, Entra ID and M365 attack work throughout. Also drawn under Cloud & Container Security, because attacking Azure, Entra ID and M365 counts for the cloud column too, and one module (Microsoft Entra ID) covers the platform's own architecture.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Introduction to Azure Red Teaming",
+          "Azure Resource Manager (ARM) attack paths",
+          "Microsoft 365 (M365) abuse",
+          "Lateral Movement in Azure"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Microsoft Entra ID (identity types, roles, PIM, Conditional Access, Entra Connect)",
+          "Azure Resource Manager (ARM) attack paths",
+          "Microsoft 365 (M365) abuse",
+          "Lateral Movement in Azure"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 149,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $49 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -491,34 +773,63 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/azure-red-team-specialist-azrts/",
+      "https://cyberwarfare.live/api/products/page/azrts"
+    ]
+  },
+  {
     "id": "cwl-gcrts",
     "name": "GCRTS",
     "fullName": "CyberWarFare Labs Google Cloud Red Team Specialist",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/google-cloud-red-team-specialist-gcrts/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/google-cloud-red-team-specialist-gcrts/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "pentest",
-    "level": 52,
-    "examFormat": "practical",
+    "adjacentDomains": [
+      "cloud"
+    ],
+    "span": "none",
+    "level": 50,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 56: assessment 54 (depth advanced floor (CWL 'Advance') base 44 (CWL course rating) + format +10 (30-day flag lab, no report)); course +8 (CWL 'Advance' course (12h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 50 by a three-reviewer expert panel (median of 50, 48, 50): 720h unproctored lab window; trim (56->48).",
+    "topics": [
+      "GCP hierarchy, service accounts and IAM",
+      "Google Workspace attack surface",
+      "Initial access via stolen credentials and exposed apps",
+      "Privilege escalation and persistence in GCP",
+      "MITRE ATT&CK cloud matrix"
+    ],
+    "domainNote": "Penetration Testing: GCP attack work throughout. Also drawn under Cloud & Container Security, because attacking GCP counts for the cloud column too, and one module (Google Cloud and Red Team Fundamentals) covers the platform's own architecture.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Open Source Information Gathering (OSINT)",
+          "Initial Access and Internal Reconnaissance",
+          "Privilege Escalation and Persistence",
+          "Lateral Movement and Objective Achievement"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Google Cloud and Red Team Fundamentals (GCP hierarchy, service accounts, IAM, Workspace, authentication)",
+          "Initial Access and Internal Reconnaissance in GCP",
+          "Privilege Escalation and Persistence in GCP",
+          "Lateral Movement and Objective Achievement"
+        ]
+      }
+    ],
     "cost": {
       "amount": 149,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $49 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $49 on 2026-12-16."
     },
-    "levelNote": "30-day GCP lab; submit 15+ flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "A practical multi-cloud attack exam; unchanged in substance, kept clear of the paper tier. Assessed as a flag-based. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -531,33 +842,67 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/google-cloud-red-team-specialist-gcrts/",
+      "https://cyberwarfare.live/api/products/page/gcrts"
+    ]
+  },
+  {
     "id": "cwl-mcbta",
     "name": "MCBTA",
     "fullName": "CyberWarFare Labs Multi-Cloud Blue Team Analyst",
     "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
-    "domain": "cloud",
-    "level": 50,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://cyberwarfare.live/certifications/"
-    ]
-  },
-  {
+    "vendorUrl": "https://cyberwarfare.live/certifications/multi-cloud-blue-team-analyst-mcbta/",
+    "domain": "soc",
     "adjacentDomains": [
-      "pentest"
+      "incident-response",
+      "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 28,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Centralised logging with Elasticsearch, Kibana and Beats",
+      "AWS logs: CloudTrail, CloudWatch, VPC Flow, Route 53",
+      "Azure and GCP logging",
+      "Cloud-native security controls",
+      "Investigating cloud incidents from logs"
+    ],
+    "domainNote": "SOC & Detection Engineering: it builds a SIEM over AWS, Azure and GCP logs. Also drawn under Incident Response (the investigation module) and Cloud & Container Security (the multi-cloud security fundamentals module).",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Centralized Logging and Monitoring Deployment",
+          "Investigation Lab Deployment",
+          "Deploy centralized logging and SIEM for cloud monitoring"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Investigating Threats Across Multi-Cloud",
+          "Investigate real-world multi-cloud security incidents"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Multi-Cloud Blue Teaming Fundamentals (multi-cloud security challenges, deploying SecOps)"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 29,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": 24,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -569,33 +914,126 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "announced",
-    "lastVerified": "2026-12-12",
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/multi-cloud-blue-team-analyst-mcbta/",
+      "https://cyberwarfare.live/api/products/page/mcbta"
+    ]
+  },
+  {
     "id": "cwl-llm-rta",
     "name": "LLM-RTA",
     "fullName": "CyberWarFare Labs LLM Red Team Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/llm-red-team-analyst-llm-rta/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/llm-red-team-analyst-llm-rta/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "ai-security",
-    "level": 50,
-    "examFormat": "practical",
+    "adjacentDomains": [],
+    "span": "none",
+    "level": 40,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 44: assessment 44 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +12 (12-24h exam)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 40 by a three-reviewer expert panel (median of 40, 40, 42): Unproctored CWL; trim (44->40).",
+    "topics": [
+      "LLM architecture, tokenisation and inference",
+      "Behavioural weaknesses (sycophancy, hallucination, context effects)",
+      "Prompt injection and jailbreaking",
+      "Model fingerprinting and information extraction"
+    ],
+    "domainNote": "AI / ML Security only: every module attacks LLMs. No longer drawn under Penetration Testing: no module is traditional network or host attack work.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "LLM Fundamentals & Architecture",
+          "LLM Behavioural Analysis & Exploitation",
+          "Prompt Injection & Jailbreaking",
+          "Automated LLM Red Teaming & Adversarial Testing"
+        ]
+      }
+    ],
     "cost": {
       "amount": 49,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "Intermediate. 30-day LLM challenge lab with flags, then a 24-hour LLM exam lab. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Pre-release: CWL lists course content, labs and exam as accessible from the last week of December 2026. AI security is a young discipline; scored with the rest of the column."
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
+    "examFormat": "practical",
+    "examHours": 24,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "announced",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/llm-red-team-analyst-llm-rta/",
+      "https://cyberwarfare.live/api/products/page/llm-rta"
+    ]
+  },
+  {
+    "id": "cwl-ccse",
+    "name": "CCSE",
+    "fullName": "CyberWarFare Labs Cyber Security Engineer",
+    "vendor": "CyberWarFare Labs",
+    "vendorUrl": "https://cyberwarfare.live/certifications/cyber-security-engineer-ccse/",
+    "domain": "pentest",
+    "adjacentDomains": [
+      "webapp",
+      "cloud"
+    ],
+    "span": "none",
+    "level": 48,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 54: assessment 51 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +13 (24h exam + report)); course +6 (CWL 'Intermediate' course (8h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 47, 50): CWL 24h unproctored; trim.",
+    "topics": [
+      "Web application exploitation",
+      "Network and operating system exploitation",
+      "Active Directory attacks",
+      "Cloud and container penetration testing",
+      "OSINT and phishing",
+      "Scripting for testers (Bash, Python)",
+      "Penetration test reporting"
+    ],
+    "domainNote": "Penetration Testing: a general pentest course despite the name. Also drawn under Web & API Security for its web application module and under Cloud & Container Security for the module attacking AWS, Docker and Kubernetes. Exploit development is one topic inside the network module, so it is not drawn under Exploit Dev.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Foundations and Lab Setup (OSINT, Wi-Fi, phishing)",
+          "Network and Operating System Exploitation",
+          "Enterprise and Active Directory Penetration Testing",
+          "Capstone and Certification Preparation"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web Application Penetration Testing (OWASP Top 10, auth, injection, API testing)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud and Container Security (AWS IAM misconfiguration abuse, multi-cloud attacks, Docker escape, Kubernetes attacks)"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 49,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
+    "courseCode": null,
+    "examCode": null,
+    "examFormat": "practical",
     "examHours": 24,
     "passingScore": null,
     "prerequisites": [],
@@ -609,34 +1047,53 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
-    "id": "cwl-ccse",
-    "name": "CCSE",
-    "fullName": "CyberWarFare Labs Cyber Security Engineer",
-    "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/cyber-security-engineer-ccse/",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://cyberwarfare.live/certifications/cyber-security-engineer-ccse/",
-      "https://cyberwarfare.live/certifications/"
-    ],
-    "domain": "security-engineering",
-    "level": 50,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course, lab and exam sold together; price not captured on 2026-12-12."
-    },
-    "levelNote": "24-hour practical exam. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Not the EC-Council or CrowdStrike credentials of the same acronym."
+      "https://cyberwarfare.live/api/products/page/ccse"
+    ]
   },
   {
+    "id": "cwl-crta",
+    "name": "CRTA",
+    "fullName": "CyberWarFare Labs Certified Red Team Analyst",
+    "vendor": "CyberWarFare Labs",
+    "vendorUrl": "https://cyberwarfare.live/certifications/red-team-analyst-crta/",
+    "domain": "pentest",
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Assessed as a 6-hour practical after 30 days of labs. Level rests on exam format and course positioning; this body does not publish question counts or cut scores.",
+    "level": 30,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 30: assessment 31 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +9 (<=8h flag exam)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Red team lifecycle and infrastructure",
+      "External web and network exploitation",
+      "Pivoting into an internal network",
+      "Active Directory enumeration and attacks",
+      "Credential harvesting and lateral movement"
+    ],
+    "domainNote": "Penetration Testing only.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Introduction to Red Teaming",
+          "Red Team Lab Setup",
+          "External Offensive Operations",
+          "Internal Offensive Operations",
+          "Case Study (Practise Lab)"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 69,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 6,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -649,74 +1106,53 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
-    "id": "cwl-crta",
-    "name": "CRTA",
-    "fullName": "CyberWarFare Labs Certified Red Team Analyst",
-    "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
-    "domain": "pentest",
-    "level": 48,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://cyberwarfare.live/certifications/"
+      "https://cyberwarfare.live/certifications/red-team-analyst-crta/",
+      "https://cyberwarfare.live/api/products/page/crta"
     ]
   },
   {
-    "adjacentDomains": [
-      "incident-response"
-    ],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "courseCode": null,
-    "examCode": null,
-    "examHours": 12,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": false,
-      "years": null,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "announced",
-    "lastVerified": "2026-12-12",
     "id": "cwl-cdfa",
     "name": "CDFA",
     "fullName": "CyberWarFare Labs Certified Digital Forensics Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/certified-digital-forensics-analyst-cdfa/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/certified-digital-forensics-analyst-cdfa/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "forensics",
-    "level": 46,
-    "examFormat": "practical",
+    "adjacentDomains": [],
+    "span": "none",
+    "level": 48,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 52: assessment 49 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +11 (12h exam + report)); course +6 (CWL 'Intermediate' course (6h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 46, 48, 48): Unproctored 12h CWL; trim (52->48).",
+    "topics": [
+      "Evidence handling and acquisition",
+      "Windows forensics: NTFS, registry, event logs, user activity",
+      "Linux filesystem and log forensics",
+      "Memory forensics",
+      "Network traffic forensics",
+      "Timeline and incident reconstruction"
+    ],
+    "domainNote": "Digital Forensics only: all four modules are artefact analysis. No longer drawn under Incident Response: the IR lifecycle is one topic inside the fundamentals module, not its own module.",
+    "coverage": [
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Digital Forensics Fundamentals & Evidence",
+          "Windows Forensics",
+          "Linux Forensics",
+          "Memory & Network Forensics"
+        ]
+      }
+    ],
     "cost": {
       "amount": 49,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "Intermediate. 30-day challenge lab (Windows/Linux artifacts, memory, network traffic), then a 12-hour exam lab. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Pre-release: CWL lists course content, labs and exam as accessible from the second week of December 2026."
-  },
-  {
-    "adjacentDomains": [
-      "cloud"
-    ],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 12,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -728,36 +1164,73 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "active",
-    "lastVerified": "2026-12-12",
+    "status": "announced",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/certified-digital-forensics-analyst-cdfa/",
+      "https://cyberwarfare.live/api/products/page/cdfa"
+    ]
+  },
+  {
     "id": "cwl-caz-th",
     "name": "CAZ-TH",
     "fullName": "CyberWarFare Labs Azure Threat Hunter",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/azure-threat-hunter-caz-th/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/azure-threat-hunter-caz-th/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "threat-intel",
-    "level": 46,
-    "examFormat": "practical",
-    "cost": {
-      "amount": 49,
-      "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
-    },
-    "levelNote": "30-day Azure hunting lab; submit 25 flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
     "adjacentDomains": [
+      "incident-response",
+      "cloud",
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 44,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 48: assessment 48 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +10 (30-day flag lab, no report)); course +6 (CWL 'Intermediate' course (6h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 44 by a three-reviewer expert panel (median of 44, 44, 46): Unproctored CWL; trim (48->44).",
+    "topics": [
+      "Hypothesis-driven threat hunting and MITRE ATT&CK",
+      "Entra ID sign-in, audit and activity logs",
+      "Microsoft 365 Unified Audit Log",
+      "Routing Azure telemetry into Splunk",
+      "Cloud incident response and SOAR automation"
+    ],
+    "domainNote": "Threat Intel & Hunting is kept as the main column (it is a hunting credential), though by module count Incident Response is as heavy: two modules investigate and contain Azure attacks. Also drawn under Cloud (Azure fundamentals for blue teamers) and SOC & Detection (Splunk SIEM setup). The objectives list on CWL's product page is copied from AzRTS and was ignored.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Fundamentals of Threat Hunting (Pyramid of Pain, ATT&CK, hunt planning)"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Azure Attack Investigations (Entra ID, ARM and Office 365 attack paths)",
+          "Operationalising Threat Hunting and Incident Response (containment, token revocation, eradication)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Azure Cloud Fundamentals for Blue Teamers"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Environment Setup and Tooling (Splunk SIEM, log ingestion, detection coverage)"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 49,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -770,35 +1243,67 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/azure-threat-hunter-caz-th/",
+      "https://cyberwarfare.live/api/products/page/caz-th"
+    ]
+  },
+  {
     "id": "cwl-ceth",
     "name": "CETH",
     "fullName": "CyberWarFare Labs Certified Enterprise Threat Hunter",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/certified-enterprise-threat-hunter-ceth/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/certified-enterprise-threat-hunter-ceth/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "threat-intel",
-    "level": 45,
-    "examFormat": "practical",
+    "adjacentDomains": [
+      "malware-re",
+      "soc"
+    ],
+    "span": "none",
+    "level": 44,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 48: assessment 48 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +10 (30-day flag lab, no report)); course +6 (CWL 'Intermediate' course (10h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 44 by a three-reviewer expert panel (median of 44, 44, 46): Unproctored CWL; trim (48->44).",
+    "topics": [
+      "Hypothesis-driven hunting with ATT&CK and PEAK",
+      "Windows and Linux host hunting",
+      "Malware internals and YARA",
+      "Network and beacon detection",
+      "Infrastructure tracking (bulletproof hosting, C2)",
+      "CTI fundamentals for hunters"
+    ],
+    "domainNote": "Threat Intel & Hunting: most modules are hypothesis-driven hunting. Also drawn under Malware Analysis & RE (static malware analysis module) and SOC & Detection (network protocol anomaly detection module).",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Foundations of Threat Hunting & Intel Gathering",
+          "Host-Based Hunting (Windows & Linux)",
+          "Infrastructure-Grade Threat Hunting"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Malware Hunting & Detection Engineering (assembly, PE static analysis, YARA)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Protocol Anomalies & Lateral Movement Detection"
+        ]
+      }
+    ],
     "cost": {
       "amount": 49,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "30-day challenge lab; submit 10+ flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [
-      "cloud"
-    ],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -810,35 +1315,61 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "announced",
-    "lastVerified": "2026-12-12",
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/certified-enterprise-threat-hunter-ceth/",
+      "https://cyberwarfare.live/api/products/page/ceth"
+    ]
+  },
+  {
     "id": "cwl-mc-airta",
     "name": "MC-AIRTA",
     "fullName": "CyberWarFare Labs Multi-Cloud AI Red Team Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/multi-cloud-ai-red-team-analyst-mc-airta/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/multi-cloud-ai-red-team-analyst-mc-airta/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "ai-security",
-    "level": 44,
-    "examFormat": "practical",
+    "adjacentDomains": [
+      "cloud"
+    ],
+    "span": "none",
+    "level": 28,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Multi-cloud AI attack surface",
+      "AWS Bedrock and AgentCore",
+      "Azure AI Foundry",
+      "GCP agent services",
+      "Cloud IAM abuse leading to AI services"
+    ],
+    "domainNote": "AI / ML Security: every module attacks cloud-hosted AI services and agents. Also drawn under Cloud & Container Security because it attacks AWS, Azure and GCP identity and AI services (a dedicated Cloud Identity Exploitation lab area), and attacking a cloud platform counts for the cloud column too.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Introduction to Cloud AI Red Teaming",
+          "Red Team Ops on the Amazon AI Ecosystem (Bedrock, AgentCore)",
+          "Red Team Ops on the Microsoft AI Ecosystem (Foundry, Entra Agent ID)",
+          "Red Team Ops on the Google AI Ecosystem (Vertex AI, Gemini agent platform)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud Identity Exploitation lab area",
+          "IAM, Entra ID, RBAC, managed identity and service account abuse in each AI ecosystem module"
+        ]
+      }
+    ],
     "cost": {
       "amount": 49,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "Beginner. 30-day multi-cloud AI challenge lab (AWS Bedrock/AgentCore, Azure Foundry, GCP agent services); submit 30+ flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Pre-release: CWL lists course content, labs and exam as accessible from the third week of December 2026."
-  },
-  {
-    "adjacentDomains": [
-      "pentest"
-    ],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
+    "examFormat": "practical",
     "examHours": null,
     "passingScore": null,
     "prerequisites": [],
@@ -851,34 +1382,66 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "active",
-    "lastVerified": "2026-12-12",
+    "status": "announced",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/multi-cloud-ai-red-team-analyst-mc-airta/",
+      "https://cyberwarfare.live/api/products/page/mc-airta"
+    ]
+  },
+  {
     "id": "cwl-oco-ai",
     "name": "OCO-AI",
     "fullName": "CyberWarFare Labs Offensive Cyber Operations with AI",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/offensive-cyber-operations-with-ai-oco-ai/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/offensive-cyber-operations-with-ai-oco-ai/",
-      "https://cyberwarfare.live/certifications/"
+    "domain": "pentest",
+    "adjacentDomains": [
+      "ai-security",
+      "exploitdev"
     ],
-    "domain": "ai-security",
-    "level": 44,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course, lab and exam sold together; price not captured on 2026-12-12."
-    },
-    "levelNote": "Assessed by completing the OCO-AI challenge lab within 30 days. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 28,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Using LLMs across offensive operations",
+      "AI-assisted OSINT and reconnaissance",
+      "AI-assisted Active Directory exploitation",
+      "AI-assisted binary analysis",
+      "Phishing automation"
+    ],
+    "domainNote": "Penetration Testing: it uses AI as a tool for red team work. Also drawn under AI / ML Security for the module dedicated to building AI and MCP tooling, and under Exploit Dev & Vuln Research for the binary analysis and exploitation module.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Attack Simulation (AI-driven threat modelling, spear-phishing automation)",
+          "Red Team Operations and Post-Exploitation (AI-assisted privilege escalation and AD pathfinding)"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "AI Infrastructure and Agentic Tooling (MCP servers, agentic C2, local LLM setup)"
+        ]
+      },
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Binary Analysis and Exploitation (LLM-augmented decompilation, exploitation paths)"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 49,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -891,35 +1454,51 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/offensive-cyber-operations-with-ai-oco-ai/",
+      "https://cyberwarfare.live/api/products/page/oco-ai"
+    ]
+  },
+  {
     "id": "cwl-web-rta",
     "name": "WEB-RTA",
     "fullName": "CyberWarFare Labs Web Red Team Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/web-red-team-analyst-web-rta/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/web-red-team-analyst-web-rta/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "webapp",
-    "level": 44,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course, lab and exam sold together; price not captured on 2026-12-12."
-    },
-    "levelNote": "Flag-based lab; submit 16+ flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [
-      "cloud"
-    ],
+    "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 28,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "OWASP Top 10 and WSTG",
+      "Burp Suite, Nuclei and FFUF",
+      "Reconnaissance and content discovery",
+      "Injection and access-control flaws"
+    ],
+    "domainNote": "Web & API Security only.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Introduction to Web Application Pentesting",
+          "Reconnaissance, Discovery, and Tooling",
+          "Injection and Authentication Attacks",
+          "Advanced Exploitation and Chained Attacks"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 49,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -932,35 +1511,66 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/web-red-team-analyst-web-rta/",
+      "https://cyberwarfare.live/api/products/page/web-rta"
+    ]
+  },
+  {
     "id": "cwl-do-rta",
     "name": "DO-RTA",
     "fullName": "CyberWarFare Labs DevOps Red Team Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/devops-red-team-analyst-do-rta/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/devops-red-team-analyst-do-rta/",
-      "https://cyberwarfare.live/certifications/"
-    ],
-    "domain": "appsec",
-    "level": 44,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course, lab and exam sold together; price not captured on 2026-12-12."
-    },
-    "levelNote": "Flag-based lab against DevOps pipelines; submit 10+ flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
+    "domain": "pentest",
     "adjacentDomains": [
-      "pentest"
+      "cloud",
+      "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 44,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 48: assessment 48 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +10 (30-day flag lab, no report)); course +6 (CWL 'Intermediate' course (8h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 44 by a three-reviewer expert panel (median of 44, 42, 46): Unproctored CWL; trim (48->42).",
+    "topics": [
+      "Attacking CI/CD pipelines",
+      "Source control and runner abuse",
+      "Infrastructure-as-code misconfigurations",
+      "Cloud pivoting from DevOps tooling"
+    ],
+    "domainNote": "Penetration Testing: the exam is attacking CI/CD and IaC. Also drawn under Cloud & Container Security for the published objective on attacking AWS, Azure and GCP DevOps services, and under Secure Dev & DevSecOps for the SDLC and DevSecOps modules.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Source Code Security and GitHub Attacks",
+          "Attacking CI/CD Pipelines and Infrastructure as Code"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Conduct attacks on AWS, Azure, and GCP DevOps services",
+          "Attacking AWS CodePipeline, Azure DevOps and GCP Cloud Build"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Introduction to Software Development and DevOps",
+          "DevSecOps and Defensive Awareness (secure development, secrets management, pipeline monitoring)"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 49,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -973,34 +1583,62 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/devops-red-team-analyst-do-rta/",
+      "https://cyberwarfare.live/api/products/page/do-rta"
+    ]
+  },
+  {
     "id": "cwl-k8s-rta",
     "name": "K8S-RTA",
     "fullName": "CyberWarFare Labs K8s Red Team Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/k8s-red-team-analyst-k8s-rta/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/k8s-red-team-analyst-k8s-rta/",
-      "https://cyberwarfare.live/certifications/"
+    "domain": "pentest",
+    "adjacentDomains": [
+      "cloud"
     ],
-    "domain": "cloud",
-    "level": 44,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course, lab and exam sold together; price not captured on 2026-12-12."
-    },
-    "levelNote": "Flag-based Kubernetes lab; submit 10 flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Held in the Associate band. A genuine hands-on assessment and clear of every knowledge exam in its column, but a first defensive credential rather than a professional one. A practical defensive analyst exam.",
+    "level": 28,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Kubernetes components and RBAC",
+      "Unauthenticated and authentication attacks",
+      "Privilege escalation through service accounts and RBAC",
+      "Persistence, evasion and data exfiltration",
+      "Lateral movement from the cluster to cloud"
+    ],
+    "domainNote": "Penetration Testing: Kubernetes attack work throughout. Also drawn under Cloud & Container Security, because attacking Kubernetes counts for the cloud column too, and one module (Kubernetes Fundamentals) covers the platform's own architecture.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "External Kubernetes Attacks",
+          "Internal Kubernetes Attacks",
+          "Kubernetes RBAC and Access Control (token harvesting, escalation via bindings)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Kubernetes Fundamentals (architecture and components)",
+          "External Kubernetes Attacks",
+          "Internal Kubernetes Attacks",
+          "Kubernetes RBAC and Access Control"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 49,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -1013,33 +1651,61 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/k8s-red-team-analyst-k8s-rta/",
+      "https://cyberwarfare.live/api/products/page/k8s-rta"
+    ]
+  },
+  {
     "id": "cwl-ccda",
     "name": "CCDA",
     "fullName": "CyberWarFare Labs Certified Cyber Defence Analyst",
     "vendor": "CyberWarFare Labs",
-    "vendorUrl": "https://cyberwarfare.live/certifications/",
+    "vendorUrl": "https://cyberwarfare.live/certifications/cyber-defence-analyst-ccda/",
     "domain": "soc",
-    "level": 42,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course and exam sold together."
-    },
-    "sources": [
-      "https://cyberwarfare.live/certifications/"
-    ]
-  },
-  {
     "adjacentDomains": [
-      "appsec"
+      "incident-response"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 42,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 44: assessment 44 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +12 (12-24h exam)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 40, 42): Unproctored CWL; trim (44->40).",
+    "topics": [
+      "Phishing investigation: headers, URLs, attachments, macros",
+      "Web-based intrusion investigation",
+      "Network-based attack detection",
+      "Host-centric investigation and FIM",
+      "SIEM-driven analysis and IR"
+    ],
+    "domainNote": "SOC & Detection Engineering: alert-driven investigation of phishing, web, network and host intrusions. Also drawn under Incident Response from the published objective on incident investigation.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Introduction to Cyber Defence",
+          "Phishing Threat Investigation and Analysis",
+          "Web Based Intrusion Investigation",
+          "Network Intrusion Investigation",
+          "Host Based Intrusion Investigation"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Develop practical incident investigation and threat analysis skills"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 69,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": 12,
+    "examFormat": "practical",
+    "examHours": 24,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -1051,33 +1717,51 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "announced",
-    "lastVerified": "2026-12-12",
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/cyber-defence-analyst-ccda/",
+      "https://cyberwarfare.live/api/products/page/ccda"
+    ]
+  },
+  {
     "id": "cwl-mcp-rta",
     "name": "MCP-RTA",
     "fullName": "CyberWarFare Labs MCP Red Team Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/mcp-red-team-analyst-mcp-rta/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/mcp-red-team-analyst-mcp-rta/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "ai-security",
-    "level": 42,
-    "examFormat": "practical",
+    "adjacentDomains": [],
+    "span": "none",
+    "level": 30,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 30: assessment 31 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +9 (<=8h flag exam)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "MCP architecture, transports and JSON-RPC lifecycle",
+      "MCP authentication and authorisation",
+      "OWASP MCP Top 10 vulnerabilities",
+      "Tool, resource and prompt abuse"
+    ],
+    "domainNote": "AI / ML Security only: attacking Model Context Protocol clients, servers and tools. No longer drawn under Web & API Security: no module is general web testing.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "MCP Fundamentals",
+          "MCP Lab Environment Setup",
+          "OWASP MCP Top 10",
+          "MCP Security Attacks & Exploitation"
+        ]
+      }
+    ],
     "cost": {
       "amount": 49,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "Beginner. 30-day MCP challenge lab, then a 12-hour MCP exam lab against the OWASP MCP Top 10. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Pre-release: CWL lists course content, labs and exam as accessible from the last week of December 2026."
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
+    "examFormat": "practical",
     "examHours": 12,
     "passingScore": null,
     "prerequisites": [],
@@ -1091,32 +1775,57 @@
       "dod8140": []
     },
     "status": "announced",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/mcp-red-team-analyst-mcp-rta/",
+      "https://cyberwarfare.live/api/products/page/mcp-rta"
+    ]
+  },
+  {
     "id": "cwl-oc2a",
     "name": "OC2A",
     "fullName": "CyberWarFare Labs Offensive C2 Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/offensive-c2-analyst-oc2a/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/offensive-c2-analyst-oc2a/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "pentest",
-    "level": 42,
-    "examFormat": "practical",
+    "adjacentDomains": [
+      "exploitdev"
+    ],
+    "span": "none",
+    "level": 30,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 30: assessment 31 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +9 (<=8h flag exam)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "C2 engineering with Sliver and Mythic",
+      "Custom traffic profiles and redirectors",
+      "Beacon Object File development",
+      "Payload telemetry and OPSEC"
+    ],
+    "domainNote": "Penetration Testing: C2 operation and OPSEC. Also drawn under Exploit Dev & Vuln Research for the module on writing shellcode loaders.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Lab Foundations (Sliver and Mythic)",
+          "Wire Traffic, Profiles & Smart Redirectors",
+          "Beacon Discipline & BOFs"
+        ]
+      },
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Payload Autopsy, Formats & Loaders (writing shellcode loaders)"
+        ]
+      }
+    ],
     "cost": {
       "amount": 49,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "Beginner. 30-day challenge lab with flags, then a 12-hour exam lab. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Pre-release: CWL lists course content, labs and exam as accessible from mid-December 2026."
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
+    "examFormat": "practical",
     "examHours": null,
     "passingScore": null,
     "prerequisites": [],
@@ -1129,34 +1838,61 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "active",
-    "lastVerified": "2026-12-12",
+    "status": "announced",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/offensive-c2-analyst-oc2a/",
+      "https://cyberwarfare.live/api/products/page/oc2a"
+    ]
+  },
+  {
     "id": "cwl-ctia",
     "name": "CTIA",
     "fullName": "CyberWarFare Labs Certified Threat Intelligence Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/certified-threat-intelligence-analyst-ctia/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/certified-threat-intelligence-analyst-ctia/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "threat-intel",
-    "level": 42,
-    "examFormat": "practical",
+    "adjacentDomains": [
+      "ai-security"
+    ],
+    "span": "none",
+    "level": 39,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 39: assessment 42 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +10 (30-day flag lab, no report)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "CTI lifecycle, requirements and F3EAD",
+      "IOC, IOA and TTP analysis",
+      "Kill chain, Diamond Model, ATT&CK",
+      "STIX/TAXII and sharing",
+      "MISP, OpenCTI, OTX and VirusTotal investigations"
+    ],
+    "domainNote": "Threat Intel & Hunting: CTI production throughout. Also drawn under AI / ML Security for the module dedicated to AI-driven intelligence automation.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat Intelligence Foundations & Analytic Tradecraft",
+          "Threat Intelligence Collection, Sources & Evaluation",
+          "Dark Web & Underground Threat Intelligence",
+          "Operational Threat Intelligence (MISP, OpenCTI, OTX with Splunk)"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "AI-Driven Threat Intelligence & Automation (LLMs, AI agents, MCP for CTI)"
+        ]
+      }
+    ],
     "cost": {
       "amount": 49,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "30-day challenge lab; submit 10+ flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores. Not the EC-Council credential of the same acronym."
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -1169,33 +1905,61 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/certified-threat-intelligence-analyst-ctia/",
+      "https://cyberwarfare.live/api/products/page/ctia"
+    ]
+  },
+  {
     "id": "cwl-copo",
     "name": "COPO",
     "fullName": "CyberWarFare Labs Offensive Phishing Operator",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/offensive-phishing-operator-copo/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/offensive-phishing-operator-copo/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "pentest",
-    "level": 42,
-    "examFormat": "practical",
+    "adjacentDomains": [
+      "cloud"
+    ],
+    "span": "none",
+    "level": 39,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 39: assessment 42 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +10 (30-day flag lab, no report)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Phishing infrastructure and OPSEC",
+      "Adversary-in-the-middle with Evilginx",
+      "Device code and consent-grant phishing",
+      "MFA weaknesses and token theft",
+      "Pretext development"
+    ],
+    "domainNote": "Penetration Testing: phishing operations throughout. Also drawn under Cloud & Container Security for the published objective and module on abusing cloud identity providers (device code phishing, OAuth consent grants), since attacking cloud identity counts for the cloud column too.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Foundations of Phishing",
+          "OPSEC Focused Phishing Infrastructure",
+          "Adversary in the Middle and Identity Abuse",
+          "Offensive Phishing Operations"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Abuse authentication flows and cloud identity mechanisms",
+          "Adversary in the Middle and Identity Abuse (device code phishing across cloud identity providers, OAuth consent grant abuse)"
+        ]
+      }
+    ],
     "cost": {
       "amount": 49,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "30-day lab; submit 13+ flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -1208,35 +1972,69 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/offensive-phishing-operator-copo/",
+      "https://cyberwarfare.live/api/products/page/copo"
+    ]
+  },
+  {
     "id": "cwl-api-rta",
     "name": "API-RTA",
     "fullName": "CyberWarFare Labs API Red Team Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/api-red-team-analyst-api-rta/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/api-red-team-analyst-api-rta/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "webapp",
-    "level": 42,
-    "examFormat": "practical",
-    "cost": {
-      "amount": null,
-      "currency": "USD",
-      "note": "Course, lab and exam sold together; price not captured on 2026-12-12."
-    },
-    "levelNote": "Flag-based lab; submit 13 flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
     "adjacentDomains": [
-      "pentest"
+      "cloud",
+      "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "level": 28,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "API reconnaissance and documentation analysis",
+      "Authentication and authorisation: JWT, OAuth 2.0, OIDC",
+      "Broken access control and business logic",
+      "Injection in API data flows",
+      "Cloud-native API attack paths"
+    ],
+    "domainNote": "Web & API Security: every module is API attack work. Also drawn under Cloud & Container Security and AI / ML Security because CWL publishes a dedicated Cloud & AI Security lab area (cloud-native API attacks and LLM-powered application attacks), backed by syllabus topics on cloud-native API exploitation and prompt injection against AI-powered APIs.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Introduction to API Red Team Analyst",
+          "Reconnaissance and Discovery",
+          "Authentication and Authorization Attacks",
+          "API Exploitation and Advanced Attack Vectors"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Cloud & AI Security lab area: cloud-native API attacks",
+          "Cloud Native API Exploitation and Cloud Log Data Leakage"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Cloud & AI Security lab area: LLM-powered application attacks",
+          "LLM Prompt Injection Attacks Against AI Powered APIs"
+        ]
+      }
+    ],
+    "cost": {
+      "amount": 49,
+      "currency": "USD",
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
+    },
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -1249,33 +2047,53 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/api-red-team-analyst-api-rta/",
+      "https://cyberwarfare.live/api/products/page/api-rta"
+    ]
+  },
+  {
     "id": "cwl-ai-rta",
     "name": "AI-RTA",
     "fullName": "CyberWarFare Labs AI Red Team Analyst",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/ai-red-team-analyst-ai-rta/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/ai-red-team-analyst-ai-rta/",
-      "https://cyberwarfare.live/certifications/"
-    ],
     "domain": "ai-security",
-    "level": 40,
-    "examFormat": "practical",
+    "adjacentDomains": [],
+    "span": "none",
+    "level": 28,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "AI attack vectors: data, model, infrastructure, application",
+      "OWASP Top 10 for LLM Applications",
+      "MITRE ATLAS",
+      "Prompt injection, agents, MCP and RAG",
+      "ML foundations and training-data poisoning"
+    ],
+    "domainNote": "AI / ML Security only: every module attacks AI systems. No longer drawn under Penetration Testing.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "AI Red Teaming Fundamentals (MITRE ATLAS, OWASP LLM Top 10)",
+          "AI & LLM Foundations",
+          "LLM & Agent Security (prompt injection, MCP)",
+          "RAG & Model Security (poisoning, inference, adversarial and backdoor attacks)",
+          "Hands-on Labs & Case Studies"
+        ]
+      }
+    ],
     "cost": {
       "amount": 49,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "30-day lab; submit 10 flags. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examFormat": "practical",
+    "examHours": 720,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -1288,24 +2106,78 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/ai-red-team-analyst-ai-rta/",
+      "https://cyberwarfare.live/api/products/page/ai-rta"
+    ]
+  },
+  {
     "id": "cwl-co3",
     "name": "CO3",
     "fullName": "CyberWarFare Labs Offensive OSINT Operator",
     "vendor": "CyberWarFare Labs",
     "vendorUrl": "https://cyberwarfare.live/certifications/offensive-osint-operator-co3/",
-    "sources": [
-      "https://cyberwarfare.live/certifications/offensive-osint-operator-co3/",
-      "https://cyberwarfare.live/certifications/"
+    "domain": "pentest",
+    "adjacentDomains": [
+      "ai-security"
     ],
-    "domain": "threat-intel",
-    "level": 40,
-    "examFormat": "practical",
+    "span": "none",
+    "level": 28,
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Offensive OSINT methodology",
+      "OPSEC, sock puppets and anonymised collection",
+      "External attack surface mapping",
+      "Organisation and people profiling",
+      "Automating collection, including with AI"
+    ],
+    "domainNote": "Penetration Testing: reconnaissance for red teams. Also drawn under AI / ML Security for the published AI-Powered Automation lab area and the topics on LLM-assisted recon, since AI used as a security tool counts for that column. Not drawn under Threat Intel & Hunting: the OSINT feeds an attack plan, not intelligence for defenders.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Foundations and Anonymous Reconnaissance",
+          "Attack Surface and Technical Reconnaissance",
+          "Automated OSINT Pipelines and Tooling",
+          "End to End Offensive Reconnaissance Operations"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "AI-Powered Automation lab area (LLMs, Maltego and n8n to automate reconnaissance)",
+          "AI-Assisted Reconnaissance Using LLMs for Automated Target Analysis",
+          "Integrating AI and LLM Based Automation Into Reconnaissance Pipelines"
+        ]
+      }
+    ],
     "cost": {
       "amount": 29,
       "currency": "USD",
-      "note": "Course, 30-day practice lab and exam sold together; list price, shown on sale at $9 on 2026-12-12."
+      "note": "Course, 30-day practice lab and exam sold together. List price; on sale at $9 on 2026-12-16."
     },
-    "levelNote": "30-day lab; 15+ flags across two paths. Level rests on exam format and course positioning; this body does not publish question counts or cut scores."
+    "courseCode": null,
+    "examCode": null,
+    "examFormat": "practical",
+    "examHours": 720,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": false,
+      "years": null,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "sources": [
+      "https://cyberwarfare.live/certifications/offensive-osint-operator-co3/",
+      "https://cyberwarfare.live/api/products/page/co3"
+    ]
   }
 ]

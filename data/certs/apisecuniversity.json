@@ -1,10 +1,10 @@
 [
   {
     "vendor": "APIsec University",
-    "vendorUrl": "https://au.apisec.ai/certifications",
+    "vendorUrl": "https://au.apisec.ai/certifications/ascp",
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "passingScore": null,
@@ -18,33 +18,63 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://au.apisec.ai/certifications"
+      "https://au.apisec.ai/certifications/ascp",
+      "https://au.apisec.ai/certifications",
+      "https://au.apisec.ai/courses",
+      "https://au.apisec.ai/courses/api-penetration-testing"
     ],
     "id": "apisec-ascp",
     "name": "ASCP",
     "fullName": "APIsec University API Security Certified Professional",
     "domain": "webapp",
-    "level": 63,
+    "level": 45,
     "examFormat": "practical",
     "examHours": 12,
     "prerequisites": [
-      "API Penetration Testing course (recommended)"
+      "API Penetration Testing course (recommended, free)"
     ],
     "cost": {
       "amount": 450,
       "currency": "USD",
-      "note": "Exam fee. The required APIsec University courses are free."
+      "note": "Exam fee, one free retake included. The prep course is free."
     },
-    "levelNote": "12-hour hands-on penetration test of two API-driven applications, with a written report. A genuine practical exam, but narrower in scope than the full web credentials above it. Score weights the required training as well as the exam: the APIsec University courses are free and self-paced, a few hours each, so the training carries less weight than a multi-day instructor-led programme. Exam-only score 58, +5 for the training."
+    "levelNote": "Formula score 49: assessment 49 (depth intermediate base 38 (API pentest) + format +11 (12h + report)); course +3 (APIsec free 12h API pentest course = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 45 by a three-reviewer expert panel (median of 44, 45, 46): Niche API practical.",
+    "topics": [
+      "API discovery and reconnaissance",
+      "Endpoint analysis and interaction",
+      "Broken Object Level Authorization (BOLA)",
+      "Broken authentication",
+      "Mass assignment",
+      "Exploiting two API-driven applications end to end",
+      "Written penetration-test report"
+    ],
+    "domainNote": "Filed under Web & API Security: a 12-hour practical pentest of two API-driven applications. Every module of the API Penetration Testing prep course is offensive API testing, so no other column is drawn.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "API reconnaissance and discovery",
+          "Endpoint analysis (excessive data exposure, business logic)",
+          "Scanning APIs",
+          "API authentication attacks",
+          "Exploiting API authorization (BOLA)",
+          "Improper assets management",
+          "Mass assignment",
+          "Injection attacks (SQL, NoSQL, XSS)",
+          "Rate limit testing",
+          "Pentest of two API-driven applications with report"
+        ]
+      }
+    ]
   },
   {
     "vendor": "APIsec University",
     "vendorUrl": "https://au.apisec.ai/certifications",
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "passingScore": null,
@@ -58,15 +88,16 @@
       "dod8140": []
     },
     "status": "retired",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://au.apisec.ai/certifications"
+      "https://au.apisec.ai/certifications",
+      "https://au.apisec.ai/courses/apisec-power-user"
     ],
     "id": "apisec-apisec-power-user",
     "name": "APIsec Power User",
     "fullName": "APIsec University APIsec Power User Certification",
     "domain": "webapp",
-    "level": 42,
+    "level": 7,
     "examFormat": "practical",
     "examHours": null,
     "prerequisites": [
@@ -77,17 +108,34 @@
       "currency": "USD",
       "note": "Exam fee. The required APIsec University courses are free."
     },
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A practical exercise set; held below the certified tier. A product certification for operating the APIsec.ai scanning platform, not a vendor-neutral API security credential. Scored on that basis. Removed: no longer on APIsec University's certification listing as of 2026-12-12, and its course URL now redirects to the homepage."
+    "levelNote": "Score 7: assessment 10 (Self-paced course quizzes on operating the APIsec platform; exam not yet released; vendor product fundamentals); course +1 (APIsec short free courses = depth beginner/foundations x type light (video/reading/self-study) -> +1); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Operating the APIsec.ai API security testing platform",
+      "Configuring and interpreting automated API scans"
+    ],
+    "domainNote": "Filed under Web & API Security: operating the APIsec.ai platform for automated API security testing. Retired; no other column is drawn.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Core scanning: authenticated API scans with the APIsec platform",
+          "Advanced testing: RBAC and BOLA configurations, false-positive management",
+          "Enterprise operations: continuous API security testing"
+        ]
+      }
+    ]
   },
   {
     "vendor": "APIsec University",
-    "vendorUrl": "https://au.apisec.ai/certifications",
-    "adjacentDomains": [],
+    "vendorUrl": "https://au.apisec.ai/certifications/acp",
+    "adjacentDomains": [
+      "webapp"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "passingScore": null,
+    "passingScore": 80,
     "renewal": {
       "required": false,
       "years": null,
@@ -98,36 +146,65 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://au.apisec.ai/certifications"
+      "https://au.apisec.ai/certifications/acp",
+      "https://au.apisec.ai/certifications",
+      "https://au.apisec.ai/courses"
     ],
     "id": "apisec-acp",
     "name": "ACP",
     "fullName": "APIsec University APIsec Certified Practitioner",
-    "domain": "webapp",
-    "level": 33,
+    "domain": "appsec",
+    "level": 18,
     "examFormat": "multiple-choice",
     "examHours": 2,
     "prerequisites": [
-      "Five required APIsec University courses"
+      "Five required APIsec University courses: API Security Fundamentals; OWASP API Security Top 10 and Beyond!; API Authentication; API Documentation Best Practices; Securing API Servers"
     ],
     "cost": {
-      "amount": 250,
+      "amount": 325,
       "currency": "USD",
-      "note": "Exam fee. The required APIsec University courses are free."
+      "note": "Exam fee; retake $75. The five required courses are free."
     },
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice on API security. 100 multiple-choice questions in 2 hours. Broader syllabus than CASA \u2014 five required courses rather than one \u2014 but the assessment is the same length and format. The training bonus is capped for a pure multiple-choice exam: a deep course can lift a knowledge exam, but it remains a knowledge exam."
+    "levelNote": "Score 18: assessment 20 (depth fundamentals base 20 (API fundamentals) + format 0 (short proctored paper)); course +1 (APIsec short free courses = depth beginner/foundations x type light (video/reading/self-study) -> +1); proctoring 0 (unproctored or not stated); discount −3 (Proctoring not stated; sibling exams from this body are unproctored). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "API security fundamentals",
+      "OWASP API Security Top 10 risks and fixes",
+      "API authentication",
+      "API documentation best practices",
+      "Securing API servers"
+    ],
+    "domainNote": "Moved from Web & API Security to Secure Dev & DevSecOps: four of the five examined courses (fundamentals, authentication, documentation, securing API servers) are about building and hardening APIs, not attacking them. Still drawn in Web & API Security for the OWASP API Security Top 10 course.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "API Security Fundamentals (breaches, core security principles)",
+          "API Authentication (secure implementation)",
+          "API Documentation Best Practices",
+          "Securing API Servers (CORS, rate limiting, error handling)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "OWASP API Security Top 10 and Beyond (how each API risk is exploited)"
+        ]
+      }
+    ]
   },
   {
     "vendor": "APIsec University",
-    "vendorUrl": "https://au.apisec.ai/certifications",
-    "adjacentDomains": [],
+    "vendorUrl": "https://au.apisec.ai/certifications/casa",
+    "adjacentDomains": [
+      "appsec"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "passingScore": null,
+    "passingScore": 80,
     "renewal": {
       "required": false,
       "years": null,
@@ -138,38 +215,63 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://au.apisec.ai/certifications"
+      "https://au.apisec.ai/certifications/casa",
+      "https://au.apisec.ai/certifications",
+      "https://au.apisec.ai/courses",
+      "https://au.apisec.ai/courses/owasp-api-security-top-10-and-beyond"
     ],
     "id": "apisec-casa",
     "name": "CASA",
     "fullName": "APIsec University Certified API Security Analyst",
     "domain": "webapp",
-    "level": 30,
+    "level": 17,
     "examFormat": "multiple-choice",
     "examHours": 2,
     "prerequisites": [
-      "OWASP API Security Top 10 and Beyond! course"
+      "OWASP API Security Top 10 and Beyond! course (expected before the exam; free)"
     ],
     "cost": {
       "amount": 250,
       "currency": "USD",
-      "note": "Exam fee. The required APIsec University courses are free."
+      "note": "Exam fee; retake $75. The study course is free."
     },
-    "levelNote": "Re-based onto the common knowledge-exam scale. Two hours of multiple choice, associate syllabus. 100 multiple-choice questions in 2 hours behind a single course."
+    "levelNote": "Score 17: assessment 20 (depth fundamentals base 20 (OWASP API Top 10) + format 0 (short proctored paper)); course +1 (APIsec short free courses = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "OWASP API Security Top 10 (2023) risks",
+      "How each API risk is exploited",
+      "Defensive practices against common API risks"
+    ],
+    "domainNote": "Filed under Web & API Security: the exam tests the OWASP API Security Top 10 risks and how they are exploited. Also drawn in Secure Dev & DevSecOps for the Beyond the Top 10 module on defensive API practices.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "OWASP API Security Top 10 (2023): BOLA, broken authentication, BOPLA, resource consumption, BFLA, business flows, SSRF, misconfiguration, inventory, unsafe consumption"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Beyond the Top 10: other defensive concerns (file handling, monitoring)"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
     "passingScore": 80,
-    "prerequisites": [],
+    "prerequisites": [
+      "Five study courses: AppSec Fundamentals for AI; MCP Security Fundamentals; AI-Based Application Exploitability; Building an AppSec Program for the AI Era; Building Security into AI"
+    ],
     "renewal": {
       "required": false,
       "years": null,
@@ -179,24 +281,51 @@
       "ansiIso17024": false,
       "dod8140": []
     },
-    "status": "announced",
-    "lastVerified": "2026-12-12",
+    "status": "active",
+    "lastVerified": "2026-12-16",
     "id": "apisec-caap",
     "name": "CAAP",
     "fullName": "APIsec University Certified AI AppSec Practitioner",
     "vendor": "APIsec University",
     "vendorUrl": "https://au.apisec.ai/certifications/caap",
     "domain": "ai-security",
-    "level": 30,
+    "level": 18,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 350,
       "currency": "USD",
       "note": "Exam; retake $75."
     },
-    "levelNote": "Available from 15 December 2026. 100 multiple-choice questions in 2 hours, 80% to pass. Two of its five study courses are programme/lifecycle rather than technical. On the knowledge scale beside CASA (30), held under ACP (33) because AI security is a young syllabus. No training weight: the courseware is optional.",
+    "levelNote": "Score 18: assessment 20 (depth fundamentals base 20 (AI AppSec fundamentals) + format 0 (short proctored paper)); course +1 (APIsec short free courses = depth beginner/foundations x type light (video/reading/self-study) -> +1); proctoring 0 (unproctored or not stated); discount −3 (Proctoring not stated; sibling exams from this body are unproctored). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "AppSec fundamentals for AI-enabled applications",
+      "MCP (Model Context Protocol) security fundamentals",
+      "AI-based application exploitability",
+      "Building security into AI systems",
+      "Building an AppSec programme for the AI era"
+    ],
+    "domainNote": "Filed under AI/ML Security: three of the five examined courses are about securing AI-enabled applications and MCP. Also drawn in Secure Dev & DevSecOps for the AppSec fundamentals and AppSec programme courses.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "MCP Security Fundamentals (tool poisoning, prompt injection)",
+          "AI-Based Application Exploitability (AI attack chains)",
+          "Building Security into AI (controls for AI-enabled apps)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "AppSec Fundamentals for AI (OWASP risks, breach case files)",
+          "Building an AppSec Program for the AI Era"
+        ]
+      }
+    ],
     "sources": [
-      "https://au.apisec.ai/certifications/caap"
+      "https://au.apisec.ai/certifications/caap",
+      "https://au.apisec.ai/certifications",
+      "https://au.apisec.ai/courses"
     ]
   }
 ]

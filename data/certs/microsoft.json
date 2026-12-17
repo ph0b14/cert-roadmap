@@ -1,15 +1,55 @@
 [
   {
     "adjacentDomains": [
-      "ai-security"
+      "ai-security",
+      "security-engineering",
+      "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Generally available; replaces AZ-500 (retired 31 August 2026). Re-based from 50, a beta-era figure that sat above the paper-tier ceiling of 40 for a multiple-choice exam: on the common knowledge-exam scale it is a professional syllabus on one provider, scored one point above AZ-500 (34) for the added AI-workload scope. No training weight: this body sells the exam on its own and its courseware is optional.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 35: assessment 30 (depth essentials, product base 30 (Azure + AI) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Secure storage, databases & networking (25-30%)",
+      "Manage identity, access & governance: Entra ID, Key Vault, Azure Policy (20-25%)",
+      "Secure compute: VMs, containers/AKS, app services, AI workloads & agents (20-25%)",
+      "Manage & monitor security posture: Defender for Cloud, Sentinel, Security Copilot (20-25%)"
+    ],
+    "domainNote": "Main column Cloud & Container Security: almost every skill is securing Azure storage, networking, compute and posture. 'Implement security for AI' and 'Implement Microsoft Security Copilot' are dedicated AI skills (AI / ML Security), securing access with Entra ID (PIM, Conditional Access, MFA) is identity engineering (Security Engineering & Arch), and Sentinel event collection is SIEM work (SOC).",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Secure storage, databases and networking (25-30%)",
+          "Secure compute: servers/VMs and application platform services (AKS, ACR, App Service)",
+          "Implement governance to enforce security and regulatory compliance",
+          "Manage security posture by using Defender for Cloud",
+          "Secure secrets and keys by using Azure Key Vault"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Implement security for AI: Copilot/agent risks, Entra Agent ID, AI Gateway, Foundry guardrails",
+          "Implement Microsoft Security Copilot"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Secure access to resources by using Microsoft Entra ID: PIM, Conditional Access, MFA"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Implement activity and event collection in Microsoft Sentinel"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": "SC-500",
     "examFormat": "multiple-choice",
-    "examHours": null,
+    "examHours": 2,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -22,7 +62,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "ms-sc-500",
     "name": "SC-500",
     "fullName": "Microsoft Cloud and AI Security Engineer Associate",
@@ -37,23 +77,84 @@
     },
     "sources": [
       "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
-      "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-cloud-and-ai-security-engineer-associate-certification/4494117"
+      "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-cloud-and-ai-security-engineer-associate-certification/4494117",
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500"
     ]
   },
   {
     "adjacentDomains": [
-      "cloud"
+      "cloud",
+      "soc",
+      "appsec",
+      "ai-security",
+      "ot-ics-iot"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. An expert-badged paper that is still a paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Microsoft's only expert-tier security certification, gated on an associate-level prerequisite.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 47: assessment 39 (depth intermediate base 39 (cross-product architecture design) + format 0 (short proctored paper)); course +3 (Microsoft Learn / ILT = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); gating +2; proctoring +3. Adjusted to 45 by a three-reviewer expert panel (median of 44, 45, 46): Microsoft knowledge exam.",
+    "topics": [
+      "Design security operations, identity & compliance capabilities (25-30%)",
+      "Design security for infrastructure: posture, endpoints, SaaS/PaaS/IaaS, SSE (25-30%)",
+      "Design security for applications & data (20-25%)",
+      "Align with best practice: MCRA, MCSB, Zero Trust, ransomware resilience (20-25%)"
+    ],
+    "domainNote": "Main column Security Engineering & Arch: it is an architecture exam across identity, endpoints, network, data and Zero Trust. Cloud posture, CAF/WAF and SaaS/PaaS/IaaS requirements put it in Cloud & Container Security, designing XDR/SIEM/SOAR security operations in SOC, the application security design skill (secure development lifecycle and threat modeling) in Secure Dev & DevSecOps, 'Design a strategy for secure AI adoption' and the AI data and Azure AI services skills in AI / ML Security, and the IoT/embedded and OT/ICS (Defender for IoT) skills in OT / ICS / IoT.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Design solutions that align with security best practices: ransomware resiliency, MCRA/MCSB, Zero Trust (20-25%)",
+          "Design solutions for identity and access management and privileged access",
+          "Design solutions for regulatory compliance",
+          "Specify requirements for securing server and client endpoints",
+          "Evaluate solutions for network security and SSE",
+          "Design solutions for securing an organization's data"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Design solutions aligned with the Cloud Adoption Framework and Well-Architected Framework",
+          "Design solutions for security posture management in hybrid and multicloud environments",
+          "Specify requirements for securing SaaS, PaaS and IaaS services"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Design solutions for security operations: XDR, SIEM, SOAR, detection coverage"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Design solutions for securing applications: lifecycle strategy, secure development process, threat modeling"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Design a strategy for secure AI adoption",
+          "Design AI solutions that align to the Microsoft Cloud Security Benchmark",
+          "Design security for data used in AI workloads",
+          "Evaluate solutions that include Azure AI services security"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "Specify security requirements for IoT devices and embedded systems",
+          "Evaluate solutions for securing operational technology (OT) and industrial control systems (ICS) by using Microsoft Defender for IoT"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": "SC-100",
     "examFormat": "multiple-choice",
     "examHours": null,
     "passingScore": null,
     "prerequisites": [
-      "SC-200, SC-300 or AZ-500 in good standing"
+      "One of SC-200, SC-300 or SC-500 (Cloud and AI Security Engineer) in good standing"
     ],
     "renewal": {
       "required": true,
@@ -65,32 +166,67 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "ms-sc-100",
     "name": "SC-100",
     "fullName": "Microsoft Cybersecurity Architect Expert",
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
     "domain": "security-engineering",
-    "level": 40,
+    "level": 45,
     "cost": {
       "amount": 165,
       "currency": "USD",
-      "note": "Price varies by region."
+      "note": "US$165; price varies by the country where the exam is proctored. Microsoft gives role-based exams 100 minutes, or 120 if they may contain labs; the SC-100 exam page does not say which applies, so examHours stays null."
     },
     "sources": [
-      "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/"
+      "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
+      "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-100/",
+      "https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "soc",
+      "security-engineering"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A professional paper on one provider. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Retired 31 August 2026 per Microsoft Learn; replaced by SC-500.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 35: assessment 30 (depth essentials, product base 30 (retired) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Adjusted to 38 by a three-reviewer expert panel (median of 35, 38, 38): small raise (35->38).",
+    "topics": [
+      "Secure Azure with Defender for Cloud & Sentinel (30-35%)",
+      "Secure networking (20-25%)",
+      "Secure compute, storage & databases (20-25%)",
+      "Secure identity & access (15-20%)"
+    ],
+    "domainNote": "Main column Cloud & Container Security: networking, compute, storage and Defender for Cloud were most of the retired AZ-500. Its Sentinel monitoring and automation skill puts it in SOC, and the Entra ID identity and access domain puts it in Security Engineering & Arch, matching SC-500 which replaced it.",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Secure networking (20-25%)",
+          "Secure compute, storage and databases (20-25%)",
+          "Manage security posture and threat protection by using Defender for Cloud"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Configure and manage security monitoring and automation solutions (Microsoft Sentinel)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Secure identity and access (15-20%): Entra ID, PIM, Conditional Access"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": "AZ-500",
     "examFormat": "multiple-choice",
-    "examHours": null,
+    "examHours": 1.6666666666666667,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -103,30 +239,65 @@
       "dod8140": []
     },
     "status": "retired",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "ms-az-500",
     "name": "AZ-500",
     "fullName": "Microsoft Azure Security Engineer Associate",
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/",
     "domain": "cloud",
-    "level": 34,
+    "level": 38,
     "cost": {
       "amount": 165,
       "currency": "USD",
       "note": "Retired 31 August 2026; superseded by SC-500."
     },
     "sources": [
-      "https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/"
+      "https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/",
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500"
     ]
   },
   {
     "adjacentDomains": [
-      "incident-response"
+      "incident-response",
+      "threat-intel",
+      "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. 100 minutes of multiple choice on one vendor's product line. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. 100-minute exam covering Sentinel, Defender XDR and KQL hunting.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 35: assessment 30 (depth essentials, product base 30 (Sentinel/Defender) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Manage a security operations environment: Sentinel/XDR config, ingestion, detection rules (40-45%)",
+      "Respond to security incidents in Defender XDR, MDE & Sentinel (35-40%)",
+      "Threat hunting with KQL, Sentinel data lake & graph (20-25%)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: configuring SIEM, ingestion and detections is the heaviest domain. Responding to incidents (35-40%) puts it in Incident Response and threat hunting (20-25%) in Threat Intel & Hunting. The skill 'Investigate incidents by using agentic AI, including embedded Microsoft Security Copilot' is dedicated to AI-assisted investigation, so it also appears in AI / ML Security.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Manage a security operations environment (40-45%): Defender XDR/Sentinel automation, SIEM configuration, ingestion, detections"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Respond to security incidents (35-40%): Defender XDR, Defender for Endpoint, Microsoft 365 investigation"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Perform threat hunting (20-25%): KQL, Advanced Hunting, Sentinel hunting and notebooks"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Investigate incidents by using agentic AI, including embedded Microsoft Security Copilot"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": "SC-200",
     "examFormat": "multiple-choice",
@@ -143,32 +314,51 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "ms-sc-200",
     "name": "SC-200",
     "fullName": "Microsoft Security Operations Analyst Associate",
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
     "domain": "soc",
-    "level": 33,
+    "level": 35,
     "cost": {
       "amount": 165,
       "currency": "USD",
       "note": "Price varies by region."
     },
     "sources": [
-      "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/"
+      "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200"
     ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A professional paper on one vendor's identity stack. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 34: assessment 29 (depth essentials, product base 29 (Entra) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Implement authentication & access: Conditional Access, ID Protection, Global Secure Access (25-30%)",
+      "Implement & manage user, external & hybrid identities (20-25%)",
+      "Plan & implement workload identities & app access (20-25%)",
+      "Plan & automate identity governance: PIM, access reviews, entitlement (20-25%)"
+    ],
+    "domainNote": "Main column Security Engineering & Arch: every skill is identity and access design and administration in Microsoft Entra. Monitoring identity activity with logs and workbooks is identity reporting, not a SOC detection skill, so no other column is drawn.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Implement and manage user identities (20-25%)",
+          "Implement authentication and access management (25-30%)",
+          "Plan and implement workload identities (20-25%)",
+          "Plan and automate identity governance (20-25%)"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": "SC-300",
     "examFormat": "multiple-choice",
-    "examHours": null,
+    "examHours": 1.6666666666666667,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -181,32 +371,64 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "ms-sc-300",
     "name": "SC-300",
     "fullName": "Microsoft Identity and Access Administrator Associate",
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/",
     "domain": "security-engineering",
-    "level": 33,
+    "level": 34,
     "cost": {
       "amount": 165,
       "currency": "USD",
       "note": "Price varies by region."
     },
     "sources": [
-      "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/"
+      "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/",
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "soc",
+      "ai-security"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A professional paper on one vendor's product line. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Replaced the retired SC-400.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 33: assessment 28 (depth essentials, product base 28 (Purview) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Implement information protection: classification, sensitivity labels, encryption (30-35%)",
+      "Implement data loss prevention & retention (30-35%)",
+      "Manage risks, alerts & activities: insider risk, audit, DSPM for AI (30-35%)"
+    ],
+    "domainNote": "Main column Security Engineering & Arch: classification, labels, DLP and retention are data-protection controls. Responding to and investigating Purview and DLP alerts is a dedicated alert-handling skill (SOC), and 'Protect data used by AI services' is a dedicated skill on securing data in AI services (AI / ML Security).",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Implement information protection (30-35%)",
+          "Implement data loss prevention and retention (30-35%)",
+          "Implement and manage Microsoft Purview Insider Risk Management"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Manage information security alerts and activities: respond to DLP and Purview alerts, investigate activities"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Protect data used by AI services: Purview controls, DSPM for AI"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": "SC-401",
     "examFormat": "multiple-choice",
-    "examHours": null,
+    "examHours": 1.6666666666666667,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -219,12 +441,12 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "ms-sc-401",
     "name": "SC-401",
     "fullName": "Microsoft Information Security Administrator Associate",
     "vendor": "Microsoft",
-    "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/",
+    "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/",
     "domain": "security-engineering",
     "level": 33,
     "cost": {
@@ -233,18 +455,53 @@
       "note": "Replaced SC-400."
     },
     "sources": [
-      "https://learn.microsoft.com/en-us/credentials/certifications/"
+      "https://learn.microsoft.com/en-us/credentials/certifications/",
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401"
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "cloud",
+      "soc"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A fundamentals paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 20: assessment 16 (depth fundamentals base 16 (45 min) + format 0 (short proctored paper)); course +1 (Microsoft Learn = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Capabilities of Microsoft security solutions (35-40%)",
+      "Capabilities of Microsoft Entra (25-30%)",
+      "Capabilities of Microsoft compliance solutions (20-25%)",
+      "Security, compliance & identity concepts (10-15%)"
+    ],
+    "domainNote": "Main column Security Engineering & Arch: identity, compliance and core security concepts are most of this fundamentals exam. Azure infrastructure security and Defender for Cloud posture management put it in Cloud & Container Security, and the Sentinel SIEM/SOAR and Defender XDR skills put it in SOC.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Describe the concepts of security, compliance and identity (10-15%)",
+          "Describe the capabilities of Microsoft Entra (25-30%)",
+          "Describe the capabilities of Microsoft compliance solutions (20-25%)"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Describe core infrastructure security services in Azure",
+          "Describe security management capabilities of Azure (Defender for Cloud, CSPM)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Describe capabilities of Microsoft Sentinel (SIEM, SOAR)",
+          "Describe threat protection with Microsoft Defender XDR"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": "SC-900",
     "examFormat": "multiple-choice",
-    "examHours": null,
+    "examHours": 0.75,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -257,21 +514,22 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "ms-sc-900",
     "name": "SC-900",
     "fullName": "Microsoft Security, Compliance and Identity Fundamentals",
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
     "domain": "security-engineering",
-    "level": 12,
+    "level": 20,
     "cost": {
       "amount": 99,
       "currency": "USD",
       "note": "Price varies by region."
     },
     "sources": [
-      "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/"
+      "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900"
     ]
   }
 ]

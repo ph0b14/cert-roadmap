@@ -4,7 +4,7 @@
       "incident-response"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 72,
@@ -20,32 +20,64 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "thm-sal2",
     "name": "SAL2",
     "fullName": "TryHackMe Security Analyst Level 2",
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/security-analyst-level-2",
     "domain": "soc",
-    "level": 65,
+    "level": 50,
     "examFormat": "practical",
     "cost": {
-      "amount": 637,
+      "amount": 749,
       "currency": "USD",
-      "note": "Exam voucher including premium learning access and one free retake; 15% off for subscribers."
+      "note": "List price (One free retake; Premium/MAX subscribers get a discount code at checkout. Geo-tiered pricing; EUR 645 in Europe). Preparation labs are recommended, not included."
     },
     "sources": [
-      "https://tryhackme.com/certification/security-analyst-level-2"
+      "https://tryhackme.com/certification/security-analyst-level-2",
+      "https://help.tryhackme.com/en/articles/14193956-sal2-training-content",
+      "https://help.tryhackme.com/en/articles/10625059-renewals"
     ],
-    "levelNote": "Score weights the required training as well as the exam: a TryHackMe intermediate path, included with the exam voucher. Exam-only score 58, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (SOC L2) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (TryHackMe intermediate path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 50 by a three-reviewer expert panel (median of 50, 52, 50): TryHackMe L2; overrated.",
+    "topics": [
+      "Multi-stage incident investigation across 12 SOC scenarios",
+      "SIEM investigation (Splunk, Elastic)",
+      "EDR console investigation",
+      "Cross-domain triage: cloud, Active Directory, network and endpoint",
+      "Threat analysis and severity / impact reasoning",
+      "Prioritisation under SLA constraints",
+      "Executive summaries and technical incident reports for DFIR handoff"
+    ],
+    "domainNote": "Main column SOC: six of the seven published exam areas are analyst work on alerts, SIEM and EDR, triage and SLA-driven prioritisation. Multi-Stage Incident Investigation, tracing an attack from first access to final impact, is an incident-investigation objective, so it also appears in Incident Response.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Threat Analysis & Contextual Reasoning",
+          "SOC Tooling & Workflow Fluency: SIEM and EDR correlation",
+          "Cross-Domain Investigation: cloud, AD, network, endpoint alerts",
+          "Service Level Awareness (SLA)",
+          "Prioritisation & Decision Making: ranking competing alerts",
+          "Professional Communication & Reporting"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Multi-Stage Incident Investigation: trace an attack from initial access to impact"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
       "cloud",
+      "webapp",
       "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 72,
@@ -61,34 +93,79 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "thm-pt2",
     "name": "PT2",
     "fullName": "TryHackMe Penetration Tester Level 2",
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/penetration-tester-level-2",
     "domain": "pentest",
-    "level": 64,
+    "level": 58,
     "examFormat": "practical",
     "cost": {
       "amount": 749,
       "currency": "USD",
-      "note": "Exam voucher with one free retake; 15% off for premium subscribers."
+      "note": "T1/T2 list price (GBP 558 / EUR 645); $637 for Premium, 25% off for MAX; $449 and $262 in lower price tiers. One free retake; Premium is not bundled."
     },
     "sources": [
       "https://tryhackme.com/certification/penetration-tester-level-2",
+      "https://help.tryhackme.com/en/articles/16945685-pt2-exam-guide",
+      "https://help.tryhackme.com/en/articles/16943895-pt2-training-content",
       "https://tryhackme.com/resources/blog/introducing-pt2-tryhackme-advanced-penetration-testing-certification"
     ],
-    "levelNote": "Announced September 2026. 72-hour practical across ten machines in two parallel sections spanning web, a graded AI/LLM target, container breakout, cloud privilege escalation and multi-forest Active Directory; report mandatory and worth 30% of the mark (flags alone top out at 700 against a 740/1000 pass). Exam-only score 64: broader than OSCP's exam (62) and level with CPTS's (64), but in a 72-hour window rather than CPTS's ten days. No training weight: TryHackMe recommends preparation paths but does not require them. Sits below OSCP (69) and CPTS (71), which carry required courses, and above eCPPT (62) and PNPT (55). level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 65: assessment 60 (depth advanced base 45 (THM advanced) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (TryHackMe advanced paths = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 58 by a three-reviewer expert panel (median of 58, 58, 56): New unproctored TryHackMe L2; below OSCP/CPTS.",
+    "topics": [
+      "Web application exploitation",
+      "AI / LLM target exploitation",
+      "Container breakout and pivoting into an unreachable internal network",
+      "Linux privilege escalation",
+      "Cloud IAM misconfiguration and privilege escalation",
+      "NTLM relay and AD CS abuse",
+      "Kerberos delegation abuse",
+      "Child-domain to forest-root escalation and inter-forest trust exploitation",
+      "Per-flag write-ups: 20% attack description, 10% remediation"
+    ],
+    "domainNote": "Main column Penetration Testing: the AD section and most of the infrastructure section are network, container, cloud-IAM and Active Directory attacks. The container-escape and cloud IAM privilege-escalation flags attack cloud and container platforms, so it also appears in Cloud & Container Security. A dedicated web application exploitation flag puts it in Web & API Security, and an AI/LLM exploitation flag puts it in AI / ML Security.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Modern Infrastructure Attacks: container bypass and pivoting",
+          "Modern Infrastructure Attacks: local Linux privilege escalation",
+          "Modern Infrastructure Attacks: cloud misconfiguration and IAM privilege escalation",
+          "Active Directory Attacks: NTLM relay and AD CS abuse, delegation abuse",
+          "Active Directory Attacks: child-domain, forest-root and inter-forest trust escalation"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Modern Infrastructure Attacks: container bypass and pivoting",
+          "Modern Infrastructure Attacks: cloud misconfiguration and IAM privilege escalation"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Modern Infrastructure Attacks: web application exploitation"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Modern Infrastructure Attacks: AI/LLM exploitation"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -100,33 +177,55 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "thm-web1",
     "name": "WEB1",
     "fullName": "TryHackMe Web App Pentester Level 1",
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/web-application-pentester-level-1",
     "domain": "webapp",
-    "level": 57,
+    "level": 48,
     "examFormat": "practical",
     "cost": {
-      "amount": 254,
+      "amount": 299,
       "currency": "USD",
-      "note": "Exam voucher including premium learning access and one free retake; 15% off for subscribers."
+      "note": "Exam with one free retake; 15% off for active Premium subscribers. The preparation path comes with Premium, not with the exam."
     },
     "sources": [
-      "https://tryhackme.com/certification/web-application-pentester-level-1"
+      "https://tryhackme.com/certification/web-application-pentester-level-1",
+      "https://help.tryhackme.com/en/articles/16012250-web1-exam-guide",
+      "https://help.tryhackme.com/en/articles/16012023-web1-training-content"
     ],
-    "levelNote": "Score weights the required training as well as the exam: a TryHackMe intermediate path, included with the exam voucher. Exam-only score 48, +9 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 40 (THM intermediate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +6 (TryHackMe intermediate path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 46, 48, 50): Level 1 TryHackMe web; was overrated.",
+    "topics": [
+      "Greybox injection and client-side exploitation (60%)",
+      "Blackbox authentication, session and access-control flaws (20%)",
+      "Whitebox source review: request smuggling, race conditions, deserialisation, SSRF (20%)",
+      "SQL, NoSQL, LDAP, ORM, command, XXE and SSTI injection",
+      "XSS, CSRF, CORS misconfiguration and prototype pollution",
+      "JWT, OAuth and MFA bypass",
+      "Per-vulnerability write-up: description, remediation, naming (30% of each flag)"
+    ],
+    "domainNote": "Web & API Security only: all three exam sections are web exploitation. The whitebox section uses source code to find bugs but scores exploiting them, so it stays offensive web rather than secure development.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Greybox Exploitation: injection and client-side attacks (60%)",
+          "Blackbox Exploitation: authentication, session and access control (20%)",
+          "Whitebox Exploitation: source-assisted request smuggling, race conditions, deserialisation, SSRF (20%)"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -138,31 +237,53 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "thm-ai1",
     "name": "AI1",
-    "fullName": "TryHackMe AI Security",
+    "fullName": "TryHackMe AI Security Level 1",
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/ai-security",
     "domain": "ai-security",
-    "level": 54,
+    "level": 30,
     "examFormat": "practical",
     "cost": {
-      "amount": 339,
+      "amount": 399,
       "currency": "USD",
-      "note": "Exam voucher including premium learning access and one free retake; 15% off for subscribers."
+      "note": "List price shown on the public page on 2026-12-16 (same price tier that shows PT1 at $349). Geo-tiered; Premium/MAX subscribers get a discount code at checkout; 20% off each cert in the AI1 + SEC1 bundle. One free retake."
     },
     "sources": [
-      "https://tryhackme.com/certification/ai-security"
+      "https://tryhackme.com/certification/ai-security",
+      "https://help.tryhackme.com/en/articles/15301082-ai1-exam-guide",
+      "https://help.tryhackme.com/en/articles/15300494-ai1-training-content"
     ],
-    "levelNote": "AI security is roughly three years old as a discipline and its credentials have not yet accumulated the depth of the established expert-tier certs. The whole column was re-rated together on that basis. 48-hour practical behind TryHackMe's AI Security path, pitched at newcomers to the discipline."
+    "levelNote": "Score 30: assessment 31 (depth fundamentals base 22 (beginner-friendly) + format +9 (majority live hands-on (6-8h))); course +2 (TryHackMe beginner path = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Threat modelling AI architectures (LLM apps, RAG pipelines, agents)",
+      "Direct and indirect prompt injection and jailbreaking",
+      "AI supply chain: model provenance and artefact (pickle) analysis",
+      "Behavioural testing of suspicious models for backdoor triggers",
+      "RAG data poisoning: attack and defence",
+      "Mitigation plans and threat reports (AI-assisted grading)"
+    ],
+    "domainNote": "AI / ML Security only: all four exam sections attack or defend AI systems.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Threat Modelling Assessment: analyse AI system architectures",
+          "Prompt Injection & Jailbreaking: bypass guardrails on AI assistants",
+          "AI Supply Chain Security: triage model artefacts for tampering",
+          "Data Poisoning: craft and defend against RAG attacks"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
       "webapp"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -178,33 +299,64 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "thm-pt1",
     "name": "PT1",
     "fullName": "TryHackMe Junior Penetration Tester",
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/junior-penetration-tester",
     "domain": "pentest",
-    "level": 50,
+    "level": 38,
     "examFormat": "practical",
     "cost": {
-      "amount": 297,
+      "amount": 349,
       "currency": "USD",
-      "note": "Exam voucher including premium learning access and one free retake; 15% off for subscribers."
+      "note": "Reference list price (One free retake; Premium/MAX subscribers get a discount code at checkout. Geo-tiered pricing; EUR 301 in Europe)."
     },
     "sources": [
-      "https://tryhackme.com/certification/junior-penetration-tester"
+      "https://tryhackme.com/certification/junior-penetration-tester",
+      "https://help.tryhackme.com/en/articles/11172303-pt1-training-content",
+      "https://help.tryhackme.com/en/articles/10625053-retakes"
     ],
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 48-hour practical. Held under 50: TryHackMe positions this as a junior credential and its 48-hour assessment matches that."
+    "levelNote": "Formula score 46: assessment 45 (depth essentials base 32 (THM entry) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TryHackMe entry/L1 path = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 38 by a three-reviewer expert panel (median of 38, 42, 38): Junior TryHackMe cert.",
+    "topics": [
+      "Reconnaissance and enumeration",
+      "Web application testing (OWASP Top 10, Burp Suite)",
+      "Network service exploitation (SMB, RDP, FTP, SSH, SNMP)",
+      "Active Directory attacks (Kerberoasting, AS-REP roasting, pass-the-hash / ticket, BloodHound)",
+      "Windows and Linux privilege escalation",
+      "Pivoting and lateral movement",
+      "Exploitation and post-exploitation (Metasploit and manual)",
+      "Client-ready pentest report"
+    ],
+    "domainNote": "Main column Penetration Testing: five of six published areas are network, AD and post-exploitation work. Web Application Testing is a dedicated area, so it also appears in Web & API Security.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Reconnaissance & Enumeration",
+          "Network Penetration Testing",
+          "Active Directory Exploitation",
+          "Exploitation & Post-Exploitation",
+          "Reporting & Time Management"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web Application Testing: OWASP Top 10 with Burp Suite"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
-    "passingScore": null,
+    "passingScore": 75,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -216,32 +368,60 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "thm-sal1",
     "name": "SAL1",
     "fullName": "TryHackMe Security Analyst Level 1",
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/security-analyst-level-1",
     "domain": "soc",
-    "level": 41,
-    "examFormat": "practical",
+    "level": 38,
+    "examFormat": "hybrid",
     "cost": {
       "amount": 349,
       "currency": "USD",
-      "note": "Exam voucher including premium learning access and one free retake; 15% off for subscribers."
+      "note": "'From $349' (One free retake; Premium/MAX subscribers get a discount code at checkout. Geo-tiered pricing; EUR 301 in Europe); 25% off for Premium subscribers."
     },
     "sources": [
-      "https://tryhackme.com/certification/security-analyst-level-1"
+      "https://tryhackme.com/certification/security-analyst-level-1",
+      "https://help.tryhackme.com/en/articles/10625024-exam-format-and-timings",
+      "https://help.tryhackme.com/en/articles/10625043-exam-scoring",
+      "https://help.tryhackme.com/en/articles/10625003-sal1-training-content",
+      "https://help.tryhackme.com/en/articles/10625059-renewals"
     ],
-    "levelNote": "Held in the Associate band. A genuine hands-on assessment and clear of every knowledge exam in its column, but a first defensive credential rather than a professional one. A 24-hour practical investigation behind TryHackMe's SOC analyst path. Above the knowledge exams, below BTL1, which is the broader programme."
+    "levelNote": "Score 38: assessment 37 (depth essentials base 30 (SOC L1) + format +7 (majority live hands-on)); course +4 (TryHackMe entry/L1 path = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "SOC simulator: alert classification (30%)",
+      "SOC simulator: escalation decisions (30%)",
+      "SOC simulator: case reports (20%)",
+      "SOC fundamentals MCQ, 80 questions (20%)",
+      "Networking, OS, web and cryptography basics",
+      "MITRE ATT&CK, Cyber Kill Chain, NIST CSF and IoCs",
+      "Phishing, network, web and endpoint attack recognition",
+      "SIEM, EDR, firewall / WAF, SOAR and threat-intel tooling"
+    ],
+    "domainNote": "SOC only: the simulator (80%) is alert triage, escalation and case reporting, and the multiple-choice areas are the knowledge behind that role. Threat-intel platforms and cloud basics appear only as single modules inside broader areas.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "SOC simulator: alert classification (30%)",
+          "SOC simulator: escalation decisions (30%)",
+          "SOC simulator: case reports (20%)",
+          "MCQ (20%): fundamentals, frameworks, common malicious behaviour, security tools, SOC workflows"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [
-      "soc",
-      "pentest"
+      "security-engineering",
+      "pentest",
+      "webapp",
+      "malware-re"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
@@ -257,32 +437,76 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "thm-sec1",
     "name": "SEC1",
     "fullName": "TryHackMe Cyber Security 101",
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/cyber-security-101",
-    "domain": "security-engineering",
-    "level": 36,
+    "domain": "soc",
+    "level": 31,
     "examFormat": "practical",
     "cost": {
-      "amount": 129,
+      "amount": 152,
       "currency": "USD",
-      "note": "Exam voucher including premium learning access and one free retake; 15% off for subscribers."
+      "note": "List price shown on the public page on 2026-12-16 (same price tier that shows PT1 at $349; EUR 131 shown in Europe earlier). Geo-tiered. One free retake after a cool-down; subscriber discount code at checkout."
     },
     "sources": [
-      "https://tryhackme.com/certification/cyber-security-101"
+      "https://tryhackme.com/certification/cyber-security-101",
+      "https://help.tryhackme.com/en/articles/13530807-sec1-training-content"
     ],
-    "levelNote": "A 24-hour practical, but an explicitly entry-level one behind a beginner path."
+    "levelNote": "Score 31: assessment 32 (depth fundamentals base 20 (beginner) + format +12 (24h, beginner sections)); course +2 (TryHackMe beginner path = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Seven hands-on sections across red, blue and purple team tasks",
+      "Operating system fundamentals (Windows, Linux)",
+      "Network traffic analysis",
+      "Web application security basics",
+      "Security operations: log analysis and SIEM",
+      "Password attacks and credential security",
+      "Malware analysis fundamentals"
+    ],
+    "domainNote": "Main column SOC: of the six published skills, two are SOC work (Network Traffic Analysis and Security Operations), and each other column has one, so SOC has the most (2 of 6). It was previously filed in Security Engineering as a generalist foundation; the count says SOC. Also drawn in Security Engineering (Operating System Fundamentals), Penetration Testing (Password Attacks and Credential Security), Web & API Security (Web Application Security) and Malware Analysis (Malware Analysis Fundamentals).",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Network Traffic Analysis",
+          "Security Operations: log analysis, threat detection, SOC monitoring tools"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Operating System Fundamentals: Windows and Linux architecture, user management, security features"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Password Attacks and Credential Security"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Web Application Security"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Malware Analysis Fundamentals"
+        ]
+      }
+    ]
   },
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 24,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -295,23 +519,46 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "id": "thm-sec0",
     "name": "SEC0",
     "fullName": "TryHackMe Pre Security",
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/pre-security",
     "domain": "security-engineering",
-    "level": 18,
-    "examFormat": "practical",
+    "level": 17,
+    "examFormat": "hybrid",
     "cost": {
-      "amount": 58,
+      "amount": 69,
       "currency": "USD",
-      "note": "Exam voucher including premium learning access and one free retake; 15% off for subscribers."
+      "note": "List price shown on the public page on 2026-12-16 (same price tier that shows PT1 at $349; EUR 59 shown in Europe earlier). Geo-tiered. Includes a retake; subscriber discount code at checkout."
     },
     "sources": [
-      "https://tryhackme.com/certification/pre-security"
+      "https://tryhackme.com/certification/pre-security",
+      "https://help.tryhackme.com/en/articles/13857378-sec0-training-content"
     ],
-    "levelNote": "Score weights the required training as well as the exam: a TryHackMe foundational path, included with the exam voucher. Exam-only score 15, +3 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 17: assessment 18 (depth fundamentals base 18 (pre-security) + format 0 (short proctored paper)); course +2 (TryHackMe beginner path = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Computer fundamentals and data representation",
+      "Operating system basics",
+      "Software and basic programming concepts",
+      "Network fundamentals",
+      "How the web works",
+      "Basic attacks and defences"
+    ],
+    "domainNote": "Security Engineering only: a pre-security foundation in computers, operating systems, networks and the web; the single attacks-and-defences module is an introduction, not dedicated to any one discipline.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Computer Fundamentals",
+          "Operating Systems Basics",
+          "Software Basics",
+          "Network Fundamentals",
+          "How the Web Works",
+          "Attacks and Defenses (introductory)"
+        ]
+      }
+    ]
   }
 ]

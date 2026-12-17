@@ -1,9 +1,58 @@
 [
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "security-engineering",
+      "soc",
+      "appsec",
+      "ai-security"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A two-hour professional paper on one provider. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Formula score 40: assessment 33 (depth essentials upper, product base 33 (professional-level product) + format 0 (short proctored paper)); course +4 (Google Cloud Skills Boost (hands-on labs) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Adjusted to 42 by a three-reviewer expert panel (median of 42, 42, 42): Peer of AWS specialty.",
+    "topics": [
+      "Configuring access (~25%)",
+      "Ensuring data protection (~23%)",
+      "Securing communications & boundary protection (~22%)",
+      "Managing operations (~19%)",
+      "Supporting compliance requirements (~11%)"
+    ],
+    "domainNote": "Main column Cloud & Container Security: resource access, boundary protection, data protection and compliance are Google Cloud platform security. Managing Cloud Identity and authentication is enterprise identity engineering (Security Engineering & Arch), logging, monitoring and detection is SOC work, CI/CD vulnerability scanning and Binary Authorization are pipeline security (Secure Dev & DevSecOps), and 'Securing AI workloads' is a dedicated AI objective (AI / ML Security).",
+    "coverage": [
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Managing service accounts, authorization controls and the resource hierarchy",
+          "Securing communications and establishing boundary protection (~22%)",
+          "Protecting sensitive data and managing encryption",
+          "Supporting compliance requirements (~11%)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Managing Cloud Identity",
+          "Managing authentication (SSO, MFA)"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Configuring logging, monitoring and detection (network logs, audit logs, Security Command Center)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Automating infrastructure and application security: CVE scanning in CI/CD, Binary Authorization"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Securing AI workloads: AI/ML system controls, training models, agent platform"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examFormat": "multiple-choice",
@@ -20,29 +69,31 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "id": "gcp-security-engineer",
     "name": "GCP PCSE",
     "fullName": "Google Cloud Professional Cloud Security Engineer",
     "vendor": "Google Cloud",
     "vendorUrl": "https://cloud.google.com/learn/certification/cloud-security-engineer",
     "domain": "cloud",
-    "level": 35,
+    "level": 42,
     "cost": {
       "amount": 200,
       "currency": "USD",
-      "note": "55 questions in 120 minutes."
+      "note": "Plus tax where applicable."
     },
     "sources": [
-      "https://cloud.google.com/learn/certification/cloud-security-engineer"
+      "https://cloud.google.com/learn/certification/cloud-security-engineer",
+      "https://services.google.com/fh/files/misc/professional_cloud_security_engineer_exam_guide_english.pdf"
     ]
   },
   {
     "adjacentDomains": [
-      "cloud"
+      "threat-intel",
+      "incident-response"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
@@ -58,7 +109,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "gcp-security-operations-engineer",
     "name": "GCP PSOE",
     "fullName": "Google Cloud Professional Security Operations Engineer",
@@ -66,16 +117,50 @@
     "vendorUrl": "https://cloud.google.com/learn/certification/security-operations-engineer",
     "sources": [
       "https://cloud.google.com/learn/certification/security-operations-engineer",
-      "https://cloud.google.com/blog/products/identity-security/prove-your-expertise-with-our-new-secops-engineer-certification"
+      "https://cloud.google.com/blog/products/identity-security/prove-your-expertise-with-our-new-secops-engineer-certification",
+      "https://services.google.com/fh/files/misc/professional_security_operations_engineer_exam_guide_english.pdf"
     ],
     "domain": "soc",
-    "level": 34,
+    "level": 40,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 200,
       "currency": "USD",
       "note": "Exam fee, plus tax where applicable."
     },
-    "levelNote": "Announced September 2025. 50-60 multiple-choice questions in 2 hours on detection engineering, incident response and threat hunting in Google SecOps; no prerequisites, 3+ years recommended. A professional paper on one provider, one point under PCSE (35). No training weight."
+    "levelNote": "Score 40: assessment 33 (depth essentials upper, product base 33 (SecOps) + format 0 (short proctored paper)); course +4 (Google Cloud Skills Boost (hands-on labs) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Data management: ingestion, parsing, log prioritisation (~20%)",
+      "Detection engineering (~20%)",
+      "Threat hunting (~18%)",
+      "Incident response (~18%)",
+      "Platform operations (~13%)",
+      "Observability (~11%)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: data management, detection engineering, platform operations and observability are most of the exam. Threat hunting and threat intelligence ingestion put it in Threat Intel & Hunting, and the Incident response section (containment, investigation, playbooks) puts it in Incident Response. AI appears only as bullets inside other objectives.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Data management (~20%): log ingestion, parsers, entity context",
+          "Detection engineering (~20%)",
+          "Platform operations (~13%)",
+          "Observability (~11%)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat hunting (~18%): hunting across environments, leveraging threat intelligence",
+          "Ingesting and configuring threat intelligence"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident response (~18%): containing and investigating incidents, response playbooks"
+        ]
+      }
+    ]
   }
 ]

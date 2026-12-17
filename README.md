@@ -28,14 +28,21 @@ OSCP and OSWE in the same `pen_testing` column. Those are different jobs.
 | Specialist | OT / ICS / IoT & Hardware · AI / ML Security |
 
 Splitting is only worth it where the market actually splits. Adversary-simulation credentials live
-in Penetration Testing, and network and identity engineering live in Security Engineering, with the
-overlap recorded in each record's `adjacentDomains`.
+in Penetration Testing, and network and identity engineering live in Security Engineering.
+
+**A cert appears in every column its exam covers.** Placement is argued from each record's
+`topics`, what the exam actually tests according to the body's published objectives, not from
+its name. GX-IH ("Experienced Incident Handler") is mostly attacker technique with some incident
+handling, so it is drawn under both Penetration Testing and Incident Response: filled in its main
+column, outlined in the other.
 
 **AI/ML Security exists.** It did not on the 2024 chart. Neither did most of what is in it.
 
-**Continuous difficulty scores.** Every cert carries a `level` from 0–100, calibrated against fixed
-public anchors (OSCP = 62, Security+ = 33, GSE = 97). Scores are editorial judgements, published
-openly with `scoredBy` attribution so they can be argued with.
+**Continuous difficulty scores, scored blind.** Every cert carries a `level` from 0–100, built from verified
+facts with one published rubric: assessment + course + gating + proctoring − discounts. Scorers never see an
+earlier score, and no third-party roadmap is an input. Proctored exams earn a bonus, because an unproctored lab can
+now be largely done by AI. Each cert page shows its breakdown, with `scoredBy` attribution, so every score can be
+argued with term by term.
 
 The chart groups those scores into five tiers and gives **each tier the height its own population
 needs**, rather than a fixed slice of the axis. Professional covers only a quarter of the 0–100
@@ -48,6 +55,13 @@ level, highest first — so vertical position is ordinal, not proportional.
 selection persists in `localStorage` and can be saved as a PNG showing your certifications
 highlighted on the full roadmap. The image is drawn onto a canvas in the browser — no screenshot
 library, no server round-trip, and nothing about your selection ever leaves the device.
+
+**More than a chart.** A sortable, filterable [table](https://certs.pyaeheinnkyaw.com/table/) with
+CSV export, a side-by-side [compare](https://certs.pyaeheinnkyaw.com/compare/) view for up to four
+certs (shareable by link), a [change log](https://certs.pyaeheinnkyaw.com/changes/) of certifications
+added and renamed or re-versioned, with dates, and a plain-language
+[scoring explainer](https://certs.pyaeheinnkyaw.com/method/). Each cert page suggests where to go
+next and lists comparable alternatives from other bodies.
 
 **Structured data, not a picture.** The original encodes a cert's full name and price inside a
 tooltip string like `"Offensive Security Exploitation Expert\n    $5,000 lab\n    Plus travel"`.

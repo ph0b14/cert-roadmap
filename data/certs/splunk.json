@@ -1,10 +1,14 @@
 [
   {
     "adjacentDomains": [
-      "security-engineering"
+      "security-engineering",
+      "appsec",
+      "incident-response",
+      "threat-intel",
+      "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 1.25,
@@ -20,7 +24,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "splunk-cyber-defense-architect",
     "name": "Splunk Defense Architect",
     "fullName": "Splunk Certified Cybersecurity Defense Architect",
@@ -28,103 +32,179 @@
     "vendorUrl": "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-architect.html",
     "sources": [
       "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-architect.html",
-      "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-cybersecurity-defense-architect.pdf"
+      "https://www.splunk.com/content/dam/splunk2/en_us/pdfs/training/splunk-test-blueprint-cybersecurity-defense-architect.pdf",
+      "https://www.splunk.com/content/dam/splunk2/en_us/pdfs/training/upcoming-splunk-certification-changes.pdf"
     ],
     "domain": "soc",
-    "level": 33,
+    "level": 42,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 130,
       "currency": "USD",
-      "note": "Per exam attempt via Pearson VUE."
+      "note": "Per exam attempt; registration through Cisco's certification portal, delivered by Pearson VUE."
     },
-    "levelNote": "67 multiple-choice questions in 75 minutes; Splunk's Expert-level security track, aimed at 5-7 years' experience. About a quarter of the blueprint is programme and governance content. One point above SPLK-5002 (32) on the knowledge scale: broader, but still a product paper with no lab. No training weight."
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A product practitioner paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone.",
-    "courseCode": null,
-    "examCode": "SPLK-5002",
-    "examFormat": "multiple-choice",
-    "examHours": null,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": true,
-      "years": 3,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-08-04",
-    "id": "splunk-splk-5002",
-    "name": "SPLK-5002",
-    "fullName": "Splunk Certified Cybersecurity Defense Engineer",
-    "vendor": "Splunk",
-    "vendorUrl": "https://www.splunk.com/en_us/training/certification-track.html",
-    "domain": "soc",
-    "level": 32,
-    "cost": {
-      "amount": 130,
-      "currency": "USD",
-      "note": "Per attempt."
-    },
-    "sources": [
-      "https://www.splunk.com/en_us/training/certification-track.html"
+    "levelNote": "Score 42: assessment 35 (depth essentials/intermediate, product base 35 (architecture, Splunk \"Expert\" label) + format 0 (short proctored paper)); course +4 (Splunk Education courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Security data management and data architecture (20%)",
+      "Scaling defences and DevSecOps: detection-as-code, SBOM (15%)",
+      "Measuring and improving programme effectiveness (15%)",
+      "Security capability selection, placement and configuration (15%)",
+      "Advanced incident response and management (10%)",
+      "Advanced automation and orchestration (10%)",
+      "Governance, risk and compliance (10%)",
+      "Advanced threat intelligence and analysis (5%)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: security data management and automation are the core of a Splunk defense architecture. Capability selection and program effectiveness (30% together) put it in Security Engineering & Arch, the DevSecOps domain (pipelines, SBOM) in Secure Dev & DevSecOps, advanced incident response in Incident Response, advanced threat intelligence in Threat Intel & Hunting, and objective 4.4, leveraging AI/ML for automated threat detection and response, in AI / ML Security.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Security data management (20%)",
+          "Advanced automation and orchestration (10%)"
+        ]
+      },
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Security capability selection, placement and configuration (15%)",
+          "Measuring and improving security program effectiveness (15%)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Scaling cybersecurity defenses and DevSecOps (15%): security in DevOps pipelines, SBOM"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Advanced incident response and management (10%)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Advanced threat intelligence and analysis (5%)"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "4.4 Leverage AI/ML for automated threat detection and response (Advanced automation and orchestration)"
+        ]
+      }
     ]
   },
   {
-    "adjacentDomains": [],
+    "adjacentDomains": [
+      "threat-intel"
+    ],
     "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A product practitioner paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone.",
-    "courseCode": null,
-    "examCode": "SPLK-5001",
-    "examFormat": "multiple-choice",
-    "examHours": null,
-    "passingScore": null,
-    "prerequisites": [],
-    "renewal": {
-      "required": true,
-      "years": 3,
-      "ceCredits": null
-    },
-    "accreditation": {
-      "ansiIso17024": false,
-      "dod8140": []
-    },
-    "status": "active",
-    "lastVerified": "2026-08-04",
-    "id": "splunk-splk-5001",
-    "name": "SPLK-5001",
-    "fullName": "Splunk Certified Cybersecurity Defense Analyst",
-    "vendor": "Splunk",
-    "vendorUrl": "https://www.splunk.com/en_us/training/certification-track.html",
-    "domain": "soc",
-    "level": 29,
-    "cost": {
-      "amount": 130,
-      "currency": "USD",
-      "note": "Per attempt."
-    },
-    "sources": [
-      "https://www.splunk.com/en_us/training/certification-track.html"
-    ]
-  },
-  {
-    "adjacentDomains": [],
-    "span": "none",
-    "scoredBy": "Opus 5",
-    "levelNote": "Re-based onto the common knowledge-exam scale. A product administration paper. No training weight: this body sells the exam on its own and its courseware is optional. Level reflects the exam alone. Legacy since 1 January 2026: still valid and examinable, content no longer updated; Splunk points candidates to the Defense Analyst and Engineer instead.",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 39: assessment 32 (depth essentials upper, product base 32 (detection engineering) + format 0 (short proctored paper)); course +4 (Splunk Education courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Detection engineering: correlation searches, risk-based detections, tuning (40%)",
+      "Security processes and programmes: threat intel, prioritisation, SOPs (20%)",
+      "Automation and efficiency: SOAR playbooks, REST APIs, case management (20%)",
+      "Data engineering: indexing and normalisation (10%)",
+      "Auditing and reporting: security metrics and dashboards (10%)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: detection engineering (40%), automation and data engineering are SIEM and SOAR work. The objective to research, incorporate and develop threat intelligence puts it in Threat Intel & Hunting too.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Detection engineering (40%)",
+          "Automation and efficiency (20%): SOAR playbooks, case management, REST APIs",
+          "Data engineering (10%)",
+          "Auditing and reporting on security programs (10%)",
+          "Use common methodologies for risk and detection prioritization"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Research, incorporate and develop threat intelligence"
+        ]
+      }
+    ],
     "courseCode": null,
     "examCode": null,
     "examFormat": "multiple-choice",
-    "examHours": null,
+    "examHours": 1.25,
+    "passingScore": null,
+    "prerequisites": [
+      "None; Power User-level Splunk knowledge recommended"
+    ],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
+    "id": "splunk-splk-5002",
+    "name": "Splunk Defense Engineer",
+    "fullName": "Splunk Certified Cybersecurity Defense Engineer",
+    "vendor": "Splunk",
+    "vendorUrl": "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-engineer.html",
+    "domain": "soc",
+    "level": 39,
+    "cost": {
+      "amount": 130,
+      "currency": "USD",
+      "note": "Per exam attempt; registration through Cisco's certification portal, delivered by Pearson VUE."
+    },
+    "sources": [
+      "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-engineer.html",
+      "https://www.splunk.com/content/dam/splunk2/en_us/pdfs/training/splunk-test-blueprint-cybersecurity-defense-engineer.pdf",
+      "https://www.splunk.com/content/dam/splunk2/en_us/pdfs/training/upcoming-splunk-certification-changes.pdf"
+    ]
+  },
+  {
+    "adjacentDomains": [
+      "threat-intel"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 36: assessment 29 (depth essentials, product base 29 (analyst) + format 0 (short proctored paper)); course +4 (Splunk Education courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Threat and attack types, motivations and tactics (20%)",
+      "Defenses, data sources and SIEM best practice in Enterprise Security (20%)",
+      "Investigation, event handling, correlation and risk-based alerting (20%)",
+      "SPL and efficient searching (20%)",
+      "Cyber landscape, frameworks and standards (10%)",
+      "Threat hunting and remediation (10%)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: SIEM operation, investigation, correlation and SPL are analyst work. The Threat hunting domain (10%) and the threat intelligence tiers objective put it in Threat Intel & Hunting too.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Defenses, data sources and SIEM best practices (20%)",
+          "Investigation, event handling, correlation and risk (20%)",
+          "SPL and efficient searching (20%)",
+          "Threat and attack types, motivations and tactics (20%)",
+          "The cyber landscape, frameworks and standards (10%)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat hunting and remediation (10%): hunting techniques, long-tail and outlier analysis",
+          "Identify the common tiers of threat intelligence"
+        ]
+      }
+    ],
+    "courseCode": null,
+    "examCode": null,
+    "examFormat": "multiple-choice",
+    "examHours": 1.25,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -137,30 +217,103 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
+    "id": "splunk-splk-5001",
+    "name": "Splunk Defense Analyst",
+    "fullName": "Splunk Certified Cybersecurity Defense Analyst",
+    "vendor": "Splunk",
+    "vendorUrl": "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-analyst.html",
+    "domain": "soc",
+    "level": 36,
+    "cost": {
+      "amount": 130,
+      "currency": "USD",
+      "note": "Per exam attempt; registration through Cisco's certification portal, delivered by Pearson VUE."
+    },
+    "sources": [
+      "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-analyst.html",
+      "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-cybersecurity-defense-analyst.pdf",
+      "https://www.splunk.com/content/dam/splunk2/en_us/pdfs/training/upcoming-splunk-certification-changes.pdf"
+    ]
+  },
+  {
+    "adjacentDomains": [
+      "threat-intel"
+    ],
+    "span": "none",
+    "scoredBy": "Opus 5.5",
+    "levelNote": "Score 37: assessment 30 (depth essentials, product base 30 (ES admin) + format 0 (short proctored paper)); course +4 (Splunk Education courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "ES installation and configuration (15%)",
+      "Monitoring and investigation: incident review, notables (10%)",
+      "Risk-based alerting (10%)",
+      "ES deployment, indexing and data models (10%)",
+      "Validating ES data and technology add-ons (10%)",
+      "Tuning correlation searches (10%)",
+      "Creating correlation searches and adaptive responses (10%)",
+      "Threat intelligence framework, lookups and identities (10%)",
+      "Custom add-ons, security intelligence, ES introduction (15%)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: deploying, tuning and building correlation searches in Enterprise Security is SIEM engineering. The Threat intelligence framework domain (configuring threat intelligence sources) puts it in Threat Intel & Hunting too.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Installation and configuration (15%)",
+          "Monitoring and investigation (10%)",
+          "Risk based alerting (10%)",
+          "ES deployment (10%)",
+          "Validating ES data (10%)",
+          "Tuning correlation searches (10%)",
+          "Creating correlation searches (10%)"
+        ]
+      },
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat intelligence framework (5%): configure threat intelligence"
+        ]
+      }
+    ],
+    "courseCode": null,
+    "examCode": null,
+    "examFormat": "multiple-choice",
+    "examHours": 1,
+    "passingScore": null,
+    "prerequisites": [],
+    "renewal": {
+      "required": true,
+      "years": 3,
+      "ceCredits": null
+    },
+    "accreditation": {
+      "ansiIso17024": false,
+      "dod8140": []
+    },
+    "status": "active",
+    "lastVerified": "2026-12-16",
     "id": "splunk-splunk-es-admin",
     "name": "Splunk ES Admin",
     "fullName": "Splunk Enterprise Security Certified Admin",
     "vendor": "Splunk",
     "vendorUrl": "https://www.splunk.com/en_us/training/certification-track/splunk-es-certified-admin.html",
     "domain": "soc",
-    "level": 29,
+    "level": 37,
     "cost": {
       "amount": 130,
       "currency": "USD",
-      "note": "Per attempt."
+      "note": "Per exam attempt; registration through Cisco's certification portal, delivered by Pearson VUE."
     },
     "sources": [
       "https://www.splunk.com/en_us/training/certification-track/splunk-es-certified-admin.html",
-      "https://www.splunk.com/content/dam/splunk2/en_us/pdfs/training/splunk-certification-changes.pdf"
+      "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-es-admin.pdf",
+      "https://www.splunk.com/content/dam/splunk2/en_us/pdfs/training/upcoming-splunk-certification-changes.pdf"
     ]
   },
   {
-    "adjacentDomains": [
-      "security-engineering"
-    ],
+    "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "courseCode": null,
     "examCode": null,
     "examHours": 1,
@@ -176,23 +329,47 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-16",
     "id": "splunk-soar-automation-developer",
     "name": "Splunk SOAR Dev",
     "fullName": "Splunk SOAR Certified Automation Developer",
     "vendor": "Splunk",
     "vendorUrl": "https://www.splunk.com/en_us/training/certification-track/splunk-soar-certified-automation-developer.html",
     "domain": "soc",
-    "level": 27,
+    "level": 38,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 130,
       "currency": "USD",
-      "note": "Per exam attempt via Pearson VUE."
+      "note": "Per exam attempt; registration through Cisco's certification portal, delivered by Pearson VUE."
     },
-    "levelNote": "45 multiple-choice questions in 60 minutes. Splunk lists it as Legacy: still valid and examinable, but no longer updated. A product practitioner paper. No training weight.",
+    "levelNote": "Score 38: assessment 31 (depth essentials, product base 31 (SOAR dev) + format 0 (short proctored paper)); course +4 (Splunk Education courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Integrating SOAR with Splunk (10%)",
+      "Investigation page: running actions and playbooks (10%)",
+      "Playbook development: visual editor, logic, modular playbooks, custom code (30%)",
+      "Apps, assets, data ingestion and REST (10%)",
+      "Analyst queue, case management and workbooks (10%)",
+      "Deployment, users, customisation and maintenance (20%)",
+      "Custom lists, data routing and external Splunk search (10%)"
+    ],
+    "domainNote": "Main column SOC & Detection Engineering: the exam is building and running SOAR playbooks for SOC automation. Deployment, user management and maintenance are administration of the SOAR platform rather than security engineering, so no other column is drawn.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Playbook development: visual editor, logic, modular playbooks, custom code",
+          "The investigation page",
+          "Analyst queue, case management and workbooks",
+          "Integrating SOAR into Splunk",
+          "Apps, assets and data ingestion"
+        ]
+      }
+    ],
     "sources": [
-      "https://www.splunk.com/en_us/training/certification-track/splunk-soar-certified-automation-developer.html"
+      "https://www.splunk.com/en_us/training/certification-track/splunk-soar-certified-automation-developer.html",
+      "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-soar-automation-developer.pdf",
+      "https://www.splunk.com/content/dam/splunk2/en_us/pdfs/training/upcoming-splunk-certification-changes.pdf"
     ]
   }
 ]

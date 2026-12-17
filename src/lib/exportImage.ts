@@ -38,6 +38,8 @@ export interface ExportPlacement {
   id: string
   name: string
   domain: string
+  /** A copy in another column the cert covers: drawn outlined, not filled. */
+  secondary?: boolean
   retired: boolean
   row: number
   slot: number
@@ -242,8 +244,8 @@ export function renderRoadmapCanvas(opts: ExportOptions): HTMLCanvasElement {
 
     roundRect(ctx, x, top, w, g.cellHeight, 4)
     ctx.fillStyle = isOwned ? colour : surface2
-    ctx.fill()
-    ctx.lineWidth = isOwned ? 1.5 : 1
+    if (isOwned || !p.secondary) ctx.fill()
+    ctx.lineWidth = isOwned || p.secondary ? 1.5 : 1
     ctx.strokeStyle = isOwned ? colour : edge
     ctx.stroke()
 

@@ -7,21 +7,21 @@
     "vendorUrl": "https://www.offsec.com/courses/exp-401/",
     "domain": "exploitdev",
     "adjacentDomains": [],
-    "level": 93,
-    "scoredBy": "Opus 5",
+    "level": 90,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": null,
       "currency": "USD",
-      "note": "Pricing not published on the OffSec website for EXP-401; historically offered as a Black Hat USA in-person course at ~$5,000-$12,000+ depending on format/year. Learn One ($2,749/year) covers 200/300-level courses and may not include EXP-401. Contact OffSec directly for current pricing."
+      "note": "Not published. EXP-401 is sold only as a live, in-person class (public sessions such as Black Hat, or private in-house training); registration and pricing are through OffSec's training and events page. Retakes are arranged through OffSec support."
     },
     "span": "none",
     "courseCode": "EXP-401",
     "examCode": null,
     "examFormat": "practical",
     "examHours": 72,
-    "passingScore": null,
+    "passingScore": 75,
     "prerequisites": [
-      "osed"
+      "Experience developing Windows exploits and operating a debugger (OSED-level) recommended; no formal prerequisite"
     ],
     "renewal": {
       "required": false,
@@ -33,11 +33,38 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/exp-401/"
+      "https://www.offsec.com/courses/exp-401/",
+      "https://help.offsec.com/hc/en-us/articles/360046458732-EXP-401-Advanced-Windows-Exploitation-OSEE-Exam-Guide",
+      "https://help.offsec.com/hc/en-us/articles/25190559024276-EXP-401-FAQ",
+      "https://help.offsec.com/hc/en-us/articles/35549468971156-AI-Usage-Policy-in-OffSec-Exams",
+      "https://help.offsec.com/hc/en-us/articles/360050682771-What-is-your-course-code-system",
+      "https://www.offsec.com/events/training/"
     ],
-    "levelNote": "Score weights the required training as well as the exam: EXP-401 is rated Expert by OffSec, its most advanced course. Exam-only score 93, +4 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 90: assessment 81 (depth elite base 66 (EXP-401-class kernel/advanced Windows exploitation) + format +15 (72h + report)); course +6 (EXP-401 live 400-level class = depth advanced/expert x type intensive instructor-led with heavy labs (SANS-class) -> +13; capped at +6 (A>=70)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Exploit development against unknown vulnerabilities in large enterprise Windows applications",
+      "Bypassing user-mode security mitigations (DEP, ASLR, CFG, WDEG)",
+      "Advanced heap manipulation",
+      "Disarming WDEG mitigations and building version-independent exploits",
+      "64-bit Windows kernel exploitation",
+      "Bypassing kernel-mode mitigations (SMEP, kASLR and related)",
+      "Reliable exploit code that graders can reproduce",
+      "Professional exploit/pentest report"
+    ],
+    "domainNote": "Exploit Dev & Vuln Research only: all four published EXP-401 topics are Windows user- and kernel-mode exploitation.",
+    "coverage": [
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Bypass and evasion of user-mode security mitigations",
+          "Advanced heap manipulations",
+          "Disarming WDEG mitigations and creating version independence",
+          "Bypass of kernel-mode security mitigations"
+        ]
+      }
+    ]
   },
   {
     "id": "osce3",
@@ -48,16 +75,17 @@
     "domain": "pentest",
     "adjacentDomains": [
       "webapp",
-      "exploitdev"
+      "exploitdev",
+      "appsec"
     ],
-    "level": 88,
-    "scoredBy": "Opus 5",
+    "level": 83,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": null,
       "currency": "USD",
-      "note": "OSCE3 is automatically awarded at no additional cost upon earning all three component certifications: OSEP (PEN-300), OSWE (WEB-300), and OSED (EXP-301). Each component cert costs $1,749 as a Course + Cert Bundle (or $2,749/year via Learn One). Total cost is approximately $5,247 if purchasing three separate Course + Cert Bundles, but there is no standalone OSCE3 exam or fee. OSCE3 does not expire."
+      "note": "No standalone fee: awarded automatically on earning OSEP, OSWE and OSED, with no additional exam. Each component is $1,749 as a Course + Cert Bundle (90 days, one attempt; about $5,247 for all three) or one course per Learn One year ($2,749 list). OSCE3 does not expire."
     },
-    "span": "adjacent",
+    "span": "none",
     "courseCode": null,
     "examCode": null,
     "examFormat": "practical",
@@ -78,12 +106,46 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://www.offsec.com/certificates/osce3/",
-      "https://www.offsec.com/blog/osce3-certification/"
+      "https://help.offsec.com/hc/en-us/articles/4403282452628-OSCE-FAQ",
+      "https://www.offsec.com/pricing/"
     ],
-    "levelNote": "Composite credential, awarded for holding its component certifications. No training weight applied — that would count the components' courses twice."
+    "levelNote": "Portfolio: awarded for holding OSEP, OSWE and OSED, all Expert-tier proctored practicals. Scored as its strongest component (75) + 4 for each of the other two. Total 83.",
+    "topics": [
+      "Holding OSEP: evasion, AD and lateral movement in a 48-hour network exam",
+      "Holding OSWE: white-box web exploitation from source code, 48-hour exam",
+      "Holding OSED: Windows user-mode exploit development, 48-hour exam",
+      "No additional exam; awarded automatically"
+    ],
+    "domainNote": "Composite of three co-equal exams, drawn as one wide cell: Penetration Testing for OSEP, Web & API Security for OSWE, Exploit Dev & Vuln Research for OSED. Also drawn under Secure Dev & DevSecOps because OSWE's Source Code Analysis module is dedicated to white-box code review.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Holding OSEP (PEN-300: evasion, Active Directory and lateral movement)"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Holding OSWE (WEB-300: white-box web exploitation)"
+        ]
+      },
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Holding OSED (EXP-301: Windows user-mode exploit development)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Holding OSWE (WEB-300 Source Code Analysis: white-box code review)"
+        ]
+      }
+    ]
   },
   {
     "id": "osep",
@@ -92,13 +154,15 @@
     "vendor": "OffSec",
     "vendorUrl": "https://www.offsec.com/courses/pen-300/",
     "domain": "pentest",
-    "adjacentDomains": [],
-    "level": 84,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [
+      "exploitdev"
+    ],
+    "level": 74,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
       "currency": "USD",
-      "note": "Course + Cert Bundle: $1,749 (90 days lab access, 1 exam attempt). Learn One annual subscription: $2,749/year (1 year access, 2 exam attempts). OSEP does not expire."
+      "note": "Course + Cert Bundle: $1,749 (90 days of course and lab access, 1 exam attempt). Learn One: $2,749/year list (shown at $2,199 in OffSec's current promotion), one 200- or 300-level course for 365 days with 2 exam attempts. OSEP does not expire."
     },
     "span": "none",
     "courseCode": "PEN-300",
@@ -107,7 +171,7 @@
     "examHours": 48,
     "passingScore": null,
     "prerequisites": [
-      "oscp"
+      "PEN-200/OSCP-level knowledge recommended; not a formal prerequisite"
     ],
     "renewal": {
       "required": false,
@@ -119,12 +183,52 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://www.offsec.com/courses/pen-300/",
-      "https://www.offsec.com/pricing/"
+      "https://help.offsec.com/hc/en-us/articles/360050293792-OSEP-Exam-Guide",
+      "https://www.offsec.com/pricing/",
+      "https://help.offsec.com/hc/en-us/articles/360050682771-What-is-your-course-code-system",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/6007c33cbc7af51b9e6f237d0f5af0afdbf2e715.pdf"
     ],
-    "levelNote": "Score weights the required training as well as the exam: PEN-300 is rated Advanced by OffSec, 671 hours of content across 20 modules. Exam-only score 80, +4 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 73: assessment 62 (depth advanced base 48 (PEN-300 300-level evasion + AD) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (PEN-300 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring +3. Adjusted to 74 by a three-reviewer expert panel (median of 73, 74, 74): 48h proctored advanced evasion practical (73->74).",
+    "topics": [
+      "Antivirus and EDR evasion: custom payloads, process injection and in-memory techniques",
+      "Client-side code execution and phishing payloads (Office, JScript, HTA)",
+      "Application whitelisting and PowerShell constrained-language bypass",
+      "Active Directory exploitation: delegation, ACLs, forest and domain trusts",
+      "Windows and Linux lateral movement and post-exploitation",
+      "Microsoft SQL Server attacks in an AD estate",
+      "Network filter and egress evasion, tunnelling",
+      "Multi-stage compromise of a corporate network to a final objective",
+      "Professional penetration test report"
+    ],
+    "domainNote": "Penetration Testing: most PEN-300 modules are client-side access, post-exploitation, lateral movement and Active Directory attacks. Also drawn under Exploit Dev & Vuln Research because three modules (process injection and the two antivirus-evasion modules) are about writing evasive payloads and loaders.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Client-Side Code Execution with Office and with Jscript",
+          "Application Whitelisting",
+          "Bypassing Network Filters",
+          "Linux and Windows Post Exploitation",
+          "Kiosk Breakouts",
+          "Windows Credentials",
+          "Windows and Linux Lateral Movement",
+          "Microsoft SQL Attacks",
+          "Active Directory Exploitation",
+          "Combining the Pieces"
+        ]
+      },
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "Process Injection and Migration",
+          "Introduction to Antivirus Evasion (building undetected payloads)",
+          "Advanced Antivirus Evasion"
+        ]
+      }
+    ]
   },
   {
     "id": "osed",
@@ -133,22 +237,20 @@
     "vendor": "OffSec",
     "vendorUrl": "https://www.offsec.com/courses/exp-301/",
     "domain": "exploitdev",
-    "adjacentDomains": [
-      "pentest"
-    ],
-    "level": 80,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [],
+    "level": 75,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
       "currency": "USD",
-      "note": "Course + Cert Bundle: $1,749 (90 days lab access, 1 exam attempt). Learn One annual subscription: $2,749/year (1 year access, 2 exam attempts). OSED does not expire. Also required for OSCE3 (no additional OSCE3 exam cost)."
+      "note": "Course + Cert Bundle: $1,749 (90 days of course and lab access, 1 exam attempt). Learn One: $2,749/year list (shown at $2,199 in OffSec's current promotion), one 200- or 300-level course for 365 days with 2 exam attempts. OSED does not expire and is one of the three OSCE3 components."
     },
     "span": "none",
     "courseCode": "EXP-301",
     "examCode": null,
     "examFormat": "practical",
     "examHours": 48,
-    "passingScore": null,
+    "passingScore": 60,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -160,11 +262,43 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/exp-301/"
+      "https://www.offsec.com/courses/exp-301/",
+      "https://help.offsec.com/hc/en-us/articles/360052977212-EXP-301-Windows-User-Mode-Exploit-Development-OSED-Exam-Guide",
+      "https://www.offsec.com/pricing/",
+      "https://help.offsec.com/hc/en-us/articles/360050682771-What-is-your-course-code-system",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/78238c1aca0961e8f50ea0f9b0f1a8c7281e74d4.pdf"
     ],
-    "levelNote": "Score weights the required training as well as the exam: EXP-301 is rated Advanced by OffSec, 932 hours across 13 modules. Exam-only score 76, +4 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 73: assessment 62 (depth advanced base 48 (EXP-301 OffSec 300-level) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (EXP-301 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring +3. Adjusted to 75 by a three-reviewer expert panel (median of 73, 75, 75): 48h proctored exploit-dev practical (73->75).",
+    "topics": [
+      "Reverse engineering binaries to find vulnerabilities (IDA Pro with WinDbg)",
+      "Stack buffer overflows and SEH overwrites",
+      "DEP bypass with return-oriented programming",
+      "ASLR bypass via memory-leak primitives",
+      "Format-string vulnerabilities to build read primitives",
+      "Writing custom Windows shellcode",
+      "Egghunters and constrained exploitation",
+      "Professional exploit report with working code"
+    ],
+    "domainNote": "Exploit Dev & Vuln Research only: every EXP-301 module is Windows exploit development; the reverse engineering is of target software to find bugs, not of malware.",
+    "coverage": [
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "WinDbg Tutorial",
+          "Stack Buffer Overflows",
+          "Exploiting SEH Overflows",
+          "Intro to IDA Pro",
+          "Overcoming Space Restrictions",
+          "Shellcode From Scratch",
+          "Reverse Engineering Bugs",
+          "Stack Overflows and DEP/ASLR Bypass",
+          "Format String Specifier Attacks",
+          "Custom ROP Chains and ROP Payload Decoders"
+        ]
+      }
+    ]
   },
   {
     "id": "oswe",
@@ -176,19 +310,19 @@
     "adjacentDomains": [
       "appsec"
     ],
-    "level": 79,
-    "scoredBy": "Opus 5",
+    "level": 74,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
       "currency": "USD",
-      "note": "Course + Cert Bundle: $1,749 (90 days lab access, 1 exam attempt). Learn One annual subscription: $2,749/year (1 year access, 2 exam attempts). OSWE does not expire. Also required for OSCE3 (no additional OSCE3 exam cost)."
+      "note": "Course + Cert Bundle: $1,749 (90 days of course and lab access, 1 exam attempt). Learn One: $2,749/year list (shown at $2,199 in OffSec's current promotion), one 200- or 300-level course for 365 days with 2 exam attempts. OSWE does not expire and is one of the three OSCE3 components."
     },
     "span": "none",
     "courseCode": "WEB-300",
     "examCode": null,
     "examFormat": "practical",
     "examHours": 48,
-    "passingScore": null,
+    "passingScore": 85,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -200,11 +334,47 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/web-300/"
+      "https://www.offsec.com/courses/web-300/",
+      "https://help.offsec.com/hc/en-us/articles/360046869951-WEB-300-Advanced-Web-Attacks-and-Exploitation-OSWE-Exam-Guide",
+      "https://www.offsec.com/pricing/",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/81e50d3ad88e5e076aabdd3cfb406f2c4e68f2fd.pdf"
     ],
-    "levelNote": "Score weights the required training as well as the exam: WEB-300 is rated Advanced by OffSec, 105 hours across 17 modules. Exam-only score 72, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 73: assessment 62 (depth advanced base 48 (WEB-300 300-level) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (WEB-300 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring +3. Adjusted to 74 by a three-reviewer expert panel (median of 73, 74, 75): 48h proctored white-box web practical (73->74).",
+    "topics": [
+      "White-box source code review to find exploitable bugs",
+      "Authentication bypass chains",
+      "Deserialization to remote code execution (.NET, Java, PHP)",
+      "Blind and advanced SQL injection",
+      "Server-side request forgery and server-side template injection",
+      "Persistent XSS and session hijacking chained to RCE",
+      "Writing full-chain exploit scripts (typically Python)",
+      "Professional report per target"
+    ],
+    "domainNote": "Web & API Security: almost every WEB-300 module is a web exploitation technique. Also drawn under Secure Dev & DevSecOps because the Source Code Analysis module is dedicated to white-box code review.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "JavaScript Prototype Pollution",
+          "Advanced Server-Side Request Forgery",
+          "Persistent Cross-Site Scripting and Session Hijacking",
+          ".NET Deserialization Remote Code Execution",
+          "Blind SQL Injection Data Exfiltration",
+          "Bypassing File Upload Restrictions",
+          "PHP Type Juggling, Magic Hashes and Weak Random Token Generation",
+          "Server-Side Template Injection, XXE and OS Command Injection via WebSockets"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Source Code Analysis (white-box code review)",
+          "Web Security Tools and Methodologies (static and dynamic analysis)"
+        ]
+      }
+    ]
   },
   {
     "id": "osmr",
@@ -213,11 +383,9 @@
     "vendor": "OffSec",
     "vendorUrl": "https://www.offsec.com/courses/",
     "domain": "exploitdev",
-    "adjacentDomains": [
-      "pentest"
-    ],
-    "level": 78,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [],
+    "level": 74,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -240,10 +408,35 @@
       "dod8140": []
     },
     "status": "retired",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://help.offsec.com/hc/en-us/articles/41591722499604-OSMR-Certification-Exam-Changes-FAQ",
       "https://niccs.cisa.gov/training/catalog/ata/offsec-exp-312-advanced-macos-control-bypasses-osmr"
+    ],
+    "levelNote": "Formula score 73: assessment 62 (depth advanced base 48 (EXP-312 300-level) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (EXP-312 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring +3. Adjusted to 74 by a three-reviewer expert panel (median of 73, 74, 74): proctored macOS exploitation practical (73->74).",
+    "topics": [
+      "macOS internals and the Mach-O format",
+      "Bypassing Transparency, Consent and Control (TCC)",
+      "Code and dylib injection on macOS",
+      "Sandbox escapes and XPC attacks",
+      "Local privilege escalation on Intel and Apple Silicon Macs",
+      "Exploiting logic and symlink vulnerabilities"
+    ],
+    "domainNote": "Exploit Dev & Vuln Research only: OffSec described EXP-312 as an offensive logical exploit development course for macOS, and every published objective is exploit or bypass development. No longer drawn under Penetration Testing.",
+    "coverage": [
+      {
+        "domain": "exploitdev",
+        "objectives": [
+          "macOS internals and Mach messaging",
+          "Bypassing Transparency, Consent and Control (TCC)",
+          "Sandbox escapes",
+          "Symbolic link attacks",
+          "Process injection and hooking-based attacks",
+          "XPC exploitation for privilege escalation",
+          "Writing macOS shellcode",
+          "Bypassing kernel code-signing protection"
+        ]
+      }
     ]
   },
   {
@@ -254,39 +447,87 @@
     "vendorUrl": "https://www.offsec.com/courses/ai-300/",
     "domain": "ai-security",
     "adjacentDomains": [
-      "pentest"
+      "pentest",
+      "cloud"
     ],
-    "level": 73,
-    "scoredBy": "Opus 5",
+    "level": 70,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
       "currency": "USD",
-      "note": "Course + Cert Bundle: $1,749 (90 days lab access, 1 exam attempt). Learn One annual subscription: $2,749/year (1 year access, 2 exam attempts). Passing the AI-300 exam awards both OSAI (no expiry) and OSAI+ (expires 3 years). Course launched March 2026. AI/LLM tools are permitted during the exam."
+      "note": "Course + Cert Bundle: $1,749 (90 days of course and lab access, 1 exam attempt). Learn One: $2,749/year list (shown at $2,199 in OffSec's current promotion), one 200- or 300-level course for 365 days with 2 exam attempts. Passing the AI-300 exam awards both OSAI (no expiry) and OSAI+ (expires after 3 years). Launched 31 March 2026."
     },
     "span": "none",
     "courseCode": "AI-300",
     "examCode": null,
     "examFormat": "practical",
     "examHours": 24,
-    "passingScore": null,
+    "passingScore": 75,
     "prerequisites": [
-      "oscp"
+      "OSCP or equivalent hands-on experience recommended; no formal prerequisite"
     ],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": null
+      "ceCredits": 120
     },
     "accreditation": {
       "ansiIso17024": false,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/ai-300/"
+      "https://www.offsec.com/courses/ai-300/",
+      "https://help.offsec.com/hc/en-us/articles/46593096734612-OSAI-Exam-Guide",
+      "https://help.offsec.com/hc/en-us/articles/46669767163156-OSAI-Advanced-AI-Red-Teaming-Exam-FAQ",
+      "https://help.offsec.com/hc/en-us/articles/46593095198740-OSAI-Advanced-AI-Red-Teaming-AI-300-FAQ",
+      "https://help.offsec.com/hc/en-us/articles/35549468971156-AI-Usage-Policy-in-OffSec-Exams",
+      "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/024258d4bfacd78f94e3565a3657894842f68061.pdf"
     ],
-    "levelNote": "AI security is roughly three years old as a discipline and its credentials have not yet accumulated the depth of the established expert-tier certs. The whole column was re-rated together on that basis. AI-300 is a 300-level OffSec course, so it sits above the 200-level line — but not fully level with OSEP, OSWE and OSED. Those are 671, 105 and 932 content hours with 48-hour exams; AI-300 is 65 hours with a 24-hour exam. The course number marks the family and prerequisite, not equivalent depth. Top of the AI column on the strength of that practical and an OSCP-level prerequisite."
+    "levelNote": "Formula score 71: assessment 60 (depth advanced base 46 (AI-300 300-level) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (AI-300 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring +3. Adjusted to 70 by a three-reviewer expert panel (median of 71, 70, 70): New proctored AI red-team practical; Expert floor (71->70).",
+    "topics": [
+      "Exploiting AI-integrated applications: prompt injection and LLM abuse (AI-vector targets carry 75 of 100 points)",
+      "Attacking RAG pipelines, embeddings and vector stores",
+      "Abusing multi-agent and tool-using AI systems",
+      "AI infrastructure and cloud attack surface",
+      "Traditional network exploitation and pivoting between two attack chains",
+      "Active Directory compromise to a Domain Controller flag",
+      "Using AI tooling to drive reconnaissance, payload crafting and exploitation",
+      "Professional report reproducible step by step"
+    ],
+    "domainNote": "AI / ML Security: every AI-300 module attacks AI systems, and AI-vector targets carry most exam points. Also drawn under Penetration Testing because the exam's traditional-vector machines and Domain Controller are network and Active Directory compromise, and under Cloud & Container Security because the AI Infrastructure and Deployment Exploits module attacks cloud AI platforms and containerized ML workloads.",
+    "coverage": [
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Introduction to Red Teaming AI Systems",
+          "Reconnaissance for AI Targets",
+          "Attacking AI Agents",
+          "Attacking Multi-Agent Systems and A2A Protocols",
+          "Exploiting RAG Pipelines",
+          "Attacking Embeddings",
+          "Attacking Model Context Protocol and Tool Surfaces",
+          "Supply Chain Attacks on AI/ML Systems",
+          "AI Infrastructure and Deployment Exploits",
+          "Threat Modeling for AI-Enabled Targets",
+          "Exam: AI-vector machines (15 points each)"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Exam: traditional-vector machines (10 points each) and a Domain Controller flag across two attack chains"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "AI Infrastructure and Deployment Exploits (cloud AI platforms, model servers, containerized ML workloads)"
+        ]
+      }
+    ]
   },
   {
     "id": "oscp",
@@ -295,13 +536,15 @@
     "vendor": "OffSec",
     "vendorUrl": "https://www.offsec.com/courses/pen-200/",
     "domain": "pentest",
-    "adjacentDomains": [],
-    "level": 69,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [
+      "webapp"
+    ],
+    "level": 64,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
       "currency": "USD",
-      "note": "Course + Cert Bundle: $1,749 (90 days lab access, 1 exam attempt). Learn One annual subscription: $2,749/year (1 year access, 2 exam attempts). Standalone OSCP+ exam: $1,699. Passing the PEN-200 exam awards both OSCP (no expiry) and OSCP+ (expires 3 years). Most representative price is the Course + Cert Bundle."
+      "note": "Course + Cert Bundle: $1,749 (90 days of course and lab access, 1 exam attempt). Learn One: $2,749/year list (shown at $2,199 in OffSec's current promotion), one 200- or 300-level course for 365 days with 2 exam attempts. Standalone OSCP+ exam (no course): $1,699 for two attempts within 120 days; retakes $249. Passing awards OSCP (no expiry) and OSCP+ (expires after 3 years)."
     },
     "span": "none",
     "courseCode": "PEN-200",
@@ -313,19 +556,64 @@
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": null
+      "ceCredits": 120
     },
     "accreditation": {
       "ansiIso17024": false,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://www.offsec.com/courses/pen-200/",
-      "https://www.offsec.com/pricing/"
+      "https://help.offsec.com/hc/en-us/articles/360040165632-OSCP-Exam-Guide",
+      "https://help.offsec.com/hc/en-us/articles/54589877508884-OSCP-Equated-Scaled-Scoring-FAQ",
+      "https://help.offsec.com/hc/en-us/articles/38543335188756-OSCP-Body-of-knowledge",
+      "https://help.offsec.com/hc/en-us/articles/31628160634004-Standalone-OffSec-Certification-Exam-FAQ",
+      "https://www.offsec.com/pricing/",
+      "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/7b2930618d2d091960bdf990c5a9ff4dc14a20a8.pdf",
+      "https://help.offsec.com/api/v2/help_center/en-us/articles/38543335188756.json"
     ],
-    "levelNote": "Score weights the required training as well as the exam: PEN-200 is rated Intermediate by OffSec, 321 hours of content across 20 modules. Exam-only score 62, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 64: assessment 55 (depth intermediate base 41 (PEN-200 breadth incl. AD) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (PEN-200 (200-level, breadth incl. AD) = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Active Directory set: assumed-breach compromise of three machines (40 raw points)",
+      "Three standalone machines: initial access and privilege escalation (60 raw points)",
+      "Enumeration, information gathering and vulnerability scanning",
+      "Web application attacks: SQL injection, file inclusion, traversal, uploads, XSS",
+      "Public exploit research and modification",
+      "Windows and Linux privilege escalation",
+      "Password attacks and antivirus evasion",
+      "Pivoting, tunnelling and lateral movement",
+      "Professional penetration test report"
+    ],
+    "domainNote": "Penetration Testing: most of the PEN-200 body of knowledge is network, host and Active Directory attack work. Also drawn under Web & API Security because three modules are dedicated to web application attacks. Fixing Exploits and Antivirus Evasion adapt public exploits and tools rather than develop them, so it is not drawn under Exploit Dev.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Information Gathering",
+          "Vulnerability Scanning",
+          "Client-Side Attacks",
+          "Locating Public Exploits and Fixing Exploits",
+          "Antivirus Evasion",
+          "Password Attacks",
+          "Windows and Linux Privilege Escalation",
+          "Port Redirection, SSH Tunneling and Advanced Tunneling",
+          "The Metasploit Framework",
+          "Active Directory: Introduction and Enumeration, Attacking Authentication, Lateral Movement",
+          "Report Writing for Penetration Testers"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Introduction to Web Applications (incl. Cross-Site Scripting)",
+          "Common Web Application Attacks (traversal, file inclusion, upload, command injection)",
+          "SQL Injection Attacks"
+        ]
+      }
+    ]
   },
   {
     "id": "oswa",
@@ -334,22 +622,20 @@
     "vendor": "OffSec",
     "vendorUrl": "https://www.offsec.com/courses/web-200/",
     "domain": "webapp",
-    "adjacentDomains": [
-      "pentest"
-    ],
-    "level": 62,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [],
+    "level": 52,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
       "currency": "USD",
-      "note": "Course + Cert Bundle: $1,749 (90 days lab access, 1 exam attempt). Learn One annual subscription: $2,749/year (1 year access, 2 exam attempts). OSWA does not expire."
+      "note": "Course + Cert Bundle: $1,749 (90 days of course and lab access, 1 exam attempt). Learn One: $2,749/year list (shown at $2,199 in OffSec's current promotion), one 200- or 300-level course for 365 days with 2 exam attempts. OSWA does not expire."
     },
     "span": "none",
     "courseCode": "WEB-200",
     "examCode": null,
     "examFormat": "practical",
     "examHours": 24,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -361,11 +647,43 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/web-200/"
+      "https://www.offsec.com/courses/web-200/",
+      "https://help.offsec.com/hc/en-us/articles/4410105650964-WEB-200-Foundational-Web-Application-Assessments-with-Kali-Linux-OSWA-Exam-Guide",
+      "https://www.offsec.com/pricing/",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/ab2f5e736fa44d010f0697f8db8fad149a9255e5.pdf"
     ],
-    "levelNote": "Score weights the required training as well as the exam: WEB-200 is rated Intermediate by OffSec, 231 hours across 16 modules. Exam-only score 55, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 54: assessment 47 (depth essentials base 33 (WEB-200, OffSec 'Foundational' web) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +4 (WEB-200 (OffSec 'Foundational') = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring +3. Adjusted to 52 by a three-reviewer expert panel (median of 52, 54, 52): Proctored but assessor-level.",
+    "topics": [
+      "Black-box web application assessment of five independent targets",
+      "Cross-site scripting (several types) to hijack admin sessions",
+      "SQL injection: manual testing and automated exploitation",
+      "Server-side request forgery",
+      "Server-side template injection and command injection",
+      "XXE, CSRF and CORS misconfiguration",
+      "Directory traversal and file inclusion",
+      "Web reconnaissance, fuzzing and wordlist generation; Burp Suite"
+    ],
+    "domainNote": "Web & API Security only: every WEB-200 module and all five exam targets are web application assessment. No longer drawn under Penetration Testing.",
+    "coverage": [
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Tools for the Web Assessor",
+          "Cross-Site Scripting (XSS)",
+          "Cross-Site Request Forgery (CSRF)",
+          "Exploiting CORS Misconfigurations",
+          "Database Enumeration and SQL Injection",
+          "Directory Traversal",
+          "XML External Entities",
+          "Server-Side Template Injection",
+          "Server-Side Request Forgery",
+          "Command Injection",
+          "Insecure Direct Object Referencing"
+        ]
+      }
+    ]
   },
   {
     "id": "osda",
@@ -374,22 +692,20 @@
     "vendor": "OffSec",
     "vendorUrl": "https://www.offsec.com/courses/soc-200/",
     "domain": "soc",
-    "adjacentDomains": [
-      "threat-intel"
-    ],
-    "level": 57,
-    "scoredBy": "Opus 5",
+    "adjacentDomains": [],
+    "level": 53,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
       "currency": "USD",
-      "note": "Course + Cert Bundle: $1,749 (90 days lab access, 1 exam attempt). Learn One annual subscription: $2,749/year (1 year access, 2 exam attempts). OSDA does not expire."
+      "note": "Course + Cert Bundle: $1,749 (90 days of course and lab access, 1 exam attempt). Learn One: $2,749/year list (shown at $2,199 in OffSec's current promotion), one 200- or 300-level course for 365 days with 2 exam attempts. OSDA does not expire."
     },
     "span": "none",
     "courseCode": "SOC-200",
     "examCode": null,
     "examFormat": "practical",
     "examHours": 24,
-    "passingScore": null,
+    "passingScore": 75,
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -401,11 +717,41 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/soc-200/"
+      "https://www.offsec.com/courses/soc-200/",
+      "https://help.offsec.com/hc/en-us/articles/4410105675412-OSDA-Exam-Guide",
+      "https://www.offsec.com/pricing/",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/064c045d4d52b4d7f5ecac2732f2ba95f131ca65.pdf"
     ],
-    "levelNote": "Score weights the required training as well as the exam: SOC-200 is rated Intermediate by OffSec, 374 hours across 19 modules. Exam-only score 50, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 53: assessment 46 (depth essentials base 32 (SOC-200, OffSec 'Foundational' defensive) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +4 (SOC-200 (OffSec 'Foundational') = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Detecting attacker actions in an ELK SIEM across ten attack phases",
+      "Windows and Linux log and endpoint telemetry analysis",
+      "Detecting enumeration and brute-force attempts",
+      "Detecting privilege escalation and persistence",
+      "Detecting lateral movement and Active Directory abuse",
+      "Writing and importing detection rules",
+      "Determining the attacker's level of access per phase",
+      "Professional incident report with queries and evidence"
+    ],
+    "domainNote": "SOC & Detection Engineering only: SOC-200 walks through attacker techniques in order to detect them, and the exam is detecting attacker actions in a SIEM. No longer drawn under Incident Response or Threat Intel & Hunting: no module or exam section is dedicated to either.",
+    "coverage": [
+      {
+        "domain": "soc",
+        "objectives": [
+          "Attack Methodology Introduction",
+          "Windows and Linux endpoint attacks and how they are detected (server-side, client-side, privilege escalation, persistence)",
+          "Network Detections",
+          "Antivirus Alerts and Evasion",
+          "Network Evasion and Tunneling",
+          "Active Directory Enumeration, Windows Lateral Movement and AD Persistence (detection)",
+          "SIEM Part One: building an ELK SIEM",
+          "SIEM Part Two: operationalising the SIEM",
+          "Exam: detect and document attacker actions across 10 phases in a SIEM"
+        ]
+      }
+    ]
   },
   {
     "id": "osth",
@@ -417,35 +763,69 @@
     "adjacentDomains": [
       "soc"
     ],
-    "level": 57,
-    "scoredBy": "Opus 5",
+    "level": 50,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
       "currency": "USD",
-      "note": "Course + Cert Bundle: $1,749 (90 days lab access, 1 exam attempt). Learn One annual subscription: $2,749/year (1 year access, 2 exam attempts). OSTH expires 3 years after issuance."
+      "note": "Course + Cert Bundle: $1,749 (90 days of course and lab access, 1 exam attempt). Learn One: $2,749/year list (shown at $2,199 in OffSec's current promotion), one 200- or 300-level course for 365 days with 2 exam attempts. OSTH expires 3 years after issuance."
     },
     "span": "none",
     "courseCode": "TH-200",
     "examCode": null,
-    "examFormat": "hybrid",
+    "examFormat": "practical",
     "examHours": 8,
-    "passingScore": null,
+    "passingScore": 71.4,
     "prerequisites": [],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": null
+      "ceCredits": 120
     },
     "accreditation": {
       "ansiIso17024": false,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/th-200/"
+      "https://www.offsec.com/courses/th-200/",
+      "https://help.offsec.com/hc/en-us/articles/29141776768148-OSTH-Exam-Guide",
+      "https://help.offsec.com/hc/en-us/articles/29141778787220-OSTH-Exam-FAQ",
+      "https://www.offsec.com/pricing/",
+      "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/cca1ac99a3f8fdc7823ac03115c7f958c1ed6967.pdf"
     ],
-    "levelNote": "Score weights the required training as well as the exam: TH-200 is rated Intermediate by OffSec, 54 hours across 7 modules. Exam-only score 50, +7 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Formula score 47: assessment 40 (depth essentials base 30 (TH-200 'Foundational' threat hunting) + format +10 (fully practical, single sitting <=8h (8h) + report)); course +4 (TH-200 (OffSec 'Foundational') = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Adjusted to 50 by a three-reviewer expert panel (median of 50, 50, 51): Proctored practical; below GCTI/GCFA.",
+    "topics": [
+      "Intelligence-driven hunting from a supplied threat-intel report",
+      "SIEM querying to find a threat actor's activity",
+      "Identifying compromised systems and indicators of compromise",
+      "Assessing impact: data exfiltration or encryption",
+      "Network and endpoint IoCs; IDS/IPS (Suricata) data",
+      "Ransomware and APT tradecraft (e.g. LockBit, CLOP, ALPHV)",
+      "Hunt narrative and attack timeline report"
+    ],
+    "domainNote": "Threat Intel & Hunting: most TH-200 modules are hunting and threat-actor intelligence, and the exam is one intelligence-driven hunting sprint. Also drawn under SOC & Detection for the IDS-based network monitoring module. No longer drawn under Incident Response: no module covers incident handling, and scoping compromised systems is the output of the exam's hunt, not a separate response task.",
+    "coverage": [
+      {
+        "domain": "threat-intel",
+        "objectives": [
+          "Threat Hunting Concepts and Practices",
+          "Threat Actor Landscape Overview",
+          "Communication and Reporting for Threat Hunters",
+          "Hunting on Endpoints",
+          "Threat Hunting without IoCs",
+          "Exam: intelligence-driven threat hunting sprint"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Hunting with Network Data (IDS/IPS monitoring with Suricata)"
+        ]
+      }
+    ]
   },
   {
     "id": "osir",
@@ -455,37 +835,82 @@
     "vendorUrl": "https://www.offsec.com/courses/ir-200/",
     "domain": "incident-response",
     "adjacentDomains": [
-      "soc"
+      "forensics",
+      "malware-re"
     ],
-    "level": 54,
-    "scoredBy": "Opus 5",
+    "level": 50,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
       "currency": "USD",
-      "note": "Course + Cert Bundle: $1,749 (90 days lab access, 1 exam attempt). Learn One annual subscription: $2,749/year (1 year access, 2 exam attempts). OSIR expires 3 years after issuance."
+      "note": "Course + Cert Bundle: $1,749 (90 days of course and lab access, 1 exam attempt). Learn One: $2,749/year list (shown at $2,199 in OffSec's current promotion), one 200- or 300-level course for 365 days with 2 exam attempts. OSIR expires 3 years after issuance."
     },
     "span": "none",
     "courseCode": "IR-200",
     "examCode": null,
-    "examFormat": "hybrid",
+    "examFormat": "practical",
     "examHours": 8,
-    "passingScore": null,
+    "passingScore": 71.4,
     "prerequisites": [],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": null
+      "ceCredits": 120
     },
     "accreditation": {
       "ansiIso17024": false,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/ir-200/"
+      "https://www.offsec.com/courses/ir-200/",
+      "https://help.offsec.com/hc/en-us/articles/30960007786900-OSIR-Exam-Guide",
+      "https://help.offsec.com/hc/en-us/articles/30960026046356-OSIR-Exam-FAQ",
+      "https://www.offsec.com/pricing/",
+      "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/648692a50fcdbde8e69d678ea9ca99b5bee36922.pdf"
     ],
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. An 8-hour hands-on incident-response exam that was sitting below two-hour papers."
+    "levelNote": "Formula score 45: assessment 40 (depth essentials base 30 (IR-200 rated Beginner) + format +10 (fully practical, single sitting <=8h (8h) + report)); course +2 (IR-200 (rated Beginner) = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring +3. Adjusted to 50 by a three-reviewer expert panel (median of 50, 48, 50): Proctored practical; below GCFA.",
+    "topics": [
+      "Incident detection and identification in Splunk (Phase 1, 40 of 70 points)",
+      "Tracking attacker activity and identifying compromised systems",
+      "Assessing impact: exfiltration or encryption of files",
+      "Disk image forensic analysis (Phase 2, with malware: 30 of 70 points)",
+      "Extracting and analysing a post-exploitation framework binary",
+      "Attack timeline construction",
+      "Incident report with queries, screenshots and findings"
+    ],
+    "domainNote": "Incident Response: nearly every IR-200 module is incident handling. Also drawn under Digital Forensics (the digital-forensics module and the disk-image phase) and Malware Analysis & RE (the exam's malware analysis section). No longer drawn under SOC & Detection: detection here is done inside the incident process, not as monitoring.",
+    "coverage": [
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Incident Response Overview, Fundamentals and Phases (NIST SP 800-61)",
+          "Incident Response Communication Plans",
+          "Common Attack Techniques",
+          "Incident Detection and Identification",
+          "Incident Response Case Management",
+          "Active Incident Containment",
+          "Incident Eradication and Recovery",
+          "Initial Impact Assessment",
+          "Post-Mortem Reporting"
+        ]
+      },
+      {
+        "domain": "forensics",
+        "objectives": [
+          "Digital Forensics for Incident Responders",
+          "Exam Phase 2: disk image analysis"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Exam Phase 2: malware analysis of a post-exploitation binary"
+        ]
+      }
+    ]
   },
   {
     "id": "oswp",
@@ -494,21 +919,19 @@
     "vendor": "OffSec",
     "vendorUrl": "https://www.offsec.com/courses/pen-210/",
     "domain": "pentest",
-    "adjacentDomains": [
-      "security-engineering"
-    ],
+    "adjacentDomains": [],
     "level": 46,
-    "scoredBy": "Opus 5",
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 799,
       "currency": "USD",
-      "note": "Learn Fundamentals subscription: $799/year (includes PEN-210 access and exam attempts). Learn One: $2,749/year. No standalone Course + Cert Bundle price confirmed for PEN-210; $799 Learn Fundamentals is the lowest tier that includes this course. OSWP does not expire."
+      "note": "Included in Learn Fundamentals ($799/year list, shown at $649 in OffSec's current promotion) with PEN-210 and one OSWP attempt; also bundled with Learn One. Retakes can be bought separately. OSWP does not expire."
     },
     "span": "none",
     "courseCode": "PEN-210",
     "examCode": null,
     "examFormat": "practical",
-    "examHours": 4,
+    "examHours": 3.75,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -521,11 +944,42 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/pen-210/"
+      "https://www.offsec.com/courses/pen-210/",
+      "https://help.offsec.com/hc/en-us/articles/360046904731-OSWP-Exam-Guide",
+      "https://help.offsec.com/hc/en-us/articles/360046904551-OSWP-Exam-FAQ",
+      "https://help.offsec.com/hc/en-us/articles/4628047053204-Learn-Fundamentals-FAQ",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/ad8fb30e15bd9cd6b1da19984640f2df3d633daf.pdf"
     ],
-    "levelNote": "Raised: a hands-on assessment was sitting below knowledge exams. A 3h45 practical against live wireless networks."
+    "levelNote": "Score 46: assessment 39 (depth essentials base 30 (PEN-210 'Foundational' wireless) + format +9 (fully practical, single sitting <=8h (3h45m, small))); course +4 (PEN-210 foundational 200-level wireless = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Cracking WPA/WPA2-PSK (handshake capture and dictionary attacks)",
+      "Attacking WPA-Enterprise and rogue access points",
+      "WPS exploitation",
+      "Wireless reconnaissance and frame capture (Aircrack-ng, Kismet, Wireshark)",
+      "Connecting to target access points and post-access proof",
+      "Manual attacks only: automated tools such as wifite are banned",
+      "Exploitation report per scenario"
+    ],
+    "domainNote": "Penetration Testing only: PEN-210 is wireless attack work. No longer drawn under Security Engineering: the encryption and network modules teach how Wi-Fi works in order to attack it, not how to design it.",
+    "coverage": [
+      {
+        "domain": "pentest",
+        "objectives": [
+          "IEEE 802.11, Wireless Networks and Wi-Fi Encryption (WEP/WPA/WPA2 and their weaknesses)",
+          "Linux Wireless Tools, Drivers and Stacks",
+          "Wireshark, Frames and Network Interactions",
+          "Aircrack-ng, bettercap and Kismet Essentials",
+          "Cracking Authentication Hashes",
+          "Attacking WPS Networks",
+          "Rogue Access Points",
+          "Attacking WPA Enterprise",
+          "Attacking Captive Portals",
+          "Exam: recover the key in three wireless scenarios"
+        ]
+      }
+    ]
   },
   {
     "id": "oscc-sjd",
@@ -535,35 +989,65 @@
     "vendorUrl": "https://www.offsec.com/courses/sjd-100/",
     "domain": "appsec",
     "adjacentDomains": [],
-    "level": 30,
-    "scoredBy": "Opus 5",
+    "level": 34,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 899,
       "currency": "USD",
-      "note": "CyberCore standalone product: $899 (1 year access to SJD-100 course, labs, and 2 exam attempts). OSCC-SJD expires 3 years after issuance."
+      "note": "CyberCore: $899 one-time for 1 year of SJD-100 course and lab access with 2 exam attempts; retakes purchasable. OSCC-SJD expires 3 years after issuance."
     },
     "span": "none",
     "courseCode": "SJD-100",
     "examCode": null,
     "examFormat": "practical",
     "examHours": 6,
-    "passingScore": null,
+    "passingScore": 75,
     "prerequisites": [],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": null
+      "ceCredits": 120
     },
     "accreditation": {
       "ansiIso17024": false,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/sjd-100/"
+      "https://www.offsec.com/courses/sjd-100/",
+      "https://help.offsec.com/hc/en-us/articles/34675564067988-OSCC-SJD-Exam-Guide",
+      "https://help.offsec.com/hc/en-us/articles/27747560060180-CyberCore-FAQ",
+      "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/5dec2ae29418089214dc0c9dde4be8e2048eb8a4.pdf"
     ],
-    "levelNote": "Score weights the required training as well as the exam: a 100-level OffSec foundations course. Exam-only score 27, +3 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 34: assessment 29 (depth fundamentals base 20 (SJD-100 100-level) + format +9 (fully practical, single sitting <=8h)); course +2 (OffSec SJD-100 (100-level) = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Identifying and remediating vulnerabilities in a Java web application (5 per exam)",
+      "Input validation and injection prevention",
+      "Output encoding against XSS",
+      "Cookie and session security",
+      "Secure database access",
+      "Logging, error handling and security misconfiguration",
+      "Preserving application functionality while patching"
+    ],
+    "domainNote": "Secure Dev & DevSecOps only: every SJD-100 module and the exam are secure Java development.",
+    "coverage": [
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Secure Coding Principles",
+          "Error Handling and Logging with Java",
+          "Input Validation with Java",
+          "Output Encoding with Java",
+          "HTTP Cookie Security with Java",
+          "Security Misconfigurations with Java",
+          "Web Session Management with Java",
+          "Using Databases with Java",
+          "Exam: identify and fix five vulnerabilities in a Java web application"
+        ]
+      }
+    ]
   },
   {
     "id": "oscc-sec",
@@ -573,38 +1057,139 @@
     "vendorUrl": "https://www.offsec.com/courses/sec-100/",
     "domain": "security-engineering",
     "adjacentDomains": [
-      "pentest"
+      "pentest",
+      "cloud",
+      "appsec",
+      "soc",
+      "ot-ics-iot",
+      "webapp",
+      "malware-re",
+      "ai-security",
+      "incident-response"
     ],
-    "level": 28,
-    "scoredBy": "Opus 5",
+    "level": 32,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 899,
       "currency": "USD",
-      "note": "CyberCore standalone product: $899 (1 year access to SEC-100 course, labs, and 2 exam attempts). Additional exam retakes are $159 each. OSCC-SEC expires 3 years after issuance."
+      "note": "CyberCore: $899 one-time for 1 year of SEC-100 course and lab access with 2 exam attempts; retakes purchasable. OSCC-SEC expires 3 years after issuance."
     },
     "span": "none",
     "courseCode": "SEC-100",
     "examCode": null,
     "examFormat": "hybrid",
     "examHours": 6,
-    "passingScore": null,
+    "passingScore": 66.7,
     "prerequisites": [],
     "renewal": {
       "required": true,
       "years": 3,
-      "ceCredits": null
+      "ceCredits": 120
     },
     "accreditation": {
       "ansiIso17024": false,
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-03",
+    "lastVerified": "2026-12-16",
     "sources": [
       "https://www.offsec.com/courses/sec-100/",
-      "https://www.offsec.com/products/cybercore/"
+      "https://help.offsec.com/hc/en-us/articles/27296764876052-OSCC-SEC-Exam-Guide",
+      "https://help.offsec.com/hc/en-us/articles/27747560060180-CyberCore-FAQ",
+      "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/15354987262dfa3ac9bd5bbc8d407e0180e7d2ef.pdf",
+      "https://help.offsec.com/api/v2/help_center/en-us/articles/27296764876052.json"
     ],
-    "levelNote": "Score weights the required training as well as the exam: a 100-level OffSec foundations course. Exam-only score 25, +3 for the training. level measures the depth a credential demands, not only how the exam checks it."
+    "levelNote": "Score 32: assessment 27 (depth fundamentals base 20 (SEC-100 100-level) + format +7 (majority live hands-on)); course +2 (OffSec SEC-100 (100-level) with labs = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Attack: external foothold on one machine and privilege escalation on another (30 of 90 points)",
+      "Defend: analyse attacks in a SIEM and mitigate them on the host (30 of 90)",
+      "Build: secure coding fixes and cloud architecture questions (30 of 90)",
+      "Information gathering and web attacks",
+      "Windows and Linux fundamentals; networking; scripting"
+    ],
+    "domainNote": "Security Engineering & Arch: a broad foundations course whose largest share is frameworks, networks, firewalls, cryptography, availability, wireless defence and vulnerability and risk management. It is drawn in every other column that has a SEC-100 module of its own: Penetration Testing (four offensive modules and the exam's Attack section), Cloud (three cloud modules, including Offensive Cloud Fundamentals, and the Build section), Secure Dev (two secure development modules and the Build section), SOC & Detection (SOC Management Processes and the Defend section), OT/ICS/IoT (embedded systems and ICS/OT modules), and one module each for Web & API Security, Malware Analysis, AI / ML Security (generative AI) and Incident Response. The earlier four-column limit that left five of these out no longer applies.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Cybersecurity Frameworks and Standards",
+          "Networking, Enterprise Network and Network Firewall fundamentals",
+          "Cryptography Fundamentals",
+          "Vulnerability Management",
+          "Risk Management in Cybersecurity",
+          "Ransomware, DDoS, and Availability (how to defend against them)",
+          "WiFi Security (configure and defend wireless networks)",
+          "Introduction to Assurance Testing",
+          "Exam Defend section: mitigate each attack on the host"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Exam Attack section (30 of 90 points): external foothold and privilege escalation",
+          "Penetration Testing Process",
+          "Information Gathering and Enumeration",
+          "Attacking Endpoints",
+          "Defense Evasion"
+        ]
+      },
+      {
+        "domain": "cloud",
+        "objectives": [
+          "Exam Build section: cloud architecture questions",
+          "Cloud Computing Fundamentals",
+          "Cloud Architecture Fundamentals (AWS lab)",
+          "Offensive Cloud Fundamentals (penetration testing process applied to cloud)"
+        ]
+      },
+      {
+        "domain": "appsec",
+        "objectives": [
+          "Exam Build section: secure coding fixes",
+          "Software Engineering Security",
+          "Foundational Input Validation Concepts"
+        ]
+      },
+      {
+        "domain": "soc",
+        "objectives": [
+          "Exam Defend section (30 of 90 points): analyse attacks in a SIEM",
+          "SOC Management Processes"
+        ]
+      },
+      {
+        "domain": "ot-ics-iot",
+        "objectives": [
+          "Security of Embedded Systems",
+          "Industrial Control Systems and OT"
+        ]
+      },
+      {
+        "domain": "webapp",
+        "objectives": [
+          "Understanding Web Attacks (assess and defend web applications)"
+        ]
+      },
+      {
+        "domain": "malware-re",
+        "objectives": [
+          "Malware Analysis (investigate suspected and confirmed malware samples)"
+        ]
+      },
+      {
+        "domain": "ai-security",
+        "objectives": [
+          "Background to Contemporary Generative AI (malicious use, defensive applications, AI as an attack surface)"
+        ]
+      },
+      {
+        "domain": "incident-response",
+        "objectives": [
+          "Defensive Security Processes (threat hunting and incident response processes)"
+        ]
+      }
+    ]
   },
   {
     "id": "klcp",
@@ -612,14 +1197,16 @@
     "fullName": "Kali Linux Certified Professional",
     "vendor": "OffSec",
     "vendorUrl": "https://www.offsec.com/courses/pen-103/",
-    "domain": "pentest",
-    "adjacentDomains": [],
-    "level": 20,
-    "scoredBy": "Opus 5",
+    "domain": "security-engineering",
+    "adjacentDomains": [
+      "pentest"
+    ],
+    "level": 24,
+    "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 799,
       "currency": "USD",
-      "note": "PEN-103 course content is free with account signup. Exam attempt included with Learn Fundamentals ($799/year) or Learn One ($2,749/year) subscriptions. No standalone Course + Cert Bundle pricing confirmed. KLCP does not expire. This is a multiple-choice exam (80 questions, 90 minutes)."
+      "note": "PEN-103 content is free with an OffSec account. The KLCP exam attempt comes with Learn Fundamentals ($799/year list, $649 in OffSec's current promotion) or Learn One; retakes can be bought separately. KLCP does not expire."
     },
     "span": "none",
     "courseCode": "PEN-103",
@@ -638,10 +1225,41 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-08-04",
+    "lastVerified": "2026-12-16",
     "sources": [
-      "https://www.offsec.com/courses/pen-103/"
+      "https://www.offsec.com/courses/pen-103/",
+      "https://help.offsec.com/hc/en-us/articles/360059125211-KLCP-Exam-Guide",
+      "https://help.offsec.com/hc/en-us/articles/4628047053204-Learn-Fundamentals-FAQ",
+      "https://cdn.sanity.io/files/t7y0tkf4/production/a66880542507ceb6109662f5913012887348a89f.pdf"
     ],
-    "levelNote": "Re-based onto the common knowledge-exam scale. 90 minutes of multiple choice on tooling."
+    "levelNote": "Score 24: assessment 20 (depth fundamentals base 20 (Kali admin) + format 0 (short proctored paper)); course +1 (PEN-103 free, beginner = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "topics": [
+      "Linux fundamentals and the Kali/Debian filesystem",
+      "Installing and configuring Kali Linux",
+      "Debian package management (APT, dpkg) and repositories",
+      "Network and service configuration",
+      "Securing and monitoring a Kali system",
+      "Building custom Kali packages, kernels and live ISOs",
+      "Kali in the enterprise: deployment and configuration management"
+    ],
+    "domainNote": "Security Engineering & Arch: the readers split on the main column, so the PEN-103 syllabus was counted. Of its 11 modules, 5 are installing, configuring, securing, packaging and deploying Kali as a managed Linux system (closest to Security Engineering), 1 is dedicated to security assessments (Penetration Testing), and the rest are general introductions. Kali is a pentest distribution, but the exam tests the Linux administration, so Security Engineering stays the main column; Penetration Testing is drawn for the Introduction to Security Assessments module.",
+    "coverage": [
+      {
+        "domain": "security-engineering",
+        "objectives": [
+          "Installing and Configuring Kali Linux",
+          "Securing and Monitoring Kali Linux",
+          "Debian Package Management",
+          "Advanced Usage",
+          "Kali Linux in the Enterprise"
+        ]
+      },
+      {
+        "domain": "pentest",
+        "objectives": [
+          "Introduction to Security Assessments (types of assessments and attacks)"
+        ]
+      }
+    ]
   }
 ]
