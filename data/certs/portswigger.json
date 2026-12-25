@@ -8,9 +8,9 @@
     "domain": "webapp",
     "adjacentDomains": [],
     "span": "none",
-    "level": 67,
+    "level": 62,
     "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 68: assessment 57 (depth advanced base 46 (expert-level Academy labs) + format +11 (fully practical, single sitting <=8h (4h, 6 stages))); course +8 (PortSwigger Web Security Academy (free, self-paced, up to Expert labs) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring +3. Adjusted to 67 by a three-reviewer expert panel (median of 67, 67, 70): Small trim; below CWEE.",
+    "levelNote": "Score 62: assessment 53 (depth intermediate base 42 (PortSwigger requires every Web Security Academy lab labelled Practitioner or lower, not Expert) + format +11 (fully practical, single sitting <=8h (4h, two applications x three stages))); course +6 (PortSwigger Web Security Academy (free, self-paced, Practitioner level) = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3 (automated proctoring with government-ID verification).",
     "topics": [
       "Stage 1, user access: authentication flaws, username enumeration, XSS session theft",
       "Stage 2, admin access: access-control flaws, privilege escalation, CSRF, OAuth and JWT attacks",

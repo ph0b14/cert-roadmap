@@ -44,7 +44,7 @@
       "https://store.eccouncil.org/product/cpent-exam-range/",
       "https://cert.eccouncil.org/images/doc/CPENTv2-Exam-Blueprint.pdf"
     ],
-    "levelNote": "Formula score 68: assessment 59 (depth intermediate base 42 (CPENT) + format +17 (fully practical, 24h+ / multi-host with graded report at 90% cut (+3 for the higher cut))); course +6 (EC-Council CPENT course + iLabs (no published level: intermediate, conservative) = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3. Adjusted to 66 by a three-reviewer expert panel (median of 63, 66, 66): Portfolio above CPENT (60).",
+    "levelNote": "Score 66: not a separate assessment. LPT (Master) is awarded for passing the CPENT exam (62) at 90% rather than CPENT's own 70% cut, which the rubric scores as the base exam plus 2-4; +4 for a 20-point higher cut on the same 24-hour practical with mandatory report approval.",
     "topics": [
       "Same CPENT 24-hour exam and report, at a 90% cut",
       "Multi-level pivoting, SSH tunnelling, filtered and hidden networks",

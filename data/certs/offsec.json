@@ -539,7 +539,7 @@
     "adjacentDomains": [
       "webapp"
     ],
-    "level": 64,
+    "level": 69,
     "scoredBy": "Opus 5.5",
     "cost": {
       "amount": 1749,
@@ -575,7 +575,7 @@
       "https://cdn.sanity.io/files/t7y0tkf4/production/7b2930618d2d091960bdf990c5a9ff4dc14a20a8.pdf",
       "https://help.offsec.com/api/v2/help_center/en-us/articles/38543335188756.json"
     ],
-    "levelNote": "Score 64: assessment 55 (depth intermediate base 41 (PEN-200 breadth incl. AD) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (PEN-200 (200-level, breadth incl. AD) = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Score 69: assessment 60 (hard professional practical: a 23h45m proctored exam over six hosts including an Active Directory set, a strict cut and a mandatory graded professional report); course +6 (PEN-200 (200-level, breadth incl. AD) = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3.",
     "topics": [
       "Active Directory set: assumed-breach compromise of three machines (40 raw points)",
       "Three standalone machines: initial access and privilege escalation (60 raw points)",
