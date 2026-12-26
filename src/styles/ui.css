@@ -837,9 +837,6 @@ dialog.ui-modal::backdrop {
   font-weight: 600;
   color: var(--ui-head);
 }
-.ui-info dt:first-child {
-  margin-top: 0;
-}
 .ui-info dd {
   margin: 3px 0 0;
 }
@@ -1073,9 +1070,10 @@ dialog.ui-modal::backdrop {
 }
 
 /* ---------- sections ---------- */
+/* A heading and the small text or link beside it: they share a baseline, the way a line of type does. */
 .ui-sechead {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
   gap: 12px;
 }
