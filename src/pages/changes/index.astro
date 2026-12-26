@@ -41,35 +41,37 @@ const description = 'Certifications added to the roadmap, and certifications ren
 
 <Base title={title} description={description} canonical={new URL('/changes/', Astro.site)}>
   <SubNav current="changes" />
-  <main class="mx-auto max-w-4xl px-5 py-8 text-sm leading-relaxed">
-    <h1 class="mb-2 text-2xl font-bold tracking-tight">What changed</h1>
-    <p class="mb-6 text-[var(--color-ink-dim)]">
-      Certifications added to the roadmap, and certifications renamed or replaced by a new version, with the date of
-      each change.
-    </p>
+  <main class="ui-page ui-page--read">
+    <header class="ui-pagehead">
+      <p class="ui-kicker"><a href="/">Cert Roadmap</a> <span>What changed</span></p>
+      <h1 class="ui-title">What changed</h1>
+      <p class="ui-sub">
+        Certifications added to the roadmap, and certifications renamed or replaced by a new version, with the date of
+        each change.
+      </p>
+    </header>
 
-    {entries.length === 0 && <p class="lg-note">Nothing recorded yet.</p>}
+    {entries.length === 0 && <p class="ui-note">Nothing recorded yet.</p>}
 
     {SECTIONS.map(({ kind, label }) => {
       const items = entries.filter((e) => e.kind === kind)
       return items.length > 0 && (
-        <section class="lg-sheet mb-5">
-          <h2 class="mb-3 font-semibold">
-            {label} <span class="font-normal text-[var(--color-ink-faint)]">({items.length})</span>
-          </h2>
-          <ul class="divide-y divide-[var(--color-edge)]">
+        <section class="ui-card ui-card--pad rm-changes">
+          <div class="ui-sechead">
+            <h2>{label}</h2>
+            <span class="ui-quiet ui-num">{items.length}</span>
+          </div>
+          <ul>
             {items.map((e) => (
-              <li class="flex flex-col gap-0.5 py-2.5 sm:flex-row sm:gap-4">
-                <time datetime={e.date} class="w-28 shrink-0 tabular-nums text-xs text-[var(--color-ink-faint)] sm:pt-0.5">
-                  {fmt(e.date)}
-                </time>
+              <li>
+                <time datetime={e.date} class="ui-num">{fmt(e.date)}</time>
                 <div>
                   {exists.has(e.id) ? (
-                    <a href={`/cert/${e.id}/`} class="font-semibold underline-offset-2 hover:underline">{e.name}</a>
+                    <a href={`/cert/${e.id}/`}>{e.name}</a>
                   ) : (
                     <strong>{e.name}</strong>
                   )}
-                  <span class="block text-xs text-[var(--color-ink-dim)]">
+                  <span>
                     {kind === 'renamed' && e.from ? <>Was {e.from}. </> : null}
                     {e.reason}
                   </span>

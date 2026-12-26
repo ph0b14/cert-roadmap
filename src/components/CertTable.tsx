@@ -1,6 +1,10 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Cert } from '../schema'
 import { formatCost, formatHours } from '../lib/format'
+import { fmtDate } from '../lib/ui'
+import Sheet, { usePhone, useStuck } from './ui/Sheet'
+import Choice, { ChoiceGroup, type Option } from './ui/Choice'
+import { Chev, Download, Filter, Sort, UpDown } from './ui/icons'
 
 interface DomainMeta {
   id: string
@@ -131,17 +135,17 @@ export default function CertTable({
   const header = (key: SortKey, label: string, cls = '') => {
     const active = sort.key === key
     return (
-      <th scope="col" className={`px-2 py-2 text-left font-semibold ${cls}`} aria-sort={active ? (sort.dir === 1 ? 'ascending' : 'descending') : 'none'}>
+      <th scope="col" className={cls} aria-sort={active ? (sort.dir === 1 ? 'ascending' : 'descending') : 'none'}>
         <button
-          className="inline-flex items-center gap-1 hover:text-[var(--color-ink)]"
+          type="button"
+          className="rm-th"
+          data-on={active}
           onClick={() =>
             setSort((s) => ({ key, dir: s.key === key ? ((-s.dir) as 1 | -1) : key === 'level' || key === 'verified' ? -1 : 1 }))
           }
         >
           {label}
-          <span aria-hidden className="text-[10px] text-[var(--color-ink-faint)]">
-            {active ? (sort.dir === 1 ? '▲' : '▼') : '↕'}
-          </span>
+          {active ? <Chev style={{ transform: sort.dir === 1 ? 'rotate(180deg)' : undefined }} /> : <UpDown />}
         </button>
       </th>
     )
@@ -171,113 +175,273 @@ export default function CertTable({
     setQ(''); setDomain(''); setTier(''); setFormat(''); setMaxPrice(''); setShowRetired(false); setHideOwned(false); setDodOnly(false)
   }
 
+  const isPhone = usePhone()
+  const [filtersOpen, setFiltersOpen] = useState(false)
+  const [moreOpen, setMoreOpen] = useState(false)
+  const moreBtn = useRef<HTMLButtonElement>(null)
+  const barRef = useRef<HTMLDivElement>(null)
+  const stuck = useStuck(barRef)
+
+  const domainOptions: Option[] = [
+    { value: '', label: 'All domains' },
+    ...domains.map((d, i) => ({
+      value: d.id,
+      label: d.label,
+      group: i === 0 || domains[i - 1].band !== d.band ? d.bandLabel : undefined,
+    })),
+  ]
+  const tierOptions: Option[] = [
+    { value: '', label: 'All tiers' },
+    ...[...tiers].sort((a, b) => b.max - a.max).map((t) => ({ value: t.id, label: t.label, hint: `${t.min} to ${t.max}` })),
+  ]
+  const formatOptions: Option[] = [
+    { value: '', label: 'Any format' },
+    { value: 'practical', label: 'Practical' },
+    { value: 'hybrid', label: 'Hybrid' },
+    { value: 'multiple-choice', label: 'Multiple choice' },
+    { value: 'portfolio', label: 'Portfolio' },
+  ]
+  /** One list in place of the column headings a phone has no room for. */
+  const sortOptions: Option[] = [
+    { value: 'level:desc', label: 'Level, highest first' },
+    { value: 'level:asc', label: 'Level, lowest first' },
+    { value: 'name:asc', label: 'Name, A to Z' },
+    { value: 'vendor:asc', label: 'Issuing body, A to Z' },
+    { value: 'domain:asc', label: 'Domain, A to Z' },
+    { value: 'price:asc', label: 'Price, lowest first' },
+    { value: 'price:desc', label: 'Price, highest first' },
+    { value: 'hours:asc', label: 'Exam length, shortest first' },
+    { value: 'verified:desc', label: 'Verified, newest first' },
+  ]
+  const sortValue = `${sort.key}:${sort.dir === 1 ? 'asc' : 'desc'}`
+  const setSortValue = (v: string) => {
+    const [key, dir] = v.split(':')
+    setSort({ key: key as SortKey, dir: dir === 'asc' ? 1 : -1 })
+  }
+
+  const moreOn = Number(dodOnly) + Number(showRetired) + Number(hideOwned)
+  const filterCount = Number(Boolean(domain)) + Number(Boolean(tier)) + Number(Boolean(format)) + Number(Boolean(maxPrice)) + moreOn
+  const anyOn = Boolean(q) || filterCount > 0
+
+  const price = (
+    <input
+      type="number"
+      inputMode="numeric"
+      min={0}
+      step={50}
+      value={maxPrice}
+      onChange={(e) => setMaxPrice(e.target.value)}
+      placeholder="Max price"
+      aria-label="Maximum price"
+      className="ui-field rm-price"
+    />
+  )
+  const switches = (
+    <>
+      <label className="ui-setting">
+        <span>
+          DoD 8140 only
+          <small>Certifications in the DoD 8140 qualification matrix</small>
+        </span>
+        <input type="checkbox" className="ui-switch" checked={dodOnly} onChange={(e) => setDodOnly(e.target.checked)} />
+      </label>
+      <label className="ui-setting">
+        <span>
+          Show retired
+          <small>Certifications no longer offered</small>
+        </span>
+        <input type="checkbox" className="ui-switch" checked={showRetired} onChange={(e) => setShowRetired(e.target.checked)} />
+      </label>
+      {owned.size ? (
+        <label className="ui-setting">
+          <span>
+            Hide ones I hold
+            <small>The {owned.size} you marked on the roadmap</small>
+          </span>
+          <input type="checkbox" className="ui-switch" checked={hideOwned} onChange={(e) => setHideOwned(e.target.checked)} />
+        </label>
+      ) : null}
+    </>
+  )
+
   return (
-    <div>
-      <div className="lg-toolbar mb-3 flex flex-wrap items-center gap-2 text-sm">
-        <input
-          type="search"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          placeholder="Search names, vendors, codes, exam topics…"
-          aria-label="Search certifications"
-          className="min-w-[220px] flex-1"
-        />
-        <select value={domain} onChange={(e) => setDomain(e.target.value)} aria-label="Domain">
-          <option value="">All domains</option>
-          {domains.map((d) => (
-            <option key={d.id} value={d.id}>{d.bandLabel}: {d.label}</option>
-          ))}
-        </select>
-        <select value={tier} onChange={(e) => setTier(e.target.value)} aria-label="Tier">
-          <option value="">All tiers</option>
-          {tiers.map((t) => (
-            <option key={t.id} value={t.id}>{t.label} ({t.min}–{t.max})</option>
-          ))}
-        </select>
-        <select value={format} onChange={(e) => setFormat(e.target.value)} aria-label="Exam format">
-          <option value="">Any format</option>
-          <option value="practical">Practical</option>
-          <option value="hybrid">Hybrid</option>
-          <option value="multiple-choice">Multiple choice</option>
-          <option value="portfolio">Portfolio</option>
-        </select>
-        <input
-          type="number"
-          min={0}
-          step={50}
-          value={maxPrice}
-          onChange={(e) => setMaxPrice(e.target.value)}
-          placeholder="Max price"
-          aria-label="Maximum price"
-          className="w-28"
-        />
-        <label className="inline-flex items-center gap-1.5 text-xs" title="Only certs in the DoD 8140 qualification matrix">
-          <input type="checkbox" checked={dodOnly} onChange={(e) => setDodOnly(e.target.checked)} /> DoD 8140
-        </label>
-        <label className="inline-flex items-center gap-1.5 text-xs">
-          <input type="checkbox" checked={showRetired} onChange={(e) => setShowRetired(e.target.checked)} /> Retired
-        </label>
-        {owned.size ? (
-          <label className="inline-flex items-center gap-1.5 text-xs">
-            <input type="checkbox" checked={hideOwned} onChange={(e) => setHideOwned(e.target.checked)} /> Hide ones I hold
-          </label>
-        ) : null}
-        <button onClick={reset} className="lg-btn px-2.5 py-1 text-xs">Reset</button>
-        <button onClick={downloadCsv} className="lg-btn px-2.5 py-1 text-xs">Download CSV</button>
+    <div className={`rm-tablewrap${stuck ? ' is-stuck' : ''}`}>
+      {/* Frosts the page behind the bar once it has stuck. Takes no room of its own. */}
+      <div className="rm-edge rm-edge--page" aria-hidden="true" />
+      <div ref={barRef} className="rm-toolbar rm-toolbar--page ui-float">
+        <div className="rm-toolbar__row">
+          <input
+            type="search"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder={isPhone ? 'Search certifications' : 'Search names, issuing bodies, codes, exam topics'}
+            aria-label="Search certifications"
+            autoComplete="off"
+            className="ui-input ui-input--sm rm-search"
+          />
+          <div className="rm-filters">
+            {/* Between a phone and a desktop the rows are stacked, so sorting needs a button of its own. */}
+            <span className="rm-sortbtn">
+              <Choice label="Sort" options={sortOptions} value={sortOptions.some((o) => o.value === sortValue) ? sortValue : ''} onChange={setSortValue} width={300} lead={<Sort />} />
+            </span>
+            <Choice label="Domain" options={domainOptions} value={domain} onChange={setDomain} width={320} />
+            <Choice label="Tier" options={tierOptions} value={tier} onChange={setTier} width={280} />
+            <Choice label="Format" options={formatOptions} value={format} onChange={setFormat} width={260} />
+            {price}
+            <button
+              ref={moreBtn}
+              type="button"
+              className={`ui-popbtn${moreOn ? ' ui-popbtn--on' : ''}`}
+              aria-haspopup="dialog"
+              aria-expanded={moreOpen}
+              onClick={() => setMoreOpen(true)}
+            >
+              <span>More</span>
+              {moreOn ? <small>{moreOn}</small> : null}
+              <UpDown />
+            </button>
+            <button type="button" onClick={downloadCsv} className="ui-popbtn" title="Download these rows as a CSV file">
+              <Download />
+              <span>CSV</span>
+            </button>
+          </div>
+          <button
+            type="button"
+            className={`ui-popbtn rm-filterbtn${filterCount ? ' ui-popbtn--on' : ''}`}
+            aria-haspopup="dialog"
+            aria-expanded={filtersOpen}
+            onClick={() => setFiltersOpen(true)}
+          >
+            <Filter />
+            <span>Filters</span>
+            {filterCount ? <small>{filterCount}</small> : null}
+          </button>
+        </div>
       </div>
 
-      <p className="mb-2 text-xs text-[var(--color-ink-faint)]" aria-live="polite">
-        {rows.length} {rows.length === 1 ? 'certification' : 'certifications'}
-        {maxPrice ? ' · max price compares the listed amount in its own currency' : ''}
+      <Sheet open={moreOpen} onClose={() => setMoreOpen(false)} title="More filters" kind="menu" anchor={moreBtn} width={380}>
+        {switches}
+      </Sheet>
+
+      <Sheet
+        open={filtersOpen}
+        onClose={() => setFiltersOpen(false)}
+        title="Sort and filter"
+        sub={`${rows.length} ${rows.length === 1 ? 'certification' : 'certifications'}`}
+        tall
+        foot={
+          <>
+            <button type="button" className="ui-link" onClick={reset} hidden={!anyOn}>
+              Reset
+            </button>
+            <button type="button" className="ui-pill ui-pill--key" data-close>
+              Show {rows.length}
+            </button>
+          </>
+        }
+      >
+        <ChoiceGroup label="Sort by" options={sortOptions} value={sortOptions.some((o) => o.value === sortValue) ? sortValue : ''} onChange={setSortValue} />
+        <ChoiceGroup label="Domain" options={domainOptions} value={domain} onChange={setDomain} />
+        <ChoiceGroup label="Tier" options={tierOptions} value={tier} onChange={setTier} />
+        <ChoiceGroup label="Format" options={formatOptions} value={format} onChange={setFormat} />
+        <div className="rm-fsettings">
+          <label className="ui-setting">
+            <span>
+              Maximum price
+              <small>Compares the listed amount in its own currency</small>
+            </span>
+            {price}
+          </label>
+          {switches}
+        </div>
+        <p className="rm-gap">
+          <button type="button" onClick={downloadCsv} className="ui-tagbtn">
+            <Download />
+            Download these rows as CSV
+          </button>
+        </p>
+      </Sheet>
+
+      <p className="rm-count ui-quiet" aria-live="polite">
+        <span>
+          <b className="ui-strong ui-num">{rows.length}</b> {rows.length === 1 ? 'certification' : 'certifications'}
+          {maxPrice ? '. Max price compares the listed amount in its own currency.' : ''}
+        </span>
+        {anyOn ? (
+          <button type="button" className="ui-link" onClick={reset}>
+            Reset
+          </button>
+        ) : null}
       </p>
 
-      <div className="lg-sheet overflow-x-auto p-0">
-        <table className="w-full min-w-[760px] border-collapse text-[13px]">
-          <thead className="text-xs text-[var(--color-ink-dim)]">
-            <tr className="border-b border-[var(--color-edge)]">
-              {header('level', 'Level', 'w-20')}
-              {header('name', 'Cert')}
-              {header('vendor', 'Body')}
-              {header('domain', 'Domain')}
-              {header('format', 'Format')}
-              {header('hours', 'Length')}
-              {header('price', 'Price')}
-              {header('verified', 'Verified')}
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((c) => (
-              <tr key={c.id} className="border-b border-[var(--color-edge)] align-top hover:bg-[var(--color-surface-3)]">
-                <td className="px-2 py-2 tabular-nums">
-                  <strong>{c.level}</strong>
-                  <div className="text-[11px] text-[var(--color-ink-faint)]">{tierOf(c.level)?.label}</div>
-                </td>
-                <td className="px-2 py-2">
-                  <a href={`/cert/${c.id}/`} className="font-semibold underline-offset-2 hover:underline">
-                    {c.name}
-                  </a>
-                  {owned.has(c.id) ? <span className="ml-1.5 text-[11px] text-[var(--color-ink-faint)]">✓ held</span> : null}
-                  {c.status !== 'active' ? <span className="ml-1.5 text-[11px] uppercase text-[var(--color-ink-faint)]">{c.status}</span> : null}
-                  <div className="text-[11.5px] text-[var(--color-ink-dim)]">{c.fullName}</div>
-                </td>
-                <td className="px-2 py-2">{c.vendor}</td>
-                <td className="px-2 py-2">
-                  {domainLabel.get(c.domain)}
-                  {c.adjacentDomains.length && c.span !== 'full' ? (
-                    <div className="text-[11px] text-[var(--color-ink-faint)]">
-                      also {c.adjacentDomains.map((d) => domainLabel.get(d)).join(', ')}
-                    </div>
-                  ) : null}
-                </td>
-                <td className="px-2 py-2">{c.examFormat ?? '—'}</td>
-                <td className="px-2 py-2 whitespace-nowrap">{formatHours(c.examHours)}</td>
-                <td className="px-2 py-2 whitespace-nowrap">{formatCost(c)}</td>
-                <td className="px-2 py-2 whitespace-nowrap text-[var(--color-ink-faint)]">{c.lastVerified}</td>
+      {rows.length === 0 ? (
+        <div className="ui-card ui-card--pad rm-none">
+          <p className="ui-strong">No certifications match.</p>
+          <p>
+            <button type="button" className="ui-pill ui-pill--sm" onClick={reset}>
+              Clear search and filters
+            </button>
+          </p>
+        </div>
+      ) : (
+        <div className="ui-card rm-tablecard">
+          <table className="rm-table">
+            <thead>
+              <tr>
+                {header('level', 'Level', 'rm-c-level')}
+                {header('name', 'Certification', 'rm-c-cert')}
+                {header('vendor', 'Issuing body', 'rm-c-wide')}
+                {header('domain', 'Domain', 'rm-c-wide')}
+                {header('format', 'Format', 'rm-c-wide')}
+                {header('hours', 'Length', 'rm-c-wide')}
+                {header('price', 'Price', 'rm-c-price')}
+                {header('verified', 'Verified', 'rm-c-wide')}
               </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+            </thead>
+            <tbody>
+              {rows.map((c) => (
+                <tr key={c.id}>
+                  <td className="rm-c-level">
+                    <b className="ui-num">{c.level}</b>
+                    <small>{tierOf(c.level)?.label}</small>
+                  </td>
+                  <td className="rm-c-cert">
+                    <a href={`/cert/${c.id}/`}>{c.name}</a>
+                    {owned.has(c.id) ? <span className="ui-tag ui-tag--acc">Held</span> : null}
+                    {c.status !== 'active' ? <span className="ui-tag ui-tag--warn">{c.status}</span> : null}
+                    <small>{c.fullName}</small>
+                    {/* A phone has no room for the columns, so the same facts follow the name as one line. */}
+                    <small className="rm-c-meta">
+                      {[
+                        c.vendor,
+                        domainLabel.get(c.domain),
+                        c.examFormat,
+                        c.examHours !== null ? formatHours(c.examHours) : null,
+                        c.cost.amount === null ? 'price unlisted' : null,
+                      ]
+                        .filter(Boolean)
+                        .join(' · ')}
+                    </small>
+                  </td>
+                  <td className="rm-c-wide">{c.vendor}</td>
+                  <td className="rm-c-wide">
+                    {domainLabel.get(c.domain)}
+                    {c.adjacentDomains.length && c.span !== 'full' ? (
+                      <small>also {c.adjacentDomains.map((d) => domainLabel.get(d)).join(', ')}</small>
+                    ) : null}
+                  </td>
+                  <td className="rm-c-wide">{c.examFormat ?? '—'}</td>
+                  <td className="rm-c-wide rm-nowrap">{formatHours(c.examHours)}</td>
+                  <td className="rm-c-price rm-nowrap ui-num" data-none={c.cost.amount === null}>
+                    {formatCost(c)}
+                  </td>
+                  <td className="rm-c-wide rm-nowrap rm-dim">{fmtDate(c.lastVerified)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
     </div>
   )
 }

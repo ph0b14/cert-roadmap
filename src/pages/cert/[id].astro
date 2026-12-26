@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro'
 import { allCerts } from '../../lib/certs'
-import { DOMAINS, tierFor } from '../../schema'
+import { DOMAINS, TIERS, tierFor } from '../../schema'
 import { correctionUrl, fixUrl } from '../../site'
 import SubNav from '../../components/SubNav.astro'
 import { FORMAT_LABEL, alternatives, formatCost, formatHours, formatRenewal, nextSteps } from '../../lib/format'
@@ -16,6 +16,10 @@ export function getStaticPaths() {
 const { cert } = Astro.props
 const domain = DOMAINS.find((d) => d.id === cert.domain)
 const tier = tierFor(cert.level)
+const tiersAsc = [...TIERS].sort((a, b) => a.min - b.min)
+const tierAt = tiersAsc.findIndex((t) => t.id === tier.id)
+const fmtDay = (d: string) =>
+  new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })
 
 /**
  * Prerequisites are stored as record ids where they point at another cert, and
@@ -86,7 +90,7 @@ const rows: [string, string][] = [
       : 'Not in the DoD 8140 matrix (V2.1)',
   ],
   ['Status', cert.status],
-  ['Last verified', cert.lastVerified],
+  ['Last verified', fmtDay(cert.lastVerified)],
 ]
 ---
 
@@ -97,254 +101,228 @@ const rows: [string, string][] = [
   jsonLd={jsonLd}
 >
   <SubNav />
-  <div class="mx-auto max-w-3xl px-5 py-10">
-      <a href="/" class="text-xs text-[var(--color-ink-faint)] hover:text-[var(--color-ink-dim)]">
-        ← Full roadmap
-      </a>
-
-      <header class="mt-4 mb-7">
-        <h1 class="text-3xl font-bold tracking-tight">{cert.name}</h1>
-        <p class="mt-1 text-lg text-[var(--color-ink-dim)]">{cert.fullName}</p>
+  <main class="ui-page">
+    <header class="ui-pagehead rm-certhead">
+      <p class="ui-kicker"><a href="/">Cert Roadmap</a> <span>{cert.vendor}</span></p>
+      <h1 class="ui-title">{cert.name}</h1>
+      <p class="ui-sub">{cert.fullName}</p>
+      <p class="ui-flow rm-certtags">
+        <span class="ui-tag ui-tag--acc">
+          <span class="ui-pips" aria-hidden="true">
+            {tiersAsc.map((t, i) => <i class:list={[i <= tierAt && 'on']} />)}
+          </span>
+          &nbsp;{tier.label} · {cert.level}
+        </span>
+        <span class="ui-tag">{domain?.label ?? cert.domain}</span>
+        {cert.status !== 'active' && <span class="ui-tag ui-tag--warn">{cert.status}</span>}
+      </p>
+      <p class="ui-flow rm-certacts">
+        <button type="button" class="ui-pill ui-pill--sm" id="rm-hold" data-cert={cert.id} data-name={cert.name} aria-pressed="false">
+          <svg class="rm-hold__off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+          <svg class="rm-hold__on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
+          I hold this
+        </button>
+        <a href={`/compare/?c=${cert.id}`} class="ui-pill ui-pill--sm">Compare with others</a>
         {
-          cert.status !== 'active' && (
-            <p class="mt-3 inline-block rounded border border-[var(--color-edge)] bg-[var(--color-surface-2)] px-2.5 py-1 text-xs uppercase tracking-wide text-[var(--color-ink-dim)]">
-              {cert.status}
+          cert.vendorUrl && (
+            <a href={cert.vendorUrl} target="_blank" rel="noopener noreferrer nofollow" class="ui-pill ui-pill--sm">
+              Official {cert.vendor} page
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M11 6H7a2 2 0 00-2 2v9a2 2 0 002 2h9a2 2 0 002-2v-4"></path></svg>
+            </a>
+          )
+        }
+      </p>
+    </header>
+
+    <div class="rm-certgrid">
+      <div class="rm-certmain">
+        {
+          cert.topics.length > 0 && (
+            <section class="ui-card ui-card--pad">
+              <h2 class="rm-h">What the exam actually tests</h2>
+              <ul class="rm-list">
+                {cert.topics.map((t) => <li>{t}</li>)}
+              </ul>
+              {cert.domainNote && (
+                <p class="ui-note rm-gap">
+                  <strong>
+                    Placement: main column {domain?.label}{adjacent.length ? `, also shown in ${adjacent.join(' and ')}` : ''}.
+                  </strong>{' '}
+                  {cert.domainNote}
+                </p>
+              )}
+            </section>
+          )
+        }
+
+        {
+          cert.coverage.length > 0 && (
+            <section class="ui-card ui-card--pad">
+              <h2 class="rm-h">Why it appears in each column</h2>
+              <p class="ui-quiet rm-hsub">
+                Each column lists the published exam objectives that test that discipline. A cert appears in
+                every column with at least one dedicated objective.
+              </p>
+              <ul class="rm-coverage">
+                {cert.coverage.map((cv) => (
+                  <li>
+                    <p>
+                      <strong>{DOMAINS.find((d) => d.id === cv.domain)?.label ?? cv.domain}</strong>
+                      {cv.domain === cert.domain && <span class="ui-tag ui-tag--acc">main column</span>}
+                      <span class="ui-quiet">
+                        {cv.objectives.length} objective{cv.objectives.length > 1 ? 's' : ''}
+                      </span>
+                    </p>
+                    <ul class="rm-list rm-list--soft">
+                      {cv.objectives.map((o) => <li>{o}</li>)}
+                    </ul>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )
+        }
+
+        {
+          cert.levelNote && (
+            <p class="ui-note">
+              <strong>On this score:</strong> {cert.levelNote}
             </p>
           )
         }
-      </header>
 
-      {
-        cert.topics.length > 0 && (
-          <section class="lg-sheet mb-6">
-            <h2 class="mb-2 text-sm font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">
-              What the exam actually tests
-            </h2>
-            <ul class="list-disc space-y-1 pl-5 text-sm leading-relaxed">
-              {cert.topics.map((t) => <li>{t}</li>)}
-            </ul>
-            {cert.domainNote && (
-              <p class="mt-3 text-xs leading-relaxed text-[var(--color-ink-dim)]">
-                <strong class="text-[var(--color-ink)]">
-                  Placement: main column {domain?.label}{adjacent.length ? `, also shown in ${adjacent.join(' and ')}` : ''}.
-                </strong>{' '}
-                {cert.domainNote}
-              </p>
-            )}
-          </section>
-        )
-      }
-
-      {
-        cert.coverage.length > 0 && (
-          <section class="lg-sheet mb-6">
-            <h2 class="mb-1 text-sm font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">
-              Why it appears in each column
-            </h2>
-            <p class="mb-3 text-xs text-[var(--color-ink-faint)]">
-              Each column lists the published exam objectives that test that discipline. A cert appears in
-              every column with at least one dedicated objective.
-            </p>
-            <ul class="space-y-3 text-sm">
-              {cert.coverage.map((cv) => (
-                <li>
-                  <strong>{DOMAINS.find((d) => d.id === cv.domain)?.label ?? cv.domain}</strong>
-                  {cv.domain === cert.domain && (
-                    <span class="ml-1.5 text-xs text-[var(--color-ink-faint)]">main column</span>
-                  )}
-                  <span class="ml-1.5 text-xs text-[var(--color-ink-faint)]">
-                    {cv.objectives.length} objective{cv.objectives.length > 1 ? 's' : ''}
-                  </span>
-                  <ul class="mt-1 list-disc pl-5 text-[13px] text-[var(--color-ink-dim)]">
-                    {cv.objectives.map((o) => <li>{o}</li>)}
-                  </ul>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )
-      }
-
-      <div class="lg-sheet">
-      <table class="w-full border-collapse text-sm">
-        <tbody>
-          {
-            rows.map(([k, v]) => (
-              <tr class="border-b border-[var(--color-edge)]">
-                <th
-                  scope="row"
-                  class="w-44 py-2.5 pr-4 text-left font-normal align-top text-[var(--color-ink-faint)]"
-                >
-                  {k}
-                </th>
-                <td class="py-2.5">{v}</td>
-              </tr>
-            ))
-          }
-        </tbody>
-      </table>
+        {
+          cert.accreditation.dod8140.length > 0 && (
+            <details class="ui-card ui-fold">
+              <summary>
+                <h2>DoD 8140 work roles</h2>
+                <span class="ui-quiet">{cert.accreditation.dod8140.length}</span>
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5"></path></svg>
+              </summary>
+              <div class="ui-fold__body">
+                <p class="ui-quiet rm-hsub">
+                  From the DoD 8140 Qualification Matrix V2.1 (effective 19 September 2025). A cert that qualifies at a
+                  higher proficiency also qualifies at the lower ones.
+                </p>
+                <ul class="rm-roles">
+                  {cert.accreditation.dod8140.map((r) => <li>{r}</li>)}
+                </ul>
+              </div>
+            </details>
+          )
+        }
       </div>
 
-      {
-        cert.accreditation.dod8140.length > 0 && (
-          <details class="lg-sheet mt-4 text-sm">
-            <summary class="cursor-pointer font-semibold">
-              DoD 8140 work roles ({cert.accreditation.dod8140.length})
-            </summary>
-            <p class="mt-2 text-xs text-[var(--color-ink-faint)]">
-              From the DoD 8140 Qualification Matrix V2.1 (effective 19 September 2025). A cert that qualifies at a
-              higher proficiency also qualifies at the lower ones.
-            </p>
-            <ul class="mt-2 grid gap-x-6 gap-y-1 sm:grid-cols-2">
-              {cert.accreditation.dod8140.map((r) => <li>{r}</li>)}
-            </ul>
-          </details>
-        )
-      }
-
-      {
-        cert.vendorUrl && (
-          <a
-            href={cert.vendorUrl}
-            target="_blank"
-            rel="noopener noreferrer nofollow"
-            class="lg-btn mt-6 inline-block py-2.5 text-sm font-medium"
-          >
-            Official {cert.vendor} page ↗
-          </a>
-        )
-      }
-      <a href={`/compare/?c=${cert.id}`} class="lg-btn mt-6 ml-2 inline-block py-2.5 text-sm font-medium">
-        Compare with others
-      </a>
-
-      {
-        cert.levelNote && (
-          <p class="lg-note mt-6 text-xs leading-relaxed text-[var(--color-ink-dim)]">
-            <strong class="text-[var(--color-ink)]">On this score:</strong> {cert.levelNote}
-          </p>
-        )
-      }
-
-      <p class="mt-4 text-xs leading-relaxed text-[var(--color-ink-faint)]">
-        Something wrong here?
-        <a
-          href={fixUrl(cert)}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="underline hover:text-[var(--color-ink-dim)]"
-        >
-          Report a correction
-        </a>
-        {' or '}
-        <a
-          href={correctionUrl(cert)}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="underline hover:text-[var(--color-ink-dim)]"
-        >
-          dispute the score
-        </a>
-         — both open a short form, no Git or JSON needed. The score is an editorial judgement and
-        the reasoning is meant to be public.
-      </p>
-
-      {
-        next.length > 0 && (
-          <section class="mt-10">
-            <h2 class="mb-1 text-sm font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">
-              Where to go next
-            </h2>
-            <p class="mb-3 text-xs text-[var(--color-ink-faint)]">Active certs in the same discipline, a real step harder.</p>
-            <ul class="flex flex-wrap gap-2">
-              {next.map((s) => (
-                <li>
-                  <a href={`/cert/${s.id}/`} class="lg-btn inline-block py-2 text-xs" title={`${s.fullName} (${s.vendor})`}>
-                    {s.name}
-                    <span class="ml-1.5 text-[var(--color-ink-faint)]">{s.vendor}</span>
-                    <span class="ml-1.5 tabular-nums text-[var(--color-ink-faint)]">{s.level}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )
-      }
-
-      {
-        alts.length > 0 && (
-          <section class="mt-10">
-            <h2 class="mb-1 text-sm font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">
-              Comparable alternatives
-            </h2>
-            <p class="mb-3 text-xs text-[var(--color-ink-faint)]">Similar depth in the same column, from other issuing bodies.</p>
-            <ul class="flex flex-wrap gap-2">
-              {alts.map((s) => (
-                <li>
-                  <a href={`/cert/${s.id}/`} class="lg-btn inline-block py-2 text-xs" title={`${s.fullName} (${s.vendor})`}>
-                    {s.name}
-                    <span class="ml-1.5 text-[var(--color-ink-faint)]">{s.vendor}</span>
-                    <span class="ml-1.5 tabular-nums text-[var(--color-ink-faint)]">{s.level}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )
-      }
-
-      {
-        siblings.length > 0 && (
-          <section class="mt-10">
-            <h2 class="mb-1 text-sm font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">
-              Nearest in {domain?.label}
-            </h2>
-            <p class="mb-3 text-xs text-[var(--color-ink-faint)]">Closest by score, any body.</p>
-            <ul class="flex flex-wrap gap-2">
-              {siblings.map((s) => (
-                <li>
-                  <a href={`/cert/${s.id}/`} class="lg-btn inline-block py-2 text-xs" title={`${s.fullName} (${s.vendor})`}>
-                    {s.name}
-                    <span class="ml-1.5 text-[var(--color-ink-faint)]">{s.vendor}</span>
-                    <span class="ml-1.5 tabular-nums text-[var(--color-ink-faint)]">{s.level}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )
-      }
-
-      {
-        cert.sources.length > 0 && (
-          <section class="mt-10 border-t border-[var(--color-edge)] pt-4">
-            <h2 class="mb-2 text-xs font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">
-              Sources
-            </h2>
-            <ul class="flex flex-col gap-1">
-              {cert.sources.map((s) => (
-                <li>
-                  <a
-                    href={s}
-                    target="_blank"
-                    rel="noopener noreferrer nofollow"
-                    class="break-all text-xs text-[var(--color-ink-faint)] underline hover:text-[var(--color-ink-dim)]"
-                  >
-                    {s}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )
-      }
-
-      <footer class="mt-10 border-t border-[var(--color-edge)] pt-4 text-xs leading-relaxed text-[var(--color-ink-faint)]">
-        <p>
-          {cert.name} is a trademark of {cert.vendor} and is used here nominatively for
-          identification. This project is independent and not affiliated with or endorsed by
-          {' '}{cert.vendor}.
+      <aside class="rm-certside">
+        <section class="ui-card ui-card--pad">
+          <h2 class="rm-h">Facts</h2>
+          <dl class="ui-facts">
+            {
+              rows.map(([k, v]) => (
+                <div>
+                  <dt>{k}</dt>
+                  <dd>{v}</dd>
+                </div>
+              ))
+            }
+          </dl>
+        </section>
+        <p class="ui-foot rm-fix">
+          Something wrong here?
+          <a href={fixUrl(cert)} target="_blank" rel="noopener noreferrer">Report a correction</a>
+          {' or '}
+          <a href={correctionUrl(cert)} target="_blank" rel="noopener noreferrer">dispute the score</a>
+           — both open a short form, no Git or JSON needed. The score is an editorial judgement and
+          the reasoning is meant to be public.
         </p>
-      </footer>
-  </div>
+      </aside>
+    </div>
+
+    {
+      [
+        { list: next, title: 'Where to go next', sub: 'Active certs in the same discipline, a real step harder.' },
+        { list: alts, title: 'Comparable alternatives', sub: 'Similar depth in the same column, from other issuing bodies.' },
+        { list: siblings, title: `Nearest in ${domain?.label}`, sub: 'Closest by score, any body.' },
+      ].map(
+        (g) =>
+          g.list.length > 0 && (
+            <section class="rm-related">
+              <h2 class="rm-h">{g.title}</h2>
+              <p class="ui-quiet rm-hsub">{g.sub}</p>
+              <ul class="ui-flow rm-chips">
+                {g.list.map((s) => (
+                  <li>
+                    <a href={`/cert/${s.id}/`} class="ui-tagbtn" title={`${s.fullName} (${s.vendor})`}>
+                      {s.name}
+                      <small>{s.vendor}</small>
+                      <small class="ui-num">{s.level}</small>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ),
+      )
+    }
+
+    {
+      cert.sources.length > 0 && (
+        <section class="rm-related">
+          <h2 class="rm-h">Sources</h2>
+          <ul class="rm-sources">
+            {cert.sources.map((s) => (
+              <li>
+                <a href={s} target="_blank" rel="noopener noreferrer nofollow">
+                  {s}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    <footer class="ui-foot">
+      <p>
+        {cert.name} is a trademark of {cert.vendor} and is used here nominatively for
+        identification. This project is independent and not affiliated with or endorsed by
+        {' '}{cert.vendor}.
+      </p>
+    </footer>
+  </main>
 </Base>
+
+<script>
+  /* "I hold this": the same list the roadmap's My certs keeps, in this browser only. */
+  import { toast } from '../../lib/ui'
+  const KEY = 'phk-owned-certs'
+  const btn = document.getElementById('rm-hold') as HTMLButtonElement | null
+  if (btn) {
+    const id = btn.dataset.cert!
+    const name = btn.dataset.name!
+    const read = (): string[] => {
+      try {
+        const v = JSON.parse(localStorage.getItem(KEY) ?? '[]')
+        return Array.isArray(v) ? v : []
+      } catch {
+        return []
+      }
+    }
+    const write = (on: boolean) => {
+      const next = read().filter((x) => x !== id)
+      if (on) next.push(id)
+      try {
+        localStorage.setItem(KEY, JSON.stringify(next))
+      } catch {
+        /* the mark still shows for this visit */
+      }
+      btn.setAttribute('aria-pressed', String(on))
+    }
+    btn.setAttribute('aria-pressed', String(read().includes(id)))
+    btn.addEventListener('click', () => {
+      const on = btn.getAttribute('aria-pressed') !== 'true'
+      write(on)
+      toast(on ? `${name} marked as held` : `${name} no longer marked`, () => write(!on))
+    })
+  }
+</script>

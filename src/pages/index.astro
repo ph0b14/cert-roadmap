@@ -5,6 +5,7 @@ import { allCerts, loadIssues } from '../lib/certs'
 import { DOMAINS, TIERS } from '../schema'
 import { ADD_CERT_URL, REPO_URL } from '../site'
 import SubNav from '../components/SubNav.astro'
+import HowToRead from '../components/HowToRead.astro'
 
 const active = allCerts.filter((c) => c.status === 'active')
 const vendors = new Set(allCerts.map((c) => c.vendor)).size
@@ -18,6 +19,13 @@ const updated = allCerts.reduce(
   (max, c) => (c.lastVerified > max ? c.lastVerified : max),
   '1970-01-01',
 )
+
+const updatedText = new Date(`${updated}T00:00:00Z`).toLocaleDateString('en-GB', {
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC',
+})
 
 const title = 'Technical Security Certification Roadmap'
 const description = `A maintained, technical-only cybersecurity certification roadmap: ${active.length} certifications across ${DOMAINS.length} hands-on domains, from penetration testing and malware reverse engineering to cloud, OT/ICS, and AI security.`
@@ -51,59 +59,67 @@ if (loadIssues.length && import.meta.env.DEV) {
 }
 ---
 
-<Base title={title} description={description} canonical={Astro.site} jsonLd={jsonLd}>
+<Base title={title} description={description} canonical={Astro.site} jsonLd={jsonLd} freeHeader>
   <SubNav current="roadmap" />
-  <header class="px-3 py-4 sm:px-4">
-    <div class="lg-hero mx-auto max-w-[1600px]">
-      <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">
-        Technical Security Certification Roadmap
-      </h1>
-      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-[var(--color-ink-dim)]">
-        Hands-on cybersecurity certifications only — no governance, audit, privacy, or project
-        management. Positioned by the depth each one actually demands, not by its marketing tier.
-        Click any certification for pricing, exam format, and sources.
-      </p>
-      <p class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-[var(--color-ink-faint)]">
-        <span>
-          <strong class="text-[var(--color-ink-dim)]">{active.length}</strong> active certifications
-        </span>
-        <span>
-          <strong class="text-[var(--color-ink-dim)]">{DOMAINS.length}</strong> technical domains
-        </span>
-        <span>
-          <strong class="text-[var(--color-ink-dim)]">{vendors}</strong>
-          {vendors === 1 ? ' issuing body' : ' issuing bodies'}
-        </span>
-        <span>Updated <strong class="text-[var(--color-ink-dim)]">{updated}</strong></span>
-      </p>
-    </div>
-  </header>
+  <div class="ui-page rm-top">
+    <header class="ui-hero ui-glass rm-hero">
+      <div class="rm-hero__top">
+        <p class="ui-kicker">Cert Roadmap <span>Technical certifications only</span></p>
+        <button type="button" class="ui-popbtn" data-open="rm-how" aria-haspopup="dialog">
+          <span>How to read<i> the chart</i></span>
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5L8 6l-3.5 3.5"></path></svg>
+        </button>
+      </div>
+      <div class="rm-hero__grid">
+        <div>
+          <h1 class="ui-title">Technical Security Certification Roadmap</h1>
+          <p class="ui-sub">
+            <span class="rm-wide">Hands-on cybersecurity certifications only: no governance, audit, privacy or project
+            management. Each is placed</span><span class="rm-narrow">Hands-on certifications only, each placed</span>
+            by the depth its exam demands, not by its marketing tier.<span class="rm-wide"> Select any certification for
+            pricing, exam format and sources.</span>
+          </p>
+        </div>
+        <div class="rm-hero__nums">
+          <dl class="ui-stats">
+            <div>
+              <dt>Certifications</dt>
+              <dd>{active.length}</dd>
+            </div>
+            <div>
+              <dt>Issuing bodies</dt>
+              <dd>{vendors}</dd>
+            </div>
+            <div>
+              <dt>Domains</dt>
+              <dd>{DOMAINS.length}</dd>
+            </div>
+          </dl>
+          <p class="ui-quiet">Updated {updatedText}</p>
+        </div>
+      </div>
+    </header>
+  </div>
 
   <main>
     <RoadmapChart client:load certs={allCerts} domains={DOMAINS} tiers={TIERS} />
   </main>
 
-  <footer
-    class="border-t border-[var(--color-edge)] px-4 py-8 text-xs leading-relaxed text-[var(--color-ink-faint)]"
-  >
-    <div class="mx-auto max-w-[1600px]">
-      <p>
-        Certification names and marks are the property of their respective owners and are used here
-        nominatively for identification and comparison. This project is independent and is not
-        affiliated with, endorsed by, or sponsored by any certification body.
-      </p>
-      <p class="mt-2">
-        Level scores are editorial judgements about the depth a credential demands, published
-        openly so they can be argued with.
-        <a href={ADD_CERT_URL} target="_blank" rel="noopener noreferrer" class="underline">
-          Suggest a certification
-        </a>, or open any cert to report a correction or dispute its score — each is a short form,
-        no Git or JSON needed. If you would rather edit the data directly, every issuing body has
-        one JSON file in
-        <a href={`${REPO_URL}/tree/main/data/certs`} target="_blank" rel="noopener noreferrer" class="underline">
-          data/certs
-        </a>.
-      </p>
-    </div>
+  <footer class="ui-page ui-foot rm-foot">
+    <p>
+      Certification names and marks are the property of their respective owners and are used here
+      nominatively for identification and comparison. This project is independent and is not
+      affiliated with, endorsed by, or sponsored by any certification body.
+    </p>
+    <p>
+      Level scores are editorial judgements about the depth a credential demands, published
+      openly so they can be argued with.
+      <a href={ADD_CERT_URL} target="_blank" rel="noopener noreferrer">Suggest a certification</a>, or open any cert to
+      report a correction or dispute its score — each is a short form, no Git or JSON needed. If you would rather edit
+      the data directly, every issuing body has one JSON file in
+      <a href={`${REPO_URL}/tree/main/data/certs`} target="_blank" rel="noopener noreferrer">data/certs</a>.
+    </p>
   </footer>
+
+  <HowToRead />
 </Base>

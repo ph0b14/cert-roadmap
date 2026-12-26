@@ -11,12 +11,15 @@ const description = 'Compare up to four security certifications side by side: di
 
 <Base title={title} description={description} canonical={new URL('/compare/', Astro.site)}>
   <SubNav current="compare" />
-  <main class="mx-auto max-w-[1300px] px-3 py-5 sm:px-4">
-    <h1 class="mb-1 text-2xl font-bold tracking-tight">Compare certifications</h1>
-    <p class="mb-4 max-w-3xl text-sm text-[var(--color-ink-dim)]">
-      Up to four side by side, including what each exam actually tests. When prices are in USD,
-      the cheapest is in bold.
-    </p>
+  <main class="ui-page">
+    <header class="ui-pagehead">
+      <p class="ui-kicker"><a href="/">Cert Roadmap</a> <span>Compare</span></p>
+      <h1 class="ui-title">Compare certifications</h1>
+      <p class="ui-sub">
+        Up to four side by side, including what each exam actually tests. When prices are in USD, the cheapest is in
+        bold.
+      </p>
+    </header>
     <Compare client:load certs={allCerts} domains={DOMAINS} tiers={TIERS} />
   </main>
 </Base>

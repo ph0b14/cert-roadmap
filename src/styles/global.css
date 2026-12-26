@@ -308,7 +308,7 @@ body::before {
   }
 }
 
-@media (max-width: 689px) {
+@media (max-width: 759px) {
   html {
     background-attachment: scroll;
   }

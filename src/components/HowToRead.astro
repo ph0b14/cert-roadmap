@@ -1,0 +1,69 @@
+---
+/**
+ * "How to read the chart": the legend and the axis, in words. Opened from the
+ * intro card. On a phone this is also where the legend lives, since there is
+ * no room for it beside the chart.
+ */
+import { TIERS } from '../schema'
+const tiers = [...TIERS].sort((a, b) => b.max - a.max)
+---
+
+<dialog class="ui-modal" id="rm-how" aria-labelledby="rm-how-title">
+  <span class="ui-modal__grab"></span>
+  <div class="ui-modal__head">
+    <div><h2 id="rm-how-title">How to read the chart</h2></div>
+    <button class="ui-x" type="button" data-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
+  </div>
+  <div class="ui-modal__body ui-info">
+    <dl>
+      <dt>Across: what the exam covers</dt>
+      <dd>
+        One column per discipline, grouped into four bands. A certification sits in the column most of its exam
+        tests, and appears again in every other column the exam covers.
+      </dd>
+      <dt>Up and down: how deep it goes</dt>
+      <dd>
+        Higher is harder. Each certification has a level from 0 to 100, and the same distance means the same
+        difference in level anywhere on the chart.
+      </dd>
+    </dl>
+    <ul class="rm-howtiers">
+      {
+        tiers.map((t) => (
+          <li>
+            <b>{t.label}</b>
+            <span class="ui-num">{t.min} to {t.max}</span>
+            <span>{t.blurb}</span>
+          </li>
+        ))
+      }
+    </ul>
+    <dl>
+      <dt>The cells</dt>
+      <dd>
+        <ul class="rm-howkeys">
+          <li><i class="rm-key rm-key--home"></i>Filled: the certification's main column.</li>
+          <li><i class="rm-key rm-key--copy"></i>Outlined, with a dot: it also covers this column. Neighbouring columns merge into one wide cell.</li>
+          <li><i class="rm-key rm-key--soon"></i>Dashed: announced, not yet available.</li>
+          <li><i class="rm-key rm-key--held"></i>Solid colour: one you marked as held, under My certs.</li>
+        </ul>
+      </dd>
+      <dt>Getting around</dt>
+      <dd>
+        Select a certification for its price, exam format, score and sources. The chart scrolls sideways, and the
+        zoom control in the corner brings the whole picture or the fine print into view.
+      </dd>
+    </dl>
+  </div>
+</dialog>
+
+<script>
+  import { makeSheet } from '../lib/ui'
+  const how = document.getElementById('rm-how') as HTMLDialogElement | null
+  if (how) {
+    const sheet = makeSheet(how)
+    for (const b of document.querySelectorAll<HTMLElement>('[data-open="rm-how"]')) b.addEventListener('click', () => sheet.open())
+  }
+</script>

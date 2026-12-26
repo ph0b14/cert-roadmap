@@ -1,33 +1,76 @@
 ---
-/** The roadmap's own views. Sits under the blog-wide header on every page of this site. */
+/**
+ * The roadmap's own views, under the blog-wide header on every page of this
+ * site. On a desktop: one bar of links. On a phone: a tab bar along the
+ * bottom, in reach of a thumb, with one-word labels.
+ */
 interface Props {
   current?: 'roadmap' | 'table' | 'compare' | 'changes' | 'method'
 }
 const { current } = Astro.props
 const ITEMS = [
-  { id: 'roadmap', label: 'Roadmap', href: '/' },
-  { id: 'table', label: 'Table', href: '/table/' },
-  { id: 'compare', label: 'Compare', href: '/compare/' },
-  { id: 'changes', label: 'What changed', href: '/changes/' },
-  { id: 'method', label: 'How scoring works', href: '/method/' },
+  {
+    id: 'roadmap',
+    label: 'Roadmap',
+    short: 'Roadmap',
+    href: '/',
+    icon: '<rect x="3" y="3" width="5" height="7" rx="1.5"/><rect x="3" y="12" width="5" height="9" rx="1.5"/><rect x="9.5" y="3" width="5" height="10" rx="1.5"/><rect x="9.5" y="15" width="5" height="6" rx="1.5"/><rect x="16" y="3" width="5" height="5" rx="1.5"/><rect x="16" y="10" width="5" height="11" rx="1.5"/>',
+  },
+  {
+    id: 'table',
+    label: 'Table',
+    short: 'Table',
+    href: '/table/',
+    icon: '<rect x="3" y="4" width="18" height="4.500" rx="1.600"/><rect x="3" y="9.750" width="18" height="4.500" rx="1.600"/><rect x="3" y="15.500" width="18" height="4.500" rx="1.600"/>',
+  },
+  {
+    id: 'compare',
+    label: 'Compare',
+    short: 'Compare',
+    href: '/compare/',
+    icon: '<rect x="3" y="3" width="7.500" height="18" rx="2"/><rect x="13.500" y="3" width="7.500" height="18" rx="2"/>',
+  },
+  {
+    id: 'changes',
+    label: 'What changed',
+    short: 'Changes',
+    href: '/changes/',
+    icon: '<path fill-rule="evenodd" d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 5a1 1 0 10-2 0v5c0 .270.110.520.290.710l3 3a1 1 0 001.420-1.420L13 11.590V7z"/>',
+  },
+  {
+    id: 'method',
+    label: 'How scoring works',
+    short: 'Scoring',
+    href: '/method/',
+    icon: '<rect x="3.500" y="13" width="4.500" height="8" rx="1.500"/><rect x="9.750" y="8" width="4.500" height="13" rx="1.500"/><rect x="16" y="3" width="4.500" height="18" rx="1.500"/>',
+  },
 ]
 ---
 
-<nav aria-label="Roadmap views" class="mx-auto max-w-[1600px] px-3 pt-3 sm:px-4">
-  <ul class="flex flex-wrap gap-1.5 text-xs">
+<nav aria-label="Roadmap views" class="ui-views">
+  <ul class="ui-float">
     {
       ITEMS.map((i) => (
         <li>
-          <a
-            href={i.href}
-            aria-current={current === i.id ? 'page' : undefined}
-            class:list={[
-              'lg-btn inline-block px-3 py-1.5',
-              current === i.id && 'font-semibold text-[var(--color-ink)]',
-            ]}
-            style={current === i.id ? 'outline: 1.5px solid var(--color-ink-faint)' : undefined}
-          >
+          <a href={i.href} aria-current={current === i.id ? 'page' : undefined}>
+            {current === i.id && <span class="ui-views__lens" />}
             {i.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<nav aria-label="Roadmap views" class="ui-dock">
+  <ul class="ui-tabbar ui-float">
+    {
+      ITEMS.map((i) => (
+        <li>
+          <a href={i.href} aria-current={current === i.id ? 'page' : undefined}>
+            {current === i.id && <span class="ui-tabbar__lens" />}
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" set:html={i.icon} />
+            {i.short}
           </a>
         </li>
       ))

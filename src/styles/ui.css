@@ -1,0 +1,1386 @@
+/*
+ * The interface kit: the same material, type and shapes as pyaeheinnkyaw.com,
+ * shared with Cert Demand so the three sites read as one. Three rules hold
+ * everywhere:
+ *   1. Glass (blur + lit rim) only on what floats: the header, the intro, bars
+ *      of controls, sheets. What is read sits on quiet cards with no blur, and
+ *      glass is never stacked on glass.
+ *   2. Everything pressable answers on touch-down, and sheets move like
+ *      objects: they follow the finger and leave the way they came.
+ *   3. Sizes are in rem, so the page follows the reader's text size. No
+ *      interface text is smaller than 11px, and touch targets are 44px on a
+ *      phone.
+ * Site-specific pieces (the chart, the table) live in roadmap.css.
+ */
+:root {
+  --ui-acc: var(--pri-color);
+  --ui-head: var(--head-color);
+  --ui-text: var(--text-color);
+  --ui-faint: #5a616d;
+  --ui-line: var(--lg-hair);
+  --ui-bar: #2563ad;
+  --ui-track: color-mix(in srgb, var(--color-ink) 9%, transparent);
+  --ui-rim: inset 0 0 0 0.75px var(--lg-hair), inset 1px 1.5px 1px -0.5px var(--lg-hi), inset -1px -1px 1px -0.5px var(--lg-lo);
+  --ui-solid: color-mix(in srgb, var(--box-color) 88%, transparent);
+  /* The fill of the one button a sheet is there for. White text on it passes 4.5:1 in both themes. */
+  --ui-key: #2563ad;
+  --ui-w: min(1290px, 90vw);
+}
+html[data-theme='dark'] {
+  --ui-faint: #9da3ae;
+  --ui-bar: #5b92e8;
+  --ui-key: #2f6fd6;
+}
+
+body.ui {
+  font-family: var(--lg-sans);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--ui-text);
+}
+.ui :is(button, input, select) {
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+.ui :is(h1, h2, h3, h4) {
+  margin: 0;
+  font-family: var(--lg-sans);
+  letter-spacing: -0.02em;
+  color: var(--ui-head);
+}
+.ui [hidden] {
+  display: none !important;
+}
+.ui-num {
+  font-variant-numeric: tabular-nums;
+}
+.ui-strong {
+  color: var(--ui-head);
+  font-weight: 600;
+}
+.ui-quiet {
+  color: var(--ui-faint);
+  font-size: 0.8125rem;
+}
+/* For screen readers only. */
+.ui-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The page column: as wide as the blog's header, so everything lines up under it. */
+.ui-page {
+  width: var(--ui-w);
+  margin: 0 auto;
+  padding: 18px 0 96px;
+}
+
+/* The blog's header stays put on a desktop so pages travel underneath it. */
+@media (min-width: 1000px) {
+  body.ui:not(.ui--free-header) .phk-header {
+    position: sticky;
+    top: 0;
+  }
+  body.ui:not(.ui--free-header) .phk-header__row {
+    background: color-mix(in srgb, var(--bg-color) 80%, transparent);
+  }
+}
+
+/* ---------- material ---------- */
+.ui-glass {
+  background: linear-gradient(160deg, var(--lg-fill), color-mix(in srgb, var(--lg-fill) 55%, transparent));
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  backdrop-filter: blur(14px) saturate(180%);
+  box-shadow: var(--lg-rim), var(--lg-shadow);
+}
+/* Content surface: translucent, no blur. */
+.ui-card {
+  border-radius: 24px;
+  background: var(--lg-sheet);
+  box-shadow: inset 0 0 0 0.75px var(--lg-hair), inset 0 1px 0 -0.25px var(--lg-lo);
+}
+.ui-card--pad {
+  padding: 20px 22px;
+}
+/* A bar of controls floating over content. */
+.ui-float {
+  background: color-mix(in srgb, var(--bg-color) 58%, var(--lg-fill));
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  backdrop-filter: blur(16px) saturate(180%);
+  box-shadow: var(--lg-rim), var(--lg-shadow);
+}
+
+/* ---------- intro card, as on the blog's home page ---------- */
+.ui-hero {
+  border-radius: 36px;
+  padding: 44px 48px;
+}
+.ui-kicker {
+  margin: 0 0 18px;
+  font: 500 0.84375rem/1.3 var(--lg-sans);
+  color: var(--ui-text);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+.ui-kicker::before {
+  content: '';
+  width: 28px;
+  height: 2px;
+  background: var(--ui-acc);
+}
+.ui-kicker span {
+  opacity: 0.45;
+}
+.ui-kicker a {
+  color: inherit;
+  text-decoration: none;
+}
+.ui-kicker a:hover {
+  color: var(--ui-head);
+}
+.ui-title {
+  margin: 0;
+  font: 600 clamp(1.875rem, 4.4vw, 3.25rem) / 1.08 var(--lg-sans);
+  letter-spacing: -0.03em !important;
+  color: var(--ui-head);
+  text-wrap: balance;
+}
+.ui-sub {
+  margin: 16px 0 0;
+  max-width: 60ch;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.ui-stats {
+  margin: 0;
+  display: grid;
+  gap: 18px 28px;
+}
+.ui-stats dt {
+  font: 500 0.84375rem/1.3 var(--lg-sans);
+  color: var(--ui-text);
+}
+.ui-stats dd {
+  margin: 3px 0 0;
+  font: 600 1.875rem/1.1 var(--lg-sans);
+  letter-spacing: -0.02em;
+  color: var(--ui-head);
+  font-variant-numeric: tabular-nums;
+}
+.ui-stats dd small {
+  display: block;
+  margin-top: 4px;
+  font: 400 0.78125rem/1.3 var(--lg-sans);
+  letter-spacing: 0;
+  color: var(--ui-faint);
+}
+
+/* The heading of an inner page: same voice as the intro card, without the glass. */
+.ui-pagehead {
+  padding: 26px 4px 22px;
+}
+.ui-pagehead .ui-title {
+  font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+}
+.ui-pagehead .ui-sub {
+  margin-top: 12px;
+  font-size: 1rem;
+  max-width: 68ch;
+}
+
+/* ---------- things you press: feedback on touch-down ---------- */
+.ui-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  border: 0;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font: 500 0.90625rem/1.2 var(--lg-sans);
+  color: var(--ui-head);
+  background: var(--lg-fill);
+  box-shadow: var(--ui-rim);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.35s var(--lg-ease), background 0.2s;
+}
+.ui-pill:hover {
+  background: color-mix(in srgb, var(--ui-acc) 24%, var(--lg-fill));
+}
+.ui-pill--sm {
+  min-height: 34px;
+  padding: 6px 14px;
+  font-size: 0.84375rem;
+}
+.ui-pill--on,
+.ui-pill[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--ui-acc) 34%, var(--lg-fill));
+}
+.ui-pill:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.ui-pill svg {
+  flex: none;
+  width: 15px;
+  height: 15px;
+}
+.ui-pill small {
+  position: relative;
+  top: 0.06em;
+  font-size: 0.75rem;
+  opacity: 0.62;
+  font-variant-numeric: tabular-nums;
+}
+:is(.ui-pill, .ui-tagbtn, .ui-popbtn, .ui-item, .ui-x, .ui-tabbar a, .ui-seg button, .ui-views a, .ui-iconbtn):active {
+  transform: scale(0.97);
+  transition: transform 0.1s ease-out;
+}
+/* Flat chips for use inside content cards (no glass on a card). */
+.ui-tagbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  border: 0;
+  border-radius: 999px;
+  padding: 7px 13px;
+  font: 500 0.84375rem/1.2 var(--lg-sans);
+  color: var(--ui-head);
+  background: color-mix(in srgb, var(--color-ink) 9%, transparent);
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background 0.15s, transform 0.3s var(--lg-ease);
+}
+.ui-tagbtn:hover {
+  background: color-mix(in srgb, var(--ui-acc) 26%, transparent);
+}
+.ui-tagbtn small {
+  /* Smaller type centred beside larger type rides a little high: bring it back to the same baseline. */
+  position: relative;
+  top: 0.06em;
+  font-size: 0.75rem;
+  opacity: 0.62;
+  font-variant-numeric: tabular-nums;
+}
+.ui-tagbtn--on,
+.ui-tagbtn[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--ui-acc) 30%, transparent);
+}
+.ui-tagbtn svg {
+  flex: none;
+  width: 13px;
+  height: 13px;
+}
+.ui-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.ui-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 3px 10px;
+  font: 500 0.71875rem/1.3 var(--lg-sans);
+  letter-spacing: 0.01em;
+  color: var(--ui-text);
+  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.ui-tag--acc {
+  color: var(--ui-head);
+  background: color-mix(in srgb, var(--ui-acc) 22%, transparent);
+}
+.ui-tag--warn {
+  color: var(--ui-head);
+  background: color-mix(in srgb, #e8b04f 26%, transparent);
+}
+.ui-link {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--ui-acc);
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+.ui-link:hover {
+  text-decoration: underline;
+}
+/* A round button that carries only a symbol. */
+.ui-iconbtn {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--ui-head);
+  background: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.ui-iconbtn:hover {
+  background: color-mix(in srgb, var(--color-ink) 10%, transparent);
+}
+.ui-iconbtn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.ui-iconbtn svg {
+  width: 16px;
+  height: 16px;
+}
+/* A button that names the current choice and opens the list of choices. */
+.ui-popbtn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  max-width: 100%;
+  min-height: 36px;
+  padding: 6px 10px 6px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-ink) 9%, transparent);
+  color: var(--ui-head);
+  font: 500 0.84375rem/1.2 var(--lg-sans);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.3s var(--lg-ease);
+}
+.ui-popbtn:hover,
+.ui-popbtn[aria-expanded='true'] {
+  background: color-mix(in srgb, var(--ui-acc) 26%, transparent);
+}
+.ui-popbtn--on {
+  background: color-mix(in srgb, var(--ui-acc) 30%, transparent);
+}
+.ui-popbtn > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ui-popbtn small {
+  position: relative;
+  top: 0.04em;
+  font-size: 0.75rem;
+  opacity: 0.7;
+  font-variant-numeric: tabular-nums;
+}
+.ui-popbtn svg {
+  flex: none;
+  width: 15px;
+  height: 15px;
+  opacity: 0.8;
+}
+/* The mark at the end that says it opens something. */
+.ui-popbtn svg:last-child {
+  width: 12px;
+  height: 12px;
+  opacity: 0.65;
+}
+
+/* ---------- segmented control with the sliding lens (the About page's jump bar) ---------- */
+.ui-seg {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  max-width: 100%;
+  padding: 5px;
+  border-radius: 999px;
+}
+.ui-seg button {
+  position: relative;
+  z-index: 1;
+  min-height: 36px;
+  border: 0;
+  background: none;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font: 500 0.84375rem/1 var(--lg-sans);
+  color: var(--ui-head);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ui-seg button small {
+  margin-left: 5px;
+  font-size: 0.71875rem;
+  opacity: 0.62;
+  font-variant-numeric: tabular-nums;
+}
+.ui-lens {
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  top: 5px;
+  bottom: 5px;
+  width: 0;
+  border-radius: 999px;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--ui-acc) 30%, transparent);
+  box-shadow: inset 0 0 0 0.75px var(--lg-hair), inset 1px 1.5px 1px -0.5px var(--lg-hi), inset -1px -1px 1px -0.5px var(--lg-lo);
+  transition: transform 0.5s var(--lg-ease), width 0.4s var(--lg-ease);
+}
+/* A segmented control that sits on glass or inside a card: flat, no blur of its own. */
+.ui-seg--flat {
+  padding: 3px;
+  background: color-mix(in srgb, var(--color-ink) 9%, transparent);
+  box-shadow: none;
+}
+.ui-seg--flat button {
+  min-height: 32px;
+  padding: 6px 14px;
+}
+.ui-seg--flat .ui-lens {
+  top: 3px;
+  bottom: 3px;
+  background: color-mix(in srgb, var(--ui-acc) 34%, transparent);
+  box-shadow: inset 0 0 0 0.75px var(--lg-hair);
+}
+
+/*
+ * The site's own views, as one bar of links. Each is a page, so the lens is
+ * part of the current link; where the browser can carry an element across a
+ * page change, the lens slides from the old view to the new one.
+ */
+.ui-views {
+  width: var(--ui-w);
+  margin: 14px auto 0;
+}
+.ui-views ul {
+  display: inline-flex;
+  max-width: 100%;
+  margin: 0;
+  padding: 5px;
+  list-style: none;
+  border-radius: 999px;
+}
+.ui-views a {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font: 500 0.84375rem/1 var(--lg-sans);
+  color: var(--ui-head);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.ui-views a:hover {
+  background: color-mix(in srgb, var(--color-ink) 7%, transparent);
+}
+.ui-views a[aria-current='page']:hover {
+  background: none;
+}
+.ui-views__lens {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ui-acc) 30%, transparent);
+  box-shadow: inset 0 0 0 0.75px var(--lg-hair), inset 1px 1.5px 1px -0.5px var(--lg-hi), inset -1px -1px 1px -0.5px var(--lg-lo);
+  view-transition-name: ui-views-lens;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-group(ui-views-lens),
+  ::view-transition-group(ui-tab-lens) {
+    animation-duration: 0.42s;
+    animation-timing-function: cubic-bezier(0.3, 1.2, 0.5, 1);
+  }
+}
+
+/* ---------- bars: one hue, thin, rounded at the data end ---------- */
+.ui-track {
+  display: block;
+  position: relative;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--ui-track);
+  overflow: hidden;
+}
+.ui-track > i {
+  display: block;
+  height: 100%;
+  min-width: 2px;
+  border-radius: 0 3px 3px 0;
+  background: var(--ui-bar);
+}
+/* Difficulty: five pips, filled up to the tier. Always beside its word. */
+.ui-pips {
+  display: inline-flex;
+  gap: 2px;
+  vertical-align: middle;
+}
+.ui-pips i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--color-ink) 20%, transparent);
+}
+.ui-pips i.on {
+  background: var(--ui-acc);
+}
+
+/* ---------- fields ---------- */
+.ui-input {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 18px 10px 42px;
+  font: 400 1rem/1.2 var(--lg-sans);
+  color: var(--ui-head);
+  background: color-mix(in srgb, var(--color-ink) 7%, transparent)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a909b' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E")
+    no-repeat 16px 50% / 17px;
+  box-shadow: inset 0 0 0 0.75px var(--lg-hair);
+  outline: none;
+}
+.ui-input::placeholder {
+  color: var(--ui-faint);
+}
+.ui-input:focus {
+  box-shadow: inset 0 0 0 2px var(--ui-acc);
+}
+.ui-input--sm {
+  min-height: 36px;
+  padding-block: 6px;
+  font-size: 0.9375rem;
+}
+/* A plain field: a number, a short value, a native menu. */
+.ui-field {
+  min-height: 36px;
+  border: 0;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font: 500 0.84375rem/1.2 var(--lg-sans);
+  color: var(--ui-head);
+  background: color-mix(in srgb, var(--color-ink) 9%, transparent);
+  outline: none;
+}
+.ui-field::placeholder {
+  color: var(--ui-faint);
+  font-weight: 400;
+}
+.ui-field:focus {
+  box-shadow: inset 0 0 0 2px var(--ui-acc);
+}
+select.ui-field {
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 32px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%238a909b' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 4.5L6 2l2.5 2.5M3.5 7.500L6 10l2.500-2.500'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+  cursor: pointer;
+}
+/* On or off, as a switch. */
+.ui-switch {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: none;
+  position: relative;
+  width: 46px;
+  height: 28px;
+  margin: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-ink) 22%, transparent);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.ui-switch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 0.28s var(--lg-ease);
+}
+.ui-switch:checked {
+  background: var(--ui-bar);
+}
+.ui-switch:checked::after {
+  transform: translateX(18px);
+}
+/* A setting in a list: its name on the left, its control on the right. */
+.ui-setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 52px;
+  padding: 8px 12px;
+  border-radius: 16px;
+  color: var(--ui-head);
+  font-weight: 500;
+  cursor: pointer;
+}
+.ui-setting small {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--ui-faint);
+}
+
+/* ---------- sheet on a phone, floating panel on a desktop ---------- */
+dialog.ui-modal {
+  position: fixed;
+  inset: auto 0 -40px 0;
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  max-height: calc(88dvh + 40px);
+  padding: 0 0 40px;
+  border: 0;
+  border-radius: 30px 30px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--ui-text);
+  background: var(--ui-solid);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(28px) saturate(180%);
+  box-shadow: var(--lg-rim), var(--lg-shadow);
+  transform: translate3d(0, 100%, 0);
+  overflow: hidden;
+  will-change: transform;
+}
+dialog.ui-modal[open] {
+  display: flex;
+  flex-direction: column;
+}
+dialog.ui-modal::backdrop {
+  background: rgba(0, 0, 0, 0.44);
+  opacity: var(--p, 0);
+}
+.ui-modal__head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 20px 12px;
+  touch-action: none;
+  cursor: grab;
+}
+.ui-modal__head > div {
+  flex: 1;
+  min-width: 0;
+}
+.ui-modal__head h2 {
+  flex: 1;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.ui-modal__head p {
+  margin: 2px 0 0;
+}
+.ui-modal__grab {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  width: 38px;
+  height: 5px;
+  margin-left: -19px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--color-ink) 26%, transparent);
+  pointer-events: none;
+}
+.ui-x {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--head-color);
+  background: color-mix(in srgb, var(--color-ink) 10%, transparent);
+  cursor: pointer;
+}
+.ui-x::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+}
+.ui-x svg {
+  width: 14px;
+  height: 14px;
+}
+.ui-modal__tools {
+  flex: none;
+  padding: 0 20px 10px;
+}
+.ui-modal__body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px 20px calc(26px + env(safe-area-inset-bottom));
+  /* Fade where the list meets the edges instead of drawing a divider. */
+  -webkit-mask-image: linear-gradient(transparent, #000 12px, #000 calc(100% - 26px), transparent);
+  mask-image: linear-gradient(transparent, #000 12px, #000 calc(100% - 26px), transparent);
+}
+.ui-modal__foot {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px calc(16px + env(safe-area-inset-bottom));
+}
+.ui-modal__foot > :last-child {
+  margin-left: auto;
+}
+/* A row in a list of choices: a tick when chosen, the name, a count. */
+.ui-item {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--ui-head);
+  font: 500 1rem/1.3 var(--lg-sans);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.ui-item > svg {
+  width: 14px;
+  height: 14px;
+  color: var(--ui-acc);
+  visibility: hidden;
+}
+.ui-item > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ui-item:is([aria-selected='true'], [aria-checked='true']) {
+  font-weight: 600;
+}
+.ui-item:is([aria-selected='true'], [aria-checked='true']) > svg {
+  visibility: visible;
+}
+.ui-item:hover,
+.ui-item:focus-visible {
+  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
+}
+.ui-item:active {
+  background: color-mix(in srgb, var(--ui-acc) 20%, transparent);
+}
+.ui-item small {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--ui-faint);
+  font-variant-numeric: tabular-nums;
+}
+.ui-item.is-empty {
+  opacity: 0.5;
+}
+/* The label over a group of rows in a list. */
+.ui-listhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 14px 12px 4px;
+  font: 600 0.75rem/1.2 var(--lg-sans);
+  letter-spacing: 0.02em;
+  color: var(--ui-faint);
+}
+.ui-listhead:first-child {
+  margin-top: 4px;
+}
+.ui-listhead .ui-link {
+  padding: 7px 0;
+  font-weight: 500;
+}
+.ui-info dl {
+  margin: 0;
+}
+.ui-info dt {
+  margin-top: 14px;
+  font-weight: 600;
+  color: var(--ui-head);
+}
+.ui-info dt:first-child {
+  margin-top: 0;
+}
+.ui-info dd {
+  margin: 3px 0 0;
+}
+
+/* A sheet with a text field: full height on a phone, so the field clears the keyboard. */
+@media (max-width: 759px) {
+  dialog.ui-modal.ui-modal--tall {
+    height: calc(88dvh + 40px);
+  }
+}
+@media (min-width: 760px) {
+  dialog.ui-modal {
+    inset: 0;
+    margin: auto;
+    width: min(560px, 92vw);
+    height: fit-content;
+    max-height: 78vh;
+    padding: 0;
+    border-radius: 30px;
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+    transition: transform 0.28s var(--lg-ease), opacity 0.18s ease;
+    will-change: auto;
+  }
+  dialog.ui-modal.is-open {
+    opacity: 1;
+    transform: none;
+  }
+  dialog.ui-modal::backdrop {
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  dialog.ui-modal.is-open::backdrop {
+    opacity: 1;
+  }
+  .ui-modal__grab {
+    display: none;
+  }
+  .ui-modal__head {
+    padding-top: 18px;
+    touch-action: auto;
+    cursor: default;
+  }
+  .ui-modal__foot {
+    padding-bottom: 16px;
+  }
+  /* A popover that grows out of the control that opened it: no scrim. */
+  dialog.ui-modal.is-anchored {
+    inset: auto;
+    margin: 0;
+    transform: scale(0.94);
+  }
+  dialog.ui-modal.is-anchored.is-open {
+    transform: none;
+  }
+  dialog.ui-modal.is-anchored::backdrop {
+    background: transparent;
+  }
+  /* A panel docked to the right edge: comes in from the right, leaves to the right. */
+  dialog.ui-modal.ui-modal--side {
+    inset: 86px 16px 16px auto;
+    margin: 0;
+    z-index: 45;
+    width: min(480px, 42vw);
+    height: auto;
+    max-height: none;
+    border-radius: 32px;
+    transform: translateX(28px);
+  }
+  dialog.ui-modal.ui-modal--side.is-open {
+    transform: none;
+  }
+  /* On a desktop a list of choices is a menu hanging from its button: no title bar, tighter rows. */
+  .ui-modal--menu .ui-modal__head {
+    display: none;
+  }
+  .ui-modal--menu .ui-modal__tools {
+    padding: 12px 12px 6px;
+  }
+  .ui-modal--menu .ui-modal__body {
+    padding: 10px 8px 12px;
+    -webkit-mask-image: linear-gradient(transparent, #000 6px, #000 calc(100% - 16px), transparent);
+    mask-image: linear-gradient(transparent, #000 6px, #000 calc(100% - 16px), transparent);
+  }
+  .ui-modal--menu .ui-modal__foot {
+    padding: 8px 12px 12px;
+  }
+  .ui-modal--menu .ui-item {
+    min-height: 36px;
+    padding: 6px 10px;
+    font-size: 0.9375rem;
+  }
+  .ui-modal--menu .ui-setting {
+    min-height: 44px;
+    padding: 6px 10px;
+  }
+}
+
+/* ---------- a phone's tab bar ---------- */
+.ui-dock {
+  position: fixed;
+  z-index: 50;
+  left: 12px;
+  right: 12px;
+  bottom: calc(10px + env(safe-area-inset-bottom));
+  display: flex;
+  gap: 8px;
+  pointer-events: none;
+}
+.ui-dock > * {
+  pointer-events: auto;
+}
+.ui-tabbar {
+  flex: 1;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  border-radius: 999px;
+}
+.ui-tabbar a {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 2px;
+  min-height: 50px;
+  padding: 5px 2px;
+  border-radius: 999px;
+  color: var(--ui-text);
+  font: 600 0.6875rem/1.1 var(--lg-sans);
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+.ui-tabbar svg {
+  width: 22px;
+  height: 22px;
+}
+.ui-tabbar a[aria-current='page'] {
+  color: var(--ui-head);
+}
+.ui-tabbar__lens {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ui-acc) 30%, transparent);
+  box-shadow: inset 0 0 0 0.75px var(--lg-hair), inset 1px 1.5px 1px -0.5px var(--lg-hi);
+  view-transition-name: ui-tab-lens;
+}
+.ui-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 5px;
+  border-radius: 999px;
+  font: 600 0.6875rem/1 var(--lg-sans);
+  color: #fff;
+  background: var(--ui-key);
+  font-variant-numeric: tabular-nums;
+}
+.ui-badge:empty {
+  display: none;
+}
+@media (min-width: 760px) {
+  .ui-dock {
+    display: none;
+  }
+}
+@media (max-width: 759px) {
+  .ui-views {
+    display: none;
+  }
+}
+
+/* ---------- confirmation, with a way back ---------- */
+.ui-toast {
+  position: fixed;
+  z-index: 90;
+  left: 50%;
+  bottom: calc(84px + env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: calc(100vw - 24px);
+  padding: 11px 12px 11px 18px;
+  border-radius: 999px;
+  font: 500 0.875rem/1.2 var(--lg-sans);
+  color: var(--ui-head);
+  background: var(--ui-solid);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: var(--ui-rim), var(--lg-shadow);
+  opacity: 0;
+  transform: translate(-50%, 14px) scale(0.96);
+  pointer-events: none;
+  transition: transform 0.35s var(--lg-ease), opacity 0.2s;
+  white-space: nowrap;
+}
+.ui-toast.is-on {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+}
+/* Raised into the browser's top layer, so it shows over an open sheet. Undo the defaults that brings. */
+.ui-toast:popover-open {
+  top: auto;
+  right: auto;
+  margin: 0;
+  border: 0;
+  overflow: visible;
+}
+.ui-toast button {
+  min-height: 30px;
+  border: 0;
+  border-radius: 999px;
+  padding: 5px 13px;
+  font: 600 0.84375rem/1 var(--lg-sans);
+  color: var(--ui-head);
+  background: color-mix(in srgb, var(--ui-acc) 30%, transparent);
+  cursor: pointer;
+}
+@media (min-width: 760px) {
+  .ui-toast {
+    bottom: 28px;
+  }
+}
+
+/* ---------- sections ---------- */
+.ui-sechead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ui-sechead :is(h2, h3) {
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+/* A section inside a panel: heading, one quiet line, then its content. */
+.ui-block {
+  margin-top: 22px;
+}
+.ui-block > :is(h2, h3) {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+/*
+ * A section that folds. Closed, it is one row with its heading in the middle;
+ * open, the heading sits over its content.
+ */
+.ui-fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 56px;
+  padding: 12px 22px;
+  border-radius: 24px;
+  list-style: none;
+  cursor: pointer;
+}
+.ui-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.ui-fold > summary :is(h2, h3) {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.ui-fold > summary .ui-quiet {
+  flex: 1;
+  text-align: right;
+}
+.ui-fold > summary > svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  color: var(--ui-faint);
+  transition: transform 0.25s, color 0.15s;
+}
+.ui-fold > summary:hover > svg {
+  color: var(--ui-head);
+}
+.ui-fold[open] > summary {
+  min-height: 0;
+  padding: 18px 22px 8px;
+}
+.ui-fold[open] > summary > svg {
+  transform: rotate(180deg);
+}
+.ui-fold__body {
+  padding: 0 22px 18px;
+}
+/* A tinted aside: a note on the thing above it. */
+.ui-note {
+  margin: 0;
+  border-radius: 18px;
+  padding: 14px 18px;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  background: color-mix(in srgb, var(--ui-acc) 10%, transparent);
+  box-shadow: inset 0 0 0 0.75px var(--lg-hair);
+}
+.ui-note strong {
+  color: var(--ui-head);
+  font-weight: 600;
+}
+/* Name and value, one pair to a row. */
+.ui-facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(96px, 34%) minmax(0, 1fr);
+}
+.ui-facts > div {
+  display: contents;
+}
+.ui-facts dt,
+.ui-facts dd {
+  margin: 0;
+  padding: 11px 0;
+  border-top: 1px solid var(--ui-line);
+}
+.ui-facts > div:first-child :is(dt, dd) {
+  border-top: 0;
+}
+.ui-facts dt {
+  padding-right: 14px;
+  color: var(--ui-faint);
+}
+.ui-facts dd {
+  color: var(--ui-head);
+}
+/* Running text: a page of explanation. */
+.ui-prose {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.ui-prose :is(h2, h3) {
+  margin: 34px 0 10px;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.ui-prose p {
+  margin: 0 0 12px;
+}
+.ui-prose :is(strong, b) {
+  color: var(--ui-head);
+  font-weight: 600;
+}
+.ui-prose a {
+  color: var(--ui-acc);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ui-prose ul {
+  margin: 0;
+  padding-left: 1.2em;
+  list-style: disc;
+}
+.ui-prose li + li {
+  margin-top: 6px;
+}
+.ui-foot {
+  margin: 34px 4px 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--ui-faint);
+}
+.ui-foot p {
+  margin: 0 0 8px;
+}
+.ui-foot a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ui-foot a:hover {
+  color: var(--ui-head);
+}
+
+.ui :is(a, button, input, select, summary):focus-visible {
+  outline: 2px solid var(--pri-color);
+  outline-offset: 2px;
+}
+.ui :is(.ui-input, .ui-field):focus-visible {
+  outline: none;
+}
+
+/* Inside a card or a sheet, buttons are flat: the lit glass rim is for what floats. */
+:is(.ui-card, .ui-modal) .ui-pill {
+  background: color-mix(in srgb, var(--color-ink) 10%, transparent);
+  box-shadow: none;
+}
+:is(.ui-card, .ui-modal) .ui-pill:hover {
+  background: color-mix(in srgb, var(--ui-acc) 26%, transparent);
+}
+:is(.ui-card, .ui-modal) :is(.ui-pill--on, .ui-pill[aria-pressed='true']) {
+  background: color-mix(in srgb, var(--ui-acc) 32%, transparent);
+}
+/* The one button a sheet is there for. */
+.ui-pill.ui-pill--key {
+  color: #fff;
+  background: var(--ui-key);
+  box-shadow: none;
+}
+.ui-pill.ui-pill--key:hover {
+  background: color-mix(in srgb, var(--ui-key) 88%, #fff);
+}
+
+@media (max-width: 999px) {
+  .ui-hero {
+    padding: 30px 24px;
+    border-radius: 30px;
+  }
+}
+@media (max-width: 759px) {
+  body.ui {
+    font-size: 1rem;
+  }
+  .ui-page {
+    width: calc(100% - 24px);
+    padding: 12px 0 112px;
+  }
+  .ui-hero {
+    padding: 22px 20px;
+  }
+  .ui-pagehead {
+    padding: 18px 4px 16px;
+  }
+  .ui-pill--sm {
+    min-height: 40px;
+  }
+  .ui-sechead {
+    flex-wrap: wrap;
+    row-gap: 2px;
+  }
+  .ui-tagbtn {
+    min-height: 40px;
+    font-size: 0.875rem;
+  }
+  .ui-popbtn {
+    min-height: 40px;
+    font-size: 0.875rem;
+  }
+  .ui-seg--flat button {
+    min-height: 38px;
+  }
+  .ui-iconbtn {
+    width: 44px;
+    height: 44px;
+  }
+  .ui-iconbtn svg {
+    width: 18px;
+    height: 18px;
+  }
+  .ui-field {
+    min-height: 44px;
+    font-size: 1rem;
+  }
+  .ui-card--pad {
+    padding: 16px;
+  }
+  .ui-fold > summary {
+    padding-inline: 16px;
+  }
+  .ui-fold[open] > summary {
+    padding: 16px 16px 8px;
+  }
+  .ui-fold__body {
+    padding: 0 16px 16px;
+  }
+  /* Text links get a taller tap area without moving anything. */
+  .ui-link {
+    position: relative;
+  }
+  .ui-link::after {
+    content: '';
+    position: absolute;
+    inset: -13px -6px;
+  }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .ui-glass,
+  .ui-float,
+  .ui-toast,
+  dialog.ui-modal {
+    background: var(--box-color);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .ui-card {
+    background: var(--box-color);
+  }
+}
+@media (prefers-contrast: more) {
+  .ui-card,
+  .ui-glass,
+  .ui-float,
+  dialog.ui-modal {
+    box-shadow: inset 0 0 0 1.5px var(--color-ink-dim);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.ui-pill, .ui-tagbtn, .ui-popbtn, .ui-item, .ui-x, .ui-tabbar a, .ui-seg button, .ui-views a, .ui-iconbtn):active {
+    transform: none;
+  }
+  .ui-lens,
+  .ui-toast,
+  dialog.ui-modal {
+    transition: opacity 0.2s ease !important;
+  }
+}
+
+/*
+ * Text in the true middle of its control.
+ * A line box tighter than the font's own height is split unevenly by the
+ * browser, which lifts a label by up to a pixel: visible in a small pill. So
+ * every one-line control lets the font set its own line box and is centred as
+ * a whole. Never align a control's contents on the baseline.
+ */
+:is(.ui-pill, .ui-tagbtn, .ui-popbtn, .ui-item, .ui-seg button, .ui-views a, .ui-tabbar a, .ui-toast, .ui-toast button, .ui-badge, .ui-tag, .ui-field) {
+  line-height: normal;
+}
+
+/* Small links and symbols get a larger pressable area without changing how they look. */
+.ui-kicker a,
+.phk-icon {
+  position: relative;
+}
+.ui-kicker a::after {
+  content: '';
+  position: absolute;
+  inset: -13px -8px;
+}
+.phk-icon::after {
+  content: '';
+  position: absolute;
+  inset: -13px;
+}

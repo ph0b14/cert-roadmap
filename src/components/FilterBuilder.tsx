@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import {
   OPS_FOR,
   OP_LABEL,
@@ -8,123 +8,138 @@ import {
   type FilterState,
   type Op,
 } from '../lib/filterModel'
+import Sheet from './ui/Sheet'
+import { Chev, Cross, Plus, Tick, UpDown } from './ui/icons'
 
-const SELECT =
-  'rounded border border-[var(--color-edge)] bg-[var(--color-surface-2)] px-1.5 py-1 text-xs text-[var(--color-ink)] outline-none focus:border-[var(--color-ink-dim)]'
+const match = (options: string[], q: string) => {
+  const needle = q.trim().toLowerCase()
+  return needle ? options.filter((o) => o.toLowerCase().includes(needle)) : options
+}
+const toggled = (selected: string[], o: string) =>
+  selected.includes(o) ? selected.filter((s) => s !== o) : [...selected, o]
 
-/**
- * Multi-select with a search box, the way Timeline Explorer's column filter
- * behaves. Long value lists (26 issuing bodies) are unusable without the search.
- */
-function ValuePicker({
+/** Checkable rows: a tick when chosen, the name, how many certs it matches. */
+function OptionRows({
+  label,
   options,
+  counts,
   selected,
   onChange,
 }: {
+  label: string
   options: string[]
+  counts?: Map<string, number>
   selected: string[]
   onChange: (v: string[]) => void
 }) {
-  const [open, setOpen] = useState(false)
-  const [q, setQ] = useState('')
-  const ref = useRef<HTMLDivElement>(null)
-
-  useEffect(() => {
-    if (!open) return
-    const onDown = (e: MouseEvent) => {
-      if (!ref.current?.contains(e.target as Node)) setOpen(false)
-    }
-    document.addEventListener('mousedown', onDown)
-    return () => document.removeEventListener('mousedown', onDown)
-  }, [open])
-
-  const shown = useMemo(
-    () => options.filter((o) => o.toLowerCase().includes(q.trim().toLowerCase())),
-    [options, q],
-  )
-
-  const label = selected.length
-    ? selected.length <= 2
-      ? selected.join(', ')
-      : `${selected.length} selected`
-    : 'Select values…'
-
   return (
-    <div className="relative" ref={ref}>
-      <button
-        type="button"
-        onClick={() => setOpen(!open)}
-        className={`${SELECT} min-w-[150px] max-w-[240px] truncate text-left`}
-      >
-        {label} <span className="text-[9px]">▼</span>
-      </button>
-
-      {open ? (
-        <div className="lg-pop absolute left-0 top-full z-[60] mt-1 max-h-64 w-60 overflow-y-auto rounded-md border border-[var(--color-edge)] bg-[var(--color-surface)] p-1 shadow-lg">
-          <input
-            autoFocus
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-            placeholder="Search values…"
-            className="mb-1 w-full rounded border border-[var(--color-edge)] bg-[var(--color-surface-2)] px-2 py-1 text-xs outline-none"
-          />
-          <div className="flex gap-1 px-1 pb-1 text-[10px] text-[var(--color-ink-faint)]">
-            <button className="hover:underline" onClick={() => onChange([...options])}>
-              Select all
-            </button>
-            <span>·</span>
-            <button className="hover:underline" onClick={() => onChange([])}>
-              Clear
-            </button>
-          </div>
-          {shown.map((o) => (
-            <label
-              key={o}
-              className="flex cursor-pointer items-center gap-2 rounded px-2 py-1 text-xs hover:bg-[var(--color-surface-2)]"
-            >
-              <input
-                type="checkbox"
-                checked={selected.includes(o)}
-                onChange={() =>
-                  onChange(
-                    selected.includes(o) ? selected.filter((s) => s !== o) : [...selected, o],
-                  )
-                }
-                className="accent-[var(--pri-color)]"
-              />
-              <span className="truncate">{o}</span>
-            </label>
-          ))}
-          {!shown.length ? (
-            <p className="px-2 py-1 text-xs text-[var(--color-ink-faint)]">No matches.</p>
-          ) : null}
-        </div>
-      ) : null}
+    <div role="listbox" aria-multiselectable="true" aria-label={label}>
+      {options.map((o) => (
+        <button
+          key={o}
+          type="button"
+          role="option"
+          aria-selected={selected.includes(o)}
+          className={`ui-item${counts && !counts.get(o) && !selected.includes(o) ? ' is-empty' : ''}`}
+          onClick={() => onChange(toggled(selected, o))}
+        >
+          <Tick />
+          <span>{o}</span>
+          {counts ? <small>{counts.get(o) ?? 0}</small> : null}
+        </button>
+      ))}
+      {!options.length ? <p className="ui-quiet rm-nomatch">No matches.</p> : null}
     </div>
   )
 }
 
 /**
- * One-click dropdown for a common field. It is not a parallel filtering system:
- * it reads and writes the same `anyOf` condition the builder would create, so
- * picking two vendors here shows up as a condition in the editor and in the
- * expression bar, and edits made there flow back to the dropdown.
+ * A button that names a field and opens its values: a menu hanging from the
+ * button on a desktop, a sheet on a phone. Long lists (34 issuing bodies) get
+ * a search box, because they are unusable without one.
  */
-export function QuickFilter({
-  field,
-  state,
+function Picker({
+  label,
+  summary,
+  options,
   counts,
+  selected,
   onChange,
+  wide,
 }: {
-  field: FieldDef
-  state: FilterState
-  /** How many currently-visible certs each option matches. */
+  label: string
+  /** What the button says. Defaults to the label and how many are chosen. */
+  summary?: string
+  options: string[]
   counts?: Map<string, number>
-  onChange: (s: FilterState) => void
+  selected: string[]
+  onChange: (v: string[]) => void
+  wide?: boolean
 }) {
+  const [open, setOpen] = useState(false)
+  const [q, setQ] = useState('')
+  const btn = useRef<HTMLButtonElement>(null)
+  const on = selected.length > 0
+
+  return (
+    <>
+      <button
+        ref={btn}
+        type="button"
+        className={`ui-popbtn${on ? ' ui-popbtn--on' : ''}${wide ? ' rm-wide' : ''}`}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        onClick={() => setOpen(true)}
+      >
+        <span>{summary ?? label}</span>
+        {on && !summary ? <small>{selected.length}</small> : null}
+        <UpDown />
+      </button>
+      <Sheet
+        open={open}
+        onClose={() => {
+          setOpen(false)
+          setQ('')
+        }}
+        title={label}
+        kind="menu"
+        anchor={btn}
+        width={320}
+        tall={options.length > 8}
+        tools={
+          options.length > 8 ? (
+            <input
+              className="ui-input ui-input--sm"
+              type="search"
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              placeholder={`Search ${label.toLowerCase()}`}
+              aria-label={`Search ${label.toLowerCase()}`}
+              autoComplete="off"
+            />
+          ) : undefined
+        }
+        foot={
+          <>
+            <button type="button" className="ui-link" onClick={() => onChange([])} disabled={!on} hidden={!on}>
+              Clear
+            </button>
+            <button type="button" className="ui-pill ui-pill--sm" data-close>
+              Done
+            </button>
+          </>
+        }
+      >
+        <OptionRows label={label} options={match(options, q)} counts={counts} selected={selected} onChange={onChange} />
+      </Sheet>
+    </>
+  )
+}
+
+/** Read and write the one `anyOf` condition a quick filter stands for. */
+function useQuick(field: FieldDef, state: FilterState, onChange: (s: FilterState) => void) {
   const existing = state.conditions.find((c) => c.field === field.key && c.op === 'anyOf')
   const selected = existing?.values ?? []
-
   const apply = (values: string[]) => {
     if (!values.length) {
       onChange({ ...state, conditions: state.conditions.filter((c) => c !== existing) })
@@ -140,123 +155,75 @@ export function QuickFilter({
     const c = newCondition(field)
     onChange({ ...state, conditions: [...state.conditions, { ...c, op: 'anyOf', values }] })
   }
-
-  return (
-    <QuickPicker
-      label={field.label}
-      options={field.options ?? []}
-      counts={counts}
-      selected={selected}
-      onChange={apply}
-    />
-  )
+  return { selected, apply }
 }
 
-function QuickPicker({
-  label,
-  options,
+/**
+ * One-click filter for a common field. It is not a parallel filtering system:
+ * it reads and writes the same `anyOf` condition the builder would create, so
+ * picking two vendors here shows up as a condition in the editor and in the
+ * expression bar, and edits made there flow back to it.
+ */
+export function QuickFilter({
+  field,
+  state,
   counts,
-  selected,
   onChange,
 }: {
-  label: string
-  options: string[]
+  field: FieldDef
+  state: FilterState
+  /** How many currently-visible certs each option matches. */
   counts?: Map<string, number>
-  selected: string[]
-  onChange: (v: string[]) => void
+  onChange: (s: FilterState) => void
 }) {
-  const [open, setOpen] = useState(false)
+  const { selected, apply } = useQuick(field, state, onChange)
+  return <Picker label={field.label} options={field.options ?? []} counts={counts} selected={selected} onChange={apply} />
+}
+
+/**
+ * The same quick filter as a folding group, for the one Filters sheet a phone
+ * gets in place of a row of buttons.
+ */
+export function QuickGroup({
+  field,
+  state,
+  counts,
+  onChange,
+}: {
+  field: FieldDef
+  state: FilterState
+  counts?: Map<string, number>
+  onChange: (s: FilterState) => void
+}) {
+  const { selected, apply } = useQuick(field, state, onChange)
   const [q, setQ] = useState('')
-  const ref = useRef<HTMLDivElement>(null)
-
-  useEffect(() => {
-    if (!open) return
-    const onDown = (e: MouseEvent) => {
-      if (!ref.current?.contains(e.target as Node)) setOpen(false)
-    }
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false)
-    document.addEventListener('mousedown', onDown)
-    document.addEventListener('keydown', onKey)
-    return () => {
-      document.removeEventListener('mousedown', onDown)
-      document.removeEventListener('keydown', onKey)
-    }
-  }, [open])
-
-  const shown = useMemo(
-    () => options.filter((o) => o.toLowerCase().includes(q.trim().toLowerCase())),
-    [options, q],
-  )
-  const on = selected.length > 0
+  const options = field.options ?? []
+  const summary = selected.length ? (selected.length <= 2 ? selected.join(', ') : `${selected.length} chosen`) : 'Any'
 
   return (
-    <div className="relative" ref={ref}>
-      <button
-        type="button"
-        onClick={() => setOpen(!open)}
-        aria-expanded={open}
-        className="flex items-center gap-1 whitespace-nowrap rounded-md border px-2.5 py-1.5 text-xs font-medium transition-colors"
-        style={{
-          borderColor: on ? 'var(--pri-color)' : 'var(--color-edge)',
-          background: on ? 'color-mix(in oklab, var(--pri-color) 15%, transparent)' : 'transparent',
-          color: on ? 'var(--pri-color)' : 'var(--color-ink-dim)',
-        }}
-      >
-        {label}
-        {on ? ` · ${selected.length}` : ''}
-        <span aria-hidden="true" className="text-[9px]">
-          ▼
+    <details className="rm-fgroup">
+      <summary>
+        <span className="rm-fgroup__name">{field.label}</span>
+        <span className="rm-fgroup__val" data-on={selected.length > 0}>
+          {summary}
         </span>
-      </button>
-
-      {open ? (
-        <div className="lg-pop absolute left-0 top-full z-[60] mt-1 max-h-72 w-60 overflow-y-auto rounded-md border border-[var(--color-edge)] bg-[var(--color-surface)] p-1 shadow-lg">
-          {options.length > 8 ? (
-            <input
-              autoFocus
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              placeholder={`Search ${label.toLowerCase()}…`}
-              className="mb-1 w-full rounded border border-[var(--color-edge)] bg-[var(--color-surface-2)] px-2 py-1 text-xs outline-none"
-            />
-          ) : null}
-          {on ? (
-            <button
-              onClick={() => onChange([])}
-              className="mb-1 w-full rounded px-2 py-1 text-left text-[10px] text-[var(--color-ink-faint)] hover:text-[var(--color-ink)]"
-            >
-              Clear {label.toLowerCase()}
-            </button>
-          ) : null}
-          {shown.map((o) => (
-            <label
-              key={o}
-              className="flex cursor-pointer items-center gap-2 rounded px-2 py-1 text-xs hover:bg-[var(--color-surface-2)]"
-            >
-              <input
-                type="checkbox"
-                checked={selected.includes(o)}
-                onChange={() =>
-                  onChange(
-                    selected.includes(o) ? selected.filter((s) => s !== o) : [...selected, o],
-                  )
-                }
-                className="accent-[var(--pri-color)]"
-              />
-              <span className="flex-1 truncate">{o}</span>
-              {counts ? (
-                <span className="tabular-nums text-[var(--color-ink-faint)]">
-                  {counts.get(o) ?? 0}
-                </span>
-              ) : null}
-            </label>
-          ))}
-          {!shown.length ? (
-            <p className="px-2 py-1 text-xs text-[var(--color-ink-faint)]">No matches.</p>
-          ) : null}
-        </div>
-      ) : null}
-    </div>
+        <Chev />
+      </summary>
+      <div className="rm-fgroup__body">
+        {options.length > 8 ? (
+          <input
+            className="ui-input ui-input--sm"
+            type="search"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder={`Search ${field.label.toLowerCase()}`}
+            aria-label={`Search ${field.label.toLowerCase()}`}
+            autoComplete="off"
+          />
+        ) : null}
+        <OptionRows label={field.label} options={match(options, q)} counts={counts} selected={selected} onChange={apply} />
+      </div>
+    </details>
   )
 }
 
@@ -277,7 +244,7 @@ function ConditionRow({
   const isMulti = condition.op === 'anyOf' || condition.op === 'noneOf'
 
   return (
-    <div className="flex flex-wrap items-center gap-1.5">
+    <div className="rm-cond">
       <select
         value={condition.field}
         onChange={(e) => {
@@ -286,7 +253,7 @@ function ConditionRow({
           // rather than leaving "is greater than" on a text field.
           onChange({ ...condition, field: next.key, op: OPS_FOR[next.type][0], value: '', values: [] })
         }}
-        className={`${SELECT} min-w-[130px]`}
+        className="ui-field"
         aria-label="Field"
       >
         {fields.map((f) => (
@@ -299,7 +266,7 @@ function ConditionRow({
       <select
         value={condition.op}
         onChange={(e) => onChange({ ...condition, op: e.target.value as Op })}
-        className={`${SELECT} min-w-[125px]`}
+        className="ui-field"
         aria-label="Operator"
       >
         {ops.map((o) => (
@@ -310,19 +277,28 @@ function ConditionRow({
       </select>
 
       {needsValue && isMulti && field.options ? (
-        <ValuePicker
+        <Picker
+          label={field.label}
+          summary={
+            condition.values.length
+              ? condition.values.length <= 2
+                ? condition.values.join(', ')
+                : `${condition.values.length} chosen`
+              : 'Choose values'
+          }
           options={field.options}
           selected={condition.values}
           onChange={(values) => onChange({ ...condition, values })}
+          wide
         />
       ) : needsValue && field.type === 'enum' && field.options ? (
         <select
           value={condition.value}
           onChange={(e) => onChange({ ...condition, value: e.target.value })}
-          className={`${SELECT} min-w-[150px]`}
+          className="ui-field"
           aria-label="Value"
         >
-          <option value="">Select…</option>
+          <option value="">Choose</option>
           {field.options.map((o) => (
             <option key={o} value={o}>
               {o}
@@ -337,31 +313,26 @@ function ConditionRow({
             onChange={(e) => onChange({ ...condition, value: e.target.value })}
             placeholder="Value"
             aria-label="Value"
-            className={`${SELECT} w-28`}
+            className="ui-field rm-cond__val"
           />
           {condition.op === 'between' ? (
             <>
-              <span className="text-xs text-[var(--color-ink-faint)]">and</span>
+              <span className="ui-quiet">and</span>
               <input
                 type="number"
                 value={condition.value2}
                 onChange={(e) => onChange({ ...condition, value2: e.target.value })}
                 placeholder="Value"
                 aria-label="Upper bound"
-                className={`${SELECT} w-28`}
+                className="ui-field rm-cond__val"
               />
             </>
           ) : null}
         </>
       ) : null}
 
-      <button
-        onClick={onRemove}
-        aria-label="Remove condition"
-        title="Remove condition"
-        className="grid h-6 w-6 place-items-center rounded border border-[var(--color-edge)] text-xs text-[var(--color-ink-faint)] hover:border-[var(--pri-color)] hover:text-[var(--pri-color)]"
-      >
-        ✕
+      <button type="button" onClick={onRemove} aria-label="Remove condition" title="Remove condition" className="ui-iconbtn">
+        <Cross />
       </button>
     </div>
   )
@@ -379,46 +350,41 @@ export default function FilterBuilder({
   const set = (patch: Partial<FilterState>) => onChange({ ...state, ...patch })
 
   return (
-    <div className="lg-panel border p-3">
-      <div className="mb-2 flex flex-wrap items-center gap-2 text-xs text-[var(--color-ink-dim)]">
+    <div className="rm-builder">
+      <label className="rm-builder__match">
         <span>Match</span>
         <select
           value={state.match}
           onChange={(e) => set({ match: e.target.value as 'all' | 'any' })}
-          className={SELECT}
+          className="ui-field"
           aria-label="Match all or any condition"
         >
           <option value="all">all conditions (And)</option>
           <option value="any">any condition (Or)</option>
         </select>
-      </div>
+      </label>
 
-      <div className="flex flex-col gap-1.5">
-        {state.conditions.map((c) => (
-          <ConditionRow
-            key={c.id}
-            condition={c}
-            fields={fields}
-            onChange={(next) =>
-              set({ conditions: state.conditions.map((x) => (x.id === c.id ? next : x)) })
-            }
-            onRemove={() => set({ conditions: state.conditions.filter((x) => x.id !== c.id) })}
-          />
-        ))}
-      </div>
+      {state.conditions.map((c) => (
+        <ConditionRow
+          key={c.id}
+          condition={c}
+          fields={fields}
+          onChange={(next) => set({ conditions: state.conditions.map((x) => (x.id === c.id ? next : x)) })}
+          onRemove={() => set({ conditions: state.conditions.filter((x) => x.id !== c.id) })}
+        />
+      ))}
 
-      <div className="mt-2 flex items-center gap-2">
+      <div className="ui-flow">
         <button
+          type="button"
           onClick={() => set({ conditions: [...state.conditions, newCondition(fields[0])] })}
-          className="rounded border border-[var(--color-edge)] px-2 py-1 text-xs font-medium text-[var(--color-ink-dim)] hover:border-[var(--pri-color)] hover:text-[var(--pri-color)]"
+          className="ui-tagbtn"
         >
-          + Add condition
+          <Plus />
+          Add condition
         </button>
         {state.conditions.length ? (
-          <button
-            onClick={() => set({ conditions: [] })}
-            className="text-xs text-[var(--color-ink-faint)] hover:text-[var(--color-ink)]"
-          >
+          <button type="button" onClick={() => set({ conditions: [] })} className="ui-link">
             Remove all
           </button>
         ) : null}

@@ -1,15 +1,23 @@
 ---
 import '../styles/global.css'
 import '../styles/glass.css'
+import '../styles/ui.css'
+import '../styles/roadmap.css'
 
 interface Props {
   title: string
   description: string
   canonical?: string | URL
   jsonLd?: unknown
+  /**
+   * Let the blog-wide header scroll away on a desktop instead of staying put.
+   * For the chart, where the toolbar is what stays and every row of screen
+   * given to the page's own furniture is a row the chart does not get.
+   */
+  freeHeader?: boolean
 }
 
-const { title, description, canonical, jsonLd } = Astro.props
+const { title, description, canonical, jsonLd, freeHeader } = Astro.props
 
 /**
  * Site-level navigation: the same items, in the same order, as the blog's main
@@ -72,7 +80,7 @@ const NAV = [
     </script>
   </head>
 
-  <body>
+  <body class:list={['ui', freeHeader && 'ui--free-header']}>
     <header class="phk-header">
       <div class="phk-header__row">
         <a href={`${BLOG}/`} class="phk-brand">PHK Knowledge Sharing</a>

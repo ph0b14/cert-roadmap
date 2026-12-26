@@ -19,18 +19,22 @@ const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c
 
 <Base title={title} description={description} canonical={new URL('/method/', Astro.site)}>
   <SubNav current="method" />
-  <main class="mx-auto max-w-3xl px-5 py-8 text-sm leading-relaxed">
-    <h1 class="mb-2 text-2xl font-bold tracking-tight">How scoring works</h1>
-    <p class="text-[var(--color-ink-dim)]">
+  <main class="ui-page ui-page--read">
+    <header class="ui-pagehead">
+      <p class="ui-kicker"><a href="/">Cert Roadmap</a> <span>How scoring works</span></p>
+      <h1 class="ui-title">How scoring works</h1>
+    </header>
+    <div class="ui-prose">
+    <p>
       Every certification gets a <strong>level</strong> from 0 to 100 for the depth it actually demands. Scores are
       worked out <strong>blind</strong>: from verified facts about the exam, without looking at any earlier score or
       anyone else's ranking. Every cert page shows the breakdown, so you can argue with any part of it.
     </p>
 
-    <h2 class="mt-8 mb-2 text-lg font-semibold">The formula</h2>
-    <div class="lg-sheet">
-      <p class="font-mono text-sm">level = assessment + course + gating + proctoring − discounts</p>
-      <ul class="mt-3 list-disc space-y-1.5 pl-5">
+    <h2>The formula</h2>
+    <div class="ui-card ui-card--pad">
+      <p class="rm-formula">level = assessment + course + gating + proctoring − discounts</p>
+      <ul>
         <li><strong>Assessment</strong>: how hard the exam itself is, on one scale for every issuing body. Format, length, pass mark, and what you have to produce.</li>
         <li><strong>Course</strong>: the paired course counts, even when optional, by how deep it is and what kind of course it is. An intensive instructor-led course with heavy labs (SANS) is worth up to +13, a self-paced course with real labs up to +8, light video up to +4.</li>
         <li><strong>Gating</strong>: what you must already hold or prove before you can sit the exam, such as a prerequisite cert or documented experience.</li>
@@ -39,8 +43,8 @@ const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c
       </ul>
     </div>
 
-    <h2 class="mt-8 mb-2 text-lg font-semibold">Then an expert panel</h2>
-    <p class="text-[var(--color-ink-dim)]">
+    <h2>Then an expert panel</h2>
+    <p>
       A formula applied to 300 very different exams always produces some orderings no practitioner would accept. So
       three independent reviewers, with offensive, DFIR/SOC and engineering/cloud backgrounds, each judge every cert
       against its neighbours. The published score is the <strong>median</strong> of the three. Each cert page shows the
@@ -49,40 +53,36 @@ const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c
       know how hard they are.
     </p>
 
-    <h2 class="mt-8 mb-2 text-lg font-semibold">Tiers</h2>
-    <div class="lg-sheet">
-      <table class="w-full border-collapse">
-        <tbody>
-          {TIERS.map((t) => (
-            <tr class="border-b border-[var(--color-edge)]">
-              <th scope="row" class="w-32 py-2 pr-3 text-left font-semibold">{t.label}</th>
-              <td class="w-20 py-2 tabular-nums text-[var(--color-ink-faint)]">{t.min}–{t.max}</td>
-              <td class="py-2 text-[var(--color-ink-dim)]">{t.blurb}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-
-    <h2 class="mt-8 mb-2 text-lg font-semibold">Reference points</h2>
-    <p class="mb-3 text-[var(--color-ink-dim)]">
-      Where the rubric puts some widely known certs. Useful for comparison; nothing is fitted to them. To dispute a
-      score, say which part of its breakdown is wrong and why.
-    </p>
-    <div class="lg-sheet">
-      <ul class="flex flex-wrap gap-2">
-        {anchors.map((c) => (
+    <h2>Tiers</h2>
+    <div class="ui-card ui-card--pad">
+      <ul class="rm-howtiers rm-howtiers--page">
+        {[...TIERS].sort((a, b) => b.max - a.max).map((t) => (
           <li>
-            <a href={`/cert/${c.id}/`} class="lg-btn inline-block py-1.5 text-xs">
-              {c.name} <span class="ml-1 tabular-nums text-[var(--color-ink-faint)]">{c.level}</span>
-            </a>
+            <b>{t.label}</b>
+            <span class="ui-num">{t.min}–{t.max}</span>
+            <span>{t.blurb}</span>
           </li>
         ))}
       </ul>
     </div>
 
-    <h2 class="mt-8 mb-2 text-lg font-semibold">Rules that keep it honest</h2>
-    <ul class="list-disc space-y-1.5 pl-5">
+    <h2>Reference points</h2>
+    <p>
+      Where the rubric puts some widely known certs. Useful for comparison; nothing is fitted to them. To dispute a
+      score, say which part of its breakdown is wrong and why.
+    </p>
+    <ul class="ui-flow rm-chips">
+      {anchors.map((c) => (
+        <li>
+          <a href={`/cert/${c.id}/`} class="ui-tagbtn" title={c.fullName}>
+            {c.name} <small class="ui-num">{c.level}</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <h2>Rules that keep it honest</h2>
+    <ul>
       <li><strong>Difficulty, not price or prestige.</strong> A $5,000 credential with a 90-minute multiple-choice exam is not expert level.</li>
       <li><strong>Hands-on work and proctoring are both rewarded.</strong> A proctored exam with live tasks earns credit for each.</li>
       <li><strong>Vendor labels are evidence, not the answer.</strong> "Professional" and "Expert" mean different things at every vendor.</li>
@@ -90,8 +90,8 @@ const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c
       <li><strong>Portfolios sit above what they're built from.</strong> GSE is above every GIAC cert it requires.</li>
     </ul>
 
-    <h2 class="mt-8 mb-2 text-lg font-semibold">Which columns a cert appears in</h2>
-    <p class="text-[var(--color-ink-dim)]">
+    <h2>Which columns a cert appears in</h2>
+    <p>
       A cert appears in <strong>every column its exam covers</strong>, decided by what the exam tests,
       not by its name. Each cert page lists <em>what the exam actually tests</em>, taken from the
       body's published objectives. The column most of the exam tests gets a filled cell. Every other
@@ -99,22 +99,25 @@ const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c
       is mostly attacker technique with some incident handling, so it appears under Penetration Testing
       and under Incident Response. Hover over any cell to light up all its copies.
     </p>
-    <div class="mt-4 grid gap-3 sm:grid-cols-2">
+    <div class="rm-bandgrid">
       {BANDS.map((b) => (
-        <div class="lg-sheet">
-          <h3 class="mb-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">{b.label}</h3>
-          <ul class="space-y-1.5">
+        <div class="ui-card ui-card--pad">
+          <h3 style={`--c: var(--color-band-${b.id})`}><i></i>{b.label}</h3>
+          <ul>
             {b.domains.map((d) => (
-              <li><strong>{d.label}</strong><span class="block text-xs text-[var(--color-ink-dim)]">{d.blurb}</span></li>
+              <li><strong>{d.label}</strong><span>{d.blurb}</span></li>
             ))}
           </ul>
         </div>
       ))}
     </div>
 
-    <p class="mt-8 text-xs text-[var(--color-ink-faint)]">
-      The full rulebook, with worked examples and history, is in
-      <a class="underline" href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a>.
-    </p>
+    </div>
+    <footer class="ui-foot">
+      <p>
+        The full rulebook, with worked examples and history, is in
+        <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a>.
+      </p>
+    </footer>
   </main>
 </Base>
