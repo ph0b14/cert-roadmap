@@ -847,6 +847,37 @@ dialog.ui-modal::backdrop {
     height: calc(88dvh + 40px);
   }
 }
+/*
+ * On a phone a short list can hang from its control instead of rising as a sheet: no scrim, no title bar.
+ * It grows out of the control, from the point the script sets as its origin, and shrinks back into it.
+ */
+@media (max-width: 759px) {
+  dialog.ui-modal.is-anchored {
+    inset: auto;
+    margin: 0;
+    height: fit-content;
+    padding: 0;
+    border-radius: 24px;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: transform 0.3s var(--lg-ease), opacity 0.16s ease;
+    will-change: auto;
+  }
+  dialog.ui-modal.is-anchored.is-open {
+    opacity: 1;
+    transform: none;
+  }
+  dialog.ui-modal.is-anchored::backdrop {
+    background: transparent;
+  }
+  .is-anchored .ui-modal__grab,
+  .is-anchored.ui-modal--menu .ui-modal__head {
+    display: none;
+  }
+  .is-anchored.ui-modal--menu .ui-modal__body {
+    padding: 8px;
+  }
+}
 @media (min-width: 760px) {
   dialog.ui-modal {
     inset: 0;

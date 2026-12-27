@@ -65,6 +65,19 @@ const NAV = [
       white flash. `is:inline` keeps Astro from bundling and deferring it.
     */}
     <script is:inline>
+      // The blog's analytics tags every link that leaves it with a _gl parameter. Nothing here reads it, so take it out of the address.
+      ;(() => {
+        try {
+          const u = new URL(location.href)
+          if (!u.searchParams.has('_gl')) return
+          u.searchParams.delete('_gl')
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash)
+        } catch {
+          /* the address just keeps the parameter */
+        }
+      })()
+    </script>
+    <script is:inline>
       ;(() => {
         const KEY = 'phk-theme'
         let stored = null

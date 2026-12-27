@@ -70,9 +70,16 @@ export interface SheetApi {
  *
  * `modal` decides whether the rest of the page is blocked while it is open. A
  * docked panel on a desktop is not: the page behind it stays usable.
+ * `sheet` decides, on a phone, whether a panel opened from a control is a
+ * sheet. A short menu is not: it hangs from its control as it does on a desktop.
  */
-export function makeSheet(d: HTMLDialogElement, opts: { modal?: () => boolean; onClose?: () => void } = {}): SheetApi {
+export function makeSheet(
+  d: HTMLDialogElement,
+  opts: { modal?: () => boolean; onClose?: () => void; sheet?: () => boolean } = {},
+): SheetApi {
   let y = 0
+  // On a phone a panel is a bottom sheet, unless the page says this one is short enough to hang from its control.
+  let sheet = false
   let anim: { stop: () => void } | null = null
   let closing = 0
   let drag: { id: number; startY: number; base: number; hist: [number, number][] } | null = null
@@ -120,14 +127,22 @@ export function makeSheet(d: HTMLDialogElement, opts: { modal?: () => boolean; o
     anim?.stop()
     window.clearTimeout(closing)
     closing = 0
+    sheet = phone() && (!trigger || (opts.sheet ? opts.sheet() : true))
+    const hangs = !sheet && !!trigger && !d.classList.contains('ui-modal--side')
     if (!d.open) {
       d.classList.remove('is-anchored')
       for (const k of ['left', 'top', 'width', 'maxHeight', 'transformOrigin'] as const) d.style[k] = ''
+      // A panel that hangs from its control is placed before it is shown, so it grows out of
+      // the control and never travels in from where a sheet or a centred panel would start.
+      if (hangs) {
+        clear()
+        anchor(trigger!)
+      }
       if (opts.modal ? opts.modal() : true) d.showModal()
       else d.show()
       document.addEventListener('keydown', onKey)
     }
-    if (phone()) {
+    if (sheet) {
       d.classList.add('is-open')
       if (reduced()) return set(0)
       const from = y > 0 ? y : H()
@@ -135,14 +150,14 @@ export function makeSheet(d: HTMLDialogElement, opts: { modal?: () => boolean; o
       anim = spring({ from, to: 0, response: 0.38, onUpdate: set })
     } else {
       clear()
-      if (trigger && !d.classList.contains('ui-modal--side')) anchor(trigger)
+      if (hangs) anchor(trigger!)
       requestAnimationFrame(() => d.classList.add('is-open'))
     }
   }
   function close(velocity = 0) {
     if (!d.open || closing) return
     anim?.stop()
-    if (phone() && !reduced()) {
+    if (sheet && !reduced()) {
       closing = -1
       anim = spring({ from: y, to: H() + 24, velocity, response: 0.3, onUpdate: set, onRest: finish })
     } else {
@@ -163,7 +178,7 @@ export function makeSheet(d: HTMLDialogElement, opts: { modal?: () => boolean; o
   const zone = d.querySelector<HTMLElement>('.ui-modal__head')
   if (zone) {
     zone.addEventListener('pointerdown', (e) => {
-      if (!phone() || (e.target as HTMLElement).closest?.('button, input, a')) return
+      if (!sheet || (e.target as HTMLElement).closest?.('button, input, a')) return
       anim?.stop()
       closing = 0
       try {
