@@ -154,8 +154,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 18,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -184,7 +184,8 @@
     "sources": [
       "https://ine.com/security/certifications/ewptx-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 55. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 18 hours in a browser lab answering about 45 questions (now version 3). Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -346,8 +347,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 10,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -376,7 +377,8 @@
     "sources": [
       "https://ine.com/security/certifications/ecthp-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 45. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 10 hours for about 60 questions, two thirds of them multiple choice, the rest from a lab. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -407,7 +409,7 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
+    "examHours": 24,
     "passingScore": 70,
     "prerequisites": [],
     "renewal": {
@@ -437,7 +439,8 @@
     "sources": [
       "https://ine.com/security/certifications/ecdfp-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 46. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24 hours in a lab answering about 50 questions. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -472,8 +475,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 24,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -502,7 +505,8 @@
     "sources": [
       "https://ine.com/security/certifications/ecppt-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 52. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24 hours in a browser lab on a black-box network with Active Directory, answering about 45 questions. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -547,8 +551,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 12,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -577,7 +581,8 @@
     "sources": [
       "https://ine.com/security/certifications/emapt-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 48. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 12 hours answering about 45 questions, part theory and part Frida work on two Android apps. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -623,8 +628,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 10,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -653,7 +658,8 @@
     "sources": [
       "https://ine.com/security/certifications/ewpt-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 47. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 10 hours in a web lab answering about 60 questions. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -692,8 +698,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 10,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -722,7 +728,8 @@
     "sources": [
       "https://ine.com/security/certifications/ecir-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 46. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 10 hours in a lab answering about 60 scenario questions. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -869,8 +876,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 3.5,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -899,7 +906,8 @@
     "sources": [
       "https://ine.com/security/certifications/eiama-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 38. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 3.5 hours for about 50 questions with a lab component on identity administration. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -938,8 +946,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 5,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -968,7 +976,8 @@
     "sources": [
       "https://ine.com/security/certifications/eais-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 30. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. Five hours for about 45 questions with a lab component on AI security fundamentals. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -998,8 +1007,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 8,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -1028,7 +1037,8 @@
     "sources": [
       "https://ine.com/security/certifications/eeda-certification",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. Eight hours for about 50 questions, mostly multiple choice with a short lab. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -1060,7 +1070,7 @@
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
-    "passingScore": null,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -1090,7 +1100,8 @@
       "https://ine.com/security/certifications/ejpt-certification",
       "https://www.manilatimes.net/2026/03/31/tmt-newswire/globenewswire/ine-security-launches-updated-ejpt-certification-with-expanded-web-app-testing-recon-training-and-offensive-ai/2311640",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 36. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: a window of days rather than hours. 48 hours in a browser lab of five to seven machines answering about 45 questions; typical working time is four to nine hours. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
@@ -1127,8 +1138,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 3,
+    "passingScore": 70,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -1158,7 +1169,8 @@
       "https://ine.com/security/certifications/esoc-certification",
       "https://ine.com/newsroom/ine-launches-esoc-certification-to-prepare-job-ready-tier-1-soc-analysts",
       "https://ine.com/certification-renewal",
-      "https://checkout.ine.com/"
+      "https://checkout.ine.com/",
+      "https://content-api.rmotr.com/api/v1/certifications?page_size=100"
     ],
     "levelNote": "Knowledge examined 34. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. Three hours for about 50 questions with a lab component, for tier-1 SOC analysts. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [

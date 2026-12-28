@@ -7,6 +7,7 @@
     "examCode": null,
     "examHours": 3,
     "passingScore": null,
+    "passingNote": "700 out of 1000 points",
     "prerequisites": [
       "CISSP in good standing plus two years in an ISSAP domain, or seven years cumulative experience in two or more ISSAP domains"
     ],
@@ -76,6 +77,7 @@
     "examCode": null,
     "examHours": 3,
     "passingScore": null,
+    "passingNote": "700 out of 1000 points",
     "prerequisites": [
       "CISSP in good standing plus two years in an ISSEP domain, or seven years cumulative experience in two or more ISSEP domains"
     ],
@@ -222,6 +224,7 @@
     "examCode": null,
     "examHours": 3,
     "passingScore": null,
+    "passingNote": "700 out of 1000 points",
     "prerequisites": [
       "Five years IT experience including three in cybersecurity and one in a CCSP domain; a degree or CCSK can substitute one year"
     ],
@@ -339,6 +342,7 @@
     "examCode": null,
     "examHours": 3,
     "passingScore": null,
+    "passingNote": "700 out of 1000 points",
     "prerequisites": [
       "Four years of software development lifecycle experience"
     ],
@@ -434,6 +438,7 @@
     "examCode": null,
     "examHours": 2,
     "passingScore": null,
+    "passingNote": "700 out of 1000 points",
     "prerequisites": [
       "One year of paid work experience in an SSCP domain"
     ],
@@ -553,6 +558,7 @@
     "examCode": null,
     "examHours": 2,
     "passingScore": null,
+    "passingNote": "700 out of 1000 points",
     "prerequisites": [],
     "renewal": {
       "required": true,

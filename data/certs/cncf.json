@@ -85,7 +85,7 @@
     "courseCode": null,
     "examCode": null,
     "examHours": 1.5,
-    "passingScore": null,
+    "passingScore": 75,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -142,7 +142,8 @@
       }
     ],
     "sources": [
-      "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/"
+      "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
+      "https://docs.linuxfoundation.org/tc-docs/certification/faq-mc"
     ]
   }
 ]

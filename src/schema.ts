@@ -99,6 +99,12 @@ export const certSchema = z
     examHours: z.number().positive().nullable().default(null),
     /** Published minimum passing score, as a percentage. Null where unpublished. */
     passingScore: z.number().min(0).max(100).nullable().default(null),
+    /**
+     * How the pass mark works where it is not one published percentage: a scaled
+     * score, or a cut that differs from one exam form to the next. Shown in place
+     * of `passingScore`, which stays null in those cases.
+     */
+    passingNote: z.string().min(1).nullable().default(null),
     prerequisites: z.array(z.string()).default([]),
     renewal: z
       .object({

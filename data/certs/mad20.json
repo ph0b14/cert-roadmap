@@ -35,8 +35,8 @@
     ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 3.3333333333333335,
+    "passingScore": 80,
     "prerequisites": [
       "Six MAD20 badges, each with its own assessment (incl. ATT&CK Fundamentals)"
     ],
@@ -106,8 +106,8 @@
     ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 5,
+    "passingScore": 80,
     "prerequisites": [
       "Six MAD20 badges, each with its own assessment (incl. ATT&CK Fundamentals)"
     ],
@@ -168,8 +168,8 @@
     ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 2,
+    "passingScore": 80,
     "prerequisites": [
       "Five MAD20 badges, each with its own assessment (incl. ATT&CK Fundamentals)"
     ],
@@ -243,8 +243,8 @@
     ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 0.8333333333333334,
+    "passingScore": 80,
     "prerequisites": [
       "Four MAD20 badges, each with its own assessment, spanning emulation, hunting and CTI"
     ],
@@ -310,8 +310,8 @@
     ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 1.1666666666666667,
+    "passingScore": 80,
     "prerequisites": [
       "Five MAD20 badges, each with its own assessment (incl. ATT&CK Fundamentals)"
     ],
@@ -368,8 +368,8 @@
     ],
     "courseCode": null,
     "examCode": null,
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 1,
+    "passingScore": 75,
     "prerequisites": [],
     "renewal": {
       "required": true,

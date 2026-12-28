@@ -104,7 +104,7 @@ export default function Compare({
     },
     { label: 'Format', get: (c) => (c.examFormat ? FORMAT_LABEL[c.examFormat] : '—') },
     { label: 'Exam length', get: (c) => formatHours(c.examHours) },
-    { label: 'Passing score', get: (c) => (c.passingScore !== null ? `${c.passingScore}%` : '—') },
+    { label: 'Passing score', get: (c) => (c.passingScore !== null ? `${c.passingScore}%` : (c.passingNote ?? '—')) },
     { label: 'Course', get: (c) => c.courseCode ?? '—' },
     { label: 'Exam code', get: (c) => c.examCode ?? '—' },
     {

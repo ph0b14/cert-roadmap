@@ -51,6 +51,7 @@
     "examFormat": "multiple-choice",
     "examHours": 2,
     "passingScore": null,
+    "passingNote": "700 on a scale of 1 to 1,000; a scaled score, not 70% of the points",
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -78,7 +79,8 @@
     "sources": [
       "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
       "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-cloud-and-ai-security-engineer-associate-certification/4494117",
-      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500"
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500",
+      "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports"
     ]
   },
   {
@@ -153,6 +155,7 @@
     "examFormat": "multiple-choice",
     "examHours": null,
     "passingScore": null,
+    "passingNote": "700 on a scale of 1 to 1,000; a scaled score, not 70% of the points",
     "prerequisites": [
       "One of SC-200, SC-300 or SC-500 (Cloud and AI Security Engineer) in good standing"
     ],
@@ -183,7 +186,8 @@
       "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
       "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
       "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-100/",
-      "https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience"
+      "https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience",
+      "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports"
     ]
   },
   {
@@ -228,6 +232,7 @@
     "examFormat": "multiple-choice",
     "examHours": 1.6666666666666667,
     "passingScore": null,
+    "passingNote": "700 on a scale of 1 to 1,000; a scaled score, not 70% of the points",
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -254,7 +259,8 @@
     },
     "sources": [
       "https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/",
-      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500"
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500",
+      "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports"
     ]
   },
   {
@@ -303,6 +309,7 @@
     "examFormat": "multiple-choice",
     "examHours": 1.6666666666666667,
     "passingScore": null,
+    "passingNote": "700 on a scale of 1 to 1,000; a scaled score, not 70% of the points",
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -329,7 +336,8 @@
     },
     "sources": [
       "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
-      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200"
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200",
+      "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports"
     ]
   },
   {
@@ -360,6 +368,7 @@
     "examFormat": "multiple-choice",
     "examHours": 1.6666666666666667,
     "passingScore": null,
+    "passingNote": "700 on a scale of 1 to 1,000; a scaled score, not 70% of the points",
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -386,7 +395,8 @@
     },
     "sources": [
       "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/",
-      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300"
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300",
+      "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports"
     ]
   },
   {
@@ -430,6 +440,7 @@
     "examFormat": "multiple-choice",
     "examHours": 1.6666666666666667,
     "passingScore": null,
+    "passingNote": "700 on a scale of 1 to 1,000; a scaled score, not 70% of the points",
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -456,7 +467,8 @@
     },
     "sources": [
       "https://learn.microsoft.com/en-us/credentials/certifications/",
-      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401"
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401",
+      "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports"
     ]
   },
   {
@@ -503,6 +515,7 @@
     "examFormat": "multiple-choice",
     "examHours": 0.75,
     "passingScore": null,
+    "passingNote": "700 on a scale of 1 to 1,000; a scaled score, not 70% of the points",
     "prerequisites": [],
     "renewal": {
       "required": false,
@@ -529,7 +542,8 @@
     },
     "sources": [
       "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
-      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900"
+      "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports"
     ]
   }
 ]

@@ -110,7 +110,8 @@
     "examCode": null,
     "examFormat": "practical",
     "examHours": 24,
-    "passingScore": 70,
+    "passingScore": null,
+    "passingNote": "Varies by exam form, from 60% to 85%; 90% or more also earns LPT (Master)",
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -122,7 +123,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-16",
+    "lastVerified": "2026-12-28",
     "sources": [
       "https://cert.eccouncil.org/certified-penetration-testing-professional-cpent.html",
       "https://cert.eccouncil.org/images/doc/CPENTv2-Exam-Blueprint.pdf",
@@ -199,6 +200,7 @@
     "examFormat": "hybrid",
     "examHours": 10,
     "passingScore": null,
+    "passingNote": "Each of its two exams has its own cut score, from 60% to 85% by exam form",
     "prerequisites": [
       "ceh",
       "ceh-practical"
@@ -296,6 +298,7 @@
     "examFormat": "practical",
     "examHours": 6,
     "passingScore": null,
+    "passingNote": "Varies by exam form, from 60% to 85%",
     "prerequisites": [
       "Two years information security experience, or official EC-Council CEH training"
     ],
@@ -396,7 +399,7 @@
     "courseCode": null,
     "examCode": "412-79",
     "examFormat": "multiple-choice",
-    "examHours": null,
+    "examHours": 4,
     "passingScore": null,
     "prerequisites": [],
     "renewal": {
@@ -412,7 +415,8 @@
     "lastVerified": "2026-12-16",
     "sources": [
       "https://cert.eccouncil.org/retired-certification.html",
-      "https://ecsa-grandfathering.eccouncil.org/"
+      "https://ecsa-grandfathering.eccouncil.org/",
+      "https://cert.eccouncil.org/images/doc/ECSA%20Handbook%20v1.pdf"
     ],
     "levelNote": "Knowledge examined 36. Reference access +2: closed book: EC-Council's candidate handbook counts notes and books as unauthorised materials; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Retired.",
     "topics": [
@@ -541,6 +545,7 @@
     "examFormat": "hybrid",
     "examHours": 6,
     "passingScore": null,
+    "passingNote": "Varies by exam form, from 60% to 85%",
     "prerequisites": [
       "Two years information security experience, or official EC-Council COASP training"
     ],

@@ -4673,8 +4673,8 @@
     "courseCode": "SEC460",
     "examCode": null,
     "examFormat": "hybrid",
-    "examHours": null,
-    "passingScore": null,
+    "examHours": 2,
+    "passingScore": 71,
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -4689,7 +4689,8 @@
     "lastVerified": "2026-12-16",
     "sources": [
       "https://www.giac.org/certifications/enterprise-vulnerability-assessor-geva",
-      "https://www.giac.org/pricing"
+      "https://www.giac.org/pricing",
+      "https://web.archive.org/web/20231130182302/https://www.giac.org/certifications/enterprise-vulnerability-assessor-geva"
     ]
   },
   {

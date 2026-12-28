@@ -79,7 +79,7 @@ const rows: [string, string][] = [
   ['Exam code', cert.examCode ?? '—'],
   ['Exam format', cert.examFormat ? FORMAT_LABEL[cert.examFormat] : '—'],
   ['Exam length', formatHours(cert.examHours)],
-  ['Passing score', cert.passingScore !== null ? `${cert.passingScore}%` : '—'],
+  ['Passing score', cert.passingScore !== null ? `${cert.passingScore}%` : (cert.passingNote ?? '—')],
   ['Prerequisites', prerequisites.length ? prerequisites.join(', ') : 'None'],
   ['Renewal', formatRenewal(cert)],
   ['ANSI/ISO 17024', cert.accreditation.ansiIso17024 ? 'Accredited' : 'Not accredited'],

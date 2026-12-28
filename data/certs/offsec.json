@@ -550,8 +550,9 @@
     "courseCode": "PEN-200",
     "examCode": null,
     "examFormat": "practical",
-    "examHours": 24,
+    "examHours": 23.75,
     "passingScore": null,
+    "passingNote": "400 on a scale of 100 to 500 since 1 December 2026; the raw points needed vary by exam set and are not published",
     "prerequisites": [],
     "renewal": {
       "required": true,
@@ -563,7 +564,7 @@
       "dod8140": []
     },
     "status": "active",
-    "lastVerified": "2026-12-16",
+    "lastVerified": "2026-12-28",
     "sources": [
       "https://www.offsec.com/courses/pen-200/",
       "https://help.offsec.com/hc/en-us/articles/360040165632-OSCP-Exam-Guide",

@@ -30,7 +30,7 @@
     "courseCode": null,
     "examCode": null,
     "examHours": 2160,
-    "passingScore": 80,
+    "passingScore": 75,
     "prerequisites": [
       "ISFCE online or bootcamp training, 18 months of verifiable forensic experience, or another recognised forensic certification",
       "18 months of verifiable experience for full CCE status (Associate until then); background check and notarised statement"
@@ -67,7 +67,8 @@
       "https://isfce.com/policies/cce-certification-attempts-policy.html",
       "https://isfce.com/policies/cce-certification-time-to-complete-and-extension-policy.html",
       "https://isfce.com/policies/cce-exam-evaluation-standards.html",
-      "https://isfce.com/faq.html"
+      "https://isfce.com/faq.html",
+      "https://isfce.com/policies/cce-exam-process.html"
     ]
   }
 ]
