@@ -9,7 +9,7 @@
     ],
     "span": "none",
     "scoredBy": "Fable 5.2",
-    "levelNote": "Knowledge examined 74. Reference access +1: taken on Cisco's equipment at a Cisco lab; what documentation is available there was not verified. Pressure +4: eight supervised hours in person, and a month's wait after a failure. Eight hours in person at a Cisco lab: three hours of design, then five hours building and troubleshooting on live equipment, after passing the SCOR qualifying exam; 30 days before a retake. An expert practical with a long record of low first-time pass rates. There is no single paired course, so the course term is small.",
+    "levelNote": "Knowledge examined 74. Reference access +1: taken on Cisco's equipment at a Cisco lab, with personal items, paper and notebooks stored away; what documentation the lab provides was not verified. Pressure +4: eight supervised hours in person, and a month's wait after a failure. Eight hours in person at a Cisco lab: three hours of design, then five hours building and troubleshooting on live equipment, after passing the SCOR qualifying exam; 30 days before a retake. An expert practical with a long record of low first-time pass rates. There is no single paired course, so the course term is small.",
     "topics": [
       "8-hour practical: design, deploy, operate & optimise end-to-end security on a dual-stack (IPv4/IPv6) enterprise network, including programmability and automation (v6.1)",
       "Lab: identity management, information exchange & access control (25%)",
@@ -115,7 +115,7 @@
     ],
     "span": "none",
     "scoredBy": "Fable 5.2",
-    "levelNote": "Knowledge examined 50. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two proctored exams: the two-hour SCOR core plus a 90-minute concentration, across Cisco's security portfolio.",
+    "levelNote": "Knowledge examined 50. Reference access +2: closed book: Cisco allows nothing into the exam room, notes and documentation included; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two proctored exams: the two-hour SCOR core plus a 90-minute concentration, across Cisco's security portfolio.",
     "topics": [
       "Network security (25%)",
       "Security concepts incl. AI/LLM threats & crypto (20%)",
@@ -228,7 +228,7 @@
     ],
     "span": "none",
     "scoredBy": "Fable 5.2",
-    "levelNote": "Knowledge examined 47. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two proctored exams (now sold as CCNP Cybersecurity): a two-hour core on security operations plus a 90-minute concentration in forensics or automation.",
+    "levelNote": "Knowledge examined 47. Reference access +2: closed book: Cisco allows nothing into the exam room, notes and documentation included; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two proctored exams (now sold as CCNP Cybersecurity): a two-hour core on security operations plus a 90-minute concentration in forensics or automation.",
     "topics": [
       "Techniques: threat analysis, hunting, malware & forensics methods (30%)",
       "Processes: IR playbooks, SOAR, vulnerability & risk workflows (30%)",
@@ -349,7 +349,7 @@
     ],
     "span": "none",
     "scoredBy": "Fable 5.2",
-    "levelNote": "Knowledge examined 34. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored associate exam on security-operations fundamentals.",
+    "levelNote": "Knowledge examined 34. Reference access +2: closed book: Cisco allows nothing into the exam room, notes and documentation included; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored associate exam on security-operations fundamentals.",
     "topics": [
       "Security monitoring (25%)",
       "Security concepts (20%)",

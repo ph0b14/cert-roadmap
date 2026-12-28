@@ -39,7 +39,7 @@
       "https://help.tryhackme.com/en/articles/14193956-sal2-training-content",
       "https://help.tryhackme.com/en/articles/10625059-renewals"
     ],
-    "levelNote": "Knowledge examined 53. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; not proctored, per TryHackMe. Pressure ±0: a window of days rather than hours. 72-hour window for twelve multi-stage SOC scenarios with all-or-nothing technical questions. TryHackMe's most advanced defensive exam. One free retake.",
+    "levelNote": "Knowledge examined 53. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; not proctored, per TryHackMe. Pressure ±0: a window of days rather than hours. 72-hour window for twelve multi-stage SOC scenarios with all-or-nothing technical questions, 65% to pass. TryHackMe's most advanced defensive exam. One free retake.",
     "topics": [
       "Multi-stage incident investigation across 12 SOC scenarios",
       "SIEM investigation (Splunk, Elastic)",
@@ -318,7 +318,7 @@
       "https://help.tryhackme.com/en/articles/11172303-pt1-training-content",
       "https://help.tryhackme.com/en/articles/10625053-retakes"
     ],
-    "levelNote": "Knowledge examined 44. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; proctoring is not stated for this exam. Pressure ±0: a window of days rather than hours. 48 hours for an entry-level penetration test in three sections, web, network and Active Directory, with a report scored partly by AI; 750 of 1,000. One free retake.",
+    "levelNote": "Knowledge examined 44. Reference access −3: open book ('resources available to you'), per TryHackMe, but its PT1 page counts using AI tools to unfairly assist as cheating; identity is verified and staff make spot checks; proctoring is not stated for this exam. Pressure ±0: a window of days rather than hours. 48 hours for an entry-level penetration test in three sections, web, network and Active Directory, with a report scored partly by AI; 750 of 1,000. One free retake.",
     "topics": [
       "Reconnaissance and enumeration",
       "Web application testing (OWASP Top 10, Burp Suite)",
@@ -455,7 +455,7 @@
       "https://tryhackme.com/certification/cyber-security-101",
       "https://help.tryhackme.com/en/articles/13530807-sec1-training-content"
     ],
-    "levelNote": "Knowledge examined 28. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; proctoring is not stated for this exam. Pressure +1: a single timed sitting of a day or less. 24-hour window for seven hands-on sections across attack and defence, usually finished in four or five hours. One free retake.",
+    "levelNote": "Knowledge examined 28. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; proctoring is not stated for this exam. Pressure +1: a 24-hour window, with each of seven sections timed at 30 to 60 minutes. 24-hour window for seven hands-on sections across attack and defence, usually finished in four or five hours; 455 of 700 to pass. One free retake.",
     "topics": [
       "Seven hands-on sections across red, blue and purple team tasks",
       "Operating system fundamentals (Windows, Linux)",
@@ -537,7 +537,7 @@
       "https://tryhackme.com/certification/pre-security",
       "https://help.tryhackme.com/en/articles/13857378-sec0-training-content"
     ],
-    "levelNote": "Knowledge examined 17. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; proctoring is not stated for this exam. Pressure +1: a single timed sitting of a day or less. TryHackMe built it for complete beginners. One free retake.",
+    "levelNote": "Knowledge examined 17. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; proctoring is not stated for this exam. Pressure +1: a 24-hour window, with each of six sections timed at 45 minutes. Six hands-on sections of ten questions, 390 of 600 to pass. TryHackMe built it for complete beginners. One free retake.",
     "topics": [
       "Computer fundamentals and data representation",
       "Operating system basics",

@@ -414,7 +414,7 @@
       "https://cert.eccouncil.org/retired-certification.html",
       "https://ecsa-grandfathering.eccouncil.org/"
     ],
-    "levelNote": "Knowledge examined 36. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Retired.",
+    "levelNote": "Knowledge examined 36. Reference access +2: closed book: EC-Council's candidate handbook counts notes and books as unauthorised materials; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Retired.",
     "topics": [
       "Penetration testing methodology, scoping and engagement planning",
       "OSINT and social engineering penetration testing",
@@ -740,7 +740,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Knowledge examined 36. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Four-hour proctored paper of 150 multiple-choice questions: a broad forensics survey with no hands-on.",
+    "levelNote": "Knowledge examined 36. Reference access +2: closed book: EC-Council's remote-proctoring guide allows no books or notes within reach; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Four-hour proctored paper of 150 multiple-choice questions: a broad forensics survey with no hands-on.",
     "topics": [
       "Digital forensics across OS, network, web, email, cloud, malware, mobile and IoT; anti-forensics (29%)",
       "Digital evidence: types, acquisition, duplication, file systems (18%)",
@@ -830,7 +830,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Knowledge examined 33. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Four-hour proctored paper of 100 multiple-choice questions on network defence.",
+    "levelNote": "Knowledge examined 33. Reference access +2: closed book: EC-Council's candidate handbook counts notes and books as unauthorised materials; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Four-hour proctored paper of 100 multiple-choice questions on network defence.",
     "topics": [
       "Endpoint protection: Windows, Linux, mobile and IoT hardening (20%)",
       "Enterprise virtual, cloud and wireless network protection (15%)",
@@ -1014,7 +1014,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Knowledge examined 32. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour proctored paper of 100 multiple-choice questions on incident-handling process.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book: EC-Council's remote-proctoring guide allows no books or notes within reach; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour proctored paper of 100 multiple-choice questions on incident-handling process.",
     "topics": [
       "Email security incident handling (12%)",
       "Network-level incident handling (12%)",
@@ -1191,7 +1191,7 @@
       "https://store.eccouncil.org/product/csav2-exam-voucher-rps/",
       "https://cert.eccouncil.org/retired-certification.html"
     ],
-    "levelNote": "Knowledge examined 31. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour proctored paper of 100 multiple-choice questions for tier I and II SOC analysts, after a three-day course.",
+    "levelNote": "Knowledge examined 31. Reference access +2: closed book: EC-Council's remote-proctoring guide allows no books or notes within reach; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour proctored paper of 100 multiple-choice questions for tier I and II SOC analysts, after a three-day course.",
     "topics": [
       "Incident detection with SIEM: use cases, correlation, alert triage (25%)",
       "Incident response (25%)",
@@ -1278,7 +1278,7 @@
       "https://cert.eccouncil.org/wp-content/uploads/2024/02/CTIA-v2-Exam-Blueprint.pdf",
       "https://store.eccouncil.org/product/ctia-ecc-exam-center-voucher/"
     ],
-    "levelNote": "Knowledge examined 31. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on the intelligence lifecycle.",
+    "levelNote": "Knowledge examined 31. Reference access +2: closed book: EC-Council's remote-proctoring guide allows no books or notes within reach; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on the intelligence lifecycle.",
     "topics": [
       "Data collection and processing (24%)",
       "Data analysis (16%)",
@@ -1346,7 +1346,7 @@
       "https://cert.eccouncil.org/images/doc/CASE-.NET-Exam-Blueprint-v1.pdf",
       "https://store.eccouncil.org/product/case-dotnet-exam-voucher/"
     ],
-    "levelNote": "Knowledge examined 32. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on secure coding in .NET, after a three-day course. No code is written.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book: EC-Council's remote-proctoring guide allows no books or notes within reach; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on secure coding in .NET, after a three-day course. No code is written.",
     "topics": [
       "Secure coding for input validation in ASP.NET (18%)",
       "Secure coding for authentication and authorisation (16%)",
@@ -1418,7 +1418,7 @@
       "https://cert.eccouncil.org/images/doc/CASE-Java-Exam-Blueprint-v1.pdf",
       "https://store.eccouncil.org/product/case-java-exam-voucher/"
     ],
-    "levelNote": "Knowledge examined 32. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on secure coding in Java, after a three-day course. No code is written.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book: EC-Council's remote-proctoring guide allows no books or notes within reach; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on secure coding in Java, after a three-day course. No code is written.",
     "topics": [
       "Application security, threats and attacks, secure SDLC (18%)",
       "Secure coding for error handling and logging (16%)",
@@ -1597,7 +1597,7 @@
       "https://cert.eccouncil.org/images/doc/ECES-Exam-Blueprint-v1.pdf",
       "https://store.eccouncil.org/product/eces-rp-exam-voucher/"
     ],
-    "levelNote": "Knowledge examined 22. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on cryptography from its history upward.",
+    "levelNote": "Knowledge examined 22. Reference access +2: closed book: EC-Council's remote-proctoring guide allows no books or notes within reach; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on cryptography from its history upward.",
     "topics": [
       "Symmetric cryptography and hashes (44%)",
       "Applications of cryptography: digital signatures, PKI, protocols (24%)",
@@ -1660,7 +1660,7 @@
       "https://cert.eccouncil.org/images/doc/ICS-SCADA-Exam-Blueprint.pdf",
       "https://store.eccouncil.org/product/ics-scada-exam-voucher/"
     ],
-    "levelNote": "Knowledge examined 29. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 75 questions on ICS and SCADA security basics.",
+    "levelNote": "Knowledge examined 29. Reference access +2: closed book: EC-Council's remote-proctoring guide allows no books or notes within reach; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 75 questions on ICS and SCADA security basics.",
     "topics": [
       "ICS/SCADA network defence: architectures, protocols (Modbus, BACnet), risk and threat modelling (16%)",
       "Introduction to hacking: methodology, scanning, enumeration, ICS testing (16%)",

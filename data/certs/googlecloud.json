@@ -8,7 +8,7 @@
     ],
     "span": "none",
     "scoredBy": "Fable 5.2",
-    "levelNote": "Knowledge examined 42. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 to 60 scenario questions on securing Google Cloud, with no labs or case studies. Broad across the platform.",
+    "levelNote": "Knowledge examined 42. Reference access +2: closed book: Google says these are not open-book exams and bars notes, exam aids and AI software; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 to 60 scenario questions on securing Google Cloud, with no labs or case studies. Broad across the platform.",
     "topics": [
       "Configuring access (~25%)",
       "Ensuring data protection (~23%)",
@@ -128,7 +128,7 @@
       "currency": "USD",
       "note": "Exam fee, plus tax where applicable."
     },
-    "levelNote": "Knowledge examined 42. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 to 60 questions on running detection and response with Google's tools.",
+    "levelNote": "Knowledge examined 42. Reference access +2: closed book: Google says these are not open-book exams and bars notes, exam aids and AI software; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 to 60 questions on running detection and response with Google's tools.",
     "topics": [
       "Data management: ingestion, parsing, log prioritisation (~20%)",
       "Detection engineering (~20%)",

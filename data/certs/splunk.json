@@ -43,7 +43,7 @@
       "currency": "USD",
       "note": "Per exam attempt; registration through Cisco's certification portal, delivered by Pearson VUE."
     },
-    "levelNote": "Knowledge examined 39. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. 75-minute, 67-question proctored paper on designing security operations with Splunk. Splunk labels it Expert-Level and suggests five to seven years' experience, but the format is a short multiple-choice paper.",
+    "levelNote": "Knowledge examined 39. Reference access +2: closed book: Splunk prohibits all reference material, its own documentation included; answers are recognised, not produced. Pressure +1: a proctored, timed paper. 75-minute, 67-question proctored paper on designing security operations with Splunk. Splunk labels it Expert-Level and suggests five to seven years' experience, but the format is a short multiple-choice paper.",
     "topics": [
       "Security data management and data architecture (20%)",
       "Scaling defences and DevSecOps: detection-as-code, SBOM (15%)",
@@ -102,7 +102,7 @@
     ],
     "span": "none",
     "scoredBy": "Fable 5.2",
-    "levelNote": "Knowledge examined 35. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. 75-minute, 60-question proctored paper on detection engineering in Splunk. Splunk labels it Professional-Level.",
+    "levelNote": "Knowledge examined 35. Reference access +2: closed book: Splunk prohibits all reference material, its own documentation included; answers are recognised, not produced. Pressure +1: a proctored, timed paper. 75-minute, 60-question proctored paper on detection engineering in Splunk. Splunk labels it Professional-Level.",
     "topics": [
       "Detection engineering: correlation searches, risk-based detections, tuning (40%)",
       "Security processes and programmes: threat intel, prioritisation, SOPs (20%)",
@@ -172,7 +172,7 @@
     ],
     "span": "none",
     "scoredBy": "Fable 5.2",
-    "levelNote": "Knowledge examined 32. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. 75-minute, 66-question proctored paper for defence analysts using Splunk. Splunk labels it Intermediate-Level.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book: Splunk prohibits all reference material, its own documentation included; answers are recognised, not produced. Pressure +1: a proctored, timed paper. 75-minute, 66-question proctored paper for defence analysts using Splunk. Splunk labels it Intermediate-Level.",
     "topics": [
       "Threat and attack types, motivations and tactics (20%)",
       "Defenses, data sources and SIEM best practice in Enterprise Security (20%)",
@@ -242,7 +242,7 @@
     ],
     "span": "none",
     "scoredBy": "Fable 5.2",
-    "levelNote": "Knowledge examined 32. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. One-hour, 48-question proctored paper on administering Enterprise Security. Now marked Legacy by Splunk: still offered, no longer maintained.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book: Splunk prohibits all reference material, its own documentation included; answers are recognised, not produced. Pressure +1: a proctored, timed paper. One-hour, 48-question proctored paper on administering Enterprise Security. Now marked Legacy by Splunk: still offered, no longer maintained.",
     "topics": [
       "ES installation and configuration (15%)",
       "Monitoring and investigation: incident review, notables (10%)",
@@ -343,7 +343,7 @@
       "currency": "USD",
       "note": "Per exam attempt; registration through Cisco's certification portal, delivered by Pearson VUE."
     },
-    "levelNote": "Knowledge examined 32. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. One-hour, 45-question proctored paper on SOAR playbook development. Now marked Legacy by Splunk: still offered, no longer maintained.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book: Splunk prohibits all reference material, its own documentation included; answers are recognised, not produced. Pressure +1: a proctored, timed paper. One-hour, 45-question proctored paper on SOAR playbook development. Now marked Legacy by Splunk: still offered, no longer maintained.",
     "topics": [
       "Integrating SOAR with Splunk (10%)",
       "Investigation page: running actions and playbooks (10%)",

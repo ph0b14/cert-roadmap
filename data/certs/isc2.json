@@ -48,7 +48,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Knowledge examined 55. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour in-person paper of 125 questions on security architecture, 700 of 1000 to pass. Eligibility is CISSP plus two years in the domain, or seven years without it, checked by endorsement.",
+    "levelNote": "Knowledge examined 55. Reference access +2: closed book: ISC2 permits no notes or books inside the test centre; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour in-person paper of 125 questions on security architecture, 700 of 1000 to pass. Eligibility is CISSP plus two years in the domain, or seven years without it, checked by endorsement.",
     "topics": [
       "Infrastructure and system security architecture: network, cloud/hybrid, OT, shared services, monitoring (32%)",
       "Identity and access management architecture: authentication protocols, federation, authorisation models (25%)",
@@ -122,7 +122,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Knowledge examined 54. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour in-person paper of 125 questions on security systems engineering, 700 of 1000 to pass. Eligibility is CISSP plus two years in the domain, or seven years without it.",
+    "levelNote": "Knowledge examined 54. Reference access +2: closed book: ISC2 permits no notes or books inside the test centre; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour in-person paper of 125 questions on security systems engineering, 700 of 1000 to pass. Eligibility is CISSP plus two years in the domain, or seven years without it.",
     "topics": [
       "Systems security engineering foundations: SE processes, technical management, procurement, cost/resource analysis (24%)",
       "Security planning and engineering: requirements, security design, functional analysis (22%)",
@@ -148,7 +148,7 @@
     "adjacentDomains": [],
     "span": "none",
     "scoredBy": "Fable 5.2",
-    "levelNote": "Knowledge examined 44. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Pilot exam: 160 multiple-choice questions in three hours at a test centre, with four years' experience required. The name and outline are not final and there is no training yet.",
+    "levelNote": "Knowledge examined 44. Reference access +2: closed book: ISC2 permits no notes or books inside the test centre; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Pilot exam: 160 multiple-choice questions in three hours at a test centre, with four years' experience required. The name and outline are not final and there is no training yet.",
     "topics": [
       "AI data management, privacy and model security (19%)",
       "Secure AI operations and incident response (19%)",
@@ -273,7 +273,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Knowledge examined 49. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Adaptive in-person exam of 100 to 150 questions in three hours, with no going back, 700 of 1000 to pass; five years' experience verified by endorsement.",
+    "levelNote": "Knowledge examined 49. Reference access +2: closed book: ISC2 permits no notes or books inside the test centre; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Adaptive in-person exam of 100 to 150 questions in three hours, with no going back, 700 of 1000 to pass; five years' experience verified by endorsement.",
     "topics": [
       "Cloud data security: lifecycle, encryption, key and secrets management, DLP (20%)",
       "Cloud concepts, architecture and design (17%)",
@@ -380,7 +380,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Knowledge examined 47. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour in-person paper of 125 questions on the secure software lifecycle, 700 of 1000 to pass; four years' experience verified by endorsement.",
+    "levelNote": "Knowledge examined 47. Reference access +2: closed book: ISC2 permits no notes or books inside the test centre; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour in-person paper of 125 questions on the secure software lifecycle, 700 of 1000 to pass; four years' experience verified by endorsement.",
     "topics": [
       "Secure software architecture and design, threat modelling (15%)",
       "Secure software implementation and code analysis (14%)",
@@ -484,7 +484,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Knowledge examined 36. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Adaptive in-person exam of 100 to 125 questions in two hours, 700 of 1000 to pass; one year's experience verified by endorsement. A practitioner survey across seven domains.",
+    "levelNote": "Knowledge examined 36. Reference access +2: closed book: ISC2 permits no notes or books inside the test centre; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Adaptive in-person exam of 100 to 125 questions in two hours, 700 of 1000 to pass; one year's experience verified by endorsement. A practitioner survey across seven domains.",
     "topics": [
       "Security concepts and practices (16%)",
       "Network and communications security (16%)",
@@ -593,7 +593,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Knowledge examined 20. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Adaptive in-person exam of 100 to 125 questions in two hours on security vocabulary and fundamentals, 700 of 1000 to pass.",
+    "levelNote": "Knowledge examined 20. Reference access +2: closed book: ISC2 permits no notes or books inside the test centre; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Adaptive in-person exam of 100 to 125 questions in two hours on security vocabulary and fundamentals, 700 of 1000 to pass.",
     "topics": [
       "Security principles (24%)",
       "Networking and cloud security concepts (21.3%)",
