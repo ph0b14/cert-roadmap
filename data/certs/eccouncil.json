@@ -197,8 +197,8 @@
     "span": "none",
     "courseCode": null,
     "examCode": null,
-    "examFormat": "hybrid",
-    "examHours": 10,
+    "examFormat": "portfolio",
+    "examHours": null,
     "passingScore": null,
     "passingNote": "Each of its two exams has its own cut score, from 60% to 85% by exam form",
     "prerequisites": [
