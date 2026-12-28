@@ -6,8 +6,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 35: assessment 30 (depth essentials, product base 30 (Azure + AI) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 38. Reference access ±0: the vendor's documentation is open during the exam. Pressure +1: a proctored, timed paper. Two-hour proctored exam on securing Azure and AI workloads, pass 700; replaced AZ-500 in 2026. Microsoft Learn can be consulted during the exam.",
     "topics": [
       "Secure storage, databases & networking (25-30%)",
       "Manage identity, access & governance: Entra ID, Key Vault, Azure Policy (20-25%)",
@@ -69,7 +69,7 @@
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
     "domain": "cloud",
-    "level": 35,
+    "level": 39,
     "cost": {
       "amount": 165,
       "currency": "USD",
@@ -90,8 +90,8 @@
       "ot-ics-iot"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 47: assessment 39 (depth intermediate base 39 (cross-product architecture design) + format 0 (short proctored paper)); course +3 (Microsoft Learn / ILT = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); gating +2; proctoring +3. Adjusted to 45 by a three-reviewer expert panel (median of 44, 45, 46): Microsoft knowledge exam.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 43. Reference access ±0: the vendor's documentation is open during the exam. Pressure +1: a proctored, timed paper. Proctored architecture exam across Microsoft's security stack, pass 700; an associate certification is required first. Microsoft Learn can be consulted during the exam.",
     "topics": [
       "Design security operations, identity & compliance capabilities (25-30%)",
       "Design security for infrastructure: posture, endpoints, SaaS/PaaS/IaaS, SSE (25-30%)",
@@ -173,7 +173,7 @@
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
     "domain": "security-engineering",
-    "level": 45,
+    "level": 44,
     "cost": {
       "amount": 165,
       "currency": "USD",
@@ -192,8 +192,8 @@
       "security-engineering"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 35: assessment 30 (depth essentials, product base 30 (retired) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Adjusted to 38 by a three-reviewer expert panel (median of 35, 38, 38): small raise (35->38).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 38. Reference access ±0: the vendor's documentation is open during the exam. Pressure +1: a proctored, timed paper. Proctored Azure security exam with case studies and, in some forms, a hands-on simulation; pass 700. Retired August 2026 in favour of SC-500. Microsoft Learn can be consulted during the exam.",
     "topics": [
       "Secure Azure with Defender for Cloud & Sentinel (30-35%)",
       "Secure networking (20-25%)",
@@ -246,7 +246,7 @@
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/",
     "domain": "cloud",
-    "level": 38,
+    "level": 39,
     "cost": {
       "amount": 165,
       "currency": "USD",
@@ -264,8 +264,8 @@
       "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 35: assessment 30 (depth essentials, product base 30 (Sentinel/Defender) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 36. Reference access ±0: the vendor's documentation is open during the exam. Pressure +1: a proctored, timed paper. 100-minute proctored exam on Sentinel and Defender operations, pass 700. Microsoft Learn can be consulted during the exam.",
     "topics": [
       "Manage a security operations environment: Sentinel/XDR config, ingestion, detection rules (40-45%)",
       "Respond to security incidents in Defender XDR, MDE & Sentinel (35-40%)",
@@ -321,7 +321,7 @@
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
     "domain": "soc",
-    "level": 35,
+    "level": 37,
     "cost": {
       "amount": 165,
       "currency": "USD",
@@ -335,8 +335,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 34: assessment 29 (depth essentials, product base 29 (Entra) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 36. Reference access ±0: the vendor's documentation is open during the exam. Pressure +1: a proctored, timed paper. 100-minute proctored exam on Entra identity administration, pass 700. Microsoft Learn can be consulted during the exam.",
     "topics": [
       "Implement authentication & access: Conditional Access, ID Protection, Global Secure Access (25-30%)",
       "Implement & manage user, external & hybrid identities (20-25%)",
@@ -378,7 +378,7 @@
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/",
     "domain": "security-engineering",
-    "level": 34,
+    "level": 37,
     "cost": {
       "amount": 165,
       "currency": "USD",
@@ -395,8 +395,8 @@
       "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 33: assessment 28 (depth essentials, product base 28 (Purview) + format 0 (short proctored paper)); course +2 (Microsoft Learn / ILT = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 34. Reference access ±0: the vendor's documentation is open during the exam. Pressure +1: a proctored, timed paper. 100-minute proctored exam on Purview information protection, pass 700. Microsoft Learn can be consulted during the exam.",
     "topics": [
       "Implement information protection: classification, sensitivity labels, encryption (30-35%)",
       "Implement data loss prevention & retention (30-35%)",
@@ -448,7 +448,7 @@
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/",
     "domain": "security-engineering",
-    "level": 33,
+    "level": 35,
     "cost": {
       "amount": 165,
       "currency": "USD",
@@ -465,8 +465,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 20: assessment 16 (depth fundamentals base 16 (45 min) + format 0 (short proctored paper)); course +1 (Microsoft Learn = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 15. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 45-minute proctored paper describing Microsoft's security, compliance and identity products, pass 700.",
     "topics": [
       "Capabilities of Microsoft security solutions (35-40%)",
       "Capabilities of Microsoft Entra (25-30%)",
@@ -521,7 +521,7 @@
     "vendor": "Microsoft",
     "vendorUrl": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
     "domain": "security-engineering",
-    "level": 20,
+    "level": 18,
     "cost": {
       "amount": 99,
       "currency": "USD",

@@ -4,8 +4,8 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 64: assessment 59 (depth advanced base 45 (TCM advanced web) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (TCM advanced web course + labs = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 60 by a three-reviewer expert panel (median of 60, 60, 60): Unproctored; below CWEE/BSCP.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 61. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. Three days to test one web application, then a professional report. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Chaining smaller bugs & misconfigurations into high/critical impact",
       "Advanced web attacks: prototype pollution, web cache poisoning",
@@ -59,7 +59,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/pwpe/",
     "domain": "webapp",
-    "level": 60,
+    "level": 58,
     "examFormat": "practical",
     "cost": {
       "amount": 799,
@@ -76,8 +76,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (TCM professional) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 56, 54, 55): Unproctored; trim (56->54).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 57. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. Five days to analyse several malware samples, then a written report graded by hand. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Applying malware analysis methodology to multiple samples",
       "Static & dynamic analysis (PE analysis, Cutter, capa, INetSim)",
@@ -126,7 +126,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/pmrp/",
     "domain": "malware-re",
-    "level": 55,
+    "level": 54,
     "examFormat": "practical",
     "cost": {
       "amount": 499,
@@ -141,8 +141,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 54: assessment 51 (depth intermediate base 38 (TCM professional OSINT) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 50 by a three-reviewer expert panel (median of 48, 50, 50): Unproctored OSINT.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 41. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. 72 hours including the report for a set of OSINT challenges, 80 of 100 points. TCM labels the exam professional, but the course is tagged Beginner and assumes no IT background: method rather than technical depth. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "People, email, username & phone-number OSINT",
       "Search-engine & image OSINT",
@@ -190,7 +190,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/porp/",
     "domain": "threat-intel",
-    "level": 50,
+    "level": 38,
     "examFormat": "practical",
     "cost": {
       "amount": 399,
@@ -208,8 +208,8 @@
       "forensics"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (TCM intermediate) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 52, 53, 52): Unproctored; trim.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 54. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. 72 hours to hunt and respond to one intrusion across a corporate network, then an incident report. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Investigating an intrusion in a live corporate network",
       "Reconstructing the intrusion timeline, attacker methods & impact",
@@ -271,7 +271,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/psap/",
     "domain": "incident-response",
-    "level": 52,
+    "level": 51,
     "examFormat": "practical",
     "cost": {
       "amount": 499,
@@ -286,8 +286,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 57: assessment 54 (depth intermediate base 39 (TCM professional) + format +15 (fully practical, 24h+ / multi-host with graded report (5 days + debrief))); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 54 by a three-reviewer expert panel (median of 52, 54, 54): Practitioners rank PNPT below OSCP and CPTS.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 54. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure +1: the work is defended live to an examiner afterwards. Five days for an external-to-internal test that must reach the domain controller, a professional report, then a live debrief to an examiner, which is a real check on authorship.",
     "topics": [
       "OSINT to plan the external attack",
       "External network penetration testing",
@@ -334,7 +334,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/pnpt/",
     "domain": "pentest",
-    "level": 54,
+    "level": 52,
     "examFormat": "practical",
     "cost": {
       "amount": 499,
@@ -349,8 +349,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (TCM professional) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (TCM professional/intermediate course + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 52, 52, 56): Unproctored professional.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 55. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. Three days to test one web application and its API, then a professional report. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "NoSQL injection",
       "Race conditions",
@@ -413,8 +413,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 42, 42): trim (44->42).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 41. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. Two days to review one firmware image and captures, then a report. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Firmware extraction & review of an embedded Linux IoT device",
       "Review of logic-analyser captures of communication ports (UART, SPI)",
@@ -459,7 +459,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/pipa/",
     "domain": "ot-ics-iot",
-    "level": 42,
+    "level": 38,
     "examFormat": "practical",
     "cost": {
       "amount": 249,
@@ -474,8 +474,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 42, 42): trim (44->42).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 44. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. Two days to test one agentic AI application, then a report. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Prompt injection",
       "Excessive agency in agentic applications",
@@ -525,7 +525,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/papa/",
     "domain": "ai-security",
-    "level": 42,
+    "level": 41,
     "examFormat": "practical",
     "cost": {
       "amount": 249,
@@ -539,8 +539,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 40, 42, 44): Associate web.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 43. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. Two days to test one web application, then a report. A web developer passed it as a first certificate after about a day of testing. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Authentication & authorization attacks",
       "Injection attacks",
@@ -586,7 +586,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/pwpa/",
     "domain": "webapp",
-    "level": 42,
+    "level": 40,
     "examFormat": "practical",
     "cost": {
       "amount": 249,
@@ -601,8 +601,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 40 by a three-reviewer expert panel (median of 38, 40, 40): Junior pentest; below PNPT.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 44. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. Two days to compromise a small Active Directory network to its domain controller, then a report. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Active Directory exploitation",
       "Lateral & vertical movement to Domain Controller compromise",
@@ -645,7 +645,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/pjpt/",
     "domain": "pentest",
-    "level": 40,
+    "level": 41,
     "examFormat": "practical",
     "cost": {
       "amount": 249,
@@ -661,8 +661,8 @@
       "webapp"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 42, 44, 42): Associate mobile.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 40. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. Two days to test one Android application and its backend, then a report. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Static analysis of an Android application",
       "Dynamic analysis & runtime instrumentation",
@@ -711,7 +711,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/pmpa/",
     "domain": "pentest",
-    "level": 42,
+    "level": 37,
     "examFormat": "practical",
     "cost": {
       "amount": 249,
@@ -730,8 +730,8 @@
       "threat-intel"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 44: assessment 43 (depth essentials base 30 (TCM associate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TCM associate-level course + local labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 42, 40): Unproctored; trim (44->42).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 43. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure ±0: a window of days rather than hours. Two days to work a set of SOC tickets in a lab network, then a report. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Phishing analysis",
       "Network security monitoring & traffic analysis",
@@ -796,7 +796,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/psaa/",
     "domain": "soc",
-    "level": 42,
+    "level": 40,
     "examFormat": "practical",
     "cost": {
       "amount": 249,
@@ -811,8 +811,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 27: assessment 28 (depth fundamentals base 18 (help desk) + format +10 (fully practical, single sitting <=8h)); course +2 (TCM beginner help-desk course = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 27. Reference access −3: open book with unrestricted tools; AI is allowed if its use is disclosed in the report, though not to generate answers; not proctored, per TCM. Pressure +1: a single timed sitting of a day or less. Eight hours to resolve eight help-desk tickets and write them up. Not proctored, by TCM's own FAQ; one free retake.",
     "topics": [
       "Resolving support tickets in Windows, Linux & Active Directory",
       "Windows & Linux administration",
@@ -856,7 +856,7 @@
     "vendor": "TCM Security",
     "vendorUrl": "https://certifications.tcm-sec.com/phda/",
     "domain": "security-engineering",
-    "level": 27,
+    "level": 25,
     "examFormat": "practical",
     "cost": {
       "amount": 199,

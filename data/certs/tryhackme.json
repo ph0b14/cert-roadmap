@@ -4,7 +4,7 @@
       "incident-response"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 72,
@@ -39,7 +39,7 @@
       "https://help.tryhackme.com/en/articles/14193956-sal2-training-content",
       "https://help.tryhackme.com/en/articles/10625059-renewals"
     ],
-    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (SOC L2) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (TryHackMe intermediate path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 50 by a three-reviewer expert panel (median of 50, 52, 50): TryHackMe L2; overrated.",
+    "levelNote": "Knowledge examined 53. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; not proctored, per TryHackMe. Pressure ±0: a window of days rather than hours. 72-hour window for twelve multi-stage SOC scenarios with all-or-nothing technical questions. TryHackMe's most advanced defensive exam. One free retake.",
     "topics": [
       "Multi-stage incident investigation across 12 SOC scenarios",
       "SIEM investigation (Splunk, Elastic)",
@@ -77,7 +77,7 @@
       "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 72,
@@ -100,7 +100,7 @@
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/penetration-tester-level-2",
     "domain": "pentest",
-    "level": 58,
+    "level": 56,
     "examFormat": "practical",
     "cost": {
       "amount": 749,
@@ -113,7 +113,7 @@
       "https://help.tryhackme.com/en/articles/16943895-pt2-training-content",
       "https://tryhackme.com/resources/blog/introducing-pt2-tryhackme-advanced-penetration-testing-certification"
     ],
-    "levelNote": "Formula score 65: assessment 60 (depth advanced base 45 (THM advanced) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (TryHackMe advanced paths = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 58 by a three-reviewer expert panel (median of 58, 58, 56): New unproctored TryHackMe L2; below OSCP/CPTS.",
+    "levelNote": "Knowledge examined 59. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; not proctored, per TryHackMe. Pressure ±0: a window of days rather than hours. TryHackMe's advanced exam. One free retake.",
     "topics": [
       "Web application exploitation",
       "AI / LLM target exploitation",
@@ -161,7 +161,7 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -184,7 +184,7 @@
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/web-application-pentester-level-1",
     "domain": "webapp",
-    "level": 48,
+    "level": 51,
     "examFormat": "practical",
     "cost": {
       "amount": 299,
@@ -196,7 +196,7 @@
       "https://help.tryhackme.com/en/articles/16012250-web1-exam-guide",
       "https://help.tryhackme.com/en/articles/16012023-web1-training-content"
     ],
-    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 40 (THM intermediate) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +6 (TryHackMe intermediate path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 46, 48, 50): Level 1 TryHackMe web; was overrated.",
+    "levelNote": "Knowledge examined 54. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; not proctored, per TryHackMe. Pressure ±0: a window of days rather than hours. 48 hours for seven flags across black-box, grey-box and white-box web targets with a write-up for each, 700 of 1,000. One free retake.",
     "topics": [
       "Greybox injection and client-side exploitation (60%)",
       "Blackbox authentication, session and access-control flaws (20%)",
@@ -221,7 +221,7 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -244,7 +244,7 @@
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/ai-security",
     "domain": "ai-security",
-    "level": 30,
+    "level": 29,
     "examFormat": "practical",
     "cost": {
       "amount": 399,
@@ -256,7 +256,7 @@
       "https://help.tryhackme.com/en/articles/15301082-ai1-exam-guide",
       "https://help.tryhackme.com/en/articles/15300494-ai1-training-content"
     ],
-    "levelNote": "Score 30: assessment 31 (depth fundamentals base 22 (beginner-friendly) + format +9 (majority live hands-on (6-8h))); course +2 (TryHackMe beginner path = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 32. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; not proctored, per TryHackMe. Pressure ±0: a window of days rather than hours. 48-hour window for thirteen browser-based scenarios that take six to eight hours, 70% to pass. One free retake.",
     "topics": [
       "Threat modelling AI architectures (LLM apps, RAG pipelines, agents)",
       "Direct and indirect prompt injection and jailbreaking",
@@ -283,7 +283,7 @@
       "webapp"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -306,7 +306,7 @@
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/junior-penetration-tester",
     "domain": "pentest",
-    "level": 38,
+    "level": 41,
     "examFormat": "practical",
     "cost": {
       "amount": 349,
@@ -318,7 +318,7 @@
       "https://help.tryhackme.com/en/articles/11172303-pt1-training-content",
       "https://help.tryhackme.com/en/articles/10625053-retakes"
     ],
-    "levelNote": "Formula score 46: assessment 45 (depth essentials base 32 (THM entry) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (TryHackMe entry/L1 path = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 38 by a three-reviewer expert panel (median of 38, 42, 38): Junior TryHackMe cert.",
+    "levelNote": "Knowledge examined 44. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; proctoring is not stated for this exam. Pressure ±0: a window of days rather than hours. 48 hours for an entry-level penetration test in three sections, web, network and Active Directory, with a report scored partly by AI; 750 of 1,000. One free retake.",
     "topics": [
       "Reconnaissance and enumeration",
       "Web application testing (OWASP Top 10, Burp Suite)",
@@ -352,7 +352,7 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
@@ -375,7 +375,7 @@
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/security-analyst-level-1",
     "domain": "soc",
-    "level": 38,
+    "level": 35,
     "examFormat": "hybrid",
     "cost": {
       "amount": 349,
@@ -389,7 +389,7 @@
       "https://help.tryhackme.com/en/articles/10625003-sal1-training-content",
       "https://help.tryhackme.com/en/articles/10625059-renewals"
     ],
-    "levelNote": "Score 38: assessment 37 (depth essentials base 30 (SOC L1) + format +7 (majority live hands-on)); course +4 (TryHackMe entry/L1 path = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 37. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; not proctored, per TryHackMe. Pressure +1: a 24-hour window with at most five timed hours of work. 24-hour window with at most five timed hours: 80 multiple-choice questions and two simulated SOC shifts, 750 of 1,000. Entry level; analysts with experience score above 940 in about two and a half hours. One free retake.",
     "topics": [
       "SOC simulator: alert classification (30%)",
       "SOC simulator: escalation decisions (30%)",
@@ -421,7 +421,7 @@
       "malware-re"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
@@ -444,7 +444,7 @@
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/cyber-security-101",
     "domain": "soc",
-    "level": 31,
+    "level": 26,
     "examFormat": "practical",
     "cost": {
       "amount": 152,
@@ -455,7 +455,7 @@
       "https://tryhackme.com/certification/cyber-security-101",
       "https://help.tryhackme.com/en/articles/13530807-sec1-training-content"
     ],
-    "levelNote": "Score 31: assessment 32 (depth fundamentals base 20 (beginner) + format +12 (24h, beginner sections)); course +2 (TryHackMe beginner path = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 28. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; proctoring is not stated for this exam. Pressure +1: a single timed sitting of a day or less. 24-hour window for seven hands-on sections across attack and defence, usually finished in four or five hours. One free retake.",
     "topics": [
       "Seven hands-on sections across red, blue and purple team tasks",
       "Operating system fundamentals (Windows, Linux)",
@@ -503,7 +503,7 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
@@ -526,7 +526,7 @@
     "vendor": "TryHackMe",
     "vendorUrl": "https://tryhackme.com/certification/pre-security",
     "domain": "security-engineering",
-    "level": 17,
+    "level": 15,
     "examFormat": "hybrid",
     "cost": {
       "amount": 69,
@@ -537,7 +537,7 @@
       "https://tryhackme.com/certification/pre-security",
       "https://help.tryhackme.com/en/articles/13857378-sec0-training-content"
     ],
-    "levelNote": "Score 17: assessment 18 (depth fundamentals base 18 (pre-security) + format 0 (short proctored paper)); course +2 (TryHackMe beginner path = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 17. Reference access −3: open book ('resources available to you') and AI use is not discouraged, per TryHackMe; proctoring is not stated for this exam. Pressure +1: a single timed sitting of a day or less. TryHackMe built it for complete beginners. One free retake.",
     "topics": [
       "Computer fundamentals and data representation",
       "Operating system basics",

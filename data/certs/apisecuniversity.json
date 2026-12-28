@@ -4,7 +4,7 @@
     "vendorUrl": "https://au.apisec.ai/certifications/ascp",
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "passingScore": null,
@@ -29,7 +29,7 @@
     "name": "ASCP",
     "fullName": "APIsec University API Security Certified Professional",
     "domain": "webapp",
-    "level": 45,
+    "level": 44,
     "examFormat": "practical",
     "examHours": 12,
     "prerequisites": [
@@ -40,7 +40,7 @@
       "currency": "USD",
       "note": "Exam fee, one free retake included. The prep course is free."
     },
-    "levelNote": "Formula score 49: assessment 49 (depth intermediate base 38 (API pentest) + format +11 (12h + report)); course +3 (APIsec free 12h API pentest course = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 45 by a three-reviewer expert panel (median of 44, 45, 46): Niche API practical.",
+    "levelNote": "Knowledge examined 46. Reference access −3: any tools and techniques are allowed by the rules of engagement; internet and AI use are not addressed, and proctoring is not stated. Pressure +1: a single timed sitting of a day or less. 12 hours to attack two API-driven applications, six of eight flags, no report, one free retake; proctoring is not stated.",
     "topics": [
       "API discovery and reconnaissance",
       "Endpoint analysis and interaction",
@@ -74,7 +74,7 @@
     "vendorUrl": "https://au.apisec.ai/certifications",
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "passingScore": null,
@@ -97,7 +97,7 @@
     "name": "APIsec Power User",
     "fullName": "APIsec University APIsec Power User Certification",
     "domain": "webapp",
-    "level": 7,
+    "level": 8,
     "examFormat": "practical",
     "examHours": null,
     "prerequisites": [
@@ -108,7 +108,7 @@
       "currency": "USD",
       "note": "Exam fee. The required APIsec University courses are free."
     },
-    "levelNote": "Score 7: assessment 10 (Self-paced course quizzes on operating the APIsec platform; exam not yet released; vendor product fundamentals); course +1 (APIsec short free courses = depth beginner/foundations x type light (video/reading/self-study) -> +1); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 8. Reference access ±0: not applicable. Pressure ±0: no exam at all. No certification exam exists: a one-hour product course with quizzes and a certificate of completion. The exam was announced and never released.",
     "topics": [
       "Operating the APIsec.ai API security testing platform",
       "Configuring and interpreting automated API scans"
@@ -132,7 +132,7 @@
       "webapp"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "passingScore": 80,
@@ -156,7 +156,7 @@
     "name": "ACP",
     "fullName": "APIsec University APIsec Certified Practitioner",
     "domain": "appsec",
-    "level": 18,
+    "level": 21,
     "examFormat": "multiple-choice",
     "examHours": 2,
     "prerequisites": [
@@ -167,7 +167,7 @@
       "currency": "USD",
       "note": "Exam fee; retake $75. The five required courses are free."
     },
-    "levelNote": "Score 18: assessment 20 (depth fundamentals base 20 (API fundamentals) + format 0 (short proctored paper)); course +1 (APIsec short free courses = depth beginner/foundations x type light (video/reading/self-study) -> +1); proctoring 0 (unproctored or not stated); discount −3 (Proctoring not stated; sibling exams from this body are unproctored). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 25. Reference access −4: taken online from the candidate's own account, with no proctoring described. Pressure ±0: a timed paper, with repeat attempts available. Two-hour online paper of 100 multiple-choice questions, 80% to pass, after five short free courses; proctoring is not stated.",
     "topics": [
       "API security fundamentals",
       "OWASP API Security Top 10 risks and fixes",
@@ -201,7 +201,7 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "passingScore": 80,
@@ -226,7 +226,7 @@
     "name": "CASA",
     "fullName": "APIsec University Certified API Security Analyst",
     "domain": "webapp",
-    "level": 17,
+    "level": 18,
     "examFormat": "multiple-choice",
     "examHours": 2,
     "prerequisites": [
@@ -237,7 +237,7 @@
       "currency": "USD",
       "note": "Exam fee; retake $75. The study course is free."
     },
-    "levelNote": "Score 17: assessment 20 (depth fundamentals base 20 (OWASP API Top 10) + format 0 (short proctored paper)); course +1 (APIsec short free courses = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 22. Reference access −4: taken online from the candidate's own account, with no proctoring described. Pressure ±0: a timed paper, with repeat attempts available. Two-hour online paper of 100 multiple-choice questions on the OWASP API Top 10, 80% to pass; proctoring is not stated.",
     "topics": [
       "OWASP API Security Top 10 (2023) risks",
       "How each API risk is exploited",
@@ -264,7 +264,7 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
@@ -289,14 +289,14 @@
     "vendor": "APIsec University",
     "vendorUrl": "https://au.apisec.ai/certifications/caap",
     "domain": "ai-security",
-    "level": 18,
+    "level": 21,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 350,
       "currency": "USD",
       "note": "Exam; retake $75."
     },
-    "levelNote": "Score 18: assessment 20 (depth fundamentals base 20 (AI AppSec fundamentals) + format 0 (short proctored paper)); course +1 (APIsec short free courses = depth beginner/foundations x type light (video/reading/self-study) -> +1); proctoring 0 (unproctored or not stated); discount −3 (Proctoring not stated; sibling exams from this body are unproctored). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 25. Reference access −4: taken online from the candidate's own account, with no proctoring described. Pressure ±0: a timed paper, with repeat attempts available. Two-hour online paper of 100 multiple-choice questions on AI application security, 80% to pass, after five short free courses; proctoring is not stated.",
     "topics": [
       "AppSec fundamentals for AI-enabled applications",
       "MCP (Model Context Protocol) security fundamentals",

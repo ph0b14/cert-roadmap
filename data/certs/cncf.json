@@ -5,8 +5,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 64: assessment 51 (depth intermediate base 41 (LFS260) + format +10 (fully practical, single sitting <=8h (2h live clusters))); course +6 (LFS260 self-paced with labs = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); gating +4; proctoring +3. Adjusted to 63 by a three-reviewer expert panel (median of 63, 63, 66): Hard proctored hands-on; slight trim.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 52. Reference access +1: only the Kubernetes documentation and a short list of other project docs, opened from inside the exam. Pressure +5: 15 to 20 live tasks in two hours under a proctor. Two hours, live-proctored, 15 to 20 tasks done on real clusters, 67% to pass; CKA must be passed first. The paired course is rated Intermediate.",
     "topics": [
       "Minimise microservice vulnerabilities (20%)",
       "Supply chain security (20%)",
@@ -64,7 +64,7 @@
     "vendor": "CNCF",
     "vendorUrl": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
     "domain": "cloud",
-    "level": 63,
+    "level": 58,
     "cost": {
       "amount": 445,
       "currency": "USD",
@@ -81,7 +81,7 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 1.5,
@@ -104,14 +104,14 @@
     "vendor": "CNCF",
     "vendorUrl": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
     "domain": "cloud",
-    "level": 21,
+    "level": 27,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 250,
       "currency": "USD",
       "note": "Exam with one retake; $495 bundled with THRIVE-ONE."
     },
-    "levelNote": "Score 21: assessment 18 (depth fundamentals base 18 (pre-professional) + format 0 (short proctored paper)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 24. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute, 60-question proctored, closed-book paper on Kubernetes security concepts, 75% to pass.",
     "topics": [
       "Kubernetes cluster component security (22%)",
       "Kubernetes security fundamentals (22%)",

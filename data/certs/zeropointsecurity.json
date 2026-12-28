@@ -4,8 +4,8 @@
       "pentest"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 65: assessment 62 (depth advanced base 48 (RTO II) + format +14 (fully practical, 24h+ / multi-host with graded report (multi-day))); course +8 (ZPS RTO II (Registered, above Practitioner) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + unlimited free attempts (-2)). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 66. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −2: candidates report lab time that can be paused across a week; attempts are unlimited. 24 hours of lab time, pausable across a week, scored on objectives and operational security together, about 16 of 18 points, no report. Zero-Point rates the course 'Registered', above CRTO. Attempts are unlimited.",
     "topics": [
       "Operating against EDR telemetry with OPSEC-scored actions",
       "Load-time and runtime evasion (memory, threads, module loads)",
@@ -61,7 +61,7 @@
     "vendor": "Zero-Point Security",
     "vendorUrl": "https://www.zeropointsecurity.co.uk/course/red-team-ops-ii",
     "domain": "exploitdev",
-    "level": 65,
+    "level": 61,
     "examFormat": "practical",
     "cost": {
       "amount": 449,
@@ -79,8 +79,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 55: assessment 54 (depth intermediate base 40 (RTO Practitioner) + format +14 (fully practical, 24h+ / multi-host with graded report (multi-day))); course +6 (ZPS RTO (Practitioner) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + unlimited free attempts (-2)). Adjusted to 56 by a three-reviewer expert panel (median of 55, 56, 58): Well regarded practical; slight raise (55->56).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 58. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −2: candidates report 24 hours of lab time that can be paused across a week; attempts are unlimited. 24 hours of lab time, pausable across a week, on a Cobalt Strike engagement scored half on reaching objectives and half on operational security, about 85 of 100, no report. Attempts are unlimited.",
     "topics": [
       "Adversary simulation with Cobalt Strike against an AD estate",
       "Initial access, persistence and privilege escalation",
@@ -135,7 +135,7 @@
     "vendor": "Zero-Point Security",
     "vendorUrl": "https://www.zeropointsecurity.co.uk/course/red-team-ops",
     "domain": "pentest",
-    "level": 56,
+    "level": 53,
     "examFormat": "practical",
     "cost": {
       "amount": 399,

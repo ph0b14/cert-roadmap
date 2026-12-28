@@ -6,8 +6,8 @@
       "incident-response"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 30 (depth essentials base 30 (cloud guidance) + format 0 (short proctored paper)); course +2 (CSA training (lectures) = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 34. Reference access −4: officially open book and taken online; no proctoring described. Pressure −2: two hours for 60 questions, with two attempts included. Two-hour online paper of 60 multiple-choice questions, open book, 80% to pass, two attempts included; proctoring is not stated.",
     "topics": [
       "Cloud computing concepts & architectures",
       "Identity & access management",
@@ -88,8 +88,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 24: assessment 26 (depth essentials lower base 26 (zero trust concepts) + format 0 (short proctored paper)); course +2 (CSA training (lectures) = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 30. Reference access −4: officially open book and taken online; no proctoring described. Pressure −2: two hours for 60 questions, with two attempts included. Two-hour online paper of 60 multiple-choice questions on zero-trust concepts, open book, 80% to pass, two attempts included; proctoring is not stated.",
     "topics": [
       "Zero trust architecture",
       "Software-defined perimeter",
@@ -151,7 +151,7 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
@@ -185,7 +185,7 @@
       "currency": "USD",
       "note": "Training plus exam (two attempts); no exam-only option."
     },
-    "levelNote": "Score 22: assessment 24 (depth fundamentals base 24 (AI safety survey) + format 0 (short proctored paper)); course +2 (CSA training (lectures) = depth essentials x type light (video/reading/self-study) -> +2); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 28. Reference access −4: officially open book and taken online; no proctoring described. Pressure −2: two hours for 60 questions, with two attempts included. Two-hour online paper of 60 multiple-choice questions on AI safety, 80% to pass; CSA itself describes it as open book and unproctored.",
     "topics": [
       "AI model lifecycle & threat taxonomy",
       "AI security & safety",

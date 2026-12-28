@@ -4,8 +4,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 37: assessment 30 (depth essentials, product base 30 (hunter) + format 0 (short proctored paper)); course +4 (CrowdStrike University product courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute, 60-question proctored product paper on hunting with Falcon.",
     "topics": [
       "Hunting methodology: hypotheses, outlier analysis, routine hunts",
       "Hunting analytics: suspicious behaviour, PowerShell/CMD decoding, root cause",
@@ -60,7 +60,7 @@
     "vendor": "CrowdStrike",
     "vendorUrl": "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
     "domain": "threat-intel",
-    "level": 37,
+    "level": 35,
     "cost": {
       "amount": 250,
       "currency": "USD",
@@ -77,8 +77,8 @@
       "incident-response"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 35: assessment 28 (depth essentials, product base 28 (responder) + format 0 (short proctored paper)); course +4 (CrowdStrike University product courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 30. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute, 60-question proctored product paper for front-line analysts responding with Falcon.",
     "topics": [
       "Detection triage and analysis in the Falcon console",
       "Process trees, host and process timelines",
@@ -132,7 +132,7 @@
     "vendor": "CrowdStrike",
     "vendorUrl": "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
     "domain": "soc",
-    "level": 35,
+    "level": 33,
     "cost": {
       "amount": 250,
       "currency": "USD",
@@ -147,8 +147,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 36: assessment 29 (depth essentials, product base 29 (SIEM engineer) + format 0 (short proctored paper)); course +4 (CrowdStrike University product courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 31. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute, 60-question proctored product paper for Next-Gen SIEM engineers.",
     "topics": [
       "Data ingestion into Falcon Next-Gen SIEM",
       "Parsing and normalisation",
@@ -194,7 +194,7 @@
     "vendor": "CrowdStrike",
     "vendorUrl": "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
     "domain": "soc",
-    "level": 36,
+    "level": 34,
     "cost": {
       "amount": 250,
       "currency": "USD",
@@ -209,8 +209,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 35: assessment 28 (depth essentials, product base 28 (cloud) + format 0 (short proctored paper)); course +4 (CrowdStrike University product courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 30. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute, 60-question proctored product paper on Falcon cloud security.",
     "topics": [
       "Falcon Cloud Security features and services",
       "Cloud account registration (AWS, Azure, GCP)",
@@ -260,7 +260,7 @@
     "vendor": "CrowdStrike",
     "vendorUrl": "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
     "domain": "cloud",
-    "level": 35,
+    "level": 33,
     "cost": {
       "amount": 250,
       "currency": "USD",
@@ -277,8 +277,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 34: assessment 27 (depth essentials, product base 27 (admin) + format 0 (short proctored paper)); course +4 (CrowdStrike University product courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 29. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute, 60-question proctored product paper on administering Falcon.",
     "topics": [
       "Sensor deployment, troubleshooting and removal",
       "Host management, Reduced Functionality Mode, inactive sensors",
@@ -335,7 +335,7 @@
     "vendor": "CrowdStrike",
     "vendorUrl": "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
     "domain": "security-engineering",
-    "level": 34,
+    "level": 32,
     "cost": {
       "amount": 250,
       "currency": "USD",
@@ -352,8 +352,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 34: assessment 27 (depth essentials, product base 27 (identity) + format 0 (short proctored paper)); course +4 (CrowdStrike University product courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 30. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute, 60-question proctored product paper on Falcon identity protection.",
     "topics": [
       "Falcon Identity Protection fundamentals and configuration",
       "Domain, risk and user assessment of Active Directory / Entra ID",
@@ -409,7 +409,7 @@
     "vendor": "CrowdStrike",
     "vendorUrl": "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
     "domain": "security-engineering",
-    "level": 34,
+    "level": 33,
     "cost": {
       "amount": 250,
       "currency": "USD",
@@ -426,8 +426,8 @@
       "incident-response"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 35: assessment 28 (depth essentials, product base 28 (SIEM analyst) + format 0 (short proctored paper)); course +4 (CrowdStrike University product courses with labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 29. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute, 60-question proctored product paper for Next-Gen SIEM analysts.",
     "topics": [
       "Querying and analytics in Falcon Next-Gen SIEM (CQL)",
       "Detection logic and alert analysis",
@@ -476,7 +476,7 @@
     "vendor": "CrowdStrike",
     "vendorUrl": "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
     "domain": "soc",
-    "level": 35,
+    "level": 32,
     "cost": {
       "amount": 250,
       "currency": "USD",
@@ -493,7 +493,7 @@
       "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 1.5,
@@ -523,14 +523,14 @@
       "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/cfcp-certification-guide.pdf"
     ],
     "domain": "soc",
-    "level": 23,
+    "level": 24,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 250,
       "currency": "USD",
       "note": "Per exam voucher (Pearson VUE online), the same for every CrowdStrike certification."
     },
-    "levelNote": "Score 23: assessment 18 (depth fundamentals base 18 (product fundamentals) + format 0 (short proctored paper)); course +2 (CrowdStrike University fundamentals = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 21. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute, 60-question proctored paper on foundational knowledge of the Falcon platform.",
     "topics": [
       "Cybersecurity fundamentals: threat types, MITRE ATT&CK, EDR/XDR/SIEM concepts",
       "Falcon platform architecture and modules",

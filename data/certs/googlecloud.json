@@ -7,8 +7,8 @@
       "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 40: assessment 33 (depth essentials upper, product base 33 (professional-level product) + format 0 (short proctored paper)); course +4 (Google Cloud Skills Boost (hands-on labs) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Adjusted to 42 by a three-reviewer expert panel (median of 42, 42, 42): Peer of AWS specialty.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 42. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 to 60 scenario questions on securing Google Cloud, with no labs or case studies. Broad across the platform.",
     "topics": [
       "Configuring access (~25%)",
       "Ensuring data protection (~23%)",
@@ -76,7 +76,7 @@
     "vendor": "Google Cloud",
     "vendorUrl": "https://cloud.google.com/learn/certification/cloud-security-engineer",
     "domain": "cloud",
-    "level": 42,
+    "level": 45,
     "cost": {
       "amount": 200,
       "currency": "USD",
@@ -93,7 +93,7 @@
       "incident-response"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 2,
@@ -121,14 +121,14 @@
       "https://services.google.com/fh/files/misc/professional_security_operations_engineer_exam_guide_english.pdf"
     ],
     "domain": "soc",
-    "level": 40,
+    "level": 45,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 200,
       "currency": "USD",
       "note": "Exam fee, plus tax where applicable."
     },
-    "levelNote": "Score 40: assessment 33 (depth essentials upper, product base 33 (SecOps) + format 0 (short proctored paper)); course +4 (Google Cloud Skills Boost (hands-on labs) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 42. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 to 60 questions on running detection and response with Google's tools.",
     "topics": [
       "Data management: ingestion, parsing, log prioritisation (~20%)",
       "Detection engineering (~20%)",

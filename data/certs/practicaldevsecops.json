@@ -5,8 +5,8 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 59: assessment 53 (depth intermediate base 40 (PDSO expert tier) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +6 (PDSO expert-tier course + browser labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); gating +3; proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 56 by a three-reviewer expert panel (median of 56, 54, 58): Unproctored; slight trim.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 56. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. 24 hours for five hands-on challenges, then 24 hours for the report, 70 of 100 points; CDP is mandatory first. Open book and online, treated as unproctored.",
     "topics": [
       "Advanced SAST in CI/CD (custom rules, false-positive triage)",
       "Advanced DAST in CI/CD",
@@ -69,7 +69,7 @@
     "vendor": "Practical DevSecOps",
     "vendorUrl": "https://www.practical-devsecops.com/certified-devsecops-expert/",
     "domain": "appsec",
-    "level": 56,
+    "level": 54,
     "examFormat": "practical",
     "cost": {
       "amount": 1199,
@@ -88,8 +88,8 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 53: assessment 50 (depth intermediate base 40 (Kubernetes expert tier) + format +10 (fully practical, single sitting <=8h + report)); course +6 (PDSO expert-tier course + browser labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 53, 50, 52): Unproctored; trim (53->50).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 50. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points. Kubernetes and cloud-native security at the vendor's expert tier.",
     "topics": [
       "Attacking Kubernetes clusters",
       "Kubernetes authentication and authorization (RBAC)",
@@ -151,7 +151,7 @@
     "vendor": "Practical DevSecOps",
     "vendorUrl": "https://www.practical-devsecops.com/certified-cloud-native-security-expert/",
     "domain": "cloud",
-    "level": 52,
+    "level": 48,
     "examFormat": "practical",
     "cost": {
       "amount": 999,
@@ -169,8 +169,8 @@
       "security-engineering"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 42, 42): trim (43->42).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 44. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points. DevSecOps pipelines at the first two maturity levels.",
     "topics": [
       "Building secure CI/CD pipelines (GitLab CI, GitHub Actions, Jenkins)",
       "Software composition analysis (SCA) in the pipeline",
@@ -245,8 +245,8 @@
       "pentest"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 42, 42): trim (43->42).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 45. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points. Software supply-chain security.",
     "topics": [
       "Attacking code and application supply chains",
       "Attacking container supply chains",
@@ -305,7 +305,7 @@
     "vendor": "Practical DevSecOps",
     "vendorUrl": "https://www.practical-devsecops.com/certified-software-supply-chain-security-expert/",
     "domain": "appsec",
-    "level": 42,
+    "level": 43,
     "examFormat": "practical",
     "cost": {
       "amount": 799,
@@ -323,8 +323,8 @@
       "webapp"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 42, 42): trim (43->42).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 44. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points. API security.",
     "topics": [
       "API authentication attacks and defenses (OAuth, JWT)",
       "API authorization attacks and defenses (BOLA, RBAC)",
@@ -398,8 +398,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 43: assessment 42 (depth essentials base 32 (containers) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 43. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points. Container security, with a shorter course than the vendor's others.",
     "topics": [
       "Container reconnaissance",
       "Attacking containers and containerized apps",
@@ -453,7 +453,7 @@
     "vendor": "Practical DevSecOps",
     "vendorUrl": "https://www.practical-devsecops.com/certified-container-security-expert/",
     "domain": "cloud",
-    "level": 43,
+    "level": 41,
     "examFormat": "practical",
     "cost": {
       "amount": 599,
@@ -471,7 +471,7 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 6,
@@ -496,14 +496,14 @@
     "vendor": "Practical DevSecOps",
     "vendorUrl": "https://www.practical-devsecops.com/certified-agentic-ai-security-expert/",
     "domain": "ai-security",
-    "level": 42,
+    "level": 46,
     "examFormat": "practical",
     "cost": {
       "amount": 899,
       "currency": "USD",
       "note": "List price: course, 60 days of browser labs and one exam attempt. Listed as Coming Soon."
     },
-    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 40, 42): trim (43->40).",
+    "levelNote": "Knowledge examined 48. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points. Agentic AI security; the only course the vendor rates, as intermediate to advanced. Not yet launched.",
     "topics": [
       "Attacking and defending agent reasoning, goals and prompt boundaries",
       "Attacking and defending agent memory, context and tool use",
@@ -545,8 +545,8 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 43: assessment 42 (depth essentials base 32 (PDSO professional tier) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 43, 40, 42): trim (43->40).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 44. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points.",
     "topics": [
       "Attacking large language models (prompt injection, model attacks)",
       "OWASP LLM Top 10 vulnerabilities",
@@ -616,8 +616,8 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 42: assessment 41 (depth essentials base 31 (narrow MCP scope) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 41 by a three-reviewer expert panel (median of 42, 40, 41): trim (42->40).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 40. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points. Security of MCP servers: a narrow scope.",
     "topics": [
       "Attacking MCP servers (tool poisoning, injection, insufficient validation)",
       "Threat modeling MCP architectures (STRIDE, MITRE ATLAS)",
@@ -667,7 +667,7 @@
     "vendor": "Practical DevSecOps",
     "vendorUrl": "https://www.practical-devsecops.com/certified-mcp-security-expert/",
     "domain": "ai-security",
-    "level": 41,
+    "level": 38,
     "examFormat": "practical",
     "cost": {
       "amount": 699,
@@ -685,8 +685,8 @@
       "security-engineering"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 41: assessment 40 (depth essentials base 30 (threat-model design) + format +10 (fully practical, single sitting <=8h + report)); course +4 (PDSO professional-tier course + browser labs (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 42. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points. Threat modelling, assessed on models and diagrams rather than exploitation.",
     "topics": [
       "Threat modeling methodologies (STRIDE, data-flow diagrams, UML)",
       "Agile threat modeling and threat modeling as code",
@@ -736,7 +736,7 @@
     "vendor": "Practical DevSecOps",
     "vendorUrl": "https://www.practical-devsecops.com/certified-threat-modeling-professional/",
     "domain": "appsec",
-    "level": 41,
+    "level": 40,
     "examFormat": "practical",
     "cost": {
       "amount": 899,
@@ -754,8 +754,8 @@
       "security-engineering"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 31: assessment 32 (depth fundamentals base 22 (champion basics) + format +10 (fully practical, single sitting <=8h + report)); course +2 (PDSO Security Champion course + labs = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 30. Reference access −3: open book and online with at most a brief room check; chatbots are banned. Pressure +1: a single timed sitting of a day or less. Six hours for five hands-on challenges, then 24 hours for the report, 80 of 100 points. Security-champion basics for developers.",
     "topics": [
       "AppSec basics (OWASP Top 10, input validation)",
       "Secure code review",
@@ -805,7 +805,7 @@
     "vendor": "Practical DevSecOps",
     "vendorUrl": "https://www.practical-devsecops.com/certified-security-champion/",
     "domain": "appsec",
-    "level": 31,
+    "level": 28,
     "examFormat": "practical",
     "cost": {
       "amount": 599,

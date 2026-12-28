@@ -38,11 +38,11 @@ column, outlined in the other.
 
 **AI/ML Security exists.** It did not on the 2024 chart. Neither did most of what is in it.
 
-**Continuous difficulty scores, scored blind.** Every cert carries a `level` from 0–100, built from verified
-facts with one published rubric: assessment + course + gating + proctoring − discounts. Scorers never see an
-earlier score, and no third-party roadmap is an input. Proctored exams earn a bonus, because an unproctored lab can
-now be largely done by AI. Each cert page shows its breakdown, with `scoredBy` attribution, so every score can be
-argued with term by term.
+**Continuous difficulty scores, scored blind.** Every cert carries a `level` from 0–100: the knowledge its exam
+demands, adjusted for the conditions it is sat under (knowledge examined + reference access + pressure). Scorers
+never see an earlier score, and no third-party roadmap is an input. Exam length alone adds nothing: a short proctored
+exam with restricted references scores above the same material sat open-internet over a week. Each cert page shows
+its breakdown, with `scoredBy` attribution, so every score can be argued with term by term.
 
 The chart groups those scores into five tiers and gives **each tier the height its own population
 needs**, rather than a fixed slice of the axis. Professional covers only a quarter of the 0–100

@@ -4,8 +4,8 @@
       "security-engineering"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 69: assessment 64 (depth advanced base 48 (GCB multi-forest, High difficulty) + format +16 (fully practical, 24h+ / multi-host with graded report)); course +8 (Altered GCB lab (High difficulty) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 68 by a three-reviewer expert panel (median of 69, 67, 68): Unproctored 48h; slight trim (69->67).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 67. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: a window of days rather than hours. 48-hour exam in two halves: compromise several forests quietly, then harden them, with a pass decided on the report. The 46-challenge Global Central Bank lab is Altered's hardest (rated High).",
     "topics": [
       "Multi-forest Active Directory compromise from a beachhead",
       "Cross-forest trust abuse and the Kerberos double-hop problem",
@@ -55,7 +55,7 @@
     "vendor": "Altered Security",
     "vendorUrl": "https://www.alteredsecurity.com/gcb",
     "domain": "pentest",
-    "level": 68,
+    "level": 64,
     "examFormat": "practical",
     "cost": {
       "amount": 399,
@@ -74,8 +74,8 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 66: assessment 61 (depth advanced base 46 (Advanced Azure) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (Altered Advanced Azure lab (>200h) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 64 by a three-reviewer expert panel (median of 64, 63, 64): Unproctored; below CRTM.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 62. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: a window of days rather than hours. 48-hour exam on live Azure tenants: every listed resource must be compromised, then a report.",
     "topics": [
       "Red teaming hardened multi-tenant Azure and Entra ID",
       "Device-code and dynamic device-code phishing; FOCI token abuse",
@@ -129,7 +129,7 @@
     "vendor": "Altered Security",
     "vendorUrl": "https://www.alteredsecurity.com/carte",
     "domain": "pentest",
-    "level": 64,
+    "level": 59,
     "examFormat": "practical",
     "cost": {
       "amount": 499,
@@ -149,8 +149,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 60: assessment 57 (depth intermediate base 42 (Advanced Red Team Lab) + format +15 (fully practical, 24h+ / multi-host with graded report (48h multi-forest))); course +6 (Altered intermediate lab = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 59. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: a window of days rather than hours. 48-hour assumed-breach engagement across a multi-forest AD with Defender on, four of five machines plus a report.",
     "topics": [
       "Active Directory enumeration across multiple domains and forests",
       "Offensive .NET and PowerShell tradecraft; AV/EDR evasion",
@@ -215,7 +215,7 @@
     "vendor": "Altered Security",
     "vendorUrl": "https://www.alteredsecurity.com/redteamlab",
     "domain": "pentest",
-    "level": 60,
+    "level": 56,
     "examFormat": "practical",
     "cost": {
       "amount": 299,
@@ -234,8 +234,8 @@
       "pentest"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 69: assessment 64 (depth advanced base 49 (kernel/EDR evasion) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (Altered evasion lab = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 67 by a three-reviewer expert panel (median of 66, 67, 68): Strong evasion lab but unproctored; just under CRTM/CAPE.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 66. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: a window of days rather than hours. 48-hour exam: gain command execution on five servers and the domain controller past an EDR in block mode, HVCI, PPL and WDAC, then report. Altered's catalogue rates the lab Intermediate, although the 33-hour course is titled Advanced.",
     "topics": [
       "EDR evasion against MDE, Elastic EDR and Sysmon",
       "Windows and EDR internals",
@@ -297,7 +297,7 @@
     "vendor": "Altered Security",
     "vendorUrl": "https://www.alteredsecurity.com/evasionlab",
     "domain": "exploitdev",
-    "level": 67,
+    "level": 63,
     "examFormat": "practical",
     "cost": {
       "amount": 449,
@@ -317,7 +317,7 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
@@ -348,14 +348,14 @@
       "https://www.alteredsecurity.com/online-labs"
     ],
     "domain": "ai-security",
-    "level": 45,
+    "level": 41,
     "examFormat": "practical",
     "cost": {
       "amount": 499,
       "currency": "USD",
       "note": "30-day lab with one exam attempt; 60/90-day options $699/$899; re-attempt $99."
     },
-    "levelNote": "Score 45: assessment 45 (depth essentials base 32 (beginner-friendly course, 24h exam) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +2 (Altered beginner-friendly AI red team course + live lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); gating +1; proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 43. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24-hour AI red-team lab ending in one flag and a report.",
     "topics": [
       "Prompt injection: direct, indirect, and via agent tool chaining",
       "Copilot, Copilot Studio, Microsoft Foundry and Agent 365 attack surface",
@@ -398,8 +398,8 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 46: assessment 45 (depth essentials base 32 (Azure Beginner lab) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (Altered Azure Beginner lab (>140h, 77 tasks) = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 47 by a three-reviewer expert panel (median of 46, 47, 47): level with CRTP (46->47).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 45. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24-hour exam: compromise every listed Azure resource, then report.",
     "topics": [
       "Azure and Entra ID reconnaissance and discovery",
       "Initial access into Azure tenants",
@@ -456,7 +456,7 @@
     "vendor": "Altered Security",
     "vendorUrl": "https://www.alteredsecurity.com/cartp",
     "domain": "pentest",
-    "level": 47,
+    "level": 43,
     "examFormat": "practical",
     "cost": {
       "amount": 449,
@@ -476,8 +476,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 46: assessment 45 (depth essentials base 32 (entry AD lab) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (Altered entry lab + videos = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 47, 48): Well-regarded AD exam; small bump over CARTP.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 48. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24-hour Active Directory lab of five servers with a report. Altered calls the course beginner friendly, 'a practice lab rather than a challenge lab'.",
     "topics": [
       "Active Directory enumeration and trust mapping",
       "Offensive PowerShell and .NET tradecraft",
@@ -539,7 +539,7 @@
     "vendor": "Altered Security",
     "vendorUrl": "https://www.alteredsecurity.com/adlab",
     "domain": "pentest",
-    "level": 48,
+    "level": 46,
     "examFormat": "practical",
     "cost": {
       "amount": 249,
@@ -559,8 +559,8 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 40 (AD CS specialist) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +6 (Altered intermediate lab = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 56, 53, 55): Unproctored; trim (56->53).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 49. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24-hour exam on four machines in a patched AD CS environment, with a report.",
     "topics": [
       "AD CS enumeration",
       "Certificate template abuse for local and domain privilege escalation",
@@ -624,7 +624,7 @@
     "vendor": "Altered Security",
     "vendorUrl": "https://www.alteredsecurity.com/adcs",
     "domain": "pentest",
-    "level": 55,
+    "level": 47,
     "examFormat": "practical",
     "cost": {
       "amount": 249,
@@ -641,8 +641,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 45: assessment 44 (depth essentials base 31 (entry lab) + format +13 (fully practical, 24h+ / multi-host with graded report)); course +4 (Altered entry lab + videos = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 41. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24-hour network penetration test across Linux and Windows hosts with a report.",
     "topics": [
       "Initial access and enumeration across Linux and Windows hosts",
       "Linux and Windows privilege escalation",
@@ -695,7 +695,7 @@
     "vendor": "Altered Security",
     "vendorUrl": "https://www.alteredsecurity.com/acpt",
     "domain": "pentest",
-    "level": 45,
+    "level": 39,
     "examFormat": "practical",
     "cost": {
       "amount": 249,

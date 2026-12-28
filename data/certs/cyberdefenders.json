@@ -4,7 +4,7 @@
       "forensics"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 48,
@@ -29,7 +29,7 @@
     "vendor": "CyberDefenders",
     "vendorUrl": "https://cyberdefenders.org/certifications/certified-cyberdefender-level2/",
     "domain": "threat-intel",
-    "level": 56,
+    "level": 55,
     "examFormat": "practical",
     "cost": {
       "amount": 1700,
@@ -43,7 +43,7 @@
       "https://help.cyberdefenders.org/en/articles/8922969-ccdl2-training-overview",
       "https://cyberdefenders.org/pricing/"
     ],
-    "levelNote": "Score 56: assessment 53 (depth intermediate base 40 (CyberDefenders Intermediate) + format +13 (48h unpausable lab)); course +6 (CyberDefenders CCDL2 Intermediate course, 25+ labs = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 58. Reference access −3: open book with internet research allowed, AI chatbots banned; no proctoring described. Pressure ±0: a window of days rather than hours. 48 hours, 38 free-text questions across an investigation, marked by hand, 70% to pass, and no report (formerly CCD).",
     "topics": [
       "Threat hunting in Elastic SIEM with KQL (51.7%)",
       "Disk forensics: Windows artefacts and execution evidence (16.7%)",
@@ -78,7 +78,7 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 6.5,
@@ -101,7 +101,7 @@
     "vendor": "CyberDefenders",
     "vendorUrl": "https://cyberdefenders.org/certifications/certified-cyberdefender-level1/",
     "domain": "soc",
-    "level": 44,
+    "level": 43,
     "examFormat": "hybrid",
     "cost": {
       "amount": 600,
@@ -114,7 +114,7 @@
       "https://help.cyberdefenders.org/en/articles/18682458-ccdl1-exam-requirements",
       "https://cyberdefenders.org/pricing/"
     ],
-    "levelNote": "Score 44: assessment 37 (depth essentials base 31 (associate; 60% practical investigations) + format 6 (majority live hands-on)); course +4 (CyberDefenders prep labs = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 40. Reference access +1: permitted resources are not published for this exam. Pressure +2: six and a half timed hours, remotely proctored with a room scan. 6.5 hours, remotely proctored with a room scan: 25 tabletop questions and 45 multiple-choice questions answered by finding evidence in an investigation environment, 70% to pass.",
     "topics": [
       "Practical investigations: 45 evidence-based questions (60%)",
       "Tabletop SOC decision scenarios: 25 questions (40%)",

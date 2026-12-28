@@ -8,8 +8,8 @@
       "malware-re"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 50: assessment 44 (depth intermediate base 39 (analyst; 4h, 140 items incl. 25 live lab tasks) + format 5 (long +2, minority live hands-on +3)); course +3 (ISACA review course = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 47 by a three-reviewer expert panel (median of 46, 47, 48): Associate-ish.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 46. Reference access +3: closed book. Pressure +1: proctored and timed, with some hands-on tasks. Four-hour exam at a test centre: 115 multiple-choice questions plus 25 tasks done in a live lab, scaled pass of 450; no experience requirement.",
     "topics": [
       "Incident detection and response: logs and alerts, detection use cases, IoCs, packet, malware and forensic analysis (34%)",
       "Technology essentials: networking, systems/endpoint, cloud, containers, scripting (25%)",
@@ -79,7 +79,7 @@
     "vendor": "ISACA",
     "vendorUrl": "https://www.isaca.org/credentialing/ccoa",
     "domain": "soc",
-    "level": 47,
+    "level": 50,
     "examFormat": "hybrid",
     "cost": {
       "amount": 499,
@@ -96,8 +96,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 50: assessment 38 (depth intermediate base 38 (AI security management; 2.5h) + format 0 (short proctored paper)); course +3 (ISACA review course = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); gating +6; proctoring +3. Adjusted to 47 by a three-reviewer expert panel (median of 45, 47, 48): Management knowledge MCQ.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 45. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 2.5-hour paper of 90 multiple-choice questions at a test centre on managing AI security; an active CISM or CISSP is required first. A former CISO prepared for 45 days and finished with time to spare.",
     "topics": [
       "AI technologies and controls: AI security architecture, model lifecycle, data and privacy controls, monitoring (38%)",
       "AI governance and program management: policy, frameworks, asset and data lifecycle, BC/IR (31%)",
@@ -138,7 +138,7 @@
     "vendor": "ISACA",
     "vendorUrl": "https://www.isaca.org/credentialing/aaism",
     "domain": "ai-security",
-    "level": 47,
+    "level": 48,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 599,
@@ -155,8 +155,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 49: assessment 38 (depth intermediate base 38 (AI risk) + format 0 (short proctored paper)); course +3 (ISACA review course = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); gating +5; proctoring +3. Adjusted to 45 by a three-reviewer expert panel (median of 45, 45, 46): Management knowledge MCQ.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 43. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 2.5-hour paper of 90 multiple-choice questions at a test centre on AI risk; an ISACA certification or equivalent is required first.",
     "topics": [
       "AI risk program management: risk scenarios, treatment, controls, metrics, supply chain, IR/BCDR (42%)",
       "AI risk governance and framework integration: oversight, policy, regulation, ethics (37%)",
@@ -197,7 +197,7 @@
     "vendor": "ISACA",
     "vendorUrl": "https://www.isaca.org/credentialing/aair",
     "domain": "ai-security",
-    "level": 45,
+    "level": 46,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 599,
@@ -216,8 +216,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 49: assessment 38 (depth intermediate base 38 (AI audit) + format 0 (short proctored paper)); course +3 (ISACA review course = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); gating +5; proctoring +3. Adjusted to 46 by a three-reviewer expert panel (median of 45, 46, 46): Management knowledge MCQ.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 44. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 2.5-hour paper of 90 multiple-choice questions at a test centre on auditing AI; CISA or a recognised audit designation is required first.",
     "topics": [
       "AI operations from an assurance view: data management, development lifecycle, change management, testing, AI threats, IR (46%)",
       "AI governance and risk: programme management, risk, privacy and data governance, regulation (33%)",
@@ -258,7 +258,7 @@
     "vendor": "ISACA",
     "vendorUrl": "https://www.isaca.org/credentialing/aaia",
     "domain": "ai-security",
-    "level": 46,
+    "level": 47,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 599,
@@ -281,8 +281,8 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 29: assessment 28 (depth essentials (entry-level pitch) base 26 (3.5h, 120 Q) + format 2 (long: 3h+, 75+ Q)); course +1 (ISACA Q&A database only = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring 0 (unproctored or not stated). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 30. Reference access +1: expected to be closed book; not yet confirmed. Pressure +1: a timed paper. 3.5-hour paper of 120 multiple-choice questions for early-career staff. Announced: registration opens in January 2027.",
     "topics": [
       "Secure by design: OS, endpoint, network, application/SDLC, virtualisation, cloud, secure integrations; information lifecycle (42%)",
       "Security operations: hardening, IAM, monitoring and detection, vulnerability management, pen testing, incident response (34%)",
@@ -353,7 +353,7 @@
     "vendor": "ISACA",
     "vendorUrl": "https://www.isaca.org/credentialing/ccs",
     "domain": "security-engineering",
-    "level": 29,
+    "level": 32,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": null,

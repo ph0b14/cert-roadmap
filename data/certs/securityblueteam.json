@@ -12,8 +12,8 @@
       "soc",
       "incident-response"
     ],
-    "level": 57,
-    "scoredBy": "Opus 5.5",
+    "level": 55,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1999,
       "currency": "GBP",
@@ -42,7 +42,7 @@
     "sources": [
       "https://www.centri.org/certifications/blue-team-level-2"
     ],
-    "levelNote": "Score 57: assessment 54 (depth intermediate base 40 (Centri, 2+ yrs pitch) + format +14 (fully practical, 24h+ / multi-host with graded report (72h + report))); course +6 (Centri course for 2+ yrs + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Proctoring not stated; sibling exams from this body are unproctored). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 58. Reference access −3: open book with search engines and personal notes; AI tools are banned; not proctored, per Centri. Pressure ±0: a window of days rather than hours. 72 hours to investigate one multi-system intrusion and write the report, 70% to pass, unproctored. Centri rates the 50-hour course Intermediate.",
     "topics": [
       "Malware analysis: static and dynamic (PE, PDF, Office)",
       "Threat hunting on hosts and at scale (Velociraptor, GRR, KAPE)",
@@ -95,8 +95,8 @@
     "adjacentDomains": [
       "incident-response"
     ],
-    "level": 45,
-    "scoredBy": "Opus 5.5",
+    "level": 40,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1999,
       "currency": "GBP",
@@ -126,7 +126,7 @@
       "https://www.centri.org/certifications/certified-security-operations-manager",
       "https://support.centri.org/hc/en-gb/articles/28445717603612-CSOM-Exam-Format"
     ],
-    "levelNote": "Score 45: assessment 42 (depth essentials upper base 36 (management scenarios) + format +6 (majority live hands-on)); course +6 (Centri course for 2+ yrs + labs = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 42. Reference access −3: open book with search engines and personal notes; AI tools are banned; not proctored, per Centri. Pressure +1: a report within 24 hours and a four-hour practical. Two unproctored parts: a report on three management tasks within 24 hours and a four-hour practical, 70% to pass.",
     "topics": [
       "SOC design: people, process and technology",
       "Security operations functions and capability development",
@@ -169,8 +169,8 @@
       "incident-response",
       "ai-security"
     ],
-    "level": 44,
-    "scoredBy": "Opus 5.5",
+    "level": 43,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 399,
       "currency": "GBP",
@@ -200,7 +200,7 @@
       "https://www.centri.org/certifications/certified-detection-engineering-associate",
       "https://support.centri.org/hc/en-gb/articles/28444729758492-CDEA-Exam-Format"
     ],
-    "levelNote": "Score 44: assessment 43 (depth essentials base 31 (Centri entry/junior) + format +12 (fully practical, 24h+ / multi-host with graded report (no report))); course +4 (Centri junior/entry course + labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 45. Reference access −3: open book with search engines and personal notes; AI tools are banned; not proctored, per Centri. Pressure +1: a single timed sitting of a day or less. 24-hour practical, 70% to pass; a candidate counted 12 questions (now sold as CDEA). Centri rates the 40-hour course Junior.",
     "topics": [
       "Detection rule creation and tuning in Splunk (incl. AWS logs)",
       "Sigma and YARA rule writing",
@@ -262,8 +262,8 @@
       "forensics",
       "threat-intel"
     ],
-    "level": 42,
-    "scoredBy": "Opus 5.5",
+    "level": 40,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 399,
       "currency": "GBP",
@@ -291,7 +291,7 @@
       "https://www.centri.org/certifications/blue-team-level-1",
       "https://support.centri.org/hc/en-gb/articles/11316638140444-BTL1-Exam-Format"
     ],
-    "levelNote": "Formula score 43: assessment 42 (depth essentials base 30 (Centri Junior) + format +12 (fully practical, 24h+ / multi-host with graded report (24h, 20 Qs, no report))); course +4 (Centri junior/entry course + labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 42, 42, 42): Small trim.",
+    "levelNote": "Knowledge examined 42. Reference access −3: open book with search engines and personal notes; AI tools are banned; not proctored, per Centri. Pressure +1: a single timed sitting of a day or less. 24-hour unproctored investigation answering 20 questions, 70% to pass, graded instantly, one free resit. Centri rates the 30-hour course Junior.",
     "topics": [
       "Phishing analysis",
       "Threat intelligence (MISP, OpenCTI)",
@@ -335,7 +335,7 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 24,
@@ -358,14 +358,14 @@
     "vendor": "Centri",
     "vendorUrl": "https://www.centri.org/certifications/certified-penetration-testing-associate-cpta",
     "domain": "pentest",
-    "level": 40,
+    "level": 43,
     "examFormat": "practical",
     "cost": {
       "amount": 399,
       "currency": "GBP",
       "note": "Training (4 months, 600+ lessons, 60+ labs), exam and one resit."
     },
-    "levelNote": "Formula score 44: assessment 43 (depth essentials base 31 (Centri entry/junior) + format +12 (3 x 8h labs, no report)); course +4 (Centri junior/entry course + labs = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 40 by a three-reviewer expert panel (median of 40, 42, 40): Associate-level unproctored.",
+    "levelNote": "Knowledge examined 45. Reference access −3: AI tools are banned and no other limit on references is published; not proctored, per Centri. Pressure +1: three timed sittings of eight hours. Three 8-hour practical labs, 70% in each to pass, with one resit per lab included. Centri rates the 100-hour course junior to intermediate.",
     "topics": [
       "Network discovery, enumeration and vulnerability assessment",
       "Active Directory attacks (Kerberoasting, ACL and delegation abuse, DCSync, ticket attacks)",

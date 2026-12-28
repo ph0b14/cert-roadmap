@@ -7,8 +7,8 @@
     "vendorUrl": "https://www.offsec.com/courses/exp-401/",
     "domain": "exploitdev",
     "adjacentDomains": [],
-    "level": 90,
-    "scoredBy": "Opus 5.5",
+    "level": 89,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -42,7 +42,7 @@
       "https://help.offsec.com/hc/en-us/articles/360050682771-What-is-your-course-code-system",
       "https://www.offsec.com/events/training/"
     ],
-    "levelNote": "Score 90: assessment 81 (depth elite base 66 (EXP-401-class kernel/advanced Windows exploitation) + format +15 (72h + report)); course +6 (EXP-401 live 400-level class = depth advanced/expert x type intensive instructor-led with heavy labs (SANS-class) -> +13; capped at +6 (A>=70)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 87. Reference access −2: open book with online resources, and AI chatbots are allowed here, unlike most OffSec exams. Pressure +4: a fixed clock under a live proctor from start to finish. 71h45m live-proctored exam: two exploit-development assignments built from advisories with no proof of concept, typically a user-mode sandbox escape and a Windows kernel exploit, 75 of 100 points and a report of about 100 pages. EXP-401 is OffSec's only 400-level course and is taught only in person.",
     "topics": [
       "Exploit development against unknown vulnerabilities in large enterprise Windows applications",
       "Bypassing user-mode security mitigations (DEP, ASLR, CFG, WDEG)",
@@ -78,8 +78,8 @@
       "exploitdev",
       "appsec"
     ],
-    "level": 83,
-    "scoredBy": "Opus 5.5",
+    "level": 84,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -112,7 +112,7 @@
       "https://help.offsec.com/hc/en-us/articles/4403282452628-OSCE-FAQ",
       "https://www.offsec.com/pricing/"
     ],
-    "levelNote": "Portfolio: awarded for holding OSEP, OSWE and OSED, all Expert-tier proctored practicals. Scored as its strongest component (75) + 4 for each of the other two. Total 83.",
+    "levelNote": "A designation for holding OSEP, OSWE and OSED, with no exam of its own. Judged on the knowledge the three require together: advanced network evasion, white-box web exploitation and exploit development.",
     "topics": [
       "Holding OSEP: evasion, AD and lateral movement in a 48-hour network exam",
       "Holding OSWE: white-box web exploitation from source code, 48-hour exam",
@@ -157,8 +157,8 @@
     "adjacentDomains": [
       "exploitdev"
     ],
-    "level": 74,
-    "scoredBy": "Opus 5.5",
+    "level": 72,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1749,
       "currency": "USD",
@@ -191,7 +191,7 @@
       "https://help.offsec.com/hc/en-us/articles/360050682771-What-is-your-course-code-system",
       "https://cdn.sanity.io/files/t7y0tkf4/production/6007c33cbc7af51b9e6f237d0f5af0afdbf2e715.pdf"
     ],
-    "levelNote": "Formula score 73: assessment 62 (depth advanced base 48 (PEN-300 300-level evasion + AD) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (PEN-300 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring +3. Adjusted to 74 by a three-reviewer expert panel (median of 73, 74, 74): 48h proctored advanced evasion practical (73->74).",
+    "levelNote": "Knowledge examined 69. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. 47h45m live-proctored test of one defended corporate network: custom payloads, AMSI and AppLocker bypasses, AD abuse and pivoting, passed by reaching the final objective or 100 points, with a report.",
     "topics": [
       "Antivirus and EDR evasion: custom payloads, process injection and in-memory techniques",
       "Client-side code execution and phishing payloads (Office, JScript, HTA)",
@@ -238,8 +238,8 @@
     "vendorUrl": "https://www.offsec.com/courses/exp-301/",
     "domain": "exploitdev",
     "adjacentDomains": [],
-    "level": 75,
-    "scoredBy": "Opus 5.5",
+    "level": 76,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1749,
       "currency": "USD",
@@ -270,7 +270,7 @@
       "https://help.offsec.com/hc/en-us/articles/360050682771-What-is-your-course-code-system",
       "https://cdn.sanity.io/files/t7y0tkf4/production/78238c1aca0961e8f50ea0f9b0f1a8c7281e74d4.pdf"
     ],
-    "levelNote": "Formula score 73: assessment 62 (depth advanced base 48 (EXP-301 OffSec 300-level) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (EXP-301 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring +3. Adjusted to 75 by a three-reviewer expert panel (median of 73, 75, 75): 48h proctored exploit-dev practical (73->75).",
+    "levelNote": "Knowledge examined 73. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. 47h45m live-proctored exploit-development exam: three all-or-nothing tasks (reverse a binary to find the bug, a DEP and ASLR bypass chain, custom shellcode), 60 of 100 to pass, then a long report. 32-bit user mode only.",
     "topics": [
       "Reverse engineering binaries to find vulnerabilities (IDA Pro with WinDbg)",
       "Stack buffer overflows and SEH overwrites",
@@ -310,8 +310,8 @@
     "adjacentDomains": [
       "appsec"
     ],
-    "level": 74,
-    "scoredBy": "Opus 5.5",
+    "level": 75,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1749,
       "currency": "USD",
@@ -341,7 +341,7 @@
       "https://www.offsec.com/pricing/",
       "https://cdn.sanity.io/files/t7y0tkf4/production/81e50d3ad88e5e076aabdd3cfb406f2c4e68f2fd.pdf"
     ],
-    "levelNote": "Formula score 73: assessment 62 (depth advanced base 48 (WEB-300 300-level) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (WEB-300 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring +3. Adjusted to 74 by a three-reviewer expert panel (median of 73, 74, 75): 48h proctored white-box web practical (73->74).",
+    "levelNote": "Knowledge examined 72. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. 47h45m live-proctored white-box exam: review large unfamiliar codebases, then script a zero-interaction exploit chain; 85 of 100 points, so almost everything must be solved.",
     "topics": [
       "White-box source code review to find exploitable bugs",
       "Authentication bypass chains",
@@ -385,7 +385,7 @@
     "domain": "exploitdev",
     "adjacentDomains": [],
     "level": 74,
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -413,7 +413,7 @@
       "https://help.offsec.com/hc/en-us/articles/41591722499604-OSMR-Certification-Exam-Changes-FAQ",
       "https://niccs.cisa.gov/training/catalog/ata/offsec-exp-312-advanced-macos-control-bypasses-osmr"
     ],
-    "levelNote": "Formula score 73: assessment 62 (depth advanced base 48 (EXP-312 300-level) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (EXP-312 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring +3. Adjusted to 74 by a three-reviewer expert panel (median of 73, 74, 74): proctored macOS exploitation practical (73->74).",
+    "levelNote": "Knowledge examined 71. Reference access −1: AI chatbots and frameworks such as Meterpreter were banned and the disassembler was prescribed; other reference rules were not confirmed for this exam, now on hiatus. Pressure +4: a fixed clock under a live proctor from start to finish. 47h45m proctored macOS exploitation exam of four all-or-nothing tasks, 70 of 80 to pass. On hiatus since November 2025, so not obtainable.",
     "topics": [
       "macOS internals and the Mach-O format",
       "Bypassing Transparency, Consent and Control (TCC)",
@@ -450,8 +450,8 @@
       "pentest",
       "cloud"
     ],
-    "level": 70,
-    "scoredBy": "Opus 5.5",
+    "level": 59,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1749,
       "currency": "USD",
@@ -486,7 +486,7 @@
       "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
       "https://cdn.sanity.io/files/t7y0tkf4/production/024258d4bfacd78f94e3565a3657894842f68061.pdf"
     ],
-    "levelNote": "Formula score 71: assessment 60 (depth advanced base 46 (AI-300 300-level) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +8 (AI-300 (300-level) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring +3. Adjusted to 70 by a three-reviewer expert panel (median of 71, 70, 70): New proctored AI red-team practical; Expert floor (71->70).",
+    "levelNote": "Knowledge examined 60. Reference access −4: AI agents are allowed and carry much of the work. Pressure +3: 24 proctored hours. 24-hour live-proctored exam over ten machines, 300-level by OffSec's label, designed to be done with AI tools.",
     "topics": [
       "Exploiting AI-integrated applications: prompt injection and LLM abuse (AI-vector targets carry 75 of 100 points)",
       "Attacking RAG pipelines, embeddings and vector stores",
@@ -539,8 +539,8 @@
     "adjacentDomains": [
       "webapp"
     ],
-    "level": 69,
-    "scoredBy": "Opus 5.5",
+    "level": 64,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1749,
       "currency": "USD",
@@ -575,7 +575,7 @@
       "https://cdn.sanity.io/files/t7y0tkf4/production/7b2930618d2d091960bdf990c5a9ff4dc14a20a8.pdf",
       "https://help.offsec.com/api/v2/help_center/en-us/articles/38543335188756.json"
     ],
-    "levelNote": "Score 69: assessment 60 (hard professional practical: a 23h45m proctored exam over six hosts including an Active Directory set, a strict cut and a mandatory graded professional report); course +6 (PEN-200 (200-level, breadth incl. AD) = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3.",
+    "levelNote": "Knowledge examined 61. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. 23h45m live-proctored exam over six machines, three stand-alone and an assumed-breach Active Directory set, with a scaled pass mark and a mandatory report. OffSec rates PEN-200 Foundational.",
     "topics": [
       "Active Directory set: assumed-breach compromise of three machines (40 raw points)",
       "Three standalone machines: initial access and privilege escalation (60 raw points)",
@@ -623,8 +623,8 @@
     "vendorUrl": "https://www.offsec.com/courses/web-200/",
     "domain": "webapp",
     "adjacentDomains": [],
-    "level": 52,
-    "scoredBy": "Opus 5.5",
+    "level": 56,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1749,
       "currency": "USD",
@@ -654,7 +654,7 @@
       "https://www.offsec.com/pricing/",
       "https://cdn.sanity.io/files/t7y0tkf4/production/ab2f5e736fa44d010f0697f8db8fad149a9255e5.pdf"
     ],
-    "levelNote": "Formula score 54: assessment 47 (depth essentials base 33 (WEB-200, OffSec 'Foundational' web) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +4 (WEB-200 (OffSec 'Foundational') = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring +3. Adjusted to 52 by a three-reviewer expert panel (median of 52, 54, 52): Proctored but assessor-level.",
+    "levelNote": "Knowledge examined 53. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. 23h45m live-proctored black-box assessment of five web targets, 70 of 100 points, with a report. OffSec rates WEB-200 Foundational.",
     "topics": [
       "Black-box web application assessment of five independent targets",
       "Cross-site scripting (several types) to hijack admin sessions",
@@ -694,7 +694,7 @@
     "domain": "soc",
     "adjacentDomains": [],
     "level": 53,
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1749,
       "currency": "USD",
@@ -724,7 +724,7 @@
       "https://www.offsec.com/pricing/",
       "https://cdn.sanity.io/files/t7y0tkf4/production/064c045d4d52b4d7f5ecac2732f2ba95f131ca65.pdf"
     ],
-    "levelNote": "Score 53: assessment 46 (depth essentials base 32 (SOC-200, OffSec 'Foundational' defensive) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +4 (SOC-200 (OffSec 'Foundational') = depth essentials x type self-paced with substantial hands-on labs -> +4); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 50. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. 23h45m live-proctored SIEM investigation across ten attack phases with a report. OffSec rates SOC-200 Foundational.",
     "topics": [
       "Detecting attacker actions in an ELK SIEM across ten attack phases",
       "Windows and Linux log and endpoint telemetry analysis",
@@ -763,8 +763,8 @@
     "adjacentDomains": [
       "soc"
     ],
-    "level": 50,
-    "scoredBy": "Opus 5.5",
+    "level": 48,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1749,
       "currency": "USD",
@@ -796,7 +796,7 @@
       "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
       "https://cdn.sanity.io/files/t7y0tkf4/production/cca1ac99a3f8fdc7823ac03115c7f958c1ed6967.pdf"
     ],
-    "levelNote": "Formula score 47: assessment 40 (depth essentials base 30 (TH-200 'Foundational' threat hunting) + format +10 (fully practical, single sitting <=8h (8h) + report)); course +4 (TH-200 (OffSec 'Foundational') = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Adjusted to 50 by a three-reviewer expert panel (median of 50, 50, 51): Proctored practical; below GCTI/GCFA.",
+    "levelNote": "Knowledge examined 45. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. Eight-hour live-proctored threat hunt of seven questions with a report. OffSec rates TH-200 Foundational, and it is a short course.",
     "topics": [
       "Intelligence-driven hunting from a supplied threat-intel report",
       "SIEM querying to find a threat actor's activity",
@@ -838,8 +838,8 @@
       "forensics",
       "malware-re"
     ],
-    "level": 50,
-    "scoredBy": "Opus 5.5",
+    "level": 47,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1749,
       "currency": "USD",
@@ -871,7 +871,7 @@
       "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
       "https://cdn.sanity.io/files/t7y0tkf4/production/648692a50fcdbde8e69d678ea9ca99b5bee36922.pdf"
     ],
-    "levelNote": "Formula score 45: assessment 40 (depth essentials base 30 (IR-200 rated Beginner) + format +10 (fully practical, single sitting <=8h (8h) + report)); course +2 (IR-200 (rated Beginner) = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring +3. Adjusted to 50 by a three-reviewer expert panel (median of 50, 48, 50): Proctored practical; below GCFA.",
+    "levelNote": "Knowledge examined 44. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. Eight-hour live-proctored incident response in two phases, six questions, with a report. OffSec rates IR-200 Foundational; it is OffSec's shortest course.",
     "topics": [
       "Incident detection and identification in Splunk (Phase 1, 40 of 70 points)",
       "Tracking attacker activity and identifying compromised systems",
@@ -920,8 +920,8 @@
     "vendorUrl": "https://www.offsec.com/courses/pen-210/",
     "domain": "pentest",
     "adjacentDomains": [],
-    "level": 46,
-    "scoredBy": "Opus 5.5",
+    "level": 40,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 799,
       "currency": "USD",
@@ -952,7 +952,7 @@
       "https://help.offsec.com/hc/en-us/articles/4628047053204-Learn-Fundamentals-FAQ",
       "https://cdn.sanity.io/files/t7y0tkf4/production/ad8fb30e15bd9cd6b1da19984640f2df3d633daf.pdf"
     ],
-    "levelNote": "Score 46: assessment 39 (depth essentials base 30 (PEN-210 'Foundational' wireless) + format +9 (fully practical, single sitting <=8h (3h45m, small))); course +4 (PEN-210 foundational 200-level wireless = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 37. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. 3h45m live-proctored wireless exam: crack two of three isolated networks, short report.",
     "topics": [
       "Cracking WPA/WPA2-PSK (handshake capture and dictionary attacks)",
       "Attacking WPA-Enterprise and rogue access points",
@@ -989,8 +989,8 @@
     "vendorUrl": "https://www.offsec.com/courses/sjd-100/",
     "domain": "appsec",
     "adjacentDomains": [],
-    "level": 34,
-    "scoredBy": "Opus 5.5",
+    "level": 33,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 899,
       "currency": "USD",
@@ -1021,7 +1021,7 @@
       "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook",
       "https://cdn.sanity.io/files/t7y0tkf4/production/5dec2ae29418089214dc0c9dde4be8e2048eb8a4.pdf"
     ],
-    "levelNote": "Score 34: assessment 29 (depth fundamentals base 20 (SJD-100 100-level) + format +9 (fully practical, single sitting <=8h)); course +2 (OffSec SJD-100 (100-level) = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 30. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. Six-hour live-proctored exam: fix five vulnerabilities in a Java application, graded automatically. A 100-level course.",
     "topics": [
       "Identifying and remediating vulnerabilities in a Java web application (5 per exam)",
       "Input validation and injection prevention",
@@ -1067,8 +1067,8 @@
       "ai-security",
       "incident-response"
     ],
-    "level": 32,
-    "scoredBy": "Opus 5.5",
+    "level": 33,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 899,
       "currency": "USD",
@@ -1100,7 +1100,7 @@
       "https://cdn.sanity.io/files/t7y0tkf4/production/15354987262dfa3ac9bd5bbc8d407e0180e7d2ef.pdf",
       "https://help.offsec.com/api/v2/help_center/en-us/articles/27296764876052.json"
     ],
-    "levelNote": "Score 32: assessment 27 (depth fundamentals base 20 (SEC-100 100-level) + format +7 (majority live hands-on)); course +2 (OffSec SEC-100 (100-level) with labs = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 30. Reference access −1: open book with online resources, but no AI chatbots or outside help. Pressure +4: a fixed clock under a live proctor from start to finish. Six-hour live-proctored exam in three parts, attack, defend and build, graded automatically.",
     "topics": [
       "Attack: external foothold on one machine and privilege escalation on another (30 of 90 points)",
       "Defend: analyse attacks in a SIEM and mitigate them on the host (30 of 90)",
@@ -1201,8 +1201,8 @@
     "adjacentDomains": [
       "pentest"
     ],
-    "level": 24,
-    "scoredBy": "Opus 5.5",
+    "level": 25,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 799,
       "currency": "USD",
@@ -1232,7 +1232,7 @@
       "https://help.offsec.com/hc/en-us/articles/4628047053204-Learn-Fundamentals-FAQ",
       "https://cdn.sanity.io/files/t7y0tkf4/production/a66880542507ceb6109662f5913012887348a89f.pdf"
     ],
-    "levelNote": "Score 24: assessment 20 (depth fundamentals base 20 (Kali admin) + format 0 (short proctored paper)); course +1 (PEN-103 free, beginner = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 22. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute live-proctored, closed-book paper of 80 multiple-choice questions on the Kali Linux Revealed book, candidates report about 80% to pass. A memorisation test of commands and paths; no hands-on.",
     "topics": [
       "Linux fundamentals and the Kali/Debian filesystem",
       "Installing and configuring Kali Linux",

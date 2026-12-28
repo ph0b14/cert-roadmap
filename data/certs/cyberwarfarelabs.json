@@ -10,9 +10,9 @@
       "exploitdev"
     ],
     "span": "none",
-    "level": 56,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 63: assessment 58 (depth advanced floor (CWL 'Advance') base 44 (CWL course rating) + format +14 (72h + report)); course +8 (CWL 'Advance' course (12h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 56 by a three-reviewer expert panel (median of 56, 55, 58), for consistency with comparable certs in its column.",
+    "level": 53,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 56. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: a window of days rather than hours. 72 hours in an challenge lab on evasion and stealth, then 24 hours for the report (one page says 48 hours). CWL labels it Advance; about 12 hours of video.",
     "topics": [
       "Red team infrastructure and OPSEC-aware C2 design",
       "Offensive C# tradecraft and .NET tooling",
@@ -74,9 +74,9 @@
     "domain": "exploitdev",
     "adjacentDomains": [],
     "span": "none",
-    "level": 52,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 55: assessment 52 (depth intermediate (CWL 'Advance' label, but syllabus is classic stack exploitation / Windows internals) base 40 (CWL course rating) + format +12 (12-24h exam)); course +8 (CWL 'Advance' course (7h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Adjusted to 52 by a three-reviewer expert panel (median of 50, 52, 52): Unproctored CWL; trim (55->52).",
+    "level": 42,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 50. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −5: no time limit at all. Task-based exploit-development exam with no time limit: the report can be sent whenever it is ready, two attempts included. CWL labels it Advance, but the syllabus is classic stack exploitation and the course is about 7 hours of video.",
     "topics": [
       "Linux stack buffer overflows",
       "ret2libc and ROP to bypass NX",
@@ -132,9 +132,9 @@
     "domain": "pentest",
     "adjacentDomains": [],
     "span": "none",
-    "level": 48,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 54: assessment 51 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +13 (24h exam + report)); course +6 (CWL 'Intermediate' course (5.1h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 47, 50): CWL 24h unproctored; trim.",
+    "level": 45,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 47. Reference access −3: open book and not proctored, per the vendor's FAQ; internet and AI rules are not stated. Pressure +1: a single timed sitting of a day or less. 24-hour practical in a cyber range with a report due the next day; CWL's own FAQ says it is not proctored and is open book. Rated Intermediate; about 5 hours of video plus notes.",
     "topics": [
       "End-to-end enterprise red team kill chain",
       "Initial access via web apps, CI runners and AiTM",
@@ -193,9 +193,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 48,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 53: assessment 50 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +12 (12-24h exam)); course +6 (CWL 'Intermediate' course (12h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 46, 50): CWL 12h unproctored; trim.",
+    "level": 44,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 46. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 12-hour practical across AWS, Azure and GCP with a report due the next day, two attempts included.",
     "topics": [
       "Enumeration of AWS, Azure, GCP and on-premises AD",
       "Initial access and privilege escalation across clouds",
@@ -262,9 +262,9 @@
       "malware-re"
     ],
     "span": "none",
-    "level": 52,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 56: assessment 51 (depth intermediate (CWL 'Advance' label, but syllabus is classic stack exploitation / Windows internals) base 40 (CWL course rating) + format +11 (12h exam + report)); course +8 (CWL 'Advance' course (17h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 52, 52, 54): Unproctored CWL; trim (56->52).",
+    "level": 45,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 53. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −5: no time limit at all. Task-based exam on Windows internals done on a supplied debugger VM with no enforced time limit, report sent when ready, two attempts included. CWL labels it Advance; about 17 hours of video.",
     "topics": [
       "Windows architecture, kernel and privilege rings",
       "Interrupts, exceptions and system calls",
@@ -326,9 +326,9 @@
     "domain": "pentest",
     "adjacentDomains": [],
     "span": "none",
-    "level": 48,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 54: assessment 51 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +13 (24h exam + report)); course +6 (CWL 'Intermediate' course (14h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 47, 50): CWL 24h unproctored; trim.",
+    "level": 46,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 48. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24-hour practical on lateral movement with a report and a 75% pass mark, two attempts included.",
     "topics": [
       "Windows lateral movement: WMI, PsExec, WinRM, SCShell",
       "Pass-the-hash, overpass-the-hash and Kerberos ticket attacks",
@@ -384,9 +384,9 @@
     "domain": "pentest",
     "adjacentDomains": [],
     "span": "none",
-    "level": 39,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 39: assessment 42 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +10 (30-day flag lab, no report)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 28,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 37. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 24 flags across two attack paths in a 30-day challenge lab with unlimited submissions. CWL rates the course Intermediate; it is about 4 hours of video. Short for the label.",
     "topics": [
       "Active Directory components and authentication",
       "Highly privileged AD roles and abuse paths",
@@ -448,9 +448,9 @@
       "forensics"
     ],
     "span": "none",
-    "level": 42,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 44: assessment 44 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +12 (12-24h exam)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 40, 42): Unproctored CWL; trim (44->40).",
+    "level": 37,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 39. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24-hour purple-team exam, flags only with no report, two attempts included.",
     "topics": [
       "Purple team methodology",
       "Executing offensive techniques against on-premises targets",
@@ -524,9 +524,9 @@
     "domain": "pentest",
     "adjacentDomains": [],
     "span": "none",
-    "level": 30,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 30: assessment 31 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +9 (<=8h flag exam)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "level": 31,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 33. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. Six-hour capture-the-flag exam on building red-team infrastructure, two attempts included.",
     "topics": [
       "Red team infrastructure components",
       "C2 server selection and OPSEC-safe Mythic setup",
@@ -583,9 +583,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 28,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 23,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 30 flags across AWS, Azure and GCP in a 30-day challenge lab with unlimited submissions. CWL rates the course Beginner; it is about 2 hours of video and 150 pages.",
     "topics": [
       "Red teaming in AWS",
       "Red teaming in Azure / Entra ID",
@@ -650,9 +650,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 50,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 56: assessment 54 (depth advanced floor (CWL 'Advance') base 44 (CWL course rating) + format +10 (30-day flag lab, no report)); course +8 (CWL 'Advance' course (18h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 50 by a three-reviewer expert panel (median of 50, 48, 50): 720h unproctored lab window; trim (56->48).",
+    "level": 39,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 48. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 15 flags in an AWS environment in a 30-day challenge lab with unlimited submissions.",
     "topics": [
       "AWS Organizations and Identity Center (SSO) abuse",
       "IAM privilege escalation",
@@ -721,9 +721,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 50,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 56: assessment 54 (depth advanced floor (CWL 'Advance') base 44 (CWL course rating) + format +10 (30-day flag lab, no report)); course +8 (CWL 'Advance' course (15h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 50 by a three-reviewer expert panel (median of 50, 48, 50): 720h unproctored lab window; trim (56->48).",
+    "level": 39,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 48. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 15 flags in an Azure environment in a 30-day challenge lab with unlimited submissions.",
     "topics": [
       "Entra ID enumeration and abuse",
       "Azure Resource Manager attack paths",
@@ -790,9 +790,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 50,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 56: assessment 54 (depth advanced floor (CWL 'Advance') base 44 (CWL course rating) + format +10 (30-day flag lab, no report)); course +8 (CWL 'Advance' course (12h+ video, PDF, lab) = depth advanced/expert x type self-paced with substantial hands-on labs -> +8); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 50 by a three-reviewer expert panel (median of 50, 48, 50): 720h unproctored lab window; trim (56->48).",
+    "level": 39,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 48. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 15 flags in a GCP environment in a 30-day challenge lab with unlimited submissions. CWL rates the course Advance; it is about 12 hours of video and 250 pages.",
     "topics": [
       "GCP hierarchy, service accounts and IAM",
       "Google Workspace attack surface",
@@ -860,9 +860,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 28,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 23,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 30 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Beginner; it is about 5 hours of video.",
     "topics": [
       "Centralised logging with Elasticsearch, Kibana and Beats",
       "AWS logs: CloudTrail, CloudWatch, VPC Flow, Route 53",
@@ -930,9 +930,9 @@
     "domain": "ai-security",
     "adjacentDomains": [],
     "span": "none",
-    "level": 40,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 44: assessment 44 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +12 (12-24h exam)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 40 by a three-reviewer expert panel (median of 40, 40, 42): Unproctored CWL; trim (44->40).",
+    "level": 35,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 37. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. A 30-day flag lab and then a 24-hour flag exam on attacking LLM applications. Pre-release.",
     "topics": [
       "LLM architecture, tokenisation and inference",
       "Behavioural weaknesses (sycophancy, hallucination, context effects)",
@@ -990,9 +990,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 48,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 54: assessment 51 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +13 (24h exam + report)); course +6 (CWL 'Intermediate' course (8h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 48, 47, 50): CWL 24h unproctored; trim.",
+    "level": 42,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 44. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24-hour practical with a report due in the next 24 hours, two attempts included.",
     "topics": [
       "Web application exploitation",
       "Network and operating system exploitation",
@@ -1062,9 +1062,9 @@
     "domain": "pentest",
     "adjacentDomains": [],
     "span": "none",
-    "level": 30,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 30: assessment 31 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +9 (<=8h flag exam)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "level": 33,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 35. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. Six-hour flag exam: an external-to-internal Active Directory scenario with pivoting, two attempts included.",
     "topics": [
       "Red team lifecycle and infrastructure",
       "External web and network exploitation",
@@ -1121,9 +1121,9 @@
     "domain": "forensics",
     "adjacentDomains": [],
     "span": "none",
-    "level": 48,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 52: assessment 49 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +11 (12h exam + report)); course +6 (CWL 'Intermediate' course (6h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 48 by a three-reviewer expert panel (median of 46, 48, 48): Unproctored 12h CWL; trim (52->48).",
+    "level": 40,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 42. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. A 30-day lab of 20 flags and then a 12-hour flag exam, no report.",
     "topics": [
       "Evidence handling and acquisition",
       "Windows forensics: NTFS, registry, event logs, user activity",
@@ -1184,9 +1184,9 @@
       "soc"
     ],
     "span": "none",
-    "level": 44,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 48: assessment 48 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +10 (30-day flag lab, no report)); course +6 (CWL 'Intermediate' course (6h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 44 by a three-reviewer expert panel (median of 44, 44, 46): Unproctored CWL; trim (48->44).",
+    "level": 32,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 41. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 25 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Intermediate, and beginner-to-intermediate in its FAQ; it is about 6 hours of video.",
     "topics": [
       "Hypothesis-driven threat hunting and MITRE ATT&CK",
       "Entra ID sign-in, audit and activity logs",
@@ -1261,9 +1261,9 @@
       "soc"
     ],
     "span": "none",
-    "level": 44,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 48: assessment 48 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +10 (30-day flag lab, no report)); course +6 (CWL 'Intermediate' course (10h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 44 by a three-reviewer expert panel (median of 44, 44, 46): Unproctored CWL; trim (48->44).",
+    "level": 33,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 42. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 10 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Intermediate, and beginner-to-intermediate in its FAQ; it is about 10 hours of video and 400 pages.",
     "topics": [
       "Hypothesis-driven hunting with ATT&CK and PEAK",
       "Windows and Linux host hunting",
@@ -1333,9 +1333,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 28,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 23,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 30 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Beginner; it is about 5 hours of video and notebooks. Pre-release.",
     "topics": [
       "Multi-cloud AI attack surface",
       "AWS Bedrock and AgentCore",
@@ -1401,9 +1401,9 @@
       "exploitdev"
     ],
     "span": "none",
-    "level": 28,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 23,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting the lab tasks in a 30-day challenge lab with unlimited submissions. CWL rates the course Beginner; it is 100 pages and 15 exercises.",
     "topics": [
       "Using LLMs across offensive operations",
       "AI-assisted OSINT and reconnaissance",
@@ -1469,9 +1469,9 @@
     "domain": "webapp",
     "adjacentDomains": [],
     "span": "none",
-    "level": 28,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 23,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 16 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Beginner; it is about 4 hours of video.",
     "topics": [
       "OWASP Top 10 and WSTG",
       "Burp Suite, Nuclei and FFUF",
@@ -1529,9 +1529,9 @@
       "appsec"
     ],
     "span": "none",
-    "level": 44,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 48: assessment 48 (depth intermediate (CWL 'Intermediate') base 38 (CWL course rating) + format +10 (30-day flag lab, no report)); course +6 (CWL 'Intermediate' course (8h+ video, lab) = depth intermediate x type self-paced with substantial hands-on labs -> +6); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Adjusted to 44 by a three-reviewer expert panel (median of 44, 42, 46): Unproctored CWL; trim (48->42).",
+    "level": 33,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 42. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 10 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Intermediate; it is about 8 hours of video and 450 pages.",
     "topics": [
       "Attacking CI/CD pipelines",
       "Source control and runner abuse",
@@ -1600,9 +1600,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 28,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 23,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 10 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Beginner; it is about 4 hours of video.",
     "topics": [
       "Kubernetes components and RBAC",
       "Unauthenticated and authentication attacks",
@@ -1668,9 +1668,9 @@
       "incident-response"
     ],
     "span": "none",
-    "level": 42,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 44: assessment 44 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +12 (12-24h exam)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 42 by a three-reviewer expert panel (median of 44, 40, 42): Unproctored CWL; trim (44->40).",
+    "level": 37,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 39. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24-hour defence-analysis exam, flags only with no report, two attempts included.",
     "topics": [
       "Phishing investigation: headers, URLs, attachments, macros",
       "Web-based intrusion investigation",
@@ -1733,9 +1733,9 @@
     "domain": "ai-security",
     "adjacentDomains": [],
     "span": "none",
-    "level": 30,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 30: assessment 31 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +9 (<=8h flag exam)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "level": 31,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 33. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. A 30-day flag lab and then a 12-hour flag exam on attacking MCP servers. Pre-release.",
     "topics": [
       "MCP architecture, transports and JSON-RPC lifecycle",
       "MCP authentication and authorisation",
@@ -1792,9 +1792,9 @@
       "exploitdev"
     ],
     "span": "none",
-    "level": 30,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 30: assessment 31 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +9 (<=8h flag exam)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "level": 32,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 34. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. A 30-day flag lab and then an exam lab of 8 to 12 hours on command-and-control tradecraft, two attempts included.",
     "topics": [
       "C2 engineering with Sliver and Mythic",
       "Custom traffic profiles and redirectors",
@@ -1856,9 +1856,9 @@
       "ai-security"
     ],
     "span": "none",
-    "level": 39,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 39: assessment 42 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +10 (30-day flag lab, no report)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 28,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 37. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 10 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Intermediate, and beginner-to-intermediate in its FAQ; it is about 5 hours of video.",
     "topics": [
       "CTI lifecycle, requirements and F3EAD",
       "IOC, IOA and TTP analysis",
@@ -1922,9 +1922,9 @@
       "cloud"
     ],
     "span": "none",
-    "level": 39,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 39: assessment 42 (depth essentials (CWL 'Intermediate' but <5h course) base 32 (CWL course rating) + format +10 (30-day flag lab, no report)); course +3 (CWL 'Intermediate' but under 5h of video: light = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 28,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 37. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 13 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Intermediate; it is about 4 hours of video. Short for the label.",
     "topics": [
       "Phishing infrastructure and OPSEC",
       "Adversary-in-the-middle with Evilginx",
@@ -1990,9 +1990,9 @@
       "ai-security"
     ],
     "span": "none",
-    "level": 28,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 23,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 13 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Beginner; it is about 3.5 hours of video.",
     "topics": [
       "API reconnaissance and documentation analysis",
       "Authentication and authorisation: JWT, OAuth 2.0, OIDC",
@@ -2062,9 +2062,9 @@
     "domain": "ai-security",
     "adjacentDomains": [],
     "span": "none",
-    "level": 28,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 23,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 10 flags in a 30-day challenge lab with unlimited submissions. CWL rates the course Beginner; it is 150 pages and 11 exercises.",
     "topics": [
       "AI attack vectors: data, model, infrastructure, application",
       "OWASP Top 10 for LLM Applications",
@@ -2123,9 +2123,9 @@
       "ai-security"
     ],
     "span": "none",
-    "level": 28,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 28: assessment 32 (depth fundamentals (CWL 'Beginner') base 22 (CWL course rating) + format +10 (30-day flag lab, no report)); course +2 (CWL 'Beginner' course + challenge lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −6 (Unproctored (-3) + 30-day flag lab with unlimited submissions and no exam timer (-3)). Confirmed by a three-reviewer expert panel.",
+    "level": 23,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −6: no exam: 30 days and unlimited flag submissions. No timed exam: the certificate is earned by submitting 15 flags across two paths in a 30-day challenge lab with unlimited submissions. CWL rates the course Beginner; it is video and study notes on OSINT.",
     "topics": [
       "Offensive OSINT methodology",
       "OPSEC, sock puppets and anonymised collection",

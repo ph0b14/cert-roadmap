@@ -65,163 +65,131 @@ credentials that are a poor fit for every existing one.
 
 ## Level scores
 
-`level` is an integer from 0 to 100 describing **the depth a credential demands**. Since December 2026 every
-score is built from verified facts with one rubric, and **scored blind**: the scorer never sees an earlier
-score, and no third-party roadmap or ranking is an input. Each record's `levelNote` shows the breakdown, so a
-score can be checked and disputed term by term.
+`level` is an integer from 0 to 100 describing **the knowledge needed to pass the exam, adjusted for the conditions
+it is sat under**. Every score is built from verified facts and **scored blind**: the scorer never sees an earlier
+score, and no third-party roadmap or ranking is an input. Each record's `levelNote` shows the breakdown, so a score
+can be checked and disputed term by term.
 
-    level = assessment + course + gating + proctoring − discounts
-
-**Then an expert panel.** A formula applied mechanically to 300 very different exams produces orderings no
-practitioner would accept, so every formula score is reviewed by three independent reviewers (offensive, DFIR/SOC,
-and engineering/cloud/AppSec backgrounds). Each judges every cert against its column neighbours and the whole list.
-The published level is the **median** of the three, so no single reviewer's bias decides it, and wherever they
-disagree by more than 6 points the cert is flagged. Each `levelNote` shows the formula score, the panel's scores and
-the reason for any adjustment.
-
-**First-hand exam experience outranks the formula.** When someone who has sat an exam reports that the score is
-badly wrong, that is evidence. The GIAC Applied Knowledge (GX-) practicals are the worked example: 25 live, timed,
-proctored tasks with no question bank to lean on. The formula read them as short exams on essentials material and put
-them in the 40s and 50s; a practitioner who has sat them reports they are among the hardest exams there are. Every GX-
-exam now sits in the Expert tier, above its base certification.
+    level = knowledge examined + reference access + pressure
 
 Tiers: Entry 0–24 · Associate 25–44 · Professional 45–69 · Expert 70–89 · Master 90–100.
 
-### Assessment: what the candidate must demonstrate
+### Knowledge examined
 
-One scale for every body. **For knowledge and hybrid exams, the depth of the material examined comes first**, and
-format and length only adjust it. An earlier version let format win, which put GSEC (SANS foundations, SEC401)
-above GIME (deep specialist Mac and iOS forensics, FOR518). A practitioner who sat GIME rightly called that wrong.
+How deep and how broad the material is that the exam actually tests. This is a judgement and it carries most of the
+score. The evidence, in order: the body's published exam objectives, the syllabus of the paired course or required
+path and the body's own rating of it, and the exam format (whether answers are recognised or have to be produced
+hands-on, and how much of the syllabus the exam can reach). One scale for every issuing body.
 
-Knowledge and hybrid exams: **depth base + format modifier**.
+A credential is placed by what its exam tests, not by its name or the tier label its vendor gives it.
 
-| Material examined (the body's own course rating is the main evidence; read the syllabus too) | Base |
+### Reference access (−4 to +3)
+
+What the candidate may consult during the exam.
+
+| Condition | Points |
 | --- | --- |
-| fundamentals or foundations (SANS foundations such as GFACT, GISF, GSEC) | 16–24 |
-| essentials or broad survey | 28–34 |
-| intermediate or specialist (deep single-domain courses count here even when short) | 38–44 |
-| advanced | 44–50 |
+| closed book with nothing of your own, or only the official documentation | +1 to +3 |
+| closed-book multiple choice (answers are recognised, not produced) | +2 |
+| GIAC Applied Knowledge (GX) practicals: hard-copy books and notes only, with little time to open them | +2 |
+| GIAC papers: open book in hard copy only, no electronic materials and no internet | 0 |
+| the vendor's documentation open during the exam | 0 |
+| open book with online resources, but proctored and with AI chatbots banned | −1 |
+| open book with online resources and AI chatbots allowed, but proctored | −2 |
+| open to any reference with no proctoring, or with the internet and AI tools allowed | −3 |
+| an online paper taken from the candidate's own account with no proctoring described, or AI agents doing much of the work | −4 |
 
-| Format | Modifier |
+### Pressure (−6 to +6)
+
+The clock, the proctor and how the work is scored.
+
+| Condition | Points |
 | --- | --- |
-| short proctored paper, 2 hours or less | 0 |
-| long: 3 hours or more, 75+ questions | +2 |
-| a minority of live hands-on tasks (GIAC CyberLive) | +3 to +5 |
-| mostly live hands-on tasks | +6 to +9 |
+| 25 hands-on tasks in four hours under a proctor (GX practicals) | +6 |
+| a short proctored run of live tasks or exploits where one stuck stage ends the attempt | +5 |
+| a fixed clock under a live proctor from start to finish | +4 |
+| proctored and timed, with some answers produced hands-on (GIAC CyberLive); a long proctored sitting | +3 |
+| a proctored, timed paper | +1 to +2 |
+| a single unproctored sitting of a day or less | +1 |
+| a window of days rather than hours | 0 |
+| five days or more | −1 |
+| pausable, long take-home windows, or retakeable without limit | −2 |
+| no time limit at all | −5 |
+| no exam: a long lab window with unlimited flag submissions | −6 |
 
-A credential that examines foundations material stays in Entry or Associate (44 or below) whatever its format. A
-body that leaves out hands-on tasks for logistical reasons (macOS VMs for GIME) isn't penalised for it.
-
-Practical exams, positioned within their band by the depth of the tasks:
-
-| Assessment | What it is |
-| --- | --- |
-| 34–42 | guided or entry practical |
-| 42–52 | associate practical: several hosts or artifacts, defined objectives |
-| 52–62 | professional practical: realistic environment, independent chains, graded report |
-| 60–68 | hard professional practical: large environment, strict cut, professional report; also short, fully hands-on proctored exams built on an advanced syllabus |
-| 62–74 | long, peer-reviewed or multi-stage practical with a high pass mark (IACIS-style processes) |
-| 68–78 | expert practical: novel or advanced techniques, intense windows, low pass rates |
-| 78–88 | elite practical: multi-day advanced exploit development or research-grade work |
-
-### Course weight
-
-The paired course is a large part of what a credential demands, so it carries real weight. Count it **even when
-it is optional** (SANS behind GIAC, OffSec's courses, official EC-Council and INE training), because it is the path
-most candidates take. GIAC certifications are valued largely because of SANS courses, which are best in class.
-
-Points come from the course's **depth** (the body's own rating) and its **type** (what the course actually is,
-not its branding):
-
-| Depth \ type | Light: video, reading or self-study only | Self-paced with substantial hands-on labs (OffSec, HTB Academy, TCM, Altered Security, INE…) | Intensive instructor-led with heavy labs (SANS 5–6 day courses with 25+ labs or a capstone) |
-| --- | --- | --- | --- |
-| beginner or foundations | +1 | +2 | +4 |
-| essentials | +2 | +4 | +7 |
-| intermediate | +3 | +6 | +10 |
-| advanced or expert | +4 | +8 | +13 |
-
-A SANS course counts as intensive instructor-led even when taken OnDemand: same material, labs and instructor
-support. Once the assessment itself reaches 70, the course adds at most +6, because at the top the exam is the
-binding constraint. Raw hours aren't comparable across bodies; cite them only as detail.
-
-### Gating
-
-What must be held or proven before sitting: nothing (0), documented experience or a lower practical cert (+2 to +4),
-a professional-level cert or several years' experience (+4 to +7), several advanced certs (+7 to +10). A higher cut
-on the same exam (scoring 90% on CPENT earns LPT Master) is the base exam plus 2–4, not a second assessment.
-
-### Proctoring
-
-**+3 for any proctored exam**, live or recorded. An unproctored lab or take-home exam can now be investigated
-and its report written largely by AI, so a supervised assessment is stronger evidence of the candidate's own skill.
-Proctoring and hands-on work are rewarded independently: a GIAC exam with CyberLive earns credit for its live tasks
-*and* for being proctored. A proctored knowledge exam may therefore sit level with an unproctored practical; each is
-scored on its own merits.
-
-### Discounts
-
-Unproctored: −2 to −5 (at most −2 where independent peer review of the work is the control). Unlimited attempts
-or no real time pressure: −1 to −3; a 30-day lab with unlimited flag submissions takes the larger discount. Open
-book alone is no discount.
+**Exam length alone adds nothing.** A multi-day engagement is not harder for its days; a few proctored hours with
+no internet can be much harder.
 
 ### Portfolios
 
-Credentials awarded for holding a set of others (GSE, GSP, OSCE³, CEH Master, 13Cubed XPFI) score as their strongest
-qualifying component, plus **+4 for each further required Expert-tier component** and **+1 for each Professional-tier
-one** (cap +20, maximum 97). A portfolio always sits above every certification it is built from. GSE, which demands
-four GX practicals on top of six practitioner certifications, lands in the Master tier.
+Credentials awarded for holding a set of others (GSE, GSP, OSCE³, CEH Master, 13Cubed XPFI) have no exam of their
+own. They are placed directly, by the knowledge their required certifications add up to, and always sit above every
+certification they are built from.
+
+### What does not move a score
+
+- **Candidate reviews.** How hard an exam felt depends on who sat it. Reviews are read for facts about the exam
+  (format, what is allowed, what is asked for), not for a difficulty rating.
+- **Price, prestige and vendor tier names**, in either direction.
+- **Course hours.** Raw hours aren't comparable across bodies; cite them only as detail.
+
+### Stating exam rules
+
+State only what the issuing body states. Quote or closely follow its wording for what may be consulted and whether
+the exam is proctored. Where the body publishes no rule, write that it publishes none; do not infer "open book" or
+"unproctored" from the format. Mark a fact that comes from candidates and not from the body as candidate-reported.
+For GIAC, check CyberLive against GIAC's filtered catalogue, not the generic text on each certification page.
 
 ### Reference points
 
-These aren't anchors that other scores are fitted to. They are where the rubric puts some widely known certs,
+These aren't anchors that other scores are fitted to. They are where the method puts some widely known certs,
 useful when you argue a score by comparison.
 
 | Level | Cert |
 | --- | --- |
-| 95 | GSE |
-| 90 | OSEE |
-| 84 | GSP |
-| 83 | OSCE³ |
-| 78 | CCIE Security |
-| 77 | GX-FA |
-| 74 | OSEP |
-| 73 | GX-IH |
-| 72 | GXPN |
-| 67 | GCFA |
+| 90 | GSE |
+| 89 | OSEE |
+| 84 | OSCE³ |
+| 79 | GSP |
+| 79 | CCIE Security |
+| 75 | GX-FA |
+| 72 | OSEP |
+| 67 | GX-IH |
+| 67 | GXPN |
+| 65 | GCFA |
 | 64 | OSCP |
-| 64 | CFCE |
+| 62 | CFCE |
 | 62 | CPTS |
 | 60 | GIME |
-| 57 | BTL2 |
-| 55 | GCIH |
-| 42 | PenTest+ |
-| 42 | GSEC |
-| 42 | BTL1 |
-| 34 | Security+ |
-| 24 | CC |
-| 20 | SC-900 |
+| 55 | BTL2 |
+| 51 | GCIH |
+| 44 | GSEC |
+| 41 | PenTest+ |
+| 40 | BTL1 |
+| 35 | Security+ |
+| 23 | CC |
+| 18 | SC-900 |
 
 ### Rules that always apply
 
 - **Difficulty, not price, vendor tier names or prestige**, in either direction.
-- **Verify the facts before arguing the number.** Whether an exam is proctored, how much of it is hands-on, and the
-  body's own rating of its course drive most of the score. For GIAC, check CyberLive against GIAC's filtered
-  catalogue, not the generic text on each certification page.
+- **Verify the facts before arguing the number.** What the exam tests, what may be consulted, whether it is
+  proctored and how it is timed drive the whole score.
 - **Duration is not difficulty.** Ask what the time is spent on.
 - **Any deliberate exception carries a note** in `levelNote` saying why.
 
 ### Attribution
 
 Every score carries `scoredBy`, shown next to it on the chart and the cert page. The whole
-dataset was re-scored blind by **Opus 5.5** in December 2026, and that is stated openly rather than left to look
+dataset was re-scored blind by **Fable 5.2** in December 2026, and that is stated openly rather than left to look
 like received fact. **If you change a `level`, change `scoredBy` to your own name or handle in the same commit** —
 otherwise the record credits someone else for your judgement.
 
 ### Disputing a score
 
-Open an issue titled `Level: <CERT> <current> → <proposed>`. Make the case term by term against the
-rubric: which part of the breakdown is wrong, and what evidence shows it? Arguments that reference exam format, pass rate,
-duration, and prerequisites carry weight. Arguments from personal pride do not.
+Open an issue titled `Level: <CERT> <current> → <proposed>`. Make the case term by term: which of the three terms
+in the breakdown is wrong, and what evidence shows it? Arguments from the exam's objectives, what may be consulted,
+proctoring and timing carry weight. Arguments from personal pride do not.
 
 Score changes need a maintainer's agreement plus no unresolved objections after 72 hours. When a
 score moves, the reasoning goes in the PR description, so the history of *why* stays readable.
@@ -293,5 +261,5 @@ co-equal across them gets separate cells, filled in its main column and outlined
 - Records without sources.
 - Prices copied from a training reseller rather than the issuing body.
 - Governance certs, however popular.
-- Level scores that aren't argued from the rubric and verified facts.
+- Level scores that aren't argued from the scoring method and verified facts.
 - Bulk additions of an issuing body's entire catalogue without individual verification.

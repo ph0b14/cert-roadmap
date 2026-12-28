@@ -11,8 +11,8 @@
       "exploitdev",
       "ot-ics-iot"
     ],
-    "level": 66,
-    "scoredBy": "Opus 5.5",
+    "level": 61,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -44,7 +44,7 @@
       "https://store.eccouncil.org/product/cpent-exam-range/",
       "https://cert.eccouncil.org/images/doc/CPENTv2-Exam-Blueprint.pdf"
     ],
-    "levelNote": "Score 66: not a separate assessment. LPT (Master) is awarded for passing the CPENT exam (62) at 90% rather than CPENT's own 70% cut, which the rubric scores as the base exam plus 2-4; +4 for a 20-point higher cut on the same 24-hour practical with mandatory report approval.",
+    "levelNote": "Knowledge examined 61. Reference access −3: open book, with the internet and AI tools allowed. Pressure +3: 24 proctored hours. Not a separate exam: the same CPENT sitting passed at 90% or more.",
     "topics": [
       "Same CPENT 24-hour exam and report, at a 90% cut",
       "Multi-level pivoting, SSH tunnelling, filtered and hidden networks",
@@ -98,8 +98,8 @@
       "exploitdev",
       "ot-ics-iot"
     ],
-    "level": 62,
-    "scoredBy": "Opus 5.5",
+    "level": 58,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 999,
       "currency": "USD",
@@ -130,7 +130,7 @@
       "https://store.eccouncil.org/product/cpent-exam-range/",
       "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf"
     ],
-    "levelNote": "Formula score 65: assessment 56 (depth intermediate (course level unpublished) base 42 (CPENT) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (EC-Council CPENT course + iLabs (no published level: intermediate, conservative) = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring +3. Adjusted to 62 by a three-reviewer expert panel (median of 60, 63, 62): Proctored 24h practical but practitioners rank it below OSCP.",
+    "levelNote": "Knowledge examined 58. Reference access −3: open book, with the internet and AI tools allowed. Pressure +3: 24 proctored hours. 24-hour live-proctored practical with a report, in one sitting or two, across five zones: Active Directory, binary exploitation with IoT, CTF, OT and double pivoting. Open book, with internet and personal AI tools allowed; the cut score varies by form. No published course level.",
     "topics": [
       "Web application penetration testing (14%)",
       "Penetration testing principles, scoping and rules of engagement (13%)",
@@ -186,8 +186,8 @@
       "cloud",
       "security-engineering"
     ],
-    "level": 50,
-    "scoredBy": "Opus 5.5",
+    "level": 41,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -222,7 +222,7 @@
       "https://store.eccouncil.org/?s=CEH+practical&post_type=product",
       "https://cert.eccouncil.org/wp-content/uploads/2024/04/CEH-Exam-Blueprint-v5.pdf"
     ],
-    "levelNote": "Portfolio: awarded for holding CEH and CEH Practical. Sits above both (CEH Practical is 47). Total 50.",
+    "levelNote": "A designation for holding both CEH and CEH (Practical), with no assessment of its own. Judged a little above the two for needing both.",
     "topics": [
       "Union of the CEH knowledge exam and the CEH Practical; no separate assessment",
       "Network & perimeter hacking (24-25% in both blueprints)",
@@ -283,8 +283,8 @@
       "cloud",
       "security-engineering"
     ],
-    "level": 47,
-    "scoredBy": "Opus 5.5",
+    "level": 37,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 550,
       "currency": "USD",
@@ -322,7 +322,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Formula score 49: assessment 40 (depth essentials base 30 (CEH) + format +10 (fully practical, single sitting <=8h (6h iLabs))); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Adjusted to 47 by a three-reviewer expert panel (median of 46, 47, 47): Proctored but widely regarded as easy; below PNPT.",
+    "levelNote": "Knowledge examined 36. Reference access −1: open book, by EC-Council's own FAQ. Pressure +2: six proctored hours for 20 short tasks. Six-hour live-proctored practical of 20 independent challenges on EC-Council's range, 60% to pass.",
     "topics": [
       "Network & perimeter hacking: sniffing, social engineering, DoS, session hijacking, evasion (25%)",
       "Reconnaissance: footprinting, scanning, enumeration (15%)",
@@ -385,8 +385,8 @@
       "ot-ics-iot",
       "cloud"
     ],
-    "level": 39,
-    "scoredBy": "Opus 5.5",
+    "level": 38,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -414,7 +414,7 @@
       "https://cert.eccouncil.org/retired-certification.html",
       "https://ecsa-grandfathering.eccouncil.org/"
     ],
-    "levelNote": "Score 39: assessment 32 (depth essentials (assumed) base 32 (format unpublished) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4); gating +5; proctoring 0 (unproctored or not stated); discount −2 (Proctoring neither stated nor denied: half discount). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 36. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Retired.",
     "topics": [
       "Penetration testing methodology, scoping and engagement planning",
       "OSINT and social engineering penetration testing",
@@ -463,8 +463,8 @@
     "vendorUrl": "https://cert.eccouncil.org/web-application-hacking-and-security.html",
     "domain": "webapp",
     "adjacentDomains": [],
-    "level": 43,
-    "scoredBy": "Opus 5.5",
+    "level": 45,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 999,
       "currency": "USD",
@@ -494,7 +494,7 @@
       "https://iclass.eccouncil.org/our-courses/web-application-hacking-and-security/",
       "https://iclass.eccouncil.org/web-application-hacking-security/wahs-single-video-course/"
     ],
-    "levelNote": "Formula score 45: assessment 40 (depth essentials base 30 (WAHS) + format +10 (fully practical, single sitting <=8h (6h))); course +2 (WAHS videos + challenges = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Adjusted to 43 by a three-reviewer expert panel (median of 42, 43, 45): EC-Council web practical.",
+    "levelNote": "Knowledge examined 42. Reference access ±0: reference rules are not published. Pressure +3: six proctored hours against a challenge board. Six-hour remotely proctored web-hacking practical scored on challenges, with tiered results from 60%.",
     "topics": [
       "Broken access control and privilege escalation (20%)",
       "Identification and authentication failures (20%)",
@@ -529,7 +529,7 @@
     "domain": "ai-security",
     "adjacentDomains": [],
     "level": 46,
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 650,
       "currency": "USD",
@@ -562,7 +562,7 @@
       "https://store.eccouncil.org/product/coasp-ecourseware-lab/",
       "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf"
     ],
-    "levelNote": "Formula score 52: assessment 41 (depth intermediate base 38 (offensive AI practitioner; 5 of 70 hands-on) + format 3 (minority live hands-on)); course +6 (EC-Council COASP courseware + lab = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); gating +2; proctoring +3. Adjusted to 46 by a three-reviewer expert panel (median of 46, 45, 48): EC-Council; trim.",
+    "levelNote": "Knowledge examined 42. Reference access +3: closed book. Pressure +1: proctored and timed, with some hands-on tasks. Six-hour proctored, closed-book exam: 65 multiple-choice questions plus five practical tasks worth 35% of the marks, after a five-day course.",
     "topics": [
       "AI system attacks: output handling, agent hijacking, malicious plugins and AI supply chain (31%)",
       "AI reconnaissance & enumeration, prompt injection (22%)",
@@ -597,8 +597,8 @@
       "cloud",
       "security-engineering"
     ],
-    "level": 40,
-    "scoredBy": "Opus 5.5",
+    "level": 38,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 1199,
       "currency": "USD",
@@ -642,7 +642,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Formula score 43: assessment 34 (depth essentials, broad survey base 32 (CEH breadth; 4h, 125 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Adjusted to 40 by a three-reviewer expert panel (median of 38, 40, 40): Knowledge MCQ; below PenTest+.",
+    "levelNote": "Knowledge examined 36. Reference access +2: closed book, though answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Four-hour proctored paper of 125 multiple-choice questions, with a cut score that varies by form. From February 2027 the exam adds 18 practical questions.",
     "topics": [
       "Network & perimeter hacking: sniffing, social engineering, DoS, session hijacking, IDS/firewall evasion (24%)",
       "Reconnaissance: footprinting, scanning, enumeration (17%)",
@@ -703,8 +703,8 @@
     "adjacentDomains": [
       "malware-re"
     ],
-    "level": 42,
-    "scoredBy": "Opus 5.5",
+    "level": 38,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 650,
       "currency": "USD",
@@ -740,7 +740,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Formula score 45: assessment 36 (depth essentials, upper base 34 (broad forensics survey; 4h, 150 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Adjusted to 42 by a three-reviewer expert panel (median of 40, 43, 42): EC-Council knowledge MCQ; below GCFE.",
+    "levelNote": "Knowledge examined 36. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Four-hour proctored paper of 150 multiple-choice questions: a broad forensics survey with no hands-on.",
     "topics": [
       "Digital forensics across OS, network, web, email, cloud, malware, mobile and IoT; anti-forensics (29%)",
       "Digital evidence: types, acquisition, duplication, file systems (18%)",
@@ -785,8 +785,8 @@
       "threat-intel",
       "ot-ics-iot"
     ],
-    "level": 36,
-    "scoredBy": "Opus 5.5",
+    "level": 35,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 550,
       "currency": "USD",
@@ -830,7 +830,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Formula score 40: assessment 32 (depth essentials base 30 (network defence; 4h) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +1; proctoring +3. Adjusted to 36 by a three-reviewer expert panel (median of 36, 36, 38): EC-Council knowledge.",
+    "levelNote": "Knowledge examined 33. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Four-hour proctored paper of 100 multiple-choice questions on network defence.",
     "topics": [
       "Endpoint protection: Windows, Linux, mobile and IoT hardening (20%)",
       "Enterprise virtual, cloud and wireless network protection (15%)",
@@ -897,8 +897,8 @@
       "cloud",
       "ai-security"
     ],
-    "level": 43,
-    "scoredBy": "Opus 5.5",
+    "level": 35,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 550,
       "currency": "USD",
@@ -930,7 +930,7 @@
       "https://store.eccouncil.org/product/ecdev2-exam-voucher-rps/",
       "https://cert.eccouncil.org/retired-certification.html"
     ],
-    "levelNote": "Score 43: assessment 34 (depth essentials base 32 (DevSecOps; 4h, 100 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 33. Reference access +2: closed book, though answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Four-hour proctored paper of 100 multiple-choice questions on DevSecOps tooling and process, 70% to pass.",
     "topics": [
       "Introduction to DevSecOps: pipeline, culture, tools, AI in DevSecOps (15%)",
       "Plan stage: threat modelling, security requirements, pre-commit checks (15%)",
@@ -979,8 +979,8 @@
     "adjacentDomains": [
       "forensics"
     ],
-    "level": 41,
-    "scoredBy": "Opus 5.5",
+    "level": 35,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -1014,7 +1014,7 @@
       "https://www.cyber.mil/dod-workforce-innovation-directorate/dod8140/qualification-matrices",
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx"
     ],
-    "levelNote": "Score 41: assessment 33 (depth essentials base 31 (process knowledge; 3h, 100 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +1; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour proctored paper of 100 multiple-choice questions on incident-handling process.",
     "topics": [
       "Email security incident handling (12%)",
       "Network-level incident handling (12%)",
@@ -1062,8 +1062,8 @@
       "incident-response",
       "forensics"
     ],
-    "level": 40,
-    "scoredBy": "Opus 5.5",
+    "level": 37,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 550,
       "currency": "USD",
@@ -1094,7 +1094,7 @@
       "https://cert.eccouncil.org/wp-content/uploads/2023/12/CCSEv2-Exam-Blueprint.pdf",
       "https://store.eccouncil.org/product/ccse-ecc-exam-voucher/"
     ],
-    "levelNote": "Formula score 42: assessment 33 (depth essentials base 31 (cloud; 4h, 125 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Adjusted to 40 by a three-reviewer expert panel (median of 40, 40, 40): EC-Council knowledge.",
+    "levelNote": "Knowledge examined 35. Reference access +2: closed book, though answers are recognised, not produced. Pressure ±0: proctored, with generous time for each question. Four-hour proctored paper of 125 multiple-choice questions on cloud security across providers, 70% to pass.",
     "topics": [
       "Cloud platform and infrastructure security (12%)",
       "Cloud application security (12%)",
@@ -1160,8 +1160,8 @@
       "forensics",
       "malware-re"
     ],
-    "level": 40,
-    "scoredBy": "Opus 5.5",
+    "level": 34,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -1191,7 +1191,7 @@
       "https://store.eccouncil.org/product/csav2-exam-voucher-rps/",
       "https://cert.eccouncil.org/retired-certification.html"
     ],
-    "levelNote": "Score 40: assessment 32 (depth essentials base 30 (tier I/II SOC; 3h, 100 Q) + format 2 (long: 3h+, 75+ Q)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +1; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 31. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour proctored paper of 100 multiple-choice questions for tier I and II SOC analysts, after a three-day course.",
     "topics": [
       "Incident detection with SIEM: use cases, correlation, alert triage (25%)",
       "Incident response (25%)",
@@ -1248,8 +1248,8 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-threat-intelligence-analyst-ctia/",
     "domain": "threat-intel",
     "adjacentDomains": [],
-    "level": 40,
-    "scoredBy": "Opus 5.5",
+    "level": 34,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -1278,7 +1278,7 @@
       "https://cert.eccouncil.org/wp-content/uploads/2024/02/CTIA-v2-Exam-Blueprint.pdf",
       "https://store.eccouncil.org/product/ctia-ecc-exam-center-voucher/"
     ],
-    "levelNote": "Score 40: assessment 31 (depth essentials base 31 (CTI lifecycle; 2h, 50 Q) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 31. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on the intelligence lifecycle.",
     "topics": [
       "Data collection and processing (24%)",
       "Data analysis (16%)",
@@ -1314,8 +1314,8 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-application-security-engineer-case-net/",
     "domain": "appsec",
     "adjacentDomains": [],
-    "level": 40,
-    "scoredBy": "Opus 5.5",
+    "level": 35,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -1346,7 +1346,7 @@
       "https://cert.eccouncil.org/images/doc/CASE-.NET-Exam-Blueprint-v1.pdf",
       "https://store.eccouncil.org/product/case-dotnet-exam-voucher/"
     ],
-    "levelNote": "Score 40: assessment 31 (depth essentials base 31 (secure coding) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on secure coding in .NET, after a three-day course. No code is written.",
     "topics": [
       "Secure coding for input validation in ASP.NET (18%)",
       "Secure coding for authentication and authorisation (16%)",
@@ -1386,8 +1386,8 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/certified-application-security-engineer-case-java/",
     "domain": "appsec",
     "adjacentDomains": [],
-    "level": 40,
-    "scoredBy": "Opus 5.5",
+    "level": 35,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 450,
       "currency": "USD",
@@ -1418,7 +1418,7 @@
       "https://cert.eccouncil.org/images/doc/CASE-Java-Exam-Blueprint-v1.pdf",
       "https://store.eccouncil.org/product/case-java-exam-voucher/"
     ],
-    "levelNote": "Score 40: assessment 31 (depth essentials base 31 (secure coding) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on secure coding in Java, after a three-day course. No code is written.",
     "topics": [
       "Application security, threats and attacks, secure SDLC (18%)",
       "Secure coding for error handling and logging (16%)",
@@ -1465,8 +1465,8 @@
       "appsec",
       "ot-ics-iot"
     ],
-    "level": 34,
-    "scoredBy": "Opus 5.5",
+    "level": 32,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 499,
       "currency": "USD",
@@ -1496,7 +1496,7 @@
       "https://store.eccouncil.org/product/cct-ecc-exam-voucher/",
       "https://cert.eccouncil.org/wp-content/uploads/2026/11/ECC-FQICJOPT.pdf"
     ],
-    "levelNote": "Score 34: assessment 29 (depth fundamentals base 22 (entry technician; 50% practical marks) + format 7 (majority live hands-on (~50%))); course +2 (EC-Council entry course = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 28. Reference access +3: closed book. Pressure +1: proctored and timed, with some hands-on tasks. Three-hour proctored, closed-book exam: 50 multiple-choice questions plus ten practical tasks worth half the marks.",
     "topics": [
       "Network security controls: access control, firewalls, IDS/IPS, endpoint hardening (23%)",
       "Network traffic and log monitoring (16%)",
@@ -1567,8 +1567,8 @@
     "vendorUrl": "https://www.eccouncil.org/train-certify/ec-council-certified-encryption-specialist-eces/",
     "domain": "security-engineering",
     "adjacentDomains": [],
-    "level": 27,
-    "scoredBy": "Opus 5.5",
+    "level": 25,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 249,
       "currency": "USD",
@@ -1597,7 +1597,7 @@
       "https://cert.eccouncil.org/images/doc/ECES-Exam-Blueprint-v1.pdf",
       "https://store.eccouncil.org/product/eces-rp-exam-voucher/"
     ],
-    "levelNote": "Score 27: assessment 22 (depth fundamentals base 22 (crypto basics) + format 0 (short proctored paper)); course +2 (EC-Council entry course = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 22. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 50 multiple-choice questions on cryptography from its history upward.",
     "topics": [
       "Symmetric cryptography and hashes (44%)",
       "Applications of cryptography: digital signatures, PKI, protocols (24%)",
@@ -1630,8 +1630,8 @@
       "soc",
       "pentest"
     ],
-    "level": 36,
-    "scoredBy": "Opus 5.5",
+    "level": 32,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 699,
       "currency": "USD",
@@ -1660,7 +1660,7 @@
       "https://cert.eccouncil.org/images/doc/ICS-SCADA-Exam-Blueprint.pdf",
       "https://store.eccouncil.org/product/ics-scada-exam-voucher/"
     ],
-    "levelNote": "Formula score 37: assessment 29 (depth essentials base 29 (ICS basics) + format 0 (short proctored paper)); course +4 (EC-Council official course (video/ILT + iLabs), no level label = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); gating +1; proctoring +3. Adjusted to 36 by a three-reviewer expert panel (median of 37, 35, 36): trim (37->35).",
+    "levelNote": "Knowledge examined 29. Reference access +2: closed book is implied, not stated: a test-centre or proctored exam with no permitted references listed; answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour proctored paper of 75 questions on ICS and SCADA security basics.",
     "topics": [
       "ICS/SCADA network defence: architectures, protocols (Modbus, BACnet), risk and threat modelling (16%)",
       "Introduction to hacking: methodology, scanning, enumeration, ICS testing (16%)",

@@ -32,13 +32,13 @@
     "vendorUrl": "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
     "domain": "pentest",
     "level": 64,
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
       "https://web.archive.org/web/2022/https://elearnsecurity.com/product/ecptx-certification/"
     ],
-    "levelNote": "Formula score 66: assessment 61 (depth advanced base 46 (INE senior) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (INE advanced/senior learning path = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 64 by a three-reviewer expert panel (median of 64, 63, 64): Unproctored, aging; below CAPE/CRTM.",
+    "levelNote": "Knowledge examined 67. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: a window of days rather than hours. Up to four days for an Active Directory-heavy test of a corporate network with a report graded by hand. INE called it its most advanced penetration-testing exam. Retired in October 2023.",
     "topics": [
       "Advanced Active Directory enumeration & reconnaissance",
       "Advanced lateral movement (WMI, PS Remoting, DCOM)",
@@ -109,14 +109,14 @@
     "fullName": "eLearnSecurity Certified eXploit Developer",
     "vendorUrl": "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
     "domain": "exploitdev",
-    "level": 64,
-    "scoredBy": "Opus 5.5",
+    "level": 55,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
       "https://web.archive.org/web/2022/https://elearnsecurity.com/product/ecxd-certification/"
     ],
-    "levelNote": "Formula score 68: assessment 63 (depth advanced base 48 (exploit dev) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (INE advanced/senior learning path = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 64 by a three-reviewer expert panel (median of 64, 62, 66): Unproctored; below GXPN.",
+    "levelNote": "Knowledge examined 58. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: a window of days rather than hours. Three days to exploit Windows and Linux binaries and two to write up, graded by hand. Retired in October 2023.",
     "topics": [
       "Windows & Linux exploit development",
       "Bypassing anti-exploit mitigations (ASLR/PIE, stack cookies, NX/DEP, RELRO)",
@@ -178,15 +178,15 @@
     "fullName": "INE Web Application Penetration Tester eXtreme",
     "vendorUrl": "https://ine.com/security/certifications/ewptx-certification",
     "domain": "webapp",
-    "level": 60,
-    "scoredBy": "Opus 5.5",
+    "level": 53,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/security/certifications/ewptx-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Formula score 63: assessment 58 (depth advanced base 45 (INE advanced) + format +13 (~18h lab, auto-graded)); course +8 (INE advanced/senior learning path = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 60 by a three-reviewer expert panel (median of 60, 60, 62): Unproctored; peer of GWAPT.",
+    "levelNote": "Knowledge examined 55. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 18 hours in a browser lab answering about 45 questions (now version 3). Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "API penetration testing (25%)",
       "Web application reconnaissance (15%)",
@@ -242,14 +242,14 @@
     "fullName": "eLearnSecurity Certified Malware Analysis Professional",
     "vendorUrl": "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
     "domain": "malware-re",
-    "level": 58,
-    "scoredBy": "Opus 5.5",
+    "level": 51,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
       "https://web.archive.org/web/2022/https://elearnsecurity.com/product/ecmap-certification/"
     ],
-    "levelNote": "Formula score 59: assessment 56 (depth intermediate base 41 (malware analysis) + format +15 (fully practical, 24h+ / multi-host with graded report (8 days))); course +6 (INE professional learning path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 58 by a three-reviewer expert panel (median of 59, 58, 58): Unproctored; slight trim (59->58).",
+    "levelNote": "Knowledge examined 55. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −1: five days or more to do it in. Eight days to analyse one malware sample, write a signature and a report graded by hand. Retired in October 2023.",
     "topics": [
       "Dynamic analysis: running & tracking malware activity",
       "Reverse engineering & unpacking",
@@ -306,14 +306,14 @@
     "fullName": "eLearnSecurity Certified Reverse Engineer",
     "vendorUrl": "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
     "domain": "malware-re",
-    "level": 51,
-    "scoredBy": "Opus 5.5",
+    "level": 52,
+    "scoredBy": "Fable 5.2",
     "examFormat": "hybrid",
     "sources": [
       "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
       "https://web.archive.org/web/2022/https://elearnsecurity.com/product/ecre-certification/"
     ],
-    "levelNote": "Score 51: assessment 48 (depth intermediate base 40 (RE) + format +8 (majority live hands-on)); course +6 (INE professional learning path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 54. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a 90-minute theory gate, then a 24-hour practical. A 45-question theory gate at 84%, then a 24-hour reverse-engineering practical. Retired in October 2023.",
     "topics": [
       "Reverse engineering Windows applications",
       "Analysis of complex algorithms",
@@ -370,15 +370,15 @@
     "fullName": "INE Certified Threat Hunting Professional",
     "vendorUrl": "https://ine.com/security/certifications/ecthp-certification",
     "domain": "threat-intel",
-    "level": 52,
-    "scoredBy": "Opus 5.5",
+    "level": 43,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/security/certifications/ecthp-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Formula score 54: assessment 51 (depth intermediate base 39 (INE professional) + format +12 (lab, auto-graded)); course +6 (INE professional learning path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 52, 52, 53): Unproctored; trim.",
+    "levelNote": "Knowledge examined 45. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 10 hours for about 60 questions, two thirds of them multiple choice, the rest from a lab. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Endpoint threat hunting (30-40%)",
       "Network threat hunting (25-30%)",
@@ -431,15 +431,15 @@
     "fullName": "INE Certified Digital Forensics Professional",
     "vendorUrl": "https://ine.com/security/certifications/ecdfp-certification",
     "domain": "forensics",
-    "level": 52,
-    "scoredBy": "Opus 5.5",
+    "level": 44,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/security/certifications/ecdfp-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Formula score 54: assessment 51 (depth intermediate base 39 (INE professional) + format +12 (lab, auto-graded)); course +6 (INE professional learning path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 50, 52, 52): INE unproctored practical, mid-level.",
+    "levelNote": "Knowledge examined 46. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24 hours in a lab answering about 50 questions. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Endpoint forensics, Windows primary / Linux essentials (25%)",
       "Acquisition, triage & data validation (20%)",
@@ -496,15 +496,15 @@
     "fullName": "INE Certified Professional Penetration Tester",
     "vendorUrl": "https://ine.com/security/certifications/ecppt-certification",
     "domain": "pentest",
-    "level": 53,
-    "scoredBy": "Opus 5.5",
+    "level": 50,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/security/certifications/ecppt-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 40 (INE professional) + format +13 (lab, auto-graded Qs)); course +6 (INE professional learning path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 53 by a three-reviewer expert panel (median of 52, 53, 54): Unproctored, below PNPT/CPTS.",
+    "levelNote": "Knowledge examined 52. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 24 hours in a browser lab on a black-box network with Active Directory, answering about 45 questions. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Active Directory penetration testing (30%)",
       "Exploitation & post-exploitation (25%)",
@@ -571,15 +571,15 @@
     "fullName": "INE Mobile Application Penetration Tester",
     "vendorUrl": "https://ine.com/security/certifications/emapt-certification",
     "domain": "pentest",
-    "level": 52,
-    "scoredBy": "Opus 5.5",
+    "level": 46,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/security/certifications/emapt-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Formula score 54: assessment 51 (depth intermediate base 39 (INE professional) + format +12 (lab, auto-graded Qs)); course +6 (INE professional learning path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 52, 52, 52): Unproctored; slight trim.",
+    "levelNote": "Knowledge examined 48. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 12 hours answering about 45 questions, part theory and part Frida work on two Android apps. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Reconnaissance & static analysis (20%)",
       "Dynamic testing & runtime manipulation (20%)",
@@ -647,15 +647,15 @@
     "fullName": "INE Web Application Penetration Tester",
     "vendorUrl": "https://ine.com/security/certifications/ewpt-certification",
     "domain": "webapp",
-    "level": 50,
-    "scoredBy": "Opus 5.5",
+    "level": 45,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/security/certifications/ewpt-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Formula score 53: assessment 50 (depth intermediate base 38 (INE professional) + format +12 (lab, auto-graded Qs)); course +6 (INE professional learning path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 50 by a three-reviewer expert panel (median of 48, 50, 53): Unproctored mid-level.",
+    "levelNote": "Knowledge examined 47. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 10 hours in a web lab answering about 60 questions. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Server-side & file/resource exploitation (20%)",
       "Authentication, session & access control testing (15%)",
@@ -716,15 +716,15 @@
     "fullName": "INE Certified Incident Responder",
     "vendorUrl": "https://ine.com/security/certifications/ecir-certification",
     "domain": "incident-response",
-    "level": 52,
-    "scoredBy": "Opus 5.5",
+    "level": 44,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/security/certifications/ecir-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Formula score 55: assessment 52 (depth intermediate base 40 (INE professional) + format +12 (lab, auto-graded)); course +6 (INE professional learning path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 52 by a three-reviewer expert panel (median of 52, 53, 52): Unproctored; trim.",
+    "levelNote": "Knowledge examined 46. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 10 hours in a lab answering about 60 scenario questions. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Endpoint & network analysis (35%)",
       "Threat detection & SIEM operations (20%)",
@@ -802,14 +802,14 @@
     "fullName": "eLearnSecurity Web Defense Professional",
     "vendorUrl": "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
     "domain": "appsec",
-    "level": 50,
-    "scoredBy": "Opus 5.5",
+    "level": 44,
+    "scoredBy": "Fable 5.2",
     "examFormat": "hybrid",
     "sources": [
       "https://ine.com/blog/els-is-retiring-5-certifications-heres-what-you-need-to-know",
       "https://web.archive.org/web/2022/https://elearnsecurity.com/product/ewdp-certification/"
     ],
-    "levelNote": "Formula score 57: assessment 52 (depth advanced base 44 ('senior-level' web defence) + format +8 (majority live hands-on)); course +8 (INE advanced/senior learning path = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 50 by a three-reviewer expert panel (median of 50, 50, 54): Unproctored; trim.",
+    "levelNote": "Knowledge examined 48. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure −1: five days or more to do it in. A 50-question theory gate at 75%, then 14 days to exploit, fix and write WAF rules for one application. Retired in October 2023.",
     "topics": [
       "Identifying & fixing vulnerabilities in source code",
       "Virtual patching without code changes",
@@ -893,15 +893,15 @@
     "fullName": "INE Certified Identity and Access Management Technologist",
     "vendorUrl": "https://ine.com/security/certifications/eiama-certification",
     "domain": "security-engineering",
-    "level": 38,
-    "scoredBy": "Opus 5.5",
+    "level": 36,
+    "scoredBy": "Fable 5.2",
     "examFormat": "hybrid",
     "sources": [
       "https://ine.com/security/certifications/eiama-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Score 38: assessment 37 (depth essentials base 30 (IAM admin) + format +7 (majority live hands-on)); course +4 (INE eIAMA path (no rating) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Proctoring not stated; sibling exams from this body are unproctored). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 38. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. 3.5 hours for about 50 questions with a lab component on identity administration. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Authentication, SSO & federation (20%)",
       "Authorization & policy engineering (20%)",
@@ -962,15 +962,15 @@
     "fullName": "INE AI Systems Security Specialist",
     "vendorUrl": "https://ine.com/security/certifications/eais-certification",
     "domain": "ai-security",
-    "level": 26,
-    "scoredBy": "Opus 5.5",
+    "level": 28,
+    "scoredBy": "Fable 5.2",
     "examFormat": "hybrid",
     "sources": [
       "https://ine.com/security/certifications/eais-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Score 26: assessment 27 (depth fundamentals base 24 (INE calls it foundational; format unknown) + format 3 (minority live hands-on)); course +2 (INE eAIS path (foundational) = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 30. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. Five hours for about 45 questions with a lab component on AI security fundamentals. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Secure AI design & controls (30%)",
       "AI abuse & exploitation: prompt injection, jailbreaks, agent/tool abuse (25%)",
@@ -1022,15 +1022,15 @@
     "fullName": "INE Enterprise Defense Administrator",
     "vendorUrl": "https://ine.com/security/certifications/eeda-certification",
     "domain": "security-engineering",
-    "level": 40,
-    "scoredBy": "Opus 5.5",
+    "level": 30,
+    "scoredBy": "Fable 5.2",
     "examFormat": "hybrid",
     "sources": [
       "https://ine.com/security/certifications/eeda-certification",
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Formula score 44: assessment 41 (depth intermediate base 38 (MCQ + enterprise-network tasks) + format 3 (minority live hands-on)); course +6 (INE professional learning path = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Proctoring not stated; sibling exams from this body are unproctored). Adjusted to 40 by a three-reviewer expert panel (median of 40, 40, 42): Trim.",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. Eight hours for about 50 questions, mostly multiple choice with a short lab. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Security administration (36%)",
       "Identity & access management (28%)",
@@ -1083,8 +1083,8 @@
     "fullName": "INE Junior Penetration Tester",
     "vendorUrl": "https://ine.com/security/certifications/ejpt-certification",
     "domain": "pentest",
-    "level": 30,
-    "scoredBy": "Opus 5.5",
+    "level": 33,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "sources": [
       "https://ine.com/security/certifications/ejpt-certification",
@@ -1092,7 +1092,7 @@
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Formula score 33: assessment 34 (depth fundamentals base 22 (INE novice) + format +12 (48h lab, auto-graded Qs)); course +2 (INE Junior Pentester path (novice) = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 30 by a three-reviewer expert panel (median of 30, 30, 35): Entry level.",
+    "levelNote": "Knowledge examined 36. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: a window of days rather than hours. 48 hours in a browser lab of five to seven machines answering about 45 questions; typical working time is four to nine hours. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "Host & network penetration testing (35%)",
       "Assessment methodologies: recon, enumeration, vulnerability assessment (25%)",
@@ -1151,8 +1151,8 @@
     "fullName": "INE Security Operations Certified – Level 1",
     "vendorUrl": "https://ine.com/security/certifications/esoc-certification",
     "domain": "soc",
-    "level": 38,
-    "scoredBy": "Opus 5.5",
+    "level": 32,
+    "scoredBy": "Fable 5.2",
     "examFormat": "hybrid",
     "sources": [
       "https://ine.com/security/certifications/esoc-certification",
@@ -1160,7 +1160,7 @@
       "https://ine.com/certification-renewal",
       "https://checkout.ine.com/"
     ],
-    "levelNote": "Score 38: assessment 37 (depth essentials base 30 (tier-1 SOC) + format +7 (majority live hands-on)); course +4 (INE eSOC path (tier-1) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 34. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure +1: a single timed sitting of a day or less. Three hours for about 50 questions with a lab component, for tier-1 SOC analysts. Answers are auto-graded with no report, 70% to pass, one free retake; proctoring is not stated.",
     "topics": [
       "SOC foundations & analyst readiness",
       "Logging, SIEM & alert analysis",

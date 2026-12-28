@@ -8,9 +8,9 @@
     "domain": "pentest",
     "adjacentDomains": [],
     "span": "none",
-    "level": 32,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 32: assessment 32 (depth fundamentals base 22 (SecurityPaths Beginner) + format +10 (fully practical, single sitting <=8h (6h))); course +2 (SecurityPaths Beginner course + lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −2 (Proctoring neither stated nor denied: half discount). Confirmed by a three-reviewer expert panel.",
+    "level": 44,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 46. Reference access −3: a standalone AI chat is allowed for explanations but automated agents are barred; other reference rules are not stated, and no proctoring is described. Pressure +1: a single timed sitting of a day or less. Six hours in a remote Wi-Fi lab: compromise four of five networks, then report within 24 hours; proctoring is not stated. The course is tagged Beginner (40 hours, 217 lessons).",
     "topics": [
       "WPA2/WPA3-Enterprise (MGT) attacks: EAP methods, rogue AP, credential capture",
       "802.1X/EAP authentication flows and certificate analysis",
@@ -72,7 +72,7 @@
       "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": null,
@@ -95,14 +95,14 @@
     "vendor": "SecurityPaths Academy",
     "vendorUrl": "https://academy.securitypaths.com/courses/certified-recon-professional-crp",
     "domain": "pentest",
-    "level": 32,
+    "level": 29,
     "examFormat": "practical",
     "cost": {
       "amount": 399,
       "currency": "EUR",
       "note": "Course plus one exam attempt; voucher valid one year."
     },
-    "levelNote": "Score 32: assessment 32 (depth fundamentals base 22 (SecurityPaths Beginner) + format +10 (recon report (unreleased))); course +2 (SecurityPaths Beginner course + lab = depth beginner/foundations x type self-paced with substantial hands-on labs -> +2); proctoring 0 (unproctored or not stated); discount −2 (Proctoring neither stated nor denied: half discount). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 32. Reference access −3: nothing limits what can be consulted: the vendor publishes no reference rules and describes no proctoring. Pressure ±0: the exam length is not yet published. A planned reconnaissance practical with a report, after a 60-hour course tagged Beginner. The exam has not opened yet.",
     "topics": [
       "Passive OSINT and organisation attribution",
       "Subdomain enumeration, validation and wildcard filtering",

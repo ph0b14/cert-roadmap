@@ -4,8 +4,8 @@
       "threat-intel"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 37: assessment 36 (depth intermediate (light courses) base 36 (MAD20 Intermediate, 21 CPE) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 35. Reference access −4: taken online from the candidate's own account, with no proctoring described. Pressure ±0: a timed paper, with repeat attempts available. Online knowledge exam, timed, 3 hours 20 minutes, 80% to pass with three attempts, after module quizzes that unlock it; proctoring is not stated and nothing is hands-on. The course is 6 hours of video across five modules, ending in building an emulation plan.",
     "topics": [
       "Adversary emulation fundamentals",
       "TTP research from threat intelligence",
@@ -57,7 +57,7 @@
     "vendor": "MAD20",
     "vendorUrl": "https://mad20.com/adversary-emulation-methodology",
     "domain": "pentest",
-    "level": 37,
+    "level": 31,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 579,
@@ -75,8 +75,8 @@
       "soc"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 36: assessment 35 (depth intermediate (light) base 35 (9 CPE) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 34. Reference access −4: taken online from the candidate's own account, with no proctoring described. Pressure ±0: a timed paper, with repeat attempts available. Online knowledge exam, timed, five hours, 80% to pass with three attempts, after module quizzes that unlock it; proctoring is not stated and nothing is hands-on. The course is six modules on a hunting methodology mapped to ATT&CK.",
     "topics": [
       "TTP-based threat hunting fundamentals",
       "Developing hunting hypotheses",
@@ -128,7 +128,7 @@
     "vendor": "MAD20",
     "vendorUrl": "https://mad20.com/threat-hunting-and-detection-engineering",
     "domain": "threat-intel",
-    "level": 36,
+    "level": 30,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 579,
@@ -144,8 +144,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 37: assessment 36 (depth intermediate (light) base 36 (MAD20 Intermediate) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 31. Reference access −4: taken online from the candidate's own account, with no proctoring described. Pressure ±0: a timed paper, with repeat attempts available. Online knowledge exam, timed, two hours, 80% to pass with three attempts, after module quizzes that unlock it; proctoring is not stated and nothing is hands-on. The course is about 2.4 hours of video.",
     "topics": [
       "Mapping narrative threat reports to ATT&CK",
       "Mapping raw data and behaviours to TTPs",
@@ -190,7 +190,7 @@
     "vendor": "MAD20",
     "vendorUrl": "https://mad20.com/cyber-threat-intelligence",
     "domain": "threat-intel",
-    "level": 37,
+    "level": 27,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 579,
@@ -209,8 +209,8 @@
       "pentest"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 37: assessment 36 (depth intermediate (light) base 36 (MAD20 Intermediate) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 31. Reference access −4: taken online from the candidate's own account, with no proctoring described. Pressure ±0: a timed paper, with repeat attempts available. Online knowledge exam, timed, 50 minutes, 80% to pass with three attempts, after module quizzes that unlock it; proctoring is not stated and nothing is hands-on. The course is about 2 hours of video, with eight badges required first.",
     "topics": [
       "Purple-team planning and execution",
       "Emulating adversary behaviour for defensive testing",
@@ -265,7 +265,7 @@
     "vendor": "MAD20",
     "vendorUrl": "https://mad20.com/purple-teaming",
     "domain": "threat-intel",
-    "level": 37,
+    "level": 27,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 579,
@@ -283,8 +283,8 @@
       "threat-intel"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 36: assessment 35 (depth intermediate (light) base 35 (9h course) + format 0 (short proctored paper)); course +3 (MAD20 Intermediate course (lectures, few labs) = depth intermediate x type light (video/reading/self-study) -> +3); gating +2; proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 32. Reference access −4: taken online from the candidate's own account, with no proctoring described. Pressure ±0: a timed paper, with repeat attempts available. Online knowledge exam, timed, 70 minutes, 80% to pass with three attempts, after module quizzes that unlock it; proctoring is not stated and nothing is hands-on. The course is about 3 hours of video.",
     "topics": [
       "SOC assessment fundamentals",
       "Analysing SOC tools and data sources against ATT&CK",
@@ -332,7 +332,7 @@
     "vendor": "MAD20",
     "vendorUrl": "https://mad20.com/soc-assessment",
     "domain": "soc",
-    "level": 36,
+    "level": 28,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 579,
@@ -348,8 +348,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 11: assessment 14 (depth fundamentals base 14 (ATT&CK intro) + format 0 (short proctored paper)); course +1 (MAD20 ATT&CK Fundamentals = depth beginner/foundations x type light (video/reading/self-study) -> +1); proctoring 0 (unproctored or not stated); discount −4 (Unproctored online knowledge exam). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 19. Reference access −4: taken online from the candidate's own account, with no proctoring described. Pressure ±0: a timed paper, with repeat attempts available. One-hour online knowledge exam on ATT&CK basics, 75% to pass with three attempts, after about an hour of video. Proctoring is not stated.",
     "topics": [
       "Structure of ATT&CK: tactics, techniques, sub-techniques, procedures",
       "Philosophy and data model of ATT&CK",
@@ -388,7 +388,7 @@
     "vendor": "MAD20",
     "vendorUrl": "https://mad20.com/fundamentals",
     "domain": "threat-intel",
-    "level": 11,
+    "level": 15,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 579,

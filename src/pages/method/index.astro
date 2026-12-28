@@ -14,7 +14,9 @@ const ANCHORS = [
   'cd-ccdl1', 'btl1', 'thm-sal1', 'comptia-cysa-plus', 'comptia-pentest-plus', 'comptia-security-plus',
   'isc2-cc', 'ms-sc-900',
 ]
-const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c) => c !== undefined)
+const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id))
+  .filter((c) => c !== undefined)
+  .sort((a, b) => b.level - a.level)
 ---
 
 <Base title={title} description={description} canonical={new URL('/method/', Astro.site)}>
@@ -26,31 +28,31 @@ const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c
     </header>
     <div class="ui-prose">
     <p>
-      Every certification gets a <strong>level</strong> from 0 to 100 for the depth it actually demands. Scores are
-      worked out <strong>blind</strong>: from verified facts about the exam, without looking at any earlier score or
-      anyone else's ranking. Every cert page shows the breakdown, so you can argue with any part of it.
+      Every certification gets a <strong>level</strong> from 0 to 100 for the knowledge you need to pass its exam,
+      adjusted for the conditions you sit it under. Scores are worked out <strong>blind</strong>: from verified facts
+      about the exam, without looking at any earlier score or anyone else's ranking. Every cert page shows the
+      breakdown, so you can argue with any part of it.
     </p>
 
     <h2>The formula</h2>
     <div class="ui-card ui-card--pad">
-      <p class="rm-formula">level = assessment + course + gating + proctoring − discounts</p>
+      <p class="rm-formula">level = knowledge examined + reference access + pressure</p>
       <ul>
-        <li><strong>Assessment</strong>: how hard the exam itself is, on one scale for every issuing body. Format, length, pass mark, and what you have to produce.</li>
-        <li><strong>Course</strong>: the paired course counts, even when optional, by how deep it is and what kind of course it is. An intensive instructor-led course with heavy labs (SANS) is worth up to +13, a self-paced course with real labs up to +8, light video up to +4.</li>
-        <li><strong>Gating</strong>: what you must already hold or prove before you can sit the exam, such as a prerequisite cert or documented experience.</li>
-        <li><strong>Proctoring</strong>: +3 for a supervised exam. An unproctored lab and its report can now be largely done by AI, so supervision is stronger evidence of your own skill.</li>
-        <li><strong>Discounts</strong>: for unproctored exams and for unlimited attempts or no real time pressure.</li>
+        <li><strong>Knowledge examined</strong>: how deep and how broad the material is that the exam actually tests, read from the published objectives, the syllabus and the exam format. This is a judgement, and it carries most of the score.</li>
+        <li><strong>Reference access</strong> (−4 to +3): what you may consult while you sit it. Closed book or tightly restricted references add points. Open internet, AI tools, or an exam nobody supervises take them away. GIAC exams are open book in hard copy only, with no electronic materials and no internet.</li>
+        <li><strong>Pressure</strong> (−6 to +6): the clock, the proctor and how the work is scored. A short, proctored, hands-on exam with no hints adds the most. No time limit, an exam you can pause, or unlimited attempts take points away.</li>
       </ul>
     </div>
 
-    <h2>Then an expert panel</h2>
+    <h2>What does not move a score</h2>
+    <ul>
+      <li><strong>Length.</strong> A multi-day exam earns nothing for its days. A few proctored hours with no internet can be much harder.</li>
+      <li><strong>Candidate reviews.</strong> How hard an exam felt depends on who sat it. Reviews are read for facts about the exam, not for a difficulty rating.</li>
+      <li><strong>Price, prestige and tier names.</strong></li>
+    </ul>
     <p>
-      A formula applied to 300 very different exams always produces some orderings no practitioner would accept. So
-      three independent reviewers, with offensive, DFIR/SOC and engineering/cloud backgrounds, each judge every cert
-      against its neighbours. The published score is the <strong>median</strong> of the three. Each cert page shows the
-      formula score, the panel's scores and the reason for any adjustment. First-hand exam experience counts as
-      evidence too: the GIAC Applied Knowledge (GX) practicals sit in the Expert tier because people who have sat them
-      know how hard they are.
+      Exam rules are stated only as the issuing body states them. Where a body publishes no rule on references or
+      proctoring, the note on the cert page says so.
     </p>
 
     <h2>Tiers</h2>
@@ -68,7 +70,7 @@ const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c
 
     <h2>Reference points</h2>
     <p>
-      Where the rubric puts some widely known certs. Useful for comparison; nothing is fitted to them. To dispute a
+      Where this puts some widely known certs. Useful for comparison; nothing is fitted to them. To dispute a
       score, say which part of its breakdown is wrong and why.
     </p>
     <ul class="ui-flow rm-chips">
@@ -84,7 +86,7 @@ const anchors = ANCHORS.map((id) => allCerts.find((c) => c.id === id)).filter((c
     <h2>Rules that keep it honest</h2>
     <ul>
       <li><strong>Difficulty, not price or prestige.</strong> A $5,000 credential with a 90-minute multiple-choice exam is not expert level.</li>
-      <li><strong>Hands-on work and proctoring are both rewarded.</strong> A proctored exam with live tasks earns credit for each.</li>
+      <li><strong>Exam conditions count.</strong> The same material is harder to pass in a short proctored sitting with restricted references than open-internet over a week.</li>
       <li><strong>Vendor labels are evidence, not the answer.</strong> "Professional" and "Expert" mean different things at every vendor.</li>
       <li><strong>Duration isn't difficulty.</strong> What counts is what the exam time is spent on.</li>
       <li><strong>Portfolios sit above what they're built from.</strong> GSE is above every GIAC cert it requires.</li>

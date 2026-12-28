@@ -2,8 +2,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 44: assessment 46 (depth intermediate, specialist base 40 (deep Windows artefacts) + format 6 (majority live hands-on)); course +3 (13Cubed ~10h video + evidence images = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 53. Reference access −3: the vendor publishes no exam rules; candidates report open book with no proctor. Pressure −5: the vendor publishes no time limit; candidates report none. 80 questions, 40 of the 100 points from analysis of a compromised disk image, 70 to pass. Untimed, open book and.",
     "topics": [
       "Windows event logs",
       "Registry analysis",
@@ -55,7 +55,7 @@
     "vendor": "13Cubed",
     "vendorUrl": "https://training.13cubed.com/certifications",
     "domain": "forensics",
-    "level": 44,
+    "level": 45,
     "examFormat": "hybrid",
     "cost": {
       "amount": 795,
@@ -72,8 +72,8 @@
       "malware-re"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 45: assessment 47 (depth intermediate, specialist base 41 (memory forensics) + format 6 (majority live hands-on)); course +3 (13Cubed ~10h video + evidence images = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 56. Reference access −3: the vendor publishes no exam rules; candidates report open book with no proctor. Pressure −5: the vendor publishes no time limit; candidates report none. 60 questions, 80 of the 100 points from fill-in-the-blank answers worked out of a supplied memory image, 70 to pass.",
     "topics": [
       "Memory forensics foundations",
       "Memory acquisition",
@@ -128,7 +128,7 @@
     "vendor": "13Cubed",
     "vendorUrl": "https://training.13cubed.com/certifications",
     "domain": "forensics",
-    "level": 45,
+    "level": 48,
     "examFormat": "hybrid",
     "cost": {
       "amount": 795,
@@ -143,8 +143,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 44: assessment 46 (depth intermediate, specialist base 40 (Linux) + format 6 (majority live hands-on)); course +3 (13Cubed ~10h video + evidence images = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 54. Reference access −3: the vendor publishes no exam rules; candidates report open book with no proctor. Pressure −5: the vendor publishes no time limit; candidates report none. 60 questions, 80 of the 100 points from answers worked out of Linux disk and memory images, 70 to pass. Untimed, open book and.",
     "topics": [
       "Linux logs",
       "Linux file systems",
@@ -193,7 +193,7 @@
     "vendor": "13Cubed",
     "vendorUrl": "https://training.13cubed.com/certifications",
     "domain": "forensics",
-    "level": 44,
+    "level": 46,
     "examFormat": "hybrid",
     "cost": {
       "amount": 895,
@@ -208,8 +208,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 44: assessment 46 (depth intermediate, specialist base 40 (macOS) + format 6 (majority live hands-on)); course +3 (13Cubed ~10h video + evidence images = depth intermediate x type light (video/reading/self-study) -> +3); proctoring 0 (unproctored or not stated); discount −5 (Unproctored (-3) + no end date / untimed (-2)). Confirmed by a three-reviewer expert panel.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 53. Reference access −3: the vendor publishes no exam rules; candidates report open book with no proctor. Pressure −5: the vendor publishes no time limit; candidates report none. 60 questions, 80 of the 100 points from answers worked out of a macOS disk image and log archive, 70 to pass. Untimed, open book and.",
     "topics": [
       "macOS logs",
       "macOS file systems",
@@ -258,7 +258,7 @@
     "vendor": "13Cubed",
     "vendorUrl": "https://training.13cubed.com/certifications",
     "domain": "forensics",
-    "level": 44,
+    "level": 45,
     "examFormat": "hybrid",
     "cost": {
       "amount": 895,
@@ -281,8 +281,8 @@
       "malware-re"
     ],
     "span": "none",
-    "level": 48,
-    "scoredBy": "Opus 5.5",
+    "level": 50,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -310,7 +310,7 @@
     "sources": [
       "https://training.13cubed.com/certifications"
     ],
-    "levelNote": "Portfolio: awarded automatically for holding all four 13Cubed certifications. Sits above each of them. Total 48.",
+    "levelNote": "A designation for holding all four 13Cubed certifications, with no exam of its own. Judged a little above the strongest of them for covering Windows, memory, Linux and macOS; every component is untimed and open book.",
     "topics": [
       "Windows endpoint forensics (IWE)",
       "Windows memory forensics (IWM)",

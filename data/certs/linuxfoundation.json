@@ -2,7 +2,7 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "courseCode": null,
     "examCode": null,
     "examHours": 1.5,
@@ -29,14 +29,14 @@
       "https://openssf.org/training/"
     ],
     "domain": "ai-security",
-    "level": 22,
+    "level": 30,
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 250,
       "currency": "USD",
       "note": "Exam with one retake, 12-month eligibility."
     },
-    "levelNote": "Score 22: assessment 18 (depth fundamentals base 18 (beginner) + format 0 (short proctored paper)); course +1 (free LF/OpenSSF course = depth beginner/foundations x type light (video/reading/self-study) -> +1; optional (strict 0)); proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 27. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute proctored multiple-choice paper on securing AI systems, with no paired course.",
     "topics": [
       "Secure AI application, RAG & agent design (20%)",
       "Monitoring, incident response & governance (20%)",

@@ -29,9 +29,9 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/crest-certified-red-team-specialist/",
     "domain": "pentest",
-    "level": 62,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 58: assessment 55 (depth advanced base 47 (hands-on ~62% of marks, OPSEC scored) + format 8 (majority live hands-on (~62%))); course 0; proctoring +3. Adjusted to 62 by a three-reviewer expert panel (median of 64, 58, 62): Demanding proctored red team practical.",
+    "level": 76,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 70. Reference access +3: the written paper is closed book; the practical has no internet but allows pre-uploaded notes and scripts. Pressure +3: timed written and practical sittings under invigilation, each passed separately. Advanced red-team tradecraft done in person with no course to lean on.",
     "topics": [
       "Red-team assault course: initial access to objective (practical, 180 marks)",
       "Tradecraft and OPSEC, scored on detection (practical, 120 marks)",
@@ -114,9 +114,9 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/skills-certifications-careers/crest-certified-red-team-manager/",
     "domain": "pentest",
-    "level": 56,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 51: assessment 48 (depth advanced base 46 (Certified tier; 6h written long-form) + format 2 (long: 3h+, 75+ Q)); course 0; proctoring +3. Adjusted to 56 by a three-reviewer expert panel (median of 56, 51, 60): Manager-level, proctored; above CRT.",
+    "level": 60,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 57. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. Written only, in person: multiple choice plus long-form scenario answers on running red-team engagements in regulated settings, two thirds in every component.",
     "topics": [
       "Planning and scoping regulated red-team engagements (CBEST, TIBER-EU)",
       "Project management, governance and oversight",
@@ -201,9 +201,9 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-incident-manager/",
     "domain": "incident-response",
-    "level": 51,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 51: assessment 48 (depth advanced base 46 (Certified tier; 6h written) + format 2 (long: 3h+, 75+ Q)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "level": 59,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 56. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. Written only, in person: 150 multiple-choice questions and three long-form answers over two sessions, 70% in each. Aimed at people who run major incidents; no practical element.",
     "topics": [
       "Written incident scenario: managing a major breach (120 marks)",
       "Containment, recovery and remediation decisions",
@@ -300,9 +300,9 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-web-application-tester/",
     "domain": "webapp",
-    "level": 62,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 57: assessment 54 (depth advanced base 47 (Certified tier; hands-on 50% of marks) + format 7 (majority live hands-on (~50%))); course 0; proctoring +3. Adjusted to 62 by a three-reviewer expert panel (median of 64, 59, 62): CREST CCT APP, same as CCT INF.",
+    "level": 74,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 68. Reference access +3: the written paper is closed book; the practical has no internet but allows pre-uploaded notes and scripts. Pressure +3: timed written and practical sittings under invigilation, each passed separately. Two invigilated exams at a Pearson VUE centre: a closed-book written paper and a practical, each needing two thirds.",
     "topics": [
       "Hands-on web application penetration test (practical, 180 marks)",
       "Written scenario: risk analysis and report writing (120 marks)",
@@ -394,9 +394,9 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-infrastructure-tester/",
     "domain": "pentest",
-    "level": 62,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 57: assessment 54 (depth advanced base 47 (Certified tier; hands-on 50% of marks) + format 7 (majority live hands-on (~50%))); course 0; proctoring +3. Adjusted to 62 by a three-reviewer expert panel (median of 65, 60, 62): CREST CCT INF is a hard 6h proctored practical; formula under-rated short proctored practicals.",
+    "level": 74,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 68. Reference access +3: the written paper is closed book; the practical has no internet but allows pre-uploaded notes and scripts. Pressure +3: timed written and practical sittings under invigilation, each passed separately. Two invigilated exams at a Pearson VUE centre: a closed-book written paper (multiple choice plus a two-hour scenario) and a practical, each needing two thirds. CREST's most demanding infrastructure exam, with no paired course.",
     "topics": [
       "Hands-on infrastructure penetration test (practical, 180 marks)",
       "Written scenario: scoping, risk analysis and reporting (120 marks)",
@@ -488,9 +488,9 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-certified-threat-intelligence-manager/",
     "domain": "threat-intel",
-    "level": 51,
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Score 51: assessment 48 (depth advanced base 46 (Certified tier; 6h written) + format 2 (long: 3h+, 75+ Q)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "level": 58,
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 55. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. Written only, in person: 150 short-answer questions and long-form answers over two three-hour sessions, 70% in each. Aimed at people who lead an intelligence function; no practical element.",
     "topics": [
       "Written scenario: running an intelligence-led engagement (120 marks)",
       "Collection planning, sources and source reliability",
@@ -564,8 +564,8 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/skills-certifications-careers/crest-registered-intrusion-analyst/",
     "domain": "forensics",
-    "level": 53,
-    "scoredBy": "Opus 5.5",
+    "level": 47,
+    "scoredBy": "Fable 5.2",
     "examFormat": "hybrid",
     "cost": {
       "amount": 600,
@@ -577,7 +577,7 @@
       "https://www.crest-approved.org/wp-content/uploads/2022/06/crest-intrusion-analysis-incident-management-syllabus_v2.pdf",
       "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Score 53: assessment 48 (depth intermediate base 41 (Registered; analysis-derived answers) + format 7 (majority live hands-on (~50%))); course 0; gating +2; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 45. Reference access +1: no notes in the room, but files pre-uploaded to CRESTDrive can be used on the day. Pressure +1: a proctored, timed paper. 2.5-hour in-person paper of 150 questions answered by analysing supplied evidence, 60% to pass; CPIA is mandatory first.",
     "topics": [
       "Network intrusion analysis: packet capture, protocols, C2 traffic",
       "Host intrusion analysis: Windows artefacts, timelines, persistence",
@@ -641,8 +641,8 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-registered-threat-intelligence-analyst/",
     "domain": "threat-intel",
-    "level": 45,
-    "scoredBy": "Opus 5.5",
+    "level": 47,
+    "scoredBy": "Fable 5.2",
     "examFormat": "hybrid",
     "cost": {
       "amount": 600,
@@ -655,7 +655,7 @@
       "https://www.crest-approved.org/wp-content/uploads/2022/06/CREST-Registered-Threat-Intelligence-Analyst-Syllabus.pdf",
       "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Score 45: assessment 42 (depth intermediate base 40 (Registered; 3h incl. long-form) + format 2 (long: 3h+, 75+ Q)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 44. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. Three-hour in-person written exam: 120 multiple-choice questions plus long-form answers, about 70% to pass. No practical.",
     "topics": [
       "Collection planning, sources and source reliability",
       "Analysis, hypothesis testing and cognitive bias",
@@ -711,8 +711,8 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/skills-certifications-careers/crest-registered-penetration-tester/",
     "domain": "pentest",
-    "level": 55,
-    "scoredBy": "Opus 5.5",
+    "level": 57,
+    "scoredBy": "Fable 5.2",
     "examFormat": "practical",
     "cost": {
       "amount": 600,
@@ -724,7 +724,7 @@
       "https://www.crest-approved.org/wp-content/uploads/2023/11/CREST-CRT-Syllabus-V2.0.pdf",
       "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Formula score 54: assessment 49 (depth intermediate base 40 (CREST Registered) + format +9 (2.5h fully practical)); course 0; gating +2; proctoring +3. Adjusted to 55 by a three-reviewer expert panel (median of 55, 55, 56): Proctored practical; small bump.",
+    "levelNote": "Knowledge examined 52. Reference access +1: no internet, but since 2024 candidates may pre-upload their own notes, scripts and tools. Pressure +4: two and a half invigilated hours for the whole task set. 2.5-hour in-person practical on infrastructure and web targets, answered through flags and short answers, 60% in each half; CPSA is mandatory first.",
     "topics": [
       "Infrastructure testing: network services, Windows and Linux hosts (100 of 160 marks)",
       "Web application and database testing (60 of 160 marks)",
@@ -787,8 +787,8 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-intrusion-analyst/",
     "domain": "forensics",
-    "level": 33,
-    "scoredBy": "Opus 5.5",
+    "level": 34,
+    "scoredBy": "Fable 5.2",
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 275,
@@ -800,7 +800,7 @@
       "https://www.crest-approved.org/wp-content/uploads/2024/01/CPIA-Syllabus-V8.1_Sep-23.pdf",
       "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Score 33: assessment 30 (depth essentials base 30 (2h, 120 Q) + format 0 (short proctored paper)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 31. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour in-person paper of 120 multiple-choice questions, 60% to pass, on incident handling and core technical skills.",
     "topics": [
       "Network intrusion analysis",
       "Analysing host intrusions (Windows)",
@@ -869,7 +869,7 @@
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-threat-intelligence-analyst/",
     "domain": "threat-intel",
     "level": 33,
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 275,
@@ -882,7 +882,7 @@
       "https://www.crest-approved.org/wp-content/uploads/2022/06/CREST-Practitioner-Threat-Intelligence-Analyst-Syllabus-.pdf",
       "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Score 33: assessment 30 (depth essentials base 30 (2h, 120 Q) + format 0 (short proctored paper)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 30. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour in-person paper of 120 multiple-choice questions on threat-intelligence fundamentals.",
     "topics": [
       "Threat intelligence fundamentals: intelligence cycle, terminology, actors",
       "Analytic models: Diamond Model, attack lifecycle, risk",
@@ -934,8 +934,8 @@
     "vendor": "CREST",
     "vendorUrl": "https://www.crest-approved.org/certification-careers/crest-certifications/crest-practitioner-security-analyst/",
     "domain": "pentest",
-    "level": 33,
-    "scoredBy": "Opus 5.5",
+    "level": 35,
+    "scoredBy": "Fable 5.2",
     "examFormat": "multiple-choice",
     "cost": {
       "amount": 275,
@@ -947,7 +947,7 @@
       "https://www.crest-approved.org/wp-content/uploads/2023/12/CREST-CPSA-Technical-Syllabus-V2.5-.pdf",
       "https://www.crest-approved.org/skills-certifications-careers/certifications-pricing-booking/"
     ],
-    "levelNote": "Score 33: assessment 30 (depth essentials base 30 (broad technical survey; 2h, 120 Q) + format 0 (short proctored paper)); course 0; proctoring +3. Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. Two-hour in-person paper of 120 multiple-choice questions, 60% to pass, across networking, Windows, Unix and web testing.",
     "topics": [
       "Core technical skills: networking, protocols, OS fundamentals",
       "Microsoft Windows security assessment",

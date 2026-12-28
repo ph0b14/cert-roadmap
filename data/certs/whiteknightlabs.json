@@ -4,8 +4,8 @@
       "exploitdev"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 68: assessment 63 (depth advanced base 48 (WKL Advanced) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (WKL ARTOC Advanced = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 66 by a three-reviewer expert panel (median of 66, 64, 66): Unproctored; align with CETP.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 67. Reference access −3: any tools and internet research are allowed and AI is not addressed; not proctored, per the vendor. Pressure −2: pausable, or retakeable without limit. 48 hours to run a full attack chain to one final flag in a defended environment, then 48 hours for the report.",
     "topics": [
       "Building resilient C2 (Cobalt Strike, Havoc) with redirectors",
       "Cloud CDN and serverless redirection (CloudFront, Azure CDN/Functions, Lambda)",
@@ -59,7 +59,7 @@
     "vendor": "White Knight Labs",
     "vendorUrl": "https://training.whiteknightlabs.com/certifications/advanced-red-team-operations-certification/",
     "domain": "pentest",
-    "level": 66,
+    "level": 62,
     "examFormat": "practical",
     "cost": {
       "amount": 700,
@@ -77,8 +77,8 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 57: assessment 54 (depth intermediate base 40 (WKL) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (WKL beginner-to-advanced course = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 57, 52, 55): Unproctored; trim (57->52).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 62. Reference access −3: any tools and internet research are allowed and AI is not addressed; not proctored, per the vendor. Pressure −2: pausable, or retakeable without limit. 48 hours against one interconnected Azure deployment with a single final objective, then 48 hours for the report.",
     "topics": [
       "Azure and Entra ID enumeration",
       "Authentication and authorization flow abuse",
@@ -136,7 +136,7 @@
     "vendor": "White Knight Labs",
     "vendorUrl": "https://training.whiteknightlabs.com/certifications/offensive-azure-operations-and-tactics-certification/",
     "domain": "pentest",
-    "level": 55,
+    "level": 57,
     "examFormat": "practical",
     "cost": {
       "amount": 700,
@@ -154,8 +154,8 @@
       "pentest"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 69: assessment 64 (depth advanced base 49 (EDR-evading offensive development) + format +15 (fully practical, 24h+ / multi-host with graded report)); course +8 (WKL ODPC intermediate-advanced = depth advanced/expert x type self-paced with substantial hands-on labs -> +8; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 66 by a three-reviewer expert panel (median of 66, 64, 67): Unproctored; below OSED/GXPN.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 70. Reference access −3: any tools and internet research are allowed and AI is not addressed; not proctored, per the vendor. Pressure −2: pausable, or retakeable without limit. 48 hours to build working tooling against four hardened enterprise targets, twelve proofs in all, then 48 hours for a professional report. WKL rates the 59-module course intermediate to advanced and 'difficult on purpose'.",
     "topics": [
       "Shellcode loaders and PE-to-shellcode conversion",
       "Process injection (ten techniques, from CreateRemoteThread to Early Cascade and ghosting)",
@@ -210,7 +210,7 @@
     "vendor": "White Knight Labs",
     "vendorUrl": "https://training.whiteknightlabs.com/certifications/offensive-development-practitioner-certification/",
     "domain": "exploitdev",
-    "level": 66,
+    "level": 65,
     "examFormat": "practical",
     "cost": {
       "amount": 700,
@@ -226,8 +226,8 @@
   {
     "adjacentDomains": [],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 57: assessment 54 (depth intermediate base 40 (WKL) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (WKL beginner-to-advanced course = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 57, 52, 55): Unproctored; trim (57->52).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 59. Reference access −3: any tools and internet research are allowed and AI is not addressed; not proctored, per the vendor. Pressure −2: pausable, or retakeable without limit. 48 hours against two forests, three domains and eleven hosts, then 48 hours for the report. Course runs beginner to expert. Newly listed by the vendor.",
     "topics": [
       "Active Directory enumeration",
       "Kerberos attacks; NTLM and Kerberos relay",
@@ -273,7 +273,7 @@
     "vendor": "White Knight Labs",
     "vendorUrl": "https://training.whiteknightlabs.com/offensive-active-directory-operations-certification/",
     "domain": "pentest",
-    "level": 55,
+    "level": 54,
     "examFormat": "practical",
     "cost": {
       "amount": 700,
@@ -291,8 +291,8 @@
       "cloud"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 57: assessment 54 (depth intermediate base 40 (WKL) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (WKL beginner-to-advanced course = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 55 by a three-reviewer expert panel (median of 57, 52, 55): Unproctored; trim (57->52).",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 57. Reference access −3: any tools and internet research are allowed and AI is not addressed; not proctored, per the vendor. Pressure −2: pausable, or retakeable without limit. 48 hours against one live Google Cloud environment with a single final objective, then 48 hours for the report.",
     "topics": [
       "GCP project and IAM enumeration",
       "IAM role misuse and privilege escalation chains",
@@ -351,7 +351,7 @@
     "vendor": "White Knight Labs",
     "vendorUrl": "https://training.whiteknightlabs.com/offensive-gcp-operations-and-tactics-certification-ogotc/",
     "domain": "pentest",
-    "level": 55,
+    "level": 52,
     "examFormat": "practical",
     "cost": {
       "amount": 700,
@@ -370,8 +370,8 @@
       "appsec"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 56: assessment 53 (depth intermediate base 39 (WKL) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +6 (WKL beginner-to-advanced course = depth intermediate x type self-paced with substantial hands-on labs -> +6; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 53 by a three-reviewer expert panel (median of 53, 52, 54): Niche unproctored; slight trim.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 57. Reference access −3: any tools and internet research are allowed and AI is not addressed; not proctored, per the vendor. Pressure −2: pausable, or retakeable without limit. 48 hours attacking a CI/CD pipeline in an isolated Azure environment, then 48 hours for the report. Course runs beginner to advanced.",
     "topics": [
       "Exploiting CI/CD pipeline misconfigurations (GitHub Actions, CircleCI, Azure DevOps, AWS CodeBuild)",
       "Stealing and abusing pipeline secrets and tokens",
@@ -433,7 +433,7 @@
     "vendor": "White Knight Labs",
     "vendorUrl": "https://training.whiteknightlabs.com/ascpc-certification/",
     "domain": "pentest",
-    "level": 53,
+    "level": 52,
     "examFormat": "practical",
     "cost": {
       "amount": 700,
@@ -454,8 +454,8 @@
       "ai-security"
     ],
     "span": "none",
-    "scoredBy": "Opus 5.5",
-    "levelNote": "Formula score 48: assessment 47 (depth essentials base 33 (WKL entry) + format +14 (fully practical, 24h+ / multi-host with graded report)); course +4 (WKL entry course (120-180h, 100+ labs) = depth essentials x type self-paced with substantial hands-on labs -> +4; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 44 by a three-reviewer expert panel (median of 42, 44, 44): Entry-level by name and content.",
+    "scoredBy": "Fable 5.2",
+    "levelNote": "Knowledge examined 46. Reference access −3: any tools and internet research are allowed and AI is not addressed; not proctored, per the vendor. Pressure −2: pausable, or retakeable without limit. 48 hours on a grey-box multi-host network, then 48 hours for the report, after a 120 to 180 hour entry-level course.",
     "topics": [
       "External recon, OSINT and initial access",
       "Web application testing (REST, GraphQL, SQLi, access control)",
@@ -532,7 +532,7 @@
     "vendor": "White Knight Labs",
     "vendorUrl": "https://training.whiteknightlabs.com/certifications/entry-level-penetration-tester-certification/",
     "domain": "pentest",
-    "level": 44,
+    "level": 41,
     "examFormat": "practical",
     "cost": {
       "amount": 700,

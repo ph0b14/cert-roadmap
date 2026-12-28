@@ -31,8 +31,8 @@
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/secot/",
     "domain": "ot-ics-iot",
-    "level": 40,
-    "scoredBy": "Opus 5.5",
+    "level": 41,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 439,
       "currency": "USD",
@@ -45,7 +45,7 @@
       "https://www.comptia.org/en-us/resources/ce/choose/renewing-with-multiple-activities/training-and-higher-education/",
       "https://shop.comptia.org/en-us/search/?q=secot%2B"
     ],
-    "levelNote": "Formula score 45: assessment 39 (depth intermediate base 39 (OT security, 90 min) + format 0 (short proctored paper)); course +3 (CompTIA CertMaster = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 40 by a three-reviewer expert panel (median of 38, 40, 42): CompTIA associate.",
+    "levelNote": "Knowledge examined 38. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute proctored exam of up to 95 questions with performance-based items on OT security, 750 to pass.",
     "topics": [
       "OT systems & safety foundations",
       "OT risk management",
@@ -142,8 +142,8 @@
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/securityx/",
     "domain": "security-engineering",
-    "level": 50,
-    "scoredBy": "Opus 5.5",
+    "level": 52,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 544,
       "currency": "USD",
@@ -160,7 +160,7 @@
       "https://shop.comptia.org/en-us/search/?q=securityx%20voucher",
       "https://onlc.com/comptia/securityx-cas-005-exam-objectives-(3-0).pdf"
     ],
-    "levelNote": "Formula score 51: assessment 44 (depth advanced floor base 44 (architecture/engineering, 165 min) + format 0 (short proctored paper)); course +4 (CompTIA CertMaster = depth advanced/expert x type light (video/reading/self-study) -> +4; optional (strict 0)); proctoring +3. Adjusted to 50 by a three-reviewer expert panel (median of 48, 50, 50): Trim.",
+    "levelNote": "Knowledge examined 49. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 165-minute proctored exam of up to 90 questions with simulations and one live virtual-machine task, pass or fail (formerly CASP+). CompTIA's advanced exam for architects and senior engineers; experience is recommended, not enforced.",
     "topics": [
       "Security engineering (31%)",
       "Security architecture (27%)",
@@ -265,7 +265,7 @@
     "vendorUrl": "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/",
     "domain": "soc",
     "level": 42,
-    "scoredBy": "Opus 5.5",
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 439,
       "currency": "USD",
@@ -283,7 +283,7 @@
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx",
       "https://shop.comptia.org/en-us/search/?q=cysa%2B%20voucher"
     ],
-    "levelNote": "Formula score 45: assessment 39 (depth intermediate base 39 (analyst syllabus, 165 min) + format 0 (short proctored paper)); course +3 (CompTIA CertMaster = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 42 by a three-reviewer expert panel (median of 42, 42, 44): Knowledge-heavy.",
+    "levelNote": "Knowledge examined 39. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 165-minute proctored exam of up to 85 questions with simulations on analysis and vulnerability management, 750 to pass.",
     "topics": [
       "Security operations: monitoring, SIEM/SOAR, threat hunting (34%)",
       "Vulnerability management & EPSS prioritisation (26%)",
@@ -368,8 +368,8 @@
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/pentest/",
     "domain": "pentest",
-    "level": 42,
-    "scoredBy": "Opus 5.5",
+    "level": 41,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 439,
       "currency": "USD",
@@ -385,7 +385,7 @@
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx",
       "https://shop.comptia.org/en-us/search/?q=pentest%2B%20voucher"
     ],
-    "levelNote": "Formula score 45: assessment 39 (depth intermediate base 39 (pentest syllabus, 165 min) + format 0 (short proctored paper)); course +3 (CompTIA CertMaster = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 42 by a three-reviewer expert panel (median of 42, 40, 42): Knowledge-heavy; below CRTP.",
+    "levelNote": "Knowledge examined 38. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 165-minute proctored exam of up to 90 questions with four simulations on penetration-testing method, 750 to pass.",
     "topics": [
       "Attacks & exploits (35%)",
       "Reconnaissance & enumeration (21%)",
@@ -477,8 +477,8 @@
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/security/",
     "domain": "security-engineering",
-    "level": 34,
-    "scoredBy": "Opus 5.5",
+    "level": 35,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 439,
       "currency": "USD",
@@ -495,7 +495,7 @@
       "https://github.com/JAKSecurity/dod-cert-requirements/blob/main/8140/sources/dod8140-matrix-v2.1-20250919.xlsx",
       "https://shop.comptia.org/en-us/search/?q=security%2B%20voucher"
     ],
-    "levelNote": "Formula score 35: assessment 30 (depth essentials base 30 (Security+ broad survey, 90 min) + format 0 (short proctored paper)); course +2 (CompTIA CertMaster = depth essentials x type light (video/reading/self-study) -> +2; optional (strict 0)); proctoring +3. Adjusted to 34 by a three-reviewer expert panel (median of 32, 34, 35): Entry/associate boundary.",
+    "levelNote": "Knowledge examined 32. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 90-minute proctored exam of up to 90 questions with a few simulations, 750 to pass: a broad security survey.",
     "topics": [
       "Security operations (27%)",
       "Threats, vulnerabilities & attacks (24%)",
@@ -563,8 +563,8 @@
     "vendor": "CompTIA",
     "vendorUrl": "https://www.comptia.org/en-us/certifications/secai/",
     "domain": "ai-security",
-    "level": 38,
-    "scoredBy": "Opus 5.5",
+    "level": 40,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 298,
       "currency": "USD",
@@ -576,7 +576,7 @@
       "https://www.comptia.org/en-us/resources/ce/choose/renewing-with-multiple-activities/training-and-higher-education/",
       "https://shop.comptia.org/en-us/search/?q=secai%2B"
     ],
-    "levelNote": "Formula score 44: assessment 38 (depth intermediate base 38 (securing AI, 60 min) + format 0 (short proctored paper)); course +3 (CompTIA CertMaster = depth intermediate x type light (video/reading/self-study) -> +3; optional (strict 0)); proctoring +3. Adjusted to 38 by a three-reviewer expert panel (median of 38, 38, 40): 1h CompTIA associate.",
+    "levelNote": "Knowledge examined 37. Reference access +2: closed book, though answers are recognised, not produced. Pressure +1: a proctored, timed paper. 60-minute proctored exam of up to 60 questions with performance-based items on securing AI systems, pass mark 600.",
     "topics": [
       "Securing AI systems (40%)",
       "AI-assisted security (24%)",

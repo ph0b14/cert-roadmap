@@ -8,8 +8,8 @@
     "domain": "forensics",
     "adjacentDomains": [],
     "span": "none",
-    "level": 64,
-    "scoredBy": "Opus 5.5",
+    "level": 62,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 895,
       "currency": "USD",
@@ -41,7 +41,7 @@
       "https://members.iacis.com/certification",
       "https://www.iacis.com/wp-content/uploads/2026/08/BCFE-CFCE-Core-Competencies-2026.pdf"
     ],
-    "levelNote": "Formula score 66: assessment 58 (depth intermediate base 42 (BCFE core forensics) + format +16 (long peer-reviewed / multi-stage practical, high pass mark)); course +10 (IACIS instructor-led course (BCFE two weeks / WFE / mobile) with heavy practical work = depth intermediate x type intensive instructor-led with heavy labs (SANS-class) -> +10); proctoring 0 (unproctored or not stated); discount −2 (Unproctored take-home; independent review is the control: capped at -2). Adjusted to 64 by a three-reviewer expert panel (median of 64, 64, 67): Long peer-reviewed practical but unproctored; just under GCFA.",
+    "levelNote": "Knowledge examined 66. Reference access −3: IACIS states no open-book rule for CFCE, though it does for its other two exams, and describes no proctoring; candidates sign a notarised declaration that they worked without help from anyone. Pressure −1: four months of peer-reviewed problems, then a final practical and written exam with windows of weeks. Two take-home phases: four practical problems with reports, worked through with a coach over four months, then a hard-drive practical and a written exam, 80% on each, after the two-week, 76-hour BCFE class. Core computer forensics examined with unusual rigour and length.",
     "topics": [
       "Windows artefacts",
       "File systems",
@@ -76,8 +76,8 @@
     "domain": "forensics",
     "adjacentDomains": [],
     "span": "none",
-    "level": 66,
-    "scoredBy": "Opus 5.5",
+    "level": 57,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": null,
       "currency": "USD",
@@ -108,7 +108,7 @@
       "https://www.iacis.com/wp-content/uploads/2024/04/WFE-Core-Competencies-Aug-2023.pdf",
       "https://members.iacis.com/certification"
     ],
-    "levelNote": "Score 66: assessment 58 (depth advanced base 44 (advanced Windows forensics) + format +14 (long peer-reviewed / multi-stage practical, high pass mark)); course +10 (IACIS instructor-led course (BCFE two weeks / WFE / mobile) with heavy practical work = depth intermediate x type intensive instructor-led with heavy labs (SANS-class) -> +10; optional (strict 0)); proctoring 0 (unproctored or not stated); discount −2 (Unproctored take-home; independent review is the control: capped at -2). Confirmed by a three-reviewer expert panel.",
+    "levelNote": "Knowledge examined 62. Reference access −3: take-home and open book, explicitly unproctored. Pressure −2: written and practical parts with long windows. A 125-question written exam with eight hours allowed, then a practical on advanced Windows forensics, 80% on each, after a five-day class IACIS says is 'not entry-level'.",
     "topics": [
       "Windows artefacts & event logs",
       "Windows registry (live & dead, VSS)",
@@ -142,8 +142,8 @@
     "domain": "forensics",
     "adjacentDomains": [],
     "span": "none",
-    "level": 58,
-    "scoredBy": "Opus 5.5",
+    "level": 49,
+    "scoredBy": "Fable 5.2",
     "cost": {
       "amount": 800,
       "currency": "USD",
@@ -173,7 +173,7 @@
       "https://www.iacis.com/wp-content/uploads/2026/08/MDF-ICMDE-Core-Competencies-2026.pdf",
       "https://members.iacis.com/certification"
     ],
-    "levelNote": "Formula score 59: assessment 52 (depth intermediate base 40 (mobile forensics) + format +12 (48h written + 48h practical)); course +10 (IACIS instructor-led course (BCFE two weeks / WFE / mobile) with heavy practical work = depth intermediate x type intensive instructor-led with heavy labs (SANS-class) -> +10); proctoring 0 (unproctored or not stated); discount −3 (Unproctored; limited attempts, real working window). Adjusted to 58 by a three-reviewer expert panel (median of 56, 58, 58): Unproctored; below GIME/GASF tier.",
+    "levelNote": "Knowledge examined 54. Reference access −3: take-home and open book, explicitly unproctored. Pressure −2: written and practical parts with long windows. A written exam inside a 48-hour window, then a practical, 80% on each, after a five-day mobile forensics class IACIS describes as intermediate to advanced. Take-home, open book and explicitly unproctored.",
     "topics": [
       "iOS device examination",
       "Android device examination & ADB",
